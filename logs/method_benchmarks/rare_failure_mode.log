@@ -1,0 +1,538 @@
+Coverage when a failure mode is rarely reached (synthetic repetitions, not a power-grid result)
+p_F = 0.0001; v_A = 0.0953; delta = 0.05; 2,000 sequences of 400 repetitions for each of 8 cases; pilots of 20 repetitions; stop at a 20% relative half-width
+[    7 s] inflation factor k = 1.8781 from 100,000 pilots of the benchmark without mode B
+[   11 s] 72 blocks of sequences to run on 8 processes
+[   25 s] check with b = 0 finished
+[   33 s] case b = 0.25, rho = 0.3 finished and stored
+[   40 s] case b = 0.25, rho = 0.1 finished and stored
+[   47 s] case b = 0.25, rho = 0.03 finished and stored
+[   52 s] case b = 0.25, rho = 0.01 finished and stored
+[   58 s] case b = 0.1, rho = 0.3 finished and stored
+[   64 s] case b = 0.1, rho = 0.1 finished and stored
+[   71 s] case b = 0.1, rho = 0.03 finished and stored
+[   79 s] case b = 0.1, rho = 0.01 finished and stored
+
+Check with b = 0, the sequences and pilots of variance_safeguard.py
+  e_g4_true.dat: reproduced byte for byte
+  e_g4_true_guard.dat: reproduced byte for byte
+  e_g4_pilot.dat: reproduced byte for byte
+  e_g4_pilot_guard.dat: reproduced byte for byte
+  e_g4_under2.dat: reproduced byte for byte
+  e_g4_under2_guard.dat: reproduced byte for byte
+  e_g4_under2_empty.dat: reproduced byte for byte
+  e_estimated_variance.dat: reproduced byte for byte
+  counts at the 20% stop, true: those of its log
+  counts at the 20% stop, true_guard: those of its log
+  counts at the 20% stop, pilot: those of its log
+  counts at the 20% stop, pilot_guard: those of its log
+  counts at the 20% stop, under2: those of its log
+  counts at the 20% stop, under2_guard: those of its log
+  false acceptances at the 20% stop, Student-t: those of its log
+
+Case b = 0.25, rho = 0.3 (main case): a repetition that reaches mode B adds 0.833 p_F; true v = 0.1995, 2.09 times v_A
+  check: mean of Z/p_F 1.0007 (z = +1.34), sample relative variance over v 1.0005
+  pilots that missed mode B: 0.00% [0.00, 0.18] (exact 0.08%)
+  pilot's v_d over the true v: median 1.853 [1.829, 1.878], 5th to 95th percentile 1.197 to 2.696, below 1 in 0.95% [0.57, 1.48]; median among pilots that missed mode B not defined
+  arithmetic: mode B is reached within 9 repetitions with probability at least 0.95; the first-order limit of the relative half-width with the true v is 7%
+  pilot's v_d, without the safeguard
+    false acceptance by n = 40 0.00% [0.00, 0.18], by n = 100 0.05% [0.00, 0.28], by n = 400 0.05% [0.00, 0.28]
+    at the 20% stop: false acceptance 0.00% [0.00, 0.18], p_F inside the set 100.00% [99.82, 100.00], below it 0.00% [0.00, 0.18], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 84 [83, 85]; false acceptance among them 0.00% [0.00, 0.18]
+    reference (1 - rho)^n at that n: 9.73e-12% [6.81e-12, 1.39e-11]; stopped before any repetition reached mode B: 0.00% [0.00, 0.18], among them 0 of the 0 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 3.00% [2.30, 3.84]; in 0 sequences only the set gives one, in 60 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 3.15% [2.43, 4.01]; in 0 sequences only the set gives one, in 63 only this interval
+    at n = 400: p_F inside the set 100.00% [99.82, 100.00], above it 0.00% [0.00, 0.18], below it 0.00% [0.00, 0.18], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 0.10% [0.01, 0.36]
+    sequences whose pilot reached mode B (2000): false acceptance at the stop 0.00% [0.00, 0.18], by n = 400 0.05% [0.00, 0.28], no stop 0.00% [0.00, 0.18]
+  pilot's v_d, with the safeguard
+    false acceptance by n = 40 0.00% [0.00, 0.18], by n = 100 0.05% [0.00, 0.28], by n = 400 0.05% [0.00, 0.28]
+    at the 20% stop: false acceptance 0.00% [0.00, 0.18], p_F inside the set 100.00% [99.82, 100.00], below it 0.00% [0.00, 0.18], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 84 [83, 85]; false acceptance among them 0.00% [0.00, 0.18]
+    reference (1 - rho)^n at that n: 9.73e-12% [6.81e-12, 1.39e-11]; stopped before any repetition reached mode B: 0.00% [0.00, 0.18], among them 0 of the 0 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 3.00% [2.30, 3.84]; in 0 sequences only the set gives one, in 60 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 3.15% [2.43, 4.01]; in 0 sequences only the set gives one, in 63 only this interval
+    sets emptied by n = 400: 0.00% [0.00, 0.18]; median n at which the set empties not defined; median number of repetitions that had reached mode B by then not defined
+    at n = 400: p_F inside the set 99.85% [99.56, 99.97], above it 0.00% [0.00, 0.18], below it 0.15% [0.03, 0.44], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 0.25% [0.08, 0.58]
+    sequences whose pilot reached mode B (2000): false acceptance at the stop 0.00% [0.00, 0.18], by n = 400 0.05% [0.00, 0.28], no stop 0.00% [0.00, 0.18], emptied 0.00% [0.00, 0.18]
+  true v, without the safeguard
+    false acceptance by n = 40 0.05% [0.00, 0.28], by n = 100 0.35% [0.14, 0.72], by n = 400 0.65% [0.35, 1.11]
+    at the 20% stop: false acceptance 0.05% [0.00, 0.28], p_F inside the set 99.90% [99.64, 99.99], below it 0.05% [0.00, 0.28], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 52 [52, 52]; false acceptance among them 0.05% [0.00, 0.28]
+    reference (1 - rho)^n at that n: 8.81e-07% [8.81e-07, 8.81e-07]; stopped before any repetition reached mode B: 0.00% [0.00, 0.18], among them 0 of the 1 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 3.35% [2.61, 4.24]; in 0 sequences only the set gives one, in 66 only this interval
+    at n = 400: p_F inside the set 100.00% [99.82, 100.00], above it 0.00% [0.00, 0.18], below it 0.00% [0.00, 0.18], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 1.70% [1.18, 2.37]
+  true v, with the safeguard
+    false acceptance by n = 40 0.05% [0.00, 0.28], by n = 100 0.35% [0.14, 0.72], by n = 400 0.65% [0.35, 1.11]
+    at the 20% stop: false acceptance 0.05% [0.00, 0.28], p_F inside the set 99.80% [99.49, 99.95], below it 0.15% [0.03, 0.44], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 52 [52, 52]; false acceptance among them 0.05% [0.00, 0.28]
+    reference (1 - rho)^n at that n: 8.81e-07% [8.81e-07, 8.81e-07]; stopped before any repetition reached mode B: 0.00% [0.00, 0.18], among them 0 of the 1 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 3.40% [2.65, 4.29]; in 0 sequences only the set gives one, in 67 only this interval
+    sets emptied by n = 400: 0.05% [0.00, 0.28]; median n at which the set empties 149 (no interval); median number of repetitions that had reached mode B by then 48 (no interval)
+    at n = 400: p_F inside the set 99.30% [98.83, 99.62], above it 0.00% [0.00, 0.18], below it 0.65% [0.35, 1.11], set empty 0.05% [0.00, 0.28]; p_F outside the set or the set empty after some n <= 400: 2.40% [1.77, 3.17]
+  Student-t interval
+    false acceptance by n = 40 26.25% [24.33, 28.24], by n = 100 29.80% [27.80, 31.86], by n = 400 35.00% [32.91, 37.14]
+    at the 20% stop: false acceptance 9.35% [8.11, 10.71], p_F inside the set 87.30% [85.76, 88.73], below it 3.35% [2.61, 4.24], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 21 [21, 21]; false acceptance among them 9.35% [8.11, 10.71]
+    reference (1 - rho)^n at that n: 0.0559% [0.0559, 0.0559]; stopped before any repetition reached mode B: 8.40% [7.22, 9.70], among them 130 of the 187 false acceptances at the stop
+    at n = 400: p_F inside the set 95.55% [94.55, 96.41], above it 2.25% [1.65, 3.00], below it 2.20% [1.60, 2.94]; p_F outside the set or the set empty after some n <= 400: 51.75% [49.53, 53.96]
+
+Case b = 0.25, rho = 0.1 (main case): a repetition that reaches mode B adds 2.5 p_F; true v = 0.6161, 6.46 times v_A
+  check: mean of Z/p_F 1.0010 (z = +1.16), sample relative variance over v 1.0023
+  pilots that missed mode B: 11.45% [10.09, 12.93] (exact 12.16%)
+  pilot's v_d over the true v: median 1.845 [1.815, 1.871], 5th to 95th percentile 0.276 to 2.491, below 1 in 12.25% [10.84, 13.77]; median among pilots that missed mode B 0.2891 [0.2758, 0.2995]
+  arithmetic: mode B is reached within 29 repetitions with probability at least 0.95; the first-order limit of the relative half-width with the true v is 12%
+  pilot's v_d, without the safeguard
+    false acceptance by n = 40 0.90% [0.53, 1.42], by n = 100 2.75% [2.08, 3.56], by n = 400 4.15% [3.32, 5.12]
+    at the 20% stop: false acceptance 0.65% [0.35, 1.11], p_F inside the set 48.20% [45.99, 50.42], below it 0.15% [0.03, 0.44], emptied first 0.00% [0.00, 0.18], no stop by n = 400 51.00% [48.78, 53.21]
+    median stopping time of the 980 sequences that stop: 245 [235, 253]; false acceptance among them 1.33% [0.71, 2.26]
+    reference (1 - rho)^n at that n: 6.16e-10% [2.65e-10, 1.77e-09]; stopped before any repetition reached mode B: 0.10% [0.01, 0.36], among them 2 of the 13 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 2.20% [1.60, 2.94]; in 2 sequences only the set gives one, in 33 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 3.80% [3.01, 4.73]; in 0 sequences only the set gives one, in 63 only this interval
+    at n = 400: p_F inside the set 98.35% [97.69, 98.86], above it 1.55% [1.06, 2.19], below it 0.10% [0.01, 0.36], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 5.45% [4.50, 6.54]
+    sequences whose pilot missed mode B (229): false acceptance at the stop 5.68% [3.06, 9.51], by n = 400 36.24% [30.01, 42.84], no stop 0.00% [0.00, 1.60]
+    sequences whose pilot reached mode B (1771): false acceptance at the stop 0.00% [0.00, 0.21], by n = 400 0.00% [0.00, 0.21], no stop 57.59% [55.25, 59.91]
+    median stopping time n_m of the sequences whose pilot missed mode B: 51 [50, 52]; reference (1 - rho)^(20 + n_m): 0.0564% [0.0508, 0.0627]
+    stopped although neither the pilot nor the sequence had reached mode B: 0.10% [0.01, 0.36]; false acceptance at the stop although one of them had: 0.55% [0.27, 0.98]
+  pilot's v_d, with the safeguard
+    false acceptance by n = 40 0.90% [0.53, 1.42], by n = 100 2.70% [2.03, 3.51], by n = 400 3.00% [2.30, 3.84]
+    at the 20% stop: false acceptance 0.55% [0.27, 0.98], p_F inside the set 47.45% [45.24, 49.67], below it 1.00% [0.61, 1.54], emptied first 0.00% [0.00, 0.18], no stop by n = 400 51.00% [48.78, 53.21]
+    median stopping time of the 980 sequences that stop: 245 [235, 253]; false acceptance among them 1.12% [0.56, 2.00]
+    reference (1 - rho)^n at that n: 6.16e-10% [2.65e-10, 1.77e-09]; stopped before any repetition reached mode B: 0.10% [0.01, 0.36], among them 2 of the 11 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 2.15% [1.56, 2.89]; in 2 sequences only the set gives one, in 34 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 3.85% [3.05, 4.79]; in 0 sequences only the set gives one, in 66 only this interval
+    sets emptied by n = 400: 11.25% [9.90, 12.72]; median n at which the set empties 134 [122, 146]; median number of repetitions that had reached mode B by then 13 [13, 14]
+    at n = 400: p_F inside the set 88.60% [87.13, 89.96], above it 0.00% [0.00, 0.18], below it 0.20% [0.05, 0.51], set empty 11.20% [9.85, 12.66]; p_F outside the set or the set empty after some n <= 400: 11.45% [10.09, 12.93]
+    sequences whose pilot missed mode B (229): false acceptance at the stop 4.80% [2.42, 8.43], by n = 400 26.20% [20.63, 32.40], no stop 0.00% [0.00, 1.60], emptied 98.25% [95.59, 99.52]
+    sequences whose pilot reached mode B (1771): false acceptance at the stop 0.00% [0.00, 0.21], by n = 400 0.00% [0.00, 0.21], no stop 57.59% [55.25, 59.91], emptied 0.00% [0.00, 0.21]
+    median stopping time n_m of the sequences whose pilot missed mode B: 50 [49, 52]; reference (1 - rho)^(20 + n_m): 0.0627% [0.0508, 0.0696]
+    stopped although neither the pilot nor the sequence had reached mode B: 0.10% [0.01, 0.36]; false acceptance at the stop although one of them had: 0.45% [0.21, 0.85]
+  true v, without the safeguard
+    false acceptance by n = 40 0.00% [0.00, 0.18], by n = 100 0.00% [0.00, 0.18], by n = 400 0.25% [0.08, 0.58]
+    at the 20% stop: false acceptance 0.05% [0.00, 0.28], p_F inside the set 99.95% [99.72, 100.00], below it 0.00% [0.00, 0.18], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 151 [151, 151]; false acceptance among them 0.05% [0.00, 0.28]
+    reference (1 - rho)^n at that n: 1.23e-05% [1.23e-05, 1.23e-05]; stopped before any repetition reached mode B: 0.00% [0.00, 0.18], among them 0 of the 1 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 4.15% [3.32, 5.12]; in 0 sequences only the set gives one, in 82 only this interval
+    at n = 400: p_F inside the set 99.95% [99.72, 100.00], above it 0.05% [0.00, 0.28], below it 0.00% [0.00, 0.18], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 0.95% [0.57, 1.48]
+  true v, with the safeguard
+    false acceptance by n = 40 0.00% [0.00, 0.18], by n = 100 0.00% [0.00, 0.18], by n = 400 0.25% [0.08, 0.58]
+    at the 20% stop: false acceptance 0.05% [0.00, 0.28], p_F inside the set 99.65% [99.28, 99.86], below it 0.30% [0.11, 0.65], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 151 [151, 151]; false acceptance among them 0.05% [0.00, 0.28]
+    reference (1 - rho)^n at that n: 1.23e-05% [1.23e-05, 1.23e-05]; stopped before any repetition reached mode B: 0.00% [0.00, 0.18], among them 0 of the 1 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 4.15% [3.32, 5.12]; in 0 sequences only the set gives one, in 82 only this interval
+    sets emptied by n = 400: 0.00% [0.00, 0.18]; median n at which the set empties not defined; median number of repetitions that had reached mode B by then not defined
+    at n = 400: p_F inside the set 99.35% [98.89, 99.65], above it 0.05% [0.00, 0.28], below it 0.60% [0.31, 1.05], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 1.35% [0.89, 1.96]
+  Student-t interval
+    false acceptance by n = 40 59.90% [57.71, 62.06], by n = 100 62.55% [60.39, 64.68], by n = 400 66.50% [64.38, 68.57]
+    at the 20% stop: false acceptance 35.90% [33.79, 38.05], p_F inside the set 62.80% [60.64, 64.92], below it 1.30% [0.85, 1.90], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 52 [50, 54]; false acceptance among them 35.90% [33.79, 38.05]
+    reference (1 - rho)^n at that n: 0.417% [0.338, 0.515]; stopped before any repetition reached mode B: 39.60% [37.45, 41.78], among them 674 of the 718 false acceptances at the stop
+    at n = 400: p_F inside the set 95.10% [94.06, 96.00], above it 3.30% [2.56, 4.18], below it 1.60% [1.10, 2.25]; p_F outside the set or the set empty after some n <= 400: 72.35% [70.33, 74.30]
+
+Case b = 0.25, rho = 0.03 (main case): a repetition that reaches mode B adds 8.33 p_F; true v = 2.0745, 21.8 times v_A
+  check: mean of Z/p_F 1.0017 (z = +1.07), sample relative variance over v 1.0064
+  pilots that missed mode B: 55.65% [53.44, 57.84] (exact 54.38%)
+  pilot's v_d over the true v: median 0.1237 [0.1163, 0.1347], 5th to 95th percentile 0.050 to 2.645, below 1 in 55.65% [53.44, 57.84]; median among pilots that missed mode B 0.08277 [0.0809, 0.08492]
+  arithmetic: mode B is reached within 99 repetitions with probability at least 0.95; the first-order limit of the relative half-width with the true v is 21%
+  pilot's v_d, without the safeguard
+    false acceptance by n = 40 16.90% [15.28, 18.62], by n = 100 35.60% [33.50, 37.74], by n = 400 49.60% [47.39, 51.82]
+    at the 20% stop: false acceptance 16.30% [14.71, 17.99], p_F inside the set 38.55% [36.41, 40.72], below it 0.80% [0.46, 1.30], emptied first 0.00% [0.00, 0.18], no stop by n = 400 44.35% [42.16, 46.56]
+    median stopping time of the 1113 sequences that stop: 52 [51, 53]; false acceptance among them 29.29% [26.63, 32.06]
+    reference (1 - rho)^n at that n: 20.5% [19.9, 21.2]; stopped before any repetition reached mode B: 14.30% [12.79, 15.91], among them 266 of the 326 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 14.30% [12.79, 15.91]; in 60 sequences only the set gives one, in 20 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 14.65% [13.13, 16.28]; in 54 sequences only the set gives one, in 21 only this interval
+    at n = 400: p_F inside the set 58.30% [56.10, 60.47], above it 41.70% [39.53, 43.90], below it 0.00% [0.00, 0.18], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 51.70% [49.48, 53.91]
+    sequences whose pilot missed mode B (1113): false acceptance at the stop 29.29% [26.63, 32.06], by n = 400 89.13% [87.15, 90.90], no stop 0.00% [0.00, 0.33]
+    sequences whose pilot reached mode B (887): false acceptance at the stop 0.00% [0.00, 0.42], by n = 400 0.00% [0.00, 0.42], no stop 100.00% [99.58, 100.00]
+    median stopping time n_m of the sequences whose pilot missed mode B: 52 [51, 53]; reference (1 - rho)^(20 + n_m): 11.2% [10.8, 11.5]
+    stopped although neither the pilot nor the sequence had reached mode B: 14.30% [12.79, 15.91]; false acceptance at the stop although one of them had: 3.00% [2.30, 3.84]
+  pilot's v_d, with the safeguard
+    false acceptance by n = 40 16.85% [15.23, 18.56], by n = 100 35.30% [33.20, 37.44], by n = 400 44.85% [42.65, 47.06]
+    at the 20% stop: false acceptance 16.00% [14.42, 17.68], p_F inside the set 38.30% [36.16, 40.47], below it 1.25% [0.81, 1.84], emptied first 0.10% [0.01, 0.36], no stop by n = 400 44.35% [42.16, 46.56]
+    median stopping time of the 1111 sequences that stop: 52 [50, 53]; false acceptance among them 28.80% [26.15, 31.56]
+    reference (1 - rho)^n at that n: 20.5% [19.9, 21.8]; stopped before any repetition reached mode B: 14.30% [12.79, 15.91], among them 266 of the 320 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 14.30% [12.79, 15.91]; in 54 sequences only the set gives one, in 20 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 14.65% [13.13, 16.28]; in 48 sequences only the set gives one, in 21 only this interval
+    sets emptied by n = 400: 50.40% [48.18, 52.61]; median n at which the set empties 232 [226, 238]; median number of repetitions that had reached mode B by then 8 [8, 8]
+    at n = 400: p_F inside the set 44.35% [42.16, 46.56], above it 5.25% [4.31, 6.32], below it 0.00% [0.00, 0.18], set empty 50.40% [48.18, 52.61]; p_F outside the set or the set empty after some n <= 400: 55.65% [53.44, 57.84]
+    sequences whose pilot missed mode B (1113): false acceptance at the stop 28.75% [26.11, 31.51], by n = 400 80.59% [78.15, 82.88], no stop 0.00% [0.00, 0.33], emptied 90.57% [88.69, 92.22]
+    sequences whose pilot reached mode B (887): false acceptance at the stop 0.00% [0.00, 0.42], by n = 400 0.00% [0.00, 0.42], no stop 100.00% [99.58, 100.00], emptied 0.00% [0.00, 0.42]
+    median stopping time n_m of the sequences whose pilot missed mode B: 52 [50, 53]; reference (1 - rho)^(20 + n_m): 11.2% [10.8, 11.9]
+    stopped although neither the pilot nor the sequence had reached mode B: 14.30% [12.79, 15.91]; false acceptance at the stop although one of them had: 2.70% [2.03, 3.51]
+  true v, without the safeguard
+    false acceptance by n = 40 0.00% [0.00, 0.18], by n = 100 0.00% [0.00, 0.18], by n = 400 0.00% [0.00, 0.18]
+    at the 20% stop: false acceptance 0.00% [0.00, 0.18], p_F inside the set 0.00% [0.00, 0.18], below it 0.00% [0.00, 0.18], emptied first 0.00% [0.00, 0.18], no stop by n = 400 100.00% [99.82, 100.00]
+    median stopping time of the 0 sequences that stop: not defined; false acceptance among them not defined
+    at n = 400: p_F inside the set 100.00% [99.82, 100.00], above it 0.00% [0.00, 0.18], below it 0.00% [0.00, 0.18], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 0.55% [0.27, 0.98]
+  true v, with the safeguard
+    false acceptance by n = 40 0.00% [0.00, 0.18], by n = 100 0.00% [0.00, 0.18], by n = 400 0.00% [0.00, 0.18]
+    at the 20% stop: false acceptance 0.00% [0.00, 0.18], p_F inside the set 0.05% [0.00, 0.28], below it 0.15% [0.03, 0.44], emptied first 0.00% [0.00, 0.18], no stop by n = 400 99.80% [99.49, 99.95]
+    median stopping time of the 4 sequences that stop: 353 (no interval); false acceptance among them 0.00% [0.00, 60.24]
+    reference (1 - rho)^n at that n: 0.00214%; stopped before any repetition reached mode B: 0.00% [0.00, 0.18], among them 0 of the 0 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 0.00% [0.00, 0.18]; in 0 sequences only the set gives one, in 0 only this interval
+    sets emptied by n = 400: 0.00% [0.00, 0.18]; median n at which the set empties not defined; median number of repetitions that had reached mode B by then not defined
+    at n = 400: p_F inside the set 99.75% [99.42, 99.92], above it 0.00% [0.00, 0.18], below it 0.25% [0.08, 0.58], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 0.60% [0.31, 1.05]
+  Student-t interval
+    false acceptance by n = 40 82.90% [81.18, 84.53], by n = 100 83.35% [81.64, 84.96], by n = 400 84.75% [83.10, 86.30]
+    at the 20% stop: false acceptance 65.25% [63.12, 67.34], p_F inside the set 34.30% [32.22, 36.43], below it 0.45% [0.21, 0.85], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 12 [11, 12]; false acceptance among them 65.25% [63.12, 67.34]
+    reference (1 - rho)^n at that n: 69.4% [69.4, 71.5]; stopped before any repetition reached mode B: 74.30% [72.33, 76.20], among them 1293 of the 1305 false acceptances at the stop
+    at n = 400: p_F inside the set 93.70% [92.54, 94.73], above it 5.15% [4.22, 6.21], below it 1.15% [0.73, 1.72]; p_F outside the set or the set empty after some n <= 400: 85.80% [84.19, 87.30]
+
+Case b = 0.25, rho = 0.01 (main case): a repetition that reaches mode B adds 25 p_F; true v = 6.2411, 65.5 times v_A
+  check: mean of Z/p_F 1.0024 (z = +0.86), sample relative variance over v 1.0097
+  pilots that missed mode B: 81.35% [79.57, 83.04] (exact 81.79%)
+  pilot's v_d over the true v: median 0.03013 [0.0294, 0.03075], 5th to 95th percentile 0.016 to 2.419, below 1 in 81.35% [79.57, 83.04]; median among pilots that missed mode B 0.02735 [0.02683, 0.02786]
+  arithmetic: mode B is reached within 299 repetitions with probability at least 0.95; the first-order limit of the relative half-width with the true v is 37%
+  pilot's v_d, without the safeguard
+    false acceptance by n = 40 46.35% [44.15, 48.56], by n = 100 71.45% [69.42, 73.42], by n = 400 81.10% [79.31, 82.79]
+    at the 20% stop: false acceptance 49.85% [47.64, 52.07], p_F inside the set 31.25% [29.22, 33.33], below it 0.25% [0.08, 0.58], emptied first 0.00% [0.00, 0.18], no stop by n = 400 18.65% [16.96, 20.43]
+    median stopping time of the 1627 sequences that stop: 49 [48, 49]; false acceptance among them 61.28% [58.86, 63.65]
+    reference (1 - rho)^n at that n: 61.1% [61.1, 61.7]; stopped before any repetition reached mode B: 52.55% [50.33, 54.76], among them 984 of the 997 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 52.55% [50.33, 54.76]; in 13 sequences only the set gives one, in 67 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 52.55% [50.33, 54.76]; in 13 sequences only the set gives one, in 67 only this interval
+    at n = 400: p_F inside the set 20.40% [18.65, 22.23], above it 79.60% [77.77, 81.35], below it 0.00% [0.00, 0.18], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 81.20% [79.42, 82.89]
+    sequences whose pilot missed mode B (1627): false acceptance at the stop 61.28% [58.86, 63.65], by n = 400 99.69% [99.28, 99.90], no stop 0.00% [0.00, 0.23]
+    sequences whose pilot reached mode B (373): false acceptance at the stop 0.00% [0.00, 0.98], by n = 400 0.00% [0.00, 0.98], no stop 100.00% [99.02, 100.00]
+    median stopping time n_m of the sequences whose pilot missed mode B: 49 [48, 49]; reference (1 - rho)^(20 + n_m): 50% [50, 50.5]
+    stopped although neither the pilot nor the sequence had reached mode B: 52.55% [50.33, 54.76]; false acceptance at the stop although one of them had: 0.65% [0.35, 1.11]
+  pilot's v_d, with the safeguard
+    false acceptance by n = 40 46.35% [44.15, 48.56], by n = 100 71.15% [69.11, 73.13], by n = 400 80.10% [78.28, 81.83]
+    at the 20% stop: false acceptance 49.75% [47.54, 51.97], p_F inside the set 30.80% [28.78, 32.88], below it 0.80% [0.46, 1.30], emptied first 0.00% [0.00, 0.18], no stop by n = 400 18.65% [16.96, 20.43]
+    median stopping time of the 1627 sequences that stop: 48 [47, 49]; false acceptance among them 61.16% [58.74, 63.53]
+    reference (1 - rho)^n at that n: 61.7% [61.1, 62.4]; stopped before any repetition reached mode B: 52.55% [50.33, 54.76], among them 984 of the 995 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 52.55% [50.33, 54.76]; in 11 sequences only the set gives one, in 67 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 52.55% [50.33, 54.76]; in 11 sequences only the set gives one, in 67 only this interval
+    sets emptied by n = 400: 9.30% [8.06, 10.66]; median n at which the set empties 323 [300, 336]; median number of repetitions that had reached mode B by then 7 [7, 7]
+    at n = 400: p_F inside the set 18.95% [17.25, 20.74], above it 72.25% [70.23, 74.20], below it 0.00% [0.00, 0.18], set empty 8.80% [7.59, 10.13]; p_F outside the set or the set empty after some n <= 400: 81.30% [79.52, 82.99]
+    sequences whose pilot missed mode B (1627): false acceptance at the stop 61.16% [58.74, 63.53], by n = 400 98.46% [97.74, 99.00], no stop 0.00% [0.00, 0.23], emptied 11.43% [9.93, 13.08]
+    sequences whose pilot reached mode B (373): false acceptance at the stop 0.00% [0.00, 0.98], by n = 400 0.00% [0.00, 0.98], no stop 100.00% [99.02, 100.00], emptied 0.00% [0.00, 0.98]
+    median stopping time n_m of the sequences whose pilot missed mode B: 48 [47, 49]; reference (1 - rho)^(20 + n_m): 50.5% [50, 51]
+    stopped although neither the pilot nor the sequence had reached mode B: 52.55% [50.33, 54.76]; false acceptance at the stop although one of them had: 0.55% [0.27, 0.98]
+  true v, without the safeguard
+    false acceptance by n = 40 0.00% [0.00, 0.18], by n = 100 0.00% [0.00, 0.18], by n = 400 0.00% [0.00, 0.18]
+    at the 20% stop: false acceptance 0.00% [0.00, 0.18], p_F inside the set 0.00% [0.00, 0.18], below it 0.00% [0.00, 0.18], emptied first 0.00% [0.00, 0.18], no stop by n = 400 100.00% [99.82, 100.00]
+    median stopping time of the 0 sequences that stop: not defined; false acceptance among them not defined
+    at n = 400: p_F inside the set 100.00% [99.82, 100.00], above it 0.00% [0.00, 0.18], below it 0.00% [0.00, 0.18], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 0.50% [0.24, 0.92]
+  true v, with the safeguard
+    false acceptance by n = 40 0.00% [0.00, 0.18], by n = 100 0.00% [0.00, 0.18], by n = 400 0.00% [0.00, 0.18]
+    at the 20% stop: false acceptance 0.00% [0.00, 0.18], p_F inside the set 0.00% [0.00, 0.18], below it 0.00% [0.00, 0.18], emptied first 0.00% [0.00, 0.18], no stop by n = 400 100.00% [99.82, 100.00]
+    median stopping time of the 0 sequences that stop: not defined; false acceptance among them not defined
+    sets emptied by n = 400: 0.00% [0.00, 0.18]; median n at which the set empties not defined; median number of repetitions that had reached mode B by then not defined
+    at n = 400: p_F inside the set 99.95% [99.72, 100.00], above it 0.00% [0.00, 0.18], below it 0.05% [0.00, 0.28], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 0.50% [0.24, 0.92]
+  Student-t interval
+    false acceptance by n = 40 94.75% [93.68, 95.69], by n = 100 94.75% [93.68, 95.69], by n = 400 94.90% [93.84, 95.82]
+    at the 20% stop: false acceptance 79.65% [77.82, 81.39], p_F inside the set 11.80% [10.42, 13.30], below it 0.40% [0.17, 0.79], emptied first 0.00% [0.00, 0.18], no stop by n = 400 8.15% [6.99, 9.44]
+    median stopping time of the 1837 sequences that stop: 10 [10, 10]; false acceptance among them 86.72% [85.08, 88.24]
+    reference (1 - rho)^n at that n: 90.4% [90.4, 90.4]; stopped before any repetition reached mode B: 91.15% [89.82, 92.36], among them 1589 of the 1593 false acceptances at the stop
+    at n = 400: p_F inside the set 90.65% [89.29, 91.89], above it 8.80% [7.59, 10.13], below it 0.55% [0.27, 0.98]; p_F outside the set or the set empty after some n <= 400: 95.00% [93.95, 95.91]
+
+Case b = 0.1, rho = 0.3: a repetition that reaches mode B adds 0.333 p_F; true v = 0.1005, 1.05 times v_A
+  check: mean of Z/p_F 1.0002 (z = +0.50), sample relative variance over v 1.0008
+  pilots that missed mode B: 0.05% [0.00, 0.28] (exact 0.08%)
+  pilot's v_d over the true v: median 1.813 [1.775, 1.842], 5th to 95th percentile 1.018 to 2.931, below 1 in 4.40% [3.54, 5.39]; median among pilots that missed mode B 1.2 (no interval)
+  arithmetic: mode B is reached within 9 repetitions with probability at least 0.95; the first-order limit of the relative half-width with the true v is 5%
+  pilot's v_d, without the safeguard
+    false acceptance by n = 40 0.05% [0.00, 0.28], by n = 100 0.10% [0.01, 0.36], by n = 400 0.20% [0.05, 0.51]
+    at the 20% stop: false acceptance 0.05% [0.00, 0.28], p_F inside the set 99.95% [99.72, 100.00], below it 0.00% [0.00, 0.18], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 47 [47, 48]; false acceptance among them 0.05% [0.00, 0.28]
+    reference (1 - rho)^n at that n: 5.24e-06% [3.67e-06, 5.24e-06]; stopped before any repetition reached mode B: 0.00% [0.00, 0.18], among them 0 of the 1 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 3.15% [2.43, 4.01]; in 0 sequences only the set gives one, in 62 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 2.60% [1.95, 3.40]; in 0 sequences only the set gives one, in 51 only this interval
+    at n = 400: p_F inside the set 100.00% [99.82, 100.00], above it 0.00% [0.00, 0.18], below it 0.00% [0.00, 0.18], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 0.50% [0.24, 0.92]
+    sequences whose pilot missed mode B (1): false acceptance at the stop 0.00% [0.00, 97.50], by n = 400 0.00% [0.00, 97.50], no stop 0.00% [0.00, 97.50]
+    sequences whose pilot reached mode B (1999): false acceptance at the stop 0.05% [0.00, 0.28], by n = 400 0.20% [0.05, 0.51], no stop 0.00% [0.00, 0.18]
+    median stopping time n_m of the sequences whose pilot missed mode B: 37 (no interval); reference (1 - rho)^(20 + n_m): 1.48e-07%
+    stopped although neither the pilot nor the sequence had reached mode B: 0.00% [0.00, 0.18]; false acceptance at the stop although one of them had: 0.05% [0.00, 0.28]
+  pilot's v_d, with the safeguard
+    false acceptance by n = 40 0.05% [0.00, 0.28], by n = 100 0.10% [0.01, 0.36], by n = 400 0.20% [0.05, 0.51]
+    at the 20% stop: false acceptance 0.05% [0.00, 0.28], p_F inside the set 99.95% [99.72, 100.00], below it 0.00% [0.00, 0.18], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 47 [47, 48]; false acceptance among them 0.05% [0.00, 0.28]
+    reference (1 - rho)^n at that n: 5.24e-06% [3.67e-06, 5.24e-06]; stopped before any repetition reached mode B: 0.00% [0.00, 0.18], among them 0 of the 1 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 3.15% [2.43, 4.01]; in 0 sequences only the set gives one, in 62 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 2.60% [1.95, 3.40]; in 0 sequences only the set gives one, in 51 only this interval
+    sets emptied by n = 400: 0.20% [0.05, 0.51]; median n at which the set empties 213 (no interval); median number of repetitions that had reached mode B by then 63 (no interval)
+    at n = 400: p_F inside the set 99.20% [98.70, 99.54], above it 0.00% [0.00, 0.18], below it 0.60% [0.31, 1.05], set empty 0.20% [0.05, 0.51]; p_F outside the set or the set empty after some n <= 400: 1.30% [0.85, 1.90]
+    sequences whose pilot missed mode B (1): false acceptance at the stop 0.00% [0.00, 97.50], by n = 400 0.00% [0.00, 97.50], no stop 0.00% [0.00, 97.50], emptied 0.00% [0.00, 97.50]
+    sequences whose pilot reached mode B (1999): false acceptance at the stop 0.05% [0.00, 0.28], by n = 400 0.20% [0.05, 0.51], no stop 0.00% [0.00, 0.18], emptied 0.20% [0.05, 0.51]
+    median stopping time n_m of the sequences whose pilot missed mode B: 37 (no interval); reference (1 - rho)^(20 + n_m): 1.48e-07%
+    stopped although neither the pilot nor the sequence had reached mode B: 0.00% [0.00, 0.18]; false acceptance at the stop although one of them had: 0.05% [0.00, 0.28]
+  true v, without the safeguard
+    false acceptance by n = 40 0.05% [0.00, 0.28], by n = 100 0.35% [0.14, 0.72], by n = 400 0.65% [0.35, 1.11]
+    at the 20% stop: false acceptance 0.05% [0.00, 0.28], p_F inside the set 99.85% [99.56, 99.97], below it 0.10% [0.01, 0.36], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 32 [32, 32]; false acceptance among them 0.05% [0.00, 0.28]
+    reference (1 - rho)^n at that n: 0.0011% [0.0011, 0.0011]; stopped before any repetition reached mode B: 0.00% [0.00, 0.18], among them 0 of the 1 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 3.30% [2.56, 4.18]; in 0 sequences only the set gives one, in 65 only this interval
+    at n = 400: p_F inside the set 99.90% [99.64, 99.99], above it 0.05% [0.00, 0.28], below it 0.05% [0.00, 0.28], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 2.05% [1.48, 2.77]
+  true v, with the safeguard
+    false acceptance by n = 40 0.05% [0.00, 0.28], by n = 100 0.35% [0.14, 0.72], by n = 400 0.65% [0.35, 1.11]
+    at the 20% stop: false acceptance 0.05% [0.00, 0.28], p_F inside the set 99.85% [99.56, 99.97], below it 0.10% [0.01, 0.36], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 32 [32, 32]; false acceptance among them 0.05% [0.00, 0.28]
+    reference (1 - rho)^n at that n: 0.0011% [0.0011, 0.0011]; stopped before any repetition reached mode B: 0.00% [0.00, 0.18], among them 0 of the 1 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 3.30% [2.56, 4.18]; in 0 sequences only the set gives one, in 65 only this interval
+    sets emptied by n = 400: 0.00% [0.00, 0.18]; median n at which the set empties not defined; median number of repetitions that had reached mode B by then not defined
+    at n = 400: p_F inside the set 99.45% [99.02, 99.73], above it 0.05% [0.00, 0.28], below it 0.50% [0.24, 0.92], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 2.50% [1.86, 3.28]
+  Student-t interval
+    false acceptance by n = 40 21.05% [19.28, 22.90], by n = 100 24.90% [23.02, 26.86], by n = 400 29.65% [27.65, 31.71]
+    at the 20% stop: false acceptance 8.00% [6.85, 9.28], p_F inside the set 87.35% [85.81, 88.78], below it 4.65% [3.77, 5.67], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 11 [10, 11]; false acceptance among them 8.00% [6.85, 9.28]
+    reference (1 - rho)^n at that n: 1.98% [1.98, 2.82]; stopped before any repetition reached mode B: 9.25% [8.02, 10.61], among them 73 of the 160 false acceptances at the stop
+    at n = 400: p_F inside the set 95.65% [94.66, 96.50], above it 2.45% [1.82, 3.23], below it 1.90% [1.35, 2.60]; p_F outside the set or the set empty after some n <= 400: 48.40% [46.19, 50.62]
+
+Case b = 0.1, rho = 0.1: a repetition that reaches mode B adds 1 p_F; true v = 0.1672, 1.75 times v_A
+  check: mean of Z/p_F 1.0010 (z = +2.22), sample relative variance over v 1.0022
+  pilots that missed mode B: 13.00% [11.56, 14.55] (exact 12.16%)
+  pilot's v_d over the true v: median 1.767 [1.738, 1.807], 5th to 95th percentile 0.872 to 2.985, below 1 in 9.10% [7.88, 10.45]; median among pilots that missed mode B 1.021 [0.9714, 1.087]
+  arithmetic: mode B is reached within 29 repetitions with probability at least 0.95; the first-order limit of the relative half-width with the true v is 6%
+  pilot's v_d, without the safeguard
+    false acceptance by n = 40 0.05% [0.00, 0.28], by n = 100 0.20% [0.05, 0.51], by n = 400 0.30% [0.11, 0.65]
+    at the 20% stop: false acceptance 0.00% [0.00, 0.18], p_F inside the set 100.00% [99.82, 100.00], below it 0.00% [0.00, 0.18], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 69 [69, 71]; false acceptance among them 0.00% [0.00, 0.18]
+    reference (1 - rho)^n at that n: 0.0696% [0.0564, 0.0696]; stopped before any repetition reached mode B: 0.35% [0.14, 0.72], among them 0 of the 0 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 3.35% [2.61, 4.24]; in 0 sequences only the set gives one, in 67 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 3.90% [3.09, 4.84]; in 0 sequences only the set gives one, in 78 only this interval
+    at n = 400: p_F inside the set 99.95% [99.72, 100.00], above it 0.00% [0.00, 0.18], below it 0.05% [0.00, 0.28], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 0.40% [0.17, 0.79]
+    sequences whose pilot missed mode B (260): false acceptance at the stop 0.00% [0.00, 1.41], by n = 400 2.31% [0.85, 4.95], no stop 0.00% [0.00, 1.41]
+    sequences whose pilot reached mode B (1740): false acceptance at the stop 0.00% [0.00, 0.21], by n = 400 0.00% [0.00, 0.21], no stop 0.00% [0.00, 0.21]
+    median stopping time n_m of the sequences whose pilot missed mode B: 46 [45, 48]; reference (1 - rho)^(20 + n_m): 0.0955% [0.0774, 0.106]
+    stopped although neither the pilot nor the sequence had reached mode B: 0.20% [0.05, 0.51]; false acceptance at the stop although one of them had: 0.00% [0.00, 0.18]
+  pilot's v_d, with the safeguard
+    false acceptance by n = 40 0.05% [0.00, 0.28], by n = 100 0.20% [0.05, 0.51], by n = 400 0.30% [0.11, 0.65]
+    at the 20% stop: false acceptance 0.00% [0.00, 0.18], p_F inside the set 100.00% [99.82, 100.00], below it 0.00% [0.00, 0.18], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 69 [69, 71]; false acceptance among them 0.00% [0.00, 0.18]
+    reference (1 - rho)^n at that n: 0.0696% [0.0564, 0.0696]; stopped before any repetition reached mode B: 0.35% [0.14, 0.72], among them 0 of the 0 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 3.35% [2.61, 4.24]; in 0 sequences only the set gives one, in 67 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 3.90% [3.09, 4.84]; in 0 sequences only the set gives one, in 78 only this interval
+    sets emptied by n = 400: 1.25% [0.81, 1.84]; median n at which the set empties 290 [220, 329]; median number of repetitions that had reached mode B by then 31 [24, 34]
+    at n = 400: p_F inside the set 97.80% [97.06, 98.40], above it 0.00% [0.00, 0.18], below it 0.95% [0.57, 1.48], set empty 1.25% [0.81, 1.84]; p_F outside the set or the set empty after some n <= 400: 2.40% [1.77, 3.17]
+    sequences whose pilot missed mode B (260): false acceptance at the stop 0.00% [0.00, 1.41], by n = 400 2.31% [0.85, 4.95], no stop 0.00% [0.00, 1.41], emptied 7.69% [4.76, 11.63]
+    sequences whose pilot reached mode B (1740): false acceptance at the stop 0.00% [0.00, 0.21], by n = 400 0.00% [0.00, 0.21], no stop 0.00% [0.00, 0.21], emptied 0.29% [0.09, 0.67]
+    median stopping time n_m of the sequences whose pilot missed mode B: 46 [45, 48]; reference (1 - rho)^(20 + n_m): 0.0955% [0.0774, 0.106]
+    stopped although neither the pilot nor the sequence had reached mode B: 0.20% [0.05, 0.51]; false acceptance at the stop although one of them had: 0.00% [0.00, 0.18]
+  true v, without the safeguard
+    false acceptance by n = 40 0.00% [0.00, 0.18], by n = 100 0.25% [0.08, 0.58], by n = 400 0.45% [0.21, 0.85]
+    at the 20% stop: false acceptance 0.00% [0.00, 0.18], p_F inside the set 99.95% [99.72, 100.00], below it 0.05% [0.00, 0.28], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 45 [45, 45]; false acceptance among them 0.00% [0.00, 0.18]
+    reference (1 - rho)^n at that n: 0.873% [0.873, 0.873]; stopped before any repetition reached mode B: 0.85% [0.50, 1.36], among them 0 of the 0 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 4.40% [3.54, 5.39]; in 0 sequences only the set gives one, in 88 only this interval
+    at n = 400: p_F inside the set 99.95% [99.72, 100.00], above it 0.00% [0.00, 0.18], below it 0.05% [0.00, 0.28], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 1.55% [1.06, 2.19]
+  true v, with the safeguard
+    false acceptance by n = 40 0.00% [0.00, 0.18], by n = 100 0.25% [0.08, 0.58], by n = 400 0.45% [0.21, 0.85]
+    at the 20% stop: false acceptance 0.00% [0.00, 0.18], p_F inside the set 99.95% [99.72, 100.00], below it 0.05% [0.00, 0.28], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 45 [45, 45]; false acceptance among them 0.00% [0.00, 0.18]
+    reference (1 - rho)^n at that n: 0.873% [0.873, 0.873]; stopped before any repetition reached mode B: 0.85% [0.50, 1.36], among them 0 of the 0 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 4.40% [3.54, 5.39]; in 0 sequences only the set gives one, in 88 only this interval
+    sets emptied by n = 400: 0.00% [0.00, 0.18]; median n at which the set empties not defined; median number of repetitions that had reached mode B by then not defined
+    at n = 400: p_F inside the set 99.65% [99.28, 99.86], above it 0.00% [0.00, 0.18], below it 0.35% [0.14, 0.72], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 1.70% [1.18, 2.37]
+  Student-t interval
+    false acceptance by n = 40 27.70% [25.75, 29.72], by n = 100 31.95% [29.91, 34.04], by n = 400 36.80% [34.68, 38.96]
+    at the 20% stop: false acceptance 10.80% [9.47, 12.24], p_F inside the set 86.60% [85.03, 88.06], below it 2.60% [1.95, 3.40], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 16 [15, 16]; false acceptance among them 10.80% [9.47, 12.24]
+    reference (1 - rho)^n at that n: 18.5% [18.5, 20.6]; stopped before any repetition reached mode B: 38.35% [36.21, 40.52], among them 208 of the 216 false acceptances at the stop
+    at n = 400: p_F inside the set 94.50% [93.41, 95.46], above it 2.65% [1.99, 3.45], below it 2.85% [2.17, 3.68]; p_F outside the set or the set empty after some n <= 400: 50.70% [48.48, 52.91]
+
+Case b = 0.1, rho = 0.03: a repetition that reaches mode B adds 3.33 p_F; true v = 0.4005, 4.2 times v_A
+  check: mean of Z/p_F 1.0002 (z = +0.22), sample relative variance over v 0.9971
+  pilots that missed mode B: 53.85% [51.64, 56.05] (exact 54.38%)
+  pilot's v_d over the true v: median 0.6765 [0.6236, 0.7715], 5th to 95th percentile 0.270 to 3.704, below 1 in 53.80% [51.59, 56.00]; median among pilots that missed mode B 0.4293 [0.4195, 0.4428]
+  arithmetic: mode B is reached within 99 repetitions with probability at least 0.95; the first-order limit of the relative half-width with the true v is 9%
+  pilot's v_d, without the safeguard
+    false acceptance by n = 40 0.30% [0.11, 0.65], by n = 100 2.90% [2.21, 3.73], by n = 400 6.80% [5.74, 7.99]
+    at the 20% stop: false acceptance 0.05% [0.00, 0.28], p_F inside the set 80.90% [79.11, 82.60], below it 0.25% [0.08, 0.58], emptied first 0.00% [0.00, 0.18], no stop by n = 400 18.80% [17.11, 20.58]
+    median stopping time of the 1624 sequences that stop: 55 [54, 57]; false acceptance among them 0.06% [0.00, 0.34]
+    reference (1 - rho)^n at that n: 18.7% [17.6, 19.3]; stopped before any repetition reached mode B: 13.80% [12.32, 15.39], among them 1 of the 1 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 10.50% [9.19, 11.93]; in 0 sequences only the set gives one, in 209 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 12.00% [10.61, 13.51]; in 0 sequences only the set gives one, in 239 only this interval
+    at n = 400: p_F inside the set 98.30% [97.63, 98.82], above it 1.70% [1.18, 2.37], below it 0.00% [0.00, 0.18], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 9.15% [7.92, 10.50]
+    sequences whose pilot missed mode B (1077): false acceptance at the stop 0.09% [0.00, 0.52], by n = 400 12.63% [10.70, 14.76], no stop 0.00% [0.00, 0.34]
+    sequences whose pilot reached mode B (923): false acceptance at the stop 0.00% [0.00, 0.40], by n = 400 0.00% [0.00, 0.40], no stop 40.74% [37.55, 43.99]
+    median stopping time n_m of the sequences whose pilot missed mode B: 48 [47, 49]; reference (1 - rho)^(20 + n_m): 12.6% [12.2, 13]
+    stopped although neither the pilot nor the sequence had reached mode B: 13.75% [12.27, 15.34]; false acceptance at the stop although one of them had: 0.00% [0.00, 0.18]
+  pilot's v_d, with the safeguard
+    false acceptance by n = 40 0.30% [0.11, 0.65], by n = 100 2.90% [2.21, 3.73], by n = 400 6.45% [5.41, 7.62]
+    at the 20% stop: false acceptance 0.05% [0.00, 0.28], p_F inside the set 80.55% [78.75, 82.26], below it 0.60% [0.31, 1.05], emptied first 0.00% [0.00, 0.18], no stop by n = 400 18.80% [17.11, 20.58]
+    median stopping time of the 1624 sequences that stop: 55 [54, 57]; false acceptance among them 0.06% [0.00, 0.34]
+    reference (1 - rho)^n at that n: 18.7% [17.6, 19.3]; stopped before any repetition reached mode B: 13.80% [12.32, 15.39], among them 1 of the 1 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 10.50% [9.19, 11.93]; in 0 sequences only the set gives one, in 209 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 12.00% [10.61, 13.51]; in 0 sequences only the set gives one, in 239 only this interval
+    sets emptied by n = 400: 17.10% [15.47, 18.82]; median n at which the set empties 274 [264, 286]; median number of repetitions that had reached mode B by then 10 [10, 11]
+    at n = 400: p_F inside the set 76.10% [74.17, 77.95], above it 1.30% [0.85, 1.90], below it 5.55% [4.59, 6.65], set empty 17.05% [15.43, 18.77]; p_F outside the set or the set empty after some n <= 400: 27.00% [25.06, 29.00]
+    sequences whose pilot missed mode B (1077): false acceptance at the stop 0.09% [0.00, 0.52], by n = 400 11.98% [10.10, 14.07], no stop 0.00% [0.00, 0.34], emptied 31.75% [28.98, 34.63]
+    sequences whose pilot reached mode B (923): false acceptance at the stop 0.00% [0.00, 0.40], by n = 400 0.00% [0.00, 0.40], no stop 40.74% [37.55, 43.99], emptied 0.00% [0.00, 0.40]
+    median stopping time n_m of the sequences whose pilot missed mode B: 48 [47, 49]; reference (1 - rho)^(20 + n_m): 12.6% [12.2, 13]
+    stopped although neither the pilot nor the sequence had reached mode B: 13.75% [12.27, 15.34]; false acceptance at the stop although one of them had: 0.00% [0.00, 0.18]
+  true v, without the safeguard
+    false acceptance by n = 40 0.00% [0.00, 0.18], by n = 100 0.00% [0.00, 0.18], by n = 400 0.00% [0.00, 0.18]
+    at the 20% stop: false acceptance 0.00% [0.00, 0.18], p_F inside the set 99.80% [99.49, 99.95], below it 0.20% [0.05, 0.51], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 93 [93, 93]; false acceptance among them 0.00% [0.00, 0.18]
+    reference (1 - rho)^n at that n: 5.89% [5.89, 5.89]; stopped before any repetition reached mode B: 6.40% [5.37, 7.56], among them 0 of the 0 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 8.80% [7.59, 10.13]; in 0 sequences only the set gives one, in 176 only this interval
+    at n = 400: p_F inside the set 100.00% [99.82, 100.00], above it 0.00% [0.00, 0.18], below it 0.00% [0.00, 0.18], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 0.80% [0.46, 1.30]
+  true v, with the safeguard
+    false acceptance by n = 40 0.00% [0.00, 0.18], by n = 100 0.00% [0.00, 0.18], by n = 400 0.00% [0.00, 0.18]
+    at the 20% stop: false acceptance 0.00% [0.00, 0.18], p_F inside the set 99.75% [99.42, 99.92], below it 0.25% [0.08, 0.58], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 93 [93, 93]; false acceptance among them 0.00% [0.00, 0.18]
+    reference (1 - rho)^n at that n: 5.89% [5.89, 5.89]; stopped before any repetition reached mode B: 6.40% [5.37, 7.56], among them 0 of the 0 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 8.80% [7.59, 10.13]; in 0 sequences only the set gives one, in 176 only this interval
+    sets emptied by n = 400: 0.00% [0.00, 0.18]; median n at which the set empties not defined; median number of repetitions that had reached mode B by then not defined
+    at n = 400: p_F inside the set 99.60% [99.21, 99.83], above it 0.00% [0.00, 0.18], below it 0.40% [0.17, 0.79], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 1.00% [0.61, 1.54]
+  Student-t interval
+    false acceptance by n = 40 51.70% [49.48, 53.91], by n = 100 55.75% [53.54, 57.94], by n = 400 59.85% [57.66, 62.01]
+    at the 20% stop: false acceptance 20.25% [18.51, 22.08], p_F inside the set 78.35% [76.48, 80.14], below it 1.40% [0.93, 2.02], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 12 [11, 12]; false acceptance among them 20.25% [18.51, 22.08]
+    reference (1 - rho)^n at that n: 69.4% [69.4, 71.5]; stopped before any repetition reached mode B: 75.30% [73.35, 77.18], among them 405 of the 405 false acceptances at the stop
+    at n = 400: p_F inside the set 93.90% [92.76, 94.91], above it 4.85% [3.95, 5.88], below it 1.25% [0.81, 1.84]; p_F outside the set or the set empty after some n <= 400: 64.50% [62.36, 66.60]
+
+Case b = 0.1, rho = 0.01: a repetition that reaches mode B adds 10 p_F; true v = 1.0672, 11.2 times v_A
+  check: mean of Z/p_F 0.9990 (z = -0.87), sample relative variance over v 0.9912
+  pilots that missed mode B: 80.90% [79.11, 82.60] (exact 81.79%)
+  pilot's v_d over the true v: median 0.1768 [0.1721, 0.1806], 5th to 95th percentile 0.093 to 4.855, below 1 in 80.90% [79.11, 82.60]; median among pilots that missed mode B 0.1596 [0.1564, 0.163]
+  arithmetic: mode B is reached within 299 repetitions with probability at least 0.95; the first-order limit of the relative half-width with the true v is 15%
+  pilot's v_d, without the safeguard
+    false acceptance by n = 40 1.00% [0.61, 1.54], by n = 100 12.75% [11.32, 14.29], by n = 400 35.20% [33.10, 37.34]
+    at the 20% stop: false acceptance 0.25% [0.08, 0.58], p_F inside the set 79.60% [77.77, 81.35], below it 1.05% [0.65, 1.60], emptied first 0.00% [0.00, 0.18], no stop by n = 400 19.10% [17.40, 20.89]
+    median stopping time of the 1618 sequences that stop: 47 [47, 48]; false acceptance among them 0.31% [0.10, 0.72]
+    reference (1 - rho)^n at that n: 62.4% [61.7, 62.4]; stopped before any repetition reached mode B: 51.30% [49.08, 53.51], among them 5 of the 5 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 32.85% [30.79, 34.96]; in 0 sequences only the set gives one, in 652 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 41.10% [38.93, 43.29]; in 0 sequences only the set gives one, in 817 only this interval
+    at n = 400: p_F inside the set 81.40% [79.62, 83.08], above it 18.60% [16.92, 20.38], below it 0.00% [0.00, 0.18], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 39.65% [37.50, 41.83]
+    sequences whose pilot missed mode B (1618): false acceptance at the stop 0.31% [0.10, 0.72], by n = 400 43.51% [41.08, 45.97], no stop 0.00% [0.00, 0.23]
+    sequences whose pilot reached mode B (382): false acceptance at the stop 0.00% [0.00, 0.96], by n = 400 0.00% [0.00, 0.96], no stop 100.00% [99.04, 100.00]
+    median stopping time n_m of the sequences whose pilot missed mode B: 47 [47, 48]; reference (1 - rho)^(20 + n_m): 51% [50.5, 51]
+    stopped although neither the pilot nor the sequence had reached mode B: 51.30% [49.08, 53.51]; false acceptance at the stop although one of them had: 0.00% [0.00, 0.18]
+  pilot's v_d, with the safeguard
+    false acceptance by n = 40 1.00% [0.61, 1.54], by n = 100 12.65% [11.22, 14.19], by n = 400 34.60% [32.51, 36.73]
+    at the 20% stop: false acceptance 0.25% [0.08, 0.58], p_F inside the set 78.70% [76.84, 80.48], below it 1.95% [1.39, 2.66], emptied first 0.00% [0.00, 0.18], no stop by n = 400 19.10% [17.40, 20.89]
+    median stopping time of the 1618 sequences that stop: 47 [47, 48]; false acceptance among them 0.31% [0.10, 0.72]
+    reference (1 - rho)^n at that n: 62.4% [61.7, 62.4]; stopped before any repetition reached mode B: 51.30% [49.08, 53.51], among them 5 of the 5 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 32.80% [30.74, 34.91]; in 0 sequences only the set gives one, in 651 only this interval
+    Student-t interval after the 20 repetitions of the pilot and the same n repetitions: false acceptance 41.10% [38.93, 43.29]; in 0 sequences only the set gives one, in 817 only this interval
+    sets emptied by n = 400: 6.35% [5.32, 7.51]; median n at which the set empties 290 [256, 314]; median number of repetitions that had reached mode B by then 7 [7, 7]
+    at n = 400: p_F inside the set 75.55% [73.60, 77.42], above it 17.55% [15.91, 19.29], below it 0.60% [0.31, 1.05], set empty 6.30% [5.27, 7.46]; p_F outside the set or the set empty after some n <= 400: 43.00% [40.82, 45.20]
+    sequences whose pilot missed mode B (1618): false acceptance at the stop 0.31% [0.10, 0.72], by n = 400 42.77% [40.34, 45.22], no stop 0.00% [0.00, 0.23], emptied 7.85% [6.59, 9.27]
+    sequences whose pilot reached mode B (382): false acceptance at the stop 0.00% [0.00, 0.96], by n = 400 0.00% [0.00, 0.96], no stop 100.00% [99.04, 100.00], emptied 0.00% [0.00, 0.96]
+    median stopping time n_m of the sequences whose pilot missed mode B: 47 [47, 48]; reference (1 - rho)^(20 + n_m): 51% [50.5, 51]
+    stopped although neither the pilot nor the sequence had reached mode B: 51.30% [49.08, 53.51]; false acceptance at the stop although one of them had: 0.00% [0.00, 0.18]
+  true v, without the safeguard
+    false acceptance by n = 40 0.00% [0.00, 0.18], by n = 100 0.00% [0.00, 0.18], by n = 400 0.00% [0.00, 0.18]
+    at the 20% stop: false acceptance 0.00% [0.00, 0.18], p_F inside the set 96.50% [95.60, 97.26], below it 0.00% [0.00, 0.18], emptied first 0.00% [0.00, 0.18], no stop by n = 400 3.50% [2.74, 4.40]
+    median stopping time of the 1930 sequences that stop: 355 [354, 357]; false acceptance among them 0.00% [0.00, 0.19]
+    reference (1 - rho)^n at that n: 2.82% [2.77, 2.85]; stopped before any repetition reached mode B: 4.75% [3.86, 5.78], among them 0 of the 0 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 11.65% [10.28, 13.14]; in 0 sequences only the set gives one, in 233 only this interval
+    at n = 400: p_F inside the set 100.00% [99.82, 100.00], above it 0.00% [0.00, 0.18], below it 0.00% [0.00, 0.18], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 0.60% [0.31, 1.05]
+  true v, with the safeguard
+    false acceptance by n = 40 0.00% [0.00, 0.18], by n = 100 0.00% [0.00, 0.18], by n = 400 0.00% [0.00, 0.18]
+    at the 20% stop: false acceptance 0.00% [0.00, 0.18], p_F inside the set 96.60% [95.71, 97.35], below it 0.00% [0.00, 0.18], emptied first 0.00% [0.00, 0.18], no stop by n = 400 3.40% [2.65, 4.29]
+    median stopping time of the 1932 sequences that stop: 355 [354, 357]; false acceptance among them 0.00% [0.00, 0.19]
+    reference (1 - rho)^n at that n: 2.82% [2.77, 2.85]; stopped before any repetition reached mode B: 4.75% [3.86, 5.78], among them 0 of the 0 false acceptances at the stop
+    Student-t interval after the same n repetitions: false acceptance 11.65% [10.28, 13.14]; in 0 sequences only the set gives one, in 233 only this interval
+    sets emptied by n = 400: 0.00% [0.00, 0.18]; median n at which the set empties not defined; median number of repetitions that had reached mode B by then not defined
+    at n = 400: p_F inside the set 100.00% [99.82, 100.00], above it 0.00% [0.00, 0.18], below it 0.00% [0.00, 0.18], set empty 0.00% [0.00, 0.18]; p_F outside the set or the set empty after some n <= 400: 0.60% [0.31, 1.05]
+  Student-t interval
+    false acceptance by n = 40 66.35% [64.23, 68.42], by n = 100 77.95% [76.07, 79.75], by n = 400 79.90% [78.08, 81.64]
+    at the 20% stop: false acceptance 23.30% [21.46, 25.22], p_F inside the set 75.50% [73.55, 77.37], below it 1.20% [0.77, 1.78], emptied first 0.00% [0.00, 0.18], no stop by n = 400 0.00% [0.00, 0.18]
+    median stopping time of the 2000 sequences that stop: 11 [10, 11]; false acceptance among them 23.30% [21.46, 25.22]
+    reference (1 - rho)^n at that n: 89.5% [89.5, 90.4]; stopped before any repetition reached mode B: 89.35% [87.91, 90.67], among them 466 of the 466 false acceptances at the stop
+    at n = 400: p_F inside the set 90.95% [89.61, 92.17], above it 8.80% [7.59, 10.13], below it 0.25% [0.08, 0.58]; p_F outside the set or the set empty after some n <= 400: 81.10% [79.31, 82.79]
+
+Summary. FA is the percentage of sequences with a false acceptance; n_stop and n_empty are medians among the
+sequences that stop and whose set empties; unseen is the percentage that stop before any repetition has reached
+mode B; n_m is the median stop after a pilot that missed mode B, ref_m = (1 - rho)^(20 + n_m) in percent, and both is
+the percentage that stop although neither the pilot nor the sequence has reached mode B. The intervals are given
+above and in e_missed_summary.dat.
+b = 0.25 (main case), 2,000 sequences for each rho
+    rho method         FA 40  FA 100  FA 400 FA stop  n_stop no stop (1-rho)^n  unseen emptied n_empty    n_m    ref_m    both
+    0.3 pilot           0.00    0.05    0.05    0.00      84    0.00  9.73e-12    0.00                    nan      nan    0.00
+    0.3 pilot_guard     0.00    0.05    0.05    0.00      84    0.00  9.73e-12    0.00    0.00     nan    nan      nan    0.00
+    0.3 true            0.05    0.35    0.65    0.05      52    0.00  8.81e-07    0.00
+    0.3 true_guard      0.05    0.35    0.65    0.05      52    0.00  8.81e-07    0.00    0.05     149
+    0.3 student_t      26.25   29.80   35.00    9.35      21    0.00    0.0559    8.40
+    0.1 pilot           0.90    2.75    4.15    0.65     245   51.00  6.16e-10    0.10                     51   0.0564    0.10
+    0.1 pilot_guard     0.90    2.70    3.00    0.55     245   51.00  6.16e-10    0.10   11.25     134     50   0.0627    0.10
+    0.1 true            0.00    0.00    0.25    0.05     151    0.00  1.23e-05    0.00
+    0.1 true_guard      0.00    0.00    0.25    0.05     151    0.00  1.23e-05    0.00    0.00     nan
+    0.1 student_t      59.90   62.55   66.50   35.90      52    0.00     0.417   39.60
+   0.03 pilot          16.90   35.60   49.60   16.30      52   44.35      20.5   14.30                     52     11.2   14.30
+   0.03 pilot_guard    16.85   35.30   44.85   16.00      52   44.35      20.5   14.30   50.40     232     52     11.2   14.30
+   0.03 true            0.00    0.00    0.00    0.00     nan  100.00       nan    0.00
+   0.03 true_guard      0.00    0.00    0.00    0.00     353   99.80   0.00214    0.00    0.00     nan
+   0.03 student_t      82.90   83.35   84.75   65.25      12    0.00      69.4   74.30
+   0.01 pilot          46.35   71.45   81.10   49.85      49   18.65      61.1   52.55                     49       50   52.55
+   0.01 pilot_guard    46.35   71.15   80.10   49.75      48   18.65      61.7   52.55    9.30     323     48     50.5   52.55
+   0.01 true            0.00    0.00    0.00    0.00     nan  100.00       nan    0.00
+   0.01 true_guard      0.00    0.00    0.00    0.00     nan  100.00       nan    0.00    0.00     nan
+   0.01 student_t      94.75   94.75   94.90   79.65      10    8.15      90.4   91.15
+b = 0.1, 2,000 sequences for each rho
+    rho method         FA 40  FA 100  FA 400 FA stop  n_stop no stop (1-rho)^n  unseen emptied n_empty    n_m    ref_m    both
+    0.3 pilot           0.05    0.10    0.20    0.05      47    0.00  5.24e-06    0.00                     37 1.48e-07    0.00
+    0.3 pilot_guard     0.05    0.10    0.20    0.05      47    0.00  5.24e-06    0.00    0.20     213     37 1.48e-07    0.00
+    0.3 true            0.05    0.35    0.65    0.05      32    0.00    0.0011    0.00
+    0.3 true_guard      0.05    0.35    0.65    0.05      32    0.00    0.0011    0.00    0.00     nan
+    0.3 student_t      21.05   24.90   29.65    8.00      11    0.00      1.98    9.25
+    0.1 pilot           0.05    0.20    0.30    0.00      69    0.00    0.0696    0.35                     46   0.0955    0.20
+    0.1 pilot_guard     0.05    0.20    0.30    0.00      69    0.00    0.0696    0.35    1.25     290     46   0.0955    0.20
+    0.1 true            0.00    0.25    0.45    0.00      45    0.00     0.873    0.85
+    0.1 true_guard      0.00    0.25    0.45    0.00      45    0.00     0.873    0.85    0.00     nan
+    0.1 student_t      27.70   31.95   36.80   10.80      16    0.00      18.5   38.35
+   0.03 pilot           0.30    2.90    6.80    0.05      55   18.80      18.7   13.80                     48     12.6   13.75
+   0.03 pilot_guard     0.30    2.90    6.45    0.05      55   18.80      18.7   13.80   17.10     274     48     12.6   13.75
+   0.03 true            0.00    0.00    0.00    0.00      93    0.00      5.89    6.40
+   0.03 true_guard      0.00    0.00    0.00    0.00      93    0.00      5.89    6.40    0.00     nan
+   0.03 student_t      51.70   55.75   59.85   20.25      12    0.00      69.4   75.30
+   0.01 pilot           1.00   12.75   35.20    0.25      47   19.10      62.4   51.30                     47       51   51.30
+   0.01 pilot_guard     1.00   12.65   34.60    0.25      47   19.10      62.4   51.30    6.35     290     47       51   51.30
+   0.01 true            0.00    0.00    0.00    0.00     355    3.50      2.82    4.75
+   0.01 true_guard      0.00    0.00    0.00    0.00     355    3.40      2.82    4.75    0.00     nan
+   0.01 student_t      66.35   77.95   79.90   23.30      11    0.00      89.5   89.35
+
+At the 20% stop, with the safeguard: false acceptances (FA); those although the pilot or the sequence had reached
+mode B; sequences that stop although neither had (B unseen); and sequences that have not stopped by n = 400. Percent
+of all sequences with 95% intervals; the last column is in percent of the sequences that stop.
+     b   rho   v_d                    FA         FA, B reached              B unseen                 no stop           FA if stopped
+  0.25   0.3 pilot    0.00% [0.00, 0.18]    0.00% [0.00, 0.18]    0.00% [0.00, 0.18]      0.00% [0.00, 0.18]      0.00% [0.00, 0.18]
+  0.25   0.3  true    0.05% [0.00, 0.28]    0.05% [0.00, 0.28]    0.00% [0.00, 0.18]      0.00% [0.00, 0.18]      0.05% [0.00, 0.28]
+  0.25   0.1 pilot    0.55% [0.27, 0.98]    0.45% [0.21, 0.85]    0.10% [0.01, 0.36]   51.00% [48.78, 53.21]      1.12% [0.56, 2.00]
+  0.25   0.1  true    0.05% [0.00, 0.28]    0.05% [0.00, 0.28]    0.00% [0.00, 0.18]      0.00% [0.00, 0.18]      0.05% [0.00, 0.28]
+  0.25  0.03 pilot 16.00% [14.42, 17.68]    2.70% [2.03, 3.51] 14.30% [12.79, 15.91]   44.35% [42.16, 46.56]   28.80% [26.15, 31.56]
+  0.25  0.03  true    0.00% [0.00, 0.18]    0.00% [0.00, 0.18]    0.00% [0.00, 0.18]   99.80% [99.49, 99.95]     0.00% [0.00, 60.24]
+  0.25  0.01 pilot 49.75% [47.54, 51.97]    0.55% [0.27, 0.98] 52.55% [50.33, 54.76]   18.65% [16.96, 20.43]   61.16% [58.74, 63.53]
+  0.25  0.01  true    0.00% [0.00, 0.18]    0.00% [0.00, 0.18]    0.00% [0.00, 0.18] 100.00% [99.82, 100.00]             not defined
+   0.1   0.3 pilot    0.05% [0.00, 0.28]    0.05% [0.00, 0.28]    0.00% [0.00, 0.18]      0.00% [0.00, 0.18]      0.05% [0.00, 0.28]
+   0.1   0.3  true    0.05% [0.00, 0.28]    0.05% [0.00, 0.28]    0.00% [0.00, 0.18]      0.00% [0.00, 0.18]      0.05% [0.00, 0.28]
+   0.1   0.1 pilot    0.00% [0.00, 0.18]    0.00% [0.00, 0.18]    0.20% [0.05, 0.51]      0.00% [0.00, 0.18]      0.00% [0.00, 0.18]
+   0.1   0.1  true    0.00% [0.00, 0.18]    0.00% [0.00, 0.18]    0.85% [0.50, 1.36]      0.00% [0.00, 0.18]      0.00% [0.00, 0.18]
+   0.1  0.03 pilot    0.05% [0.00, 0.28]    0.00% [0.00, 0.18] 13.75% [12.27, 15.34]   18.80% [17.11, 20.58]      0.06% [0.00, 0.34]
+   0.1  0.03  true    0.00% [0.00, 0.18]    0.00% [0.00, 0.18]    6.40% [5.37, 7.56]      0.00% [0.00, 0.18]      0.00% [0.00, 0.18]
+   0.1  0.01 pilot    0.25% [0.08, 0.58]    0.00% [0.00, 0.18] 51.30% [49.08, 53.51]   19.10% [17.40, 20.89]      0.31% [0.10, 0.72]
+   0.1  0.01  true    0.00% [0.00, 0.18]    0.00% [0.00, 0.18]    4.75% [3.86, 5.78]      3.40% [2.65, 4.29]      0.00% [0.00, 0.19]
+
+The sequence with the pilot's v_d and the safeguard beside the Student-t interval: false acceptances in percent of all
+sequences with 95% intervals, each at its own 20% stop with the median n, and the Student-t interval after the same n
+repetitions as the sequence and after the 20 of the pilot and these n.
+     b   rho              sequence      n   Student-t, own stop      n     Student-t, same n     Student-t, 20 + n
+  0.25   0.3    0.00% [0.00, 0.18]     84   9.35% [8.11, 10.71]     21    3.00% [2.30, 3.84]    3.15% [2.43, 4.01]
+  0.25   0.1    0.55% [0.27, 0.98]    245 35.90% [33.79, 38.05]     52    2.15% [1.56, 2.89]    3.85% [3.05, 4.79]
+  0.25  0.03 16.00% [14.42, 17.68]     52 65.25% [63.12, 67.34]     12 14.30% [12.79, 15.91] 14.65% [13.13, 16.28]
+  0.25  0.01 49.75% [47.54, 51.97]     48 79.65% [77.82, 81.39]     10 52.55% [50.33, 54.76] 52.55% [50.33, 54.76]
+   0.1   0.3    0.05% [0.00, 0.28]     47    8.00% [6.85, 9.28]     11    3.15% [2.43, 4.01]    2.60% [1.95, 3.40]
+   0.1   0.1    0.00% [0.00, 0.18]     69  10.80% [9.47, 12.24]     16    3.35% [2.61, 4.24]    3.90% [3.09, 4.84]
+   0.1  0.03    0.05% [0.00, 0.28]     55 20.25% [18.51, 22.08]     12  10.50% [9.19, 11.93] 12.00% [10.61, 13.51]
+   0.1  0.01    0.25% [0.08, 0.58]     47 23.30% [21.46, 25.22]     11 32.80% [30.74, 34.91] 41.10% [38.93, 43.29]
+Arithmetic: while mode B is unseen, the Student-t interval after 50 repetitions has a relative half-width of about 9%,
+against the 20% of the set at its stop.
+
+By n = 400, with the safeguard: pilots that missed mode B, and sequences in which p_F has been lost (outside the set,
+or the set empty, after some n), with a false acceptance, and with an emptied set. Percent of sequences with 95%
+intervals.
+     b   rho  pilots that missed B   pilot v_d, p_F lost         pilot v_d, FA    pilot v_d, emptied      true v, p_F lost
+  0.25   0.3    0.00% [0.00, 0.18]    0.25% [0.08, 0.58]    0.05% [0.00, 0.28]    0.00% [0.00, 0.18]    2.40% [1.77, 3.17]
+  0.25   0.1 11.45% [10.09, 12.93] 11.45% [10.09, 12.93]    3.00% [2.30, 3.84]  11.25% [9.90, 12.72]    1.35% [0.89, 1.96]
+  0.25  0.03 55.65% [53.44, 57.84] 55.65% [53.44, 57.84] 44.85% [42.65, 47.06] 50.40% [48.18, 52.61]    0.60% [0.31, 1.05]
+  0.25  0.01 81.35% [79.57, 83.04] 81.30% [79.52, 82.99] 80.10% [78.28, 81.83]   9.30% [8.06, 10.66]    0.50% [0.24, 0.92]
+   0.1   0.3    0.05% [0.00, 0.28]    1.30% [0.85, 1.90]    0.20% [0.05, 0.51]    0.20% [0.05, 0.51]    2.50% [1.86, 3.28]
+   0.1   0.1 13.00% [11.56, 14.55]    2.40% [1.77, 3.17]    0.30% [0.11, 0.65]    1.25% [0.81, 1.84]    1.70% [1.18, 2.37]
+   0.1  0.03 53.85% [51.64, 56.05] 27.00% [25.06, 29.00]    6.45% [5.41, 7.62] 17.10% [15.47, 18.82]    1.00% [0.61, 1.54]
+   0.1  0.01 80.90% [79.11, 82.60] 43.00% [40.82, 45.20] 34.60% [32.51, 36.73]    6.35% [5.32, 7.51]    0.60% [0.31, 1.05]
+Arithmetic on the pilot alone: its 20 repetitions all miss mode B with a probability above delta = 5% when rho
+is below 0.139.
+
+wrote 51 tables to tables/method_benchmarks/: e_missed_<case>_<curve>.dat for the cases b25_rho30, b25_rho10, b25_rho03, b25_rho01, b10_rho30, b10_rho10, b10_rho03, b10_rho01 and the curves pilot, pilot_guard, true, true_guard, student_t, pilot_empty; e_missed_summary.dat; e_missed_stop_b25.dat, e_missed_stop_b10.dat
+raw arrays in build/rare_failure_mode/case_*.npz; runtime 81 s

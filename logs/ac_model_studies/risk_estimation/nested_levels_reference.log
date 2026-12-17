@@ -1,0 +1,12 @@
+New direct runs against several nested levels (sum over the 24 hours of a day)
+   day 3 limits for all pairs at three net-load levels           mean risk 9.019e-06, direct 1.069e-05 (513 failures), ratio 0.844 (standard error 0.047), z -3.33
+   day 3 limits for all pairs at the forecast                    mean risk 1.984e-05, direct 2.325e-05 (1116 failures), ratio 0.853 (standard error 0.032), z -4.65
+   day 3 verified actions                                        mean risk 2.444e-05, direct 2.573e-05 (1235 failures), ratio 0.950 (standard error 0.030), z -1.66
+   day 4 limits for all pairs at three net-load levels           mean risk 3.204e-05, direct 3.346e-05 (1606 failures), ratio 0.958 (standard error 0.027), z -1.55
+   day 4 limits for all pairs at the forecast                    mean risk 4.153e-05, direct 4.273e-05 (2051 failures), ratio 0.972 (standard error 0.024), z -1.18
+   day 4 verified actions                                        mean risk 2.908e-05, direct 2.954e-05 (1418 failures), ratio 0.984 (standard error 0.027), z -0.58
+   chi-square 39.6 with 6 degrees of freedom, p = 0.0000; OUTCOME BY RULE A2 (1% level): a difference is found
+   limits for all pairs at three net-load levels           169 of 2119 failures with a score of at most 0.001, 7.98% [6.86, 9.21]
+   limits for all pairs at the forecast                    202 of 3167 failures with a score of at most 0.001, 6.38% [5.55, 7.29]
+   verified actions                                        71 of 2653 failures with a score of at most 0.001, 2.68% [2.10, 3.36]
+   OUTCOME BY RULE C2: the missed share holds for each of these schedules

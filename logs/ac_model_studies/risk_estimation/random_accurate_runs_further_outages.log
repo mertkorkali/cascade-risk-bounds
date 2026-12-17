@@ -1,0 +1,158 @@
+==============================================================================================================================================================================================
+Random accurate runs with further outages of branches next to a lost one, stage train, started 2026-12-15 04:58
+p = 0.023; settings {'a': 0.5, 'b': 0.25, 'decay': 0.6, 'c': 2.5, 'r_min': 0.0005, 'r_none': 0.00025, 'f_max': 30.0}, {'weight': 20.0, 'share': 0.25, 'low': 0.01, 'keep': 0.2, 'trees': 800}
+round 0 stored, 5397 AC runs, 18 s
+round 1: fast runs of 8 of 48 hours stored, 46 s
+round 1: fast runs of 16 of 48 hours stored, 72 s
+round 1: fast runs of 24 of 48 hours stored, 97 s
+round 1: fast runs of 32 of 48 hours stored, 114 s
+round 1: fast runs of 40 of 48 hours stored, 143 s
+round 1: fast runs of 48 of 48 hours stored, 167 s
+round 1 stored, 15277 AC runs, 196 s
+classifier stored, 231 s
+training runs 20674 (5397 and 15277 in the two rounds), 3916 of them with a second cascade; core-hours: fast runs 1.01, AC runs 0.22, fits 0.01; losses above 500 MWh: 1093 and 3619, 889 and 2560 of them with a further outage; thresholds of the second round from 500 to 4000 MWh; settings (0.023, 60000, 1000000, 112.0, 312.0, 0.000125, 3.75e-05, 2160.0, 20261916, 20261917)
+==============================================================================================================================================================================================
+Random accurate runs with further outages of branches next to a lost one, stage practice, started 2026-12-15 05:01
+p = 0.023; settings {'a': 0.5, 'b': 0.25, 'decay': 0.6, 'c': 2.5, 'r_min': 0.0005, 'r_none': 0.00025, 'f_max': 30.0}, {'weight': 20.0, 'share': 0.25, 'low': 0.01, 'keep': 0.2, 'trees': 800}
+  day 2,  3 h: 400000 direct runs stored, 0.80 ms a run, 16 s since the start of the direct runs
+  day 2,  8 h: 400000 direct runs stored, 1.87 ms a run, 54 s since the start of the direct runs
+  day 2, 19 h: 400000 direct runs stored, 1.58 ms a run, 85 s since the start of the direct runs
+  day 2,  3 h: inputs (millions) 1.1, 1.3; AC runs 5070, 5945; longest fit 0 s of processor time; 17 s since the start of the chains
+  day 2,  8 h: inputs (millions) 9.5, 8.6; AC runs 26703, 26493; longest fit 42 s of processor time; 386 s since the start of the chains
+  day 2, 19 h: inputs (millions) 5.1, 5.8; AC runs 12719, 15306; longest fit 77 s of processor time; 562 s since the start of the chains
+  all runs of day 2 are stored, 653 s since the start of this command
+training runs 20674 (5397 and 15277 in the two rounds), 3916 of them with a second cascade; core-hours: fast runs 1.01, AC runs 0.22, fits 0.01; losses above 500 MWh: 1093 and 3619, 889 and 2560 of them with a further outage; thresholds of the second round from 500 to 4000 MWh; settings (0.023, 60000, 1000000, 112.0, 312.0, 0.000125, 3.75e-05, 2160.0, 20261916, 20261917)
+==============================================================================================================================================================================================
+Day 2, with further outages of branches next to a lost one, p = 0.023: 3 hours, 174 direct failures in 400000 runs at each hour, 0 of them without an outage; hours left out none; 2 chains
+  h: hour, l: threshold (MWh), failed: direct failures, further: share of them with a further outage; means of the chains: inputs (millions), AC runs made, and coefficient of variation (c.v.) reached; direct runs for the same accuracy (millions) and
+  their ratio to the AC runs made, without the training runs; AC runs for a 10% c.v., number of inputs known in advance, for the chains, the first score alone, and estimator A; risks in 1e-4 from the chains (se: standard error) and from direct sampling;
+  z: their difference over its standard error
+                            |    made by the chains    | same accuracy  |   AC runs for a c.v. of 10%    |          risk (1e-4)           
+   h     l  failed  further |  inputs   AC runs   c.v. |  direct  ratio |   chains  first score        A |  chains   (se)  direct      z
+   3  1000      94      87% |    1.21      5508  11.2% |    0.34     61 |     6914         7437    10001 |   2.359 (0.187)  2.350   0.03
+   8  2500      34      74% |    9.05     26599   8.9% |    1.49     56 |    20974        31626    36780 |   0.682 (0.053)  0.850  -1.08
+  19  2000      46      74% |    5.47     14014   8.5% |    1.19     85 |    10162        16386    20523 |   1.194 (0.070)  1.150   0.24
+  AC runs made by the chains: 44495, 47747; training runs 20674; coefficient of variation of an hour 8.5% to 11.2%, above 10% at 1 hours
+  MAIN RESULT, direct runs for the accuracy of the chains over the AC runs made: with the training runs 45.2 [23.8, 63.1], without the training runs 65.5 [34.6, 91.0]
+  the same with the training runs and every cascade counted as a run 35.5 [18.7, 49.7]; against direct sampling that omits the inputs without an outage 22.6 [11.9, 31.6]; with equally many direct runs at every hour, for the accuracy of the sum over the day 22.9 [15.4, 33.8]
+  for a 10% coefficient of variation at every hour, with the training runs: stricter count 36.2 [29.0, 45.3], and with every cascade counted as a run 28.5 [22.9, 36.1]
+  the same as if the number of inputs were known in advance: chains 42.1 [30.1, 57.6], first score alone 32.5 [23.1, 43.3], estimator A 28.1 [20.1, 37.2]
+  failures with at least one further outage: 141 of 174 direct failures (81.0%), by hour 74% to 87%. Main result for the risk of these failures alone, with the training runs 43.0 [22.9, 59.9], and for the risk of the failures without one 96.8 [58.6, 151.5] (hours without such a failure, which count zero here: 0 and 0)
+  chains against direct sampling: sum of the risks over the direct one 0.974 (standard error 0.089, p = 0.768), chi-square 1.2 over 3 hours (p = 0.745), largest |z| 1.08
+  variance between the chains over the calculated one 0.85 (one-sided p = 0.466, a rough guide); coefficient of variation that a chain finds from its own failures over the calculated one, median over the chains and hours 1.34; largest share of one failure in the estimate of an hour 14%
+  direct failures with an outage and the smallest probability, over all parts and chains: 0 of 5568; share of the AC runs with the smallest probabilities 0.07, failures among them 0; upper 95% limit of the share of a kind of failure that is not among the 174 direct failures 1.707%. With this share at the smallest probability, the main result would be 5.2 for inputs with an outage and 2.8 for inputs without one, and the stricter count 6.9 and 3.8
+  processor time (core-hours) at the same accuracy: direct sampling 1.60 (1.90 ms a run); a chain 1.15, of which AC runs 0.80, fast runs 0.31, and fits 0.03; training 1.25; direct sampling over a chain 1.39, with the training 0.67. All runs of the day took 0.5 for the direct runs and 2.3 for the chains
+  Propagation in the direct runs of all 3 hours, schedule without action: branches lost in a generation for each one lost in the generation before, generations 1 to 4 (records of one utility: 0.170, 0.369, 0.547, 0.625)
+    weights of the model, half of the outages with one branch and half with any two, uniform collapse rule: 0.198, 0.437, 0.944, 0.572; average over all generations 0.326; share of further outages in generation 1 71% and in generation 2 15%; cascades that go on after the first outage 24.6%
+    weights of the model, half of the outages with one branch and half with any two, local collapse rule: 0.198, 0.438, 0.906, 0.587; average over all generations 0.327; share of further outages in generation 1 71% and in generation 2 15%; cascades that go on after the first outage 24.6%
+    weights close to those of the records, 93% with one branch and 7% with two that share a bus, uniform collapse rule: 0.195, 0.429, 0.955, 0.567; average over all generations 0.323; share of further outages in generation 1 71% and in generation 2 15%; cascades that go on after the first outage 18.2%
+    weights close to those of the records, 93% with one branch and 7% with two that share a bus, local collapse rule: 0.196, 0.431, 0.903, 0.581; average over all generations 0.323; share of further outages in generation 1 71% and in generation 2 15%; cascades that go on after the first outage 18.2%
+    inputs without an outage: 0 of 599708 cascades lose a branch
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+OUTCOME BY THE PRESET RULES (practice on three hours of a design day, the words have no meaning)
+  the gain falls below a hundredfold: 45.2 [23.8, 63.1] times fewer AC runs than direct sampling at equal mean squared error, training runs counted
+  no bias is found at the 1% level: p = 0.768 for the sum of the risks over the day
+PRACTICE ONLY, no result: day 2, 3 hours, further outages with p = 0.023: direct runs over AC runs at equal mean squared error, training runs counted, 45.2 [23.8, 63.1] (the gain falls below a hundredfold); stricter count for a 10% coefficient of variation at every hour 36.2 [29.0, 45.3]; processor time of direct sampling over a chain 1.39, with the training 0.67; test for a bias p = 0.768 (no bias is found)
+==============================================================================================================================================================================================
+Random accurate runs with further outages of branches next to a lost one, stage test, started 2026-12-15 05:12
+p = 0.023; settings {'a': 0.5, 'b': 0.25, 'decay': 0.6, 'c': 2.5, 'r_min': 0.0005, 'r_none': 0.00025, 'f_max': 30.0}, {'weight': 20.0, 'share': 0.25, 'low': 0.01, 'keep': 0.2, 'trees': 800}
+  day 7,  0 h: 2000000 direct runs stored, 0.95 ms a run, 82 s since the start of the direct runs
+  day 7,  1 h: 2000000 direct runs stored, 1.09 ms a run, 175 s since the start of the direct runs
+  day 7,  2 h: 2000000 direct runs stored, 1.13 ms a run, 273 s since the start of the direct runs
+  day 7,  3 h: 2000000 direct runs stored, 1.24 ms a run, 378 s since the start of the direct runs
+  day 7,  4 h: 2000000 direct runs stored, 1.34 ms a run, 493 s since the start of the direct runs
+  day 7,  5 h: 2000000 direct runs stored, 1.42 ms a run, 615 s since the start of the direct runs
+  day 7,  6 h: 2000000 direct runs stored, 1.50 ms a run, 743 s since the start of the direct runs
+  day 7,  7 h: 2000000 direct runs stored, 1.67 ms a run, 887 s since the start of the direct runs
+  day 7,  8 h: 2000000 direct runs stored, 2.17 ms a run, 1074 s since the start of the direct runs
+  day 7,  9 h: 2000000 direct runs stored, 2.11 ms a run, 1254 s since the start of the direct runs
+  day 7, 10 h: 2000000 direct runs stored, 2.59 ms a run, 1476 s since the start of the direct runs
+  day 7, 11 h: 2000000 direct runs stored, 3.02 ms a run, 1735 s since the start of the direct runs
+  day 7, 12 h: 2000000 direct runs stored, 2.37 ms a run, 1938 s since the start of the direct runs
+  day 7, 13 h: 2000000 direct runs stored, 2.36 ms a run, 2140 s since the start of the direct runs
+  day 7, 14 h: 2000000 direct runs stored, 2.66 ms a run, 2368 s since the start of the direct runs
+  day 7, 15 h: 2000000 direct runs stored, 2.22 ms a run, 2559 s since the start of the direct runs
+  day 7, 16 h: 2000000 direct runs stored, 2.14 ms a run, 2743 s since the start of the direct runs
+  day 7, 17 h: 2000000 direct runs stored, 2.53 ms a run, 2959 s since the start of the direct runs
+  day 7, 18 h: 2000000 direct runs stored, 2.28 ms a run, 3154 s since the start of the direct runs
+  day 7, 19 h: 2000000 direct runs stored, 3.45 ms a run, 3450 s since the start of the direct runs
+  day 7, 20 h: 2000000 direct runs stored, 3.56 ms a run, 3755 s since the start of the direct runs
+  day 7, 21 h: 2000000 direct runs stored, 3.13 ms a run, 4024 s since the start of the direct runs
+  day 7, 22 h: 2000000 direct runs stored, 2.18 ms a run, 4210 s since the start of the direct runs
+  day 7, 23 h: 2000000 direct runs stored, 2.70 ms a run, 4442 s since the start of the direct runs
+  day 7,  0 h: inputs (millions) 1.7, 1.9, 1.7, 1.9; AC runs 4930, 5689, 5188, 5861; longest fit 0 s of processor time; 44 s since the start of the chains
+  day 7,  1 h: inputs (millions) 2.6, 2.0, 2.4, 2.2; AC runs 7730, 6277, 6790, 7041; longest fit 43 s of processor time; 161 s since the start of the chains
+  day 7,  2 h: inputs (millions) 1.6, 1.6, 1.4, 1.6; AC runs 5849, 5852, 5872, 5641; longest fit 52 s of processor time; 250 s since the start of the chains
+  day 7,  4 h: inputs (millions) 0.9, 0.9, 0.9, 0.9; AC runs 3661, 3976, 3941, 3690; longest fit 58 s of processor time; 341 s since the start of the chains
+  day 7,  5 h: inputs (millions) 0.9, 0.8, 0.8, 0.8; AC runs 3405, 3585, 3440, 3282; longest fit 63 s of processor time; 437 s since the start of the chains
+  day 7,  6 h: inputs (millions) 3.2, 3.0, 4.8, 2.7; AC runs 7684, 7547, 10952, 6733; longest fit 66 s of processor time; 585 s since the start of the chains
+  day 7,  7 h: inputs (millions) 2.0, 2.4, 2.7, 2.0; AC runs 7507, 8902, 9293, 7698; longest fit 77 s of processor time; 727 s since the start of the chains
+  day 7,  8 h: inputs (millions) 2.9, 3.4, 2.7, 2.6; AC runs 6547, 8001, 7231, 6393; longest fit 88 s of processor time; 925 s since the start of the chains
+  day 7,  9 h: inputs (millions) 4.3, 3.4, 3.2, 3.9; AC runs 9921, 7592, 6293, 9329; longest fit 98 s of processor time; 1172 s since the start of the chains
+  day 7, 10 h: inputs (millions) 2.0, 2.1, 1.9, 2.2; AC runs 5737, 5723, 4855, 6029; longest fit 105 s of processor time; 1395 s since the start of the chains
+  day 7, 11 h: inputs (millions) 1.0, 1.0, 1.1, 1.0; AC runs 2071, 2174, 2614, 2261; longest fit 111 s of processor time; 1565 s since the start of the chains
+  day 7, 12 h: inputs (millions) 2.2, 2.4, 2.1, 3.0; AC runs 5803, 6204, 5643, 7864; longest fit 114 s of processor time; 1783 s since the start of the chains
+  day 7, 13 h: inputs (millions) 5.7, 3.3, 2.5, 3.8; AC runs 16354, 9746, 7430, 10764; longest fit 121 s of processor time; 2064 s since the start of the chains
+  day 7, 14 h: inputs (millions) 3.3, 3.7, 4.1, 3.0; AC runs 9584, 11092, 11820, 9918; longest fit 139 s of processor time; 2401 s since the start of the chains
+  day 7, 15 h: inputs (millions) 2.7, 2.4, 3.8, 2.3; AC runs 7557, 6820, 10870, 6802; longest fit 150 s of processor time; 2682 s since the start of the chains
+  day 7, 16 h: inputs (millions) 1.7, 1.6, 1.8, 1.4; AC runs 6021, 5933, 6724, 5345; longest fit 159 s of processor time; 2913 s since the start of the chains
+  day 7, 17 h: inputs (millions) 2.5, 1.7, 1.7, 1.8; AC runs 4541, 2876, 3685, 3106; longest fit 168 s of processor time; 3165 s since the start of the chains
+  day 7, 18 h: inputs (millions) 2.5, 2.6, 2.6, 2.7; AC runs 6217, 6369, 7325, 7325; longest fit 173 s of processor time; 3478 s since the start of the chains
+  day 7, 19 h: inputs (millions) 4.9, 3.7, 5.8, 2.8; AC runs 15186, 11308, 17368, 8776; longest fit 181 s of processor time; 3925 s since the start of the chains
+  day 7, 20 h: inputs (millions) 4.4, 3.3, 1.9, 1.9; AC runs 14023, 9849, 6799, 6823; longest fit 202 s of processor time; 4377 s since the start of the chains
+  day 7, 21 h: inputs (millions) 2.2, 2.2, 3.9, 2.0; AC runs 5003, 4607, 8909, 4751; longest fit 222 s of processor time; 4746 s since the start of the chains
+  day 7, 22 h: inputs (millions) 4.6, 3.6, 8.4, 3.3; AC runs 11106, 8299, 21009, 8637; longest fit 227 s of processor time; 5189 s since the start of the chains
+  day 7, 23 h: inputs (millions) 2.8, 2.2, 3.0, 2.7; AC runs 4000, 3240, 4316, 4422; longest fit 252 s of processor time; 5567 s since the start of the chains
+  all runs of day 7 are stored, 10164 s since the start of this command
+training runs 20674 (5397 and 15277 in the two rounds), 3916 of them with a second cascade; core-hours: fast runs 1.01, AC runs 0.22, fits 0.01; losses above 500 MWh: 1093 and 3619, 889 and 2560 of them with a further outage; thresholds of the second round from 500 to 4000 MWh; settings (0.023, 60000, 1000000, 112.0, 312.0, 0.000125, 3.75e-05, 2160.0, 20261916, 20261917)
+==============================================================================================================================================================================================
+Day 7, with further outages of branches next to a lost one, p = 0.023: 23 hours, 5802 direct failures in 2000000 runs at each hour, 1 of them without an outage; hours left out 3 h (96 failures above 1250 MWh); 4 chains
+  h: hour, l: threshold (MWh), failed: direct failures, further: share of them with a further outage; means of the chains: inputs (millions), AC runs made, and coefficient of variation (c.v.) reached; direct runs for the same accuracy (millions) and
+  their ratio to the AC runs made, without the training runs; AC runs for a 10% c.v., number of inputs known in advance, for the chains, the first score alone, and estimator A; risks in 1e-4 from the chains (se: standard error) and from direct sampling;
+  z: their difference over its standard error
+                            |    made by the chains    | same accuracy  |   AC runs for a c.v. of 10%    |          risk (1e-4)           
+   h     l  failed  further |  inputs   AC runs   c.v. |  direct  ratio |   chains  first score        A |  chains   (se)  direct      z
+   0  1250     237      84% |    1.82      5418   9.8% |    0.87    161 |     5224         5466     7145 |   1.212 (0.058)  1.185   0.28
+   1  1250     146      75% |    2.30      6960  11.1% |    1.12    161 |     8482        10552    13612 |   0.757 (0.040)  0.730   0.38
+   2  1000     330      82% |    1.55      5804   9.4% |    0.68    117 |     5166         6284     8473 |   1.739 (0.078)  1.650   0.74
+   4  1000     535      88% |    0.91      3818   7.9% |    0.60    156 |     2390         3566     4974 |   2.640 (0.106)  2.675  -0.22
+   5  1000     547      86% |    0.83      3429   8.1% |    0.56    162 |     2250         3600     5027 |   2.775 (0.111)  2.735   0.25
+   6  1250     109      69% |    3.43      8230   9.6% |    1.99    242 |     7313        11035    14865 |   0.551 (0.026)  0.545   0.09
+   7  1000     209      82% |    2.27      8351  10.1% |    0.94    112 |     8448        12078    15982 |   1.116 (0.053)  1.045   0.79
+   8  1250     238      90% |    2.90      7044  12.2% |    0.56     80 |    10509        12352    15601 |   1.121 (0.073)  1.190  -0.65
+   9  1500     194      77% |    3.70      8285  12.3% |    0.68     82 |    12080        17288    21870 |   0.814 (0.060)  0.970  -1.70
+  10  2000     197      54% |    2.05      5587   9.6% |    1.10    197 |     5138         8062    10034 |   0.929 (0.047)  0.985  -0.66
+  11  3750     629      31% |    1.04      2281   7.8% |    0.52    230 |     1375         1783     2415 |   2.911 (0.122)  3.145  -1.34
+  12  2000     163      41% |    2.42      6380  11.5% |    0.93    146 |     8314        17630    22302 |   0.845 (0.047)  0.815   0.38
+  13  1750     172      73% |    3.83     11074  12.7% |    0.72     65 |    16674        22982    27687 |   0.964 (0.055)  0.860   1.22
+  14  1750     146      73% |    3.52     10604  34.6% |    0.11     11 |   125824       209683    21731 |   0.692 (0.126)  0.730  -0.27
+  15  1250     283      83% |    2.79      8013  11.2% |    0.56     70 |     9719        15735    19382 |   1.301 (0.079)  1.415  -0.99
+  16  1250     289      90% |    1.59      6007  12.7% |    0.43     72 |     9567        12904    15545 |   1.497 (0.092)  1.445   0.42
+  17  2500     239      94% |    1.95      3553   8.4% |    1.20    337 |     2416         3415     5198 |   1.207 (0.050)  1.195   0.13
+  18  2000     167      83% |    2.62      6810  10.1% |    1.18    173 |     6889         6803     9813 |   0.861 (0.042)  0.835   0.34
+  19  2000     199      78% |    4.31     13160  11.8% |    0.72     55 |    17069        15641    20272 |   1.037 (0.059)  0.995   0.45
+  20  2000     237      86% |    2.85      9374  14.2% |    0.42     45 |    17835        17938    21727 |   1.230 (0.084)  1.185   0.40
+  21  2500     199      85% |    2.58      5818  13.3% |    0.57     97 |     9571        10012    13308 |   0.946 (0.066)  0.995  -0.50
+  22  1750     194      79% |    4.99     12264   9.6% |    1.12     91 |     9978        11760    16167 |   0.861 (0.047)  0.970  -1.30
+  23  2500     143      92% |    2.70      3996  11.3% |    1.10    276 |     5017         8219    12549 |   0.746 (0.040)  0.715   0.43
+  AC runs made by the chains: 170460, 151684, 178390, 148514; training runs 20674; coefficient of variation of an hour 7.8% to 34.6%, above 10% at 14 hours
+  MAIN RESULT, direct runs for the accuracy of the chains over the AC runs made: with the training runs 102.1 [88.6, 106.7], without the training runs 115.1 [99.9, 120.3]
+  the same with the training runs and every cascade counted as a run 85.4 [74.1, 89.2]; against direct sampling that omits the inputs without an outage 51.1 [44.3, 53.3]; with equally many direct runs at every hour, for the accuracy of the sum over the day 74.2 [61.7, 100.7]
+  for a 10% coefficient of variation at every hour, with the training runs: stricter count 65.0 [40.8, 133.8], and with every cascade counted as a run 54.1 [33.8, 111.4]
+  the same as if the number of inputs were known in advance: chains 67.2 [40.9, 140.4], first score alone 47.3 [26.4, 108.0], estimator A 63.6 [59.7, 68.2]
+  failures with at least one further outage: 4401 of 5802 direct failures (75.9%), by hour 31% to 94%. Main result for the risk of these failures alone, with the training runs 93.1 [79.7, 97.6], and for the risk of the failures without one 166.0 [147.7, 173.8] (hours without such a failure, which count zero here: 0 and 0)
+  chains against direct sampling: sum of the risks over the direct one 0.991 (standard error 0.018, p = 0.617), chi-square 12.5 over 23 hours (p = 0.961), largest |z| 1.70
+  variance between the chains over the calculated one 0.91 (one-sided p = 0.679, a rough guide); coefficient of variation that a chain finds from its own failures over the calculated one, median over the chains and hours 0.89; largest share of one failure in the estimate of an hour 18%
+  direct failures with an outage and the smallest probability, over all parts and chains: 0 of 371264; share of the AC runs with the smallest probabilities 0.06, failures among them 0; upper 95% limit of the share of a kind of failure that is not among the 5802 direct failures 0.052%. With this share at the smallest probability, the main result would be 71.5 for inputs with an outage and 55.8 for inputs without one, and the stricter count 55.8 and 48.0
+  processor time (core-hours) at the same accuracy: direct sampling 12.67 (2.44 ms a run); a chain 4.21, of which AC runs 2.12, fast runs 1.32, and fits 0.77; training 1.25; direct sampling over a chain 3.01, with the training 2.32. All runs of the day took 28.8 for the direct runs and 16.8 for the chains
+  Propagation in the direct runs of all 24 hours, schedule without action: branches lost in a generation for each one lost in the generation before, generations 1 to 4 (records of one utility: 0.170, 0.369, 0.547, 0.625)
+    weights of the model, half of the outages with one branch and half with any two, uniform collapse rule: 0.190, 0.350, 0.979, 0.734; average over all generations 0.296; share of further outages in generation 1 75% and in generation 2 18%; cascades that go on after the first outage 23.8%
+    weights of the model, half of the outages with one branch and half with any two, local collapse rule: 0.190, 0.351, 0.948, 0.737; average over all generations 0.295; share of further outages in generation 1 75% and in generation 2 18%; cascades that go on after the first outage 23.8%
+    weights close to those of the records, 93% with one branch and 7% with two that share a bus, uniform collapse rule: 0.188, 0.349, 0.946, 0.737; average over all generations 0.291; share of further outages in generation 1 74% and in generation 2 19%; cascades that go on after the first outage 17.7%
+    weights close to those of the records, 93% with one branch and 7% with two that share a bus, local collapse rule: 0.188, 0.351, 0.915, 0.741; average over all generations 0.290; share of further outages in generation 1 74% and in generation 2 19%; cascades that go on after the first outage 17.7%
+    inputs without an outage: 13420 of 23999826 cascades lose a branch
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+OUTCOME BY THE PRESET RULES
+  the gain stays above a hundredfold in part: 102.1 [88.6, 106.7] times fewer AC runs than direct sampling at equal mean squared error, training runs counted
+  no bias is found at the 1% level: p = 0.617 for the sum of the risks over the day
+SUMMARY day 7, 23 hours, further outages with p = 0.023: direct runs over AC runs at equal mean squared error, training runs counted, 102.1 [88.6, 106.7] (the gain stays above a hundredfold in part); stricter count for a 10% coefficient of variation at every hour 65.0 [40.8, 133.8]; processor time of direct sampling over a chain 3.01, with the training 2.32; test for a bias p = 0.617 (no bias is found)

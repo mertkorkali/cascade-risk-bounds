@@ -1,0 +1,284 @@
+====================================================================================================
+Extra cost of a verified limit with the second-order term, day 4; stage runs; started 2026-12-12 18:20
+dispatches of 444 settings stored, 14 s
+  hour 0: scores of 2000000 inputs at 10 settings, 78 s
+  hour 4: scores of 2000000 inputs at 10 settings, 146 s
+  hour 8: scores of 2000000 inputs at 10 settings, 199 s
+  hour 12: scores of 2000000 inputs at 10 settings, 309 s
+  hour 16: scores of 2000000 inputs at 10 settings, 361 s
+  hour 20: scores of 2000000 inputs at 10 settings, 431 s
+  hour 0: 48183 AC runs stored, 607 s
+  hour 4: 47864 AC runs stored, 607 s
+  hour 8: 74837 AC runs stored, 1213 s
+  hour 12: 68444 AC runs stored, 1279 s
+  hour 16: 67135 AC runs stored, 1279 s
+  hour 20: 72071 AC runs stored, 1304 s
+  hour 2: scores of 2000000 inputs at 10 settings, 66 s
+  hour 6: scores of 2000000 inputs at 10 settings, 114 s
+  hour 10: scores of 2000000 inputs at 10 settings, 152 s
+  hour 14: scores of 2000000 inputs at 10 settings, 186 s
+  hour 18: scores of 2000000 inputs at 10 settings, 212 s
+  hour 22: scores of 2000000 inputs at 10 settings, 248 s
+  hour 2: 46693 AC runs stored, 350 s
+  hour 6: 57355 AC runs stored, 531 s
+  hour 10: 74026 AC runs stored, 562 s
+  hour 14: 64042 AC runs stored, 742 s
+  hour 18: 72476 AC runs stored, 804 s
+  hour 22: 67235 AC runs stored, 804 s
+ended 18:56, elapsed 2132 s
+====================================================================================================
+Extra cost of a verified limit with the second-order term; stage analysis; started 2026-12-12 18:56
+day 3, stored runs, 12 hours, 2.4e+08 scored inputs, 779123 AC runs, core-hours 1.66 for the fast runs and 3.96 for the AC runs
+====================================================================================================
+Day 3, description only, since this day served the development
+   0 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 3.36 2.00 1.20 0.97 1.02 0.53 0.80 0.44 0.26 0.31; relative standard error 0.05 0.06 0.07 0.07 0.08 0.10 0.09 0.11 0.14 0.13
+        half 1 3.71 2.07 1.30 1.04 1.12 0.56 0.81 0.39 0.31 0.34; half 2 3.00 1.92 1.09 0.90 0.91 0.49 0.80 0.49 0.20 0.28; deviation from the fits 1.76, 1.95 standard errors
+   2 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 1.86 1.03 0.64 0.51 0.34 0.36 0.38 0.28 0.24 0.05; relative standard error 0.07 0.09 0.09 0.11 0.14 0.12 0.14 0.14 0.16 0.32
+        half 1 1.94 0.99 0.58 0.46 0.37 0.28 0.32 0.24 0.23 0.06; half 2 1.77 1.08 0.70 0.56 0.31 0.44 0.44 0.32 0.26 0.04; deviation from the fits 1.34, 1.38 standard errors
+   4 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 1.03 0.83 0.86 0.64 0.38 0.24 0.21 0.19 0.20 0.10; relative standard error 0.08 0.08 0.11 0.12 0.14 0.15 0.18 0.21 0.18 0.26
+        half 1 1.11 0.79 0.91 0.72 0.50 0.30 0.21 0.24 0.18 0.11; half 2 0.96 0.88 0.80 0.56 0.26 0.17 0.21 0.14 0.22 0.09; deviation from the fits 0.88, 1.09 standard errors
+   6 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 3.18 2.18 1.23 1.19 1.09 0.72 0.78 0.47 0.29 0.28; relative standard error 0.04 0.05 0.07 0.07 0.08 0.09 0.08 0.11 0.13 0.13
+        half 1 3.10 2.17 1.23 1.18 1.24 0.75 0.87 0.58 0.33 0.27; half 2 3.27 2.19 1.22 1.20 0.94 0.69 0.68 0.36 0.24 0.28; deviation from the fits 1.73, 1.30 standard errors
+   8 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 8.11 5.63 3.73 1.67 1.40 0.89 0.66 0.34 0.26 0.22; relative standard error 0.03 0.03 0.04 0.06 0.08 0.08 0.12 0.13 0.14 0.16
+        half 1 7.34 5.15 3.58 1.63 1.36 0.90 0.63 0.31 0.29 0.20; half 2 8.88 6.12 3.88 1.72 1.43 0.88 0.69 0.37 0.24 0.23; deviation from the fits 1.09, 1.26 standard errors
+  10 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 9.44 8.92 5.85 2.91 1.76 1.29 0.95 0.29 0.24 0.18; relative standard error 0.03 0.03 0.03 0.05 0.07 0.09 0.11 0.15 0.32 0.33
+        half 1 9.17 9.01 5.71 2.86 1.80 1.41 0.91 0.31 0.22 0.17; half 2 9.70 8.84 5.99 2.96 1.72 1.17 0.98 0.26 0.26 0.19; deviation from the fits 0.92, 1.32 standard errors
+  12 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 12.55 6.42 3.48 2.28 1.61 1.02 0.57 0.19 0.25 0.58; relative standard error 0.03 0.04 0.05 0.07 0.09 0.11 0.14 0.20 0.34 0.19
+        half 1 12.20 6.47 3.59 2.16 1.41 1.02 0.52 0.17 0.16 0.41; half 2 12.91 6.37 3.37 2.40 1.80 1.02 0.62 0.21 0.34 0.76; deviation from the fits 1.41, 1.84 standard errors
+  14 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 8.93 9.45 5.94 2.73 1.86 1.24 0.76 0.41 0.22 0.14; relative standard error 0.03 0.03 0.04 0.05 0.07 0.09 0.11 0.20 0.35 0.41
+        half 1 8.65 9.21 5.91 2.79 1.95 1.21 0.89 0.49 0.13 0.11; half 2 9.21 9.68 5.97 2.67 1.76 1.28 0.63 0.32 0.31 0.16; deviation from the fits 0.32, 0.66 standard errors
+  16 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 43.82 11.16 4.77 2.63 1.70 0.83 0.52 0.36 0.12 0.29; relative standard error 0.01 0.02 0.04 0.06 0.07 0.10 0.14 0.13 0.44 0.21
+        half 1 43.28 10.88 4.80 2.70 1.76 0.90 0.62 0.39 0.10 0.39; half 2 44.37 11.44 4.75 2.56 1.65 0.75 0.42 0.33 0.15 0.19; deviation from the fits 0.41, 0.68 standard errors
+  18 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 30.80 7.63 4.06 2.43 1.34 0.87 0.82 0.67 0.27 0.27; relative standard error 0.01 0.03 0.04 0.05 0.06 0.10 0.12 0.18 0.23 0.29
+        half 1 30.60 7.45 3.87 2.42 1.30 0.89 0.94 0.79 0.30 0.28; half 2 31.01 7.81 4.24 2.44 1.38 0.85 0.70 0.55 0.23 0.26; deviation from the fits 1.09, 0.84 standard errors
+  20 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 30.01 6.66 3.93 2.72 1.53 1.00 0.87 0.60 0.40 0.39; relative standard error 0.01 0.03 0.04 0.05 0.07 0.08 0.11 0.15 0.16 0.21
+        half 1 29.11 6.48 3.77 2.77 1.39 1.02 0.84 0.62 0.48 0.39; half 2 30.90 6.84 4.10 2.67 1.66 0.98 0.89 0.58 0.33 0.38; deviation from the fits 0.88, 0.74 standard errors
+  22 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 21.78 6.63 4.60 3.03 1.69 1.28 0.91 0.68 0.59 0.35; relative standard error 0.02 0.03 0.04 0.04 0.06 0.08 0.12 0.14 0.17 0.18
+        half 1 21.81 6.92 4.83 2.98 1.57 1.34 0.89 0.64 0.66 0.41; half 2 21.76 6.34 4.37 3.07 1.82 1.22 0.93 0.72 0.51 0.30; deviation from the fits 0.97, 0.62 standard errors
+  hours left out (fitted risk in multiples of the limit at m = 1.00 and 0.64, half 1; half 2) none
+   0 h  m at the limit, half 1 0.852, half 2 0.869; D/L 0.295; inputs of a sample 5.07e+06; lambda L 450 $/h, c*''L^2 1607 $/h
+        extra cost $/h, predicted 202.3 (first-order term 132.6, along the curve 227.6), observed 190.3 (standard error 0.66; 0.207% of the dispatch cost), ratio 0.94; returned in 100.0%, above the limit in 0.00%, attempts 1.06
+        curves of half 2 for both sides, predicted 174.4 (first-order term 111.3, along the curve 200.2), ratio 1.09; half 2 without the fit, observed 295.2
+   2 h  m at the limit, half 1 0.953, half 2 0.943; D/L 0.295; inputs of a sample 7.22e+06; lambda L 166 $/h, c*''L^2 484 $/h
+        extra cost $/h, predicted 70.0 (first-order term 49.0, along the curve 77.9), observed 101.6 (standard error 0.35; 0.123% of the dispatch cost), ratio 1.45; returned in 100.0%, above the limit in 0.00%, attempts 1.06
+        curves of half 2 for both sides, predicted 94.5 (first-order term 67.1, along the curve 109.8), ratio 1.07; half 2 without the fit, observed 48.1
+   4 h  m at the limit, half 1 0.980, half 2 0.984; D/L 0.295; inputs of a sample 6.38e+06; lambda L 284 $/h, c*''L^2 133 $/h
+        extra cost $/h, predicted 89.4 (first-order term 83.6, along the curve 91.9), observed 65.4 (standard error 0.14; 0.082% of the dispatch cost), ratio 0.73; returned in 100.0%, above the limit in 0.00%, attempts 1.04
+        curves of half 2 for both sides, predicted 74.4 (first-order term 73.5, along the curve 76.8), ratio 0.88; half 2 without the fit, observed none
+   6 h  m at the limit, half 1 0.836, half 2 0.859; D/L 0.295; inputs of a sample 4.66e+06; lambda L 628 $/h, c*''L^2 2239 $/h
+        extra cost $/h, predicted 282.3 (first-order term 185.1, along the curve 326.6), observed 171.3 (standard error 0.56; 0.188% of the dispatch cost), ratio 0.61; returned in 100.0%, above the limit in 0.00%, attempts 1.04
+        curves of half 2 for both sides, predicted 169.9 (first-order term 107.1, along the curve 195.8), ratio 1.01; half 2 without the fit, observed 178.7
+   8 h  m at the limit, half 1 0.818, half 2 0.816; D/L 0.295; inputs of a sample 5.83e+06; lambda L 668 $/h, c*''L^2 1961 $/h
+        extra cost $/h, predicted 281.8 (first-order term 196.8, along the curve 303.7), observed 318.6 (standard error 1.70; 0.285% of the dispatch cost), ratio 1.13; returned in 100.0%, above the limit in 0.00%, attempts 1.05
+        curves of half 2 for both sides, predicted 280.3 (first-order term 197.8, along the curve 300.4), ratio 1.14; half 2 without the fit, observed 671.1
+  10 h  m at the limit, half 1 0.781, half 2 0.787; D/L 0.295; inputs of a sample 8.32e+06; lambda L 1414 $/h, c*''L^2 1412 $/h
+        extra cost $/h, predicted 477.9 (first-order term 416.6, along the curve 498.9), observed 526.1 (standard error 1.45; 0.485% of the dispatch cost), ratio 1.10; returned in 100.0%, above the limit in 0.00%, attempts 1.04
+        curves of half 2 for both sides, predicted 480.8 (first-order term 414.1, along the curve 511.3), ratio 1.09; half 2 without the fit, observed 303.0
+  12 h  m at the limit, half 1 0.813, half 2 0.791; D/L 0.295; inputs of a sample 1.01e+07; lambda L 922 $/h, c*''L^2 1764 $/h
+        extra cost $/h, predicted 348.1 (first-order term 271.6, along the curve 409.0), observed 735.4 (standard error 3.68; 0.747% of the dispatch cost), ratio 2.11; returned in 100.0%, above the limit in 0.00%, attempts 1.09
+        curves of half 2 for both sides, predicted 549.1 (first-order term 406.6, along the curve 573.5), ratio 1.34; half 2 without the fit, observed 409.7
+  14 h  m at the limit, half 1 0.777, half 2 0.791; D/L 0.295; inputs of a sample 8.35e+06; lambda L 1759 $/h, c*''L^2 2039 $/h
+        extra cost $/h, predicted 606.6 (first-order term 518.1, along the curve 630.7), observed 467.4 (standard error 1.53; 0.425% of the dispatch cost), ratio 0.77; returned in 100.0%, above the limit in 0.00%, attempts 1.01
+        curves of half 2 for both sides, predicted 476.6 (first-order term 414.9, along the curve 496.2), ratio 0.98; half 2 without the fit, observed 362.7
+  16 h  m at the limit, half 1 0.800, half 2 0.813; D/L 0.295; inputs of a sample 1.03e+07; lambda L 1202 $/h, c*''L^2 1593 $/h
+        extra cost $/h, predicted 423.2 (first-order term 354.0, along the curve 436.6), observed 386.9 (standard error 1.15; 0.307% of the dispatch cost), ratio 0.91; returned in 100.0%, above the limit in 0.00%, attempts 1.03
+        curves of half 2 for both sides, predicted 366.7 (first-order term 307.9, along the curve 385.2), ratio 1.06; half 2 without the fit, observed 281.6
+  18 h  m at the limit, half 1 0.797, half 2 0.806; D/L 0.295; inputs of a sample 1.16e+07; lambda L 1668 $/h, c*''L^2 2859 $/h
+        extra cost $/h, predicted 615.5 (first-order term 491.4, along the curve 658.9), observed 490.1 (standard error 1.34; 0.358% of the dispatch cost), ratio 0.80; returned in 100.0%, above the limit in 0.00%, attempts 1.01
+        curves of half 2 for both sides, predicted 499.5 (first-order term 403.8, along the curve 526.7), ratio 0.98; half 2 without the fit, observed 748.8
+  20 h  m at the limit, half 1 0.786, half 2 0.790; D/L 0.295; inputs of a sample 6.84e+06; lambda L 1899 $/h, c*''L^2 3292 $/h
+        extra cost $/h, predicted 702.3 (first-order term 559.5, along the curve 760.4), observed 747.8 (standard error 3.02; 0.550% of the dispatch cost), ratio 1.06; returned in 100.0%, above the limit in 0.00%, attempts 1.09
+        curves of half 2 for both sides, predicted 623.4 (first-order term 501.4, along the curve 668.3), ratio 1.20; half 2 without the fit, observed 1388.8
+  22 h  m at the limit, half 1 0.773, half 2 0.772; D/L 0.295; inputs of a sample 1.01e+07; lambda L 1779 $/h, c*''L^2 3090 $/h
+        extra cost $/h, predicted 658.1 (first-order term 524.0, along the curve 707.7), observed 691.2 (standard error 2.30; 0.541% of the dispatch cost), ratio 1.05; returned in 100.0%, above the limit in 0.00%, attempts 1.06
+        curves of half 2 for both sides, predicted 629.1 (first-order term 510.3, along the curve 667.4), ratio 1.10; half 2 without the fit, observed 991.8
+----------------------------------------------------------------------------------------------------
+  prediction from half 1, observed on half 2 (main comparison)
+    complete formula: ratio of the observed to the predicted extra cost 0.61 to 2.11, median 1.00; within [1/1.5, 1.5] at 10 of 12 hours; for the sum 1.03 (4892 and 4757 $/h); holds
+      by hour 0 h 0.94, 2 h 1.45, 4 h 0.73, 6 h 0.61, 8 h 1.13, 10 h 1.10, 12 h 2.11, 14 h 0.77, 16 h 0.91, 18 h 0.80, 20 h 1.06, 22 h 1.05
+    first-order term alone: ratio of the observed to the predicted extra cost 0.78 to 2.71, median 1.29; within [1/1.5, 1.5] at 9 of 12 hours; for the sum 1.29 (4892 and 3782 $/h); partly
+      by hour 0 h 1.44, 2 h 2.07, 4 h 0.78, 6 h 0.93, 8 h 1.62, 10 h 1.26, 12 h 2.71, 14 h 0.90, 16 h 1.09, 18 h 1.00, 20 h 1.34, 22 h 1.32
+    D read along the fitted curve: ratio of the observed to the predicted extra cost 0.52 to 1.80, median 0.93; within [1/1.5, 1.5] at 10 of 12 hours; for the sum 0.95 (4892 and 5130 $/h); holds
+      by hour 0 h 0.84, 2 h 1.30, 4 h 0.71, 6 h 0.52, 8 h 1.05, 10 h 1.05, 12 h 1.80, 14 h 0.74, 16 h 0.89, 18 h 0.74, 20 h 0.98, 22 h 0.98
+  curves of half 2 for both sides
+    complete formula: ratio of the observed to the predicted extra cost 0.88 to 1.34, median 1.08; within [1/1.5, 1.5] at 12 of 12 hours; for the sum 1.11 (4892 and 4419 $/h); holds
+      by hour 0 h 1.09, 2 h 1.07, 4 h 0.88, 6 h 1.01, 8 h 1.14, 10 h 1.09, 12 h 1.34, 14 h 0.98, 16 h 1.06, 18 h 0.98, 20 h 1.20, 22 h 1.10
+    first-order term alone: ratio of the observed to the predicted extra cost 0.89 to 1.81, median 1.42; within [1/1.5, 1.5] at 7 of 12 hours; for the sum 1.39 (4892 and 3516 $/h); partly
+      by hour 0 h 1.71, 2 h 1.51, 4 h 0.89, 6 h 1.60, 8 h 1.61, 10 h 1.27, 12 h 1.81, 14 h 1.13, 16 h 1.26, 18 h 1.21, 20 h 1.49, 22 h 1.35
+    D read along the fitted curve: ratio of the observed to the predicted extra cost 0.85 to 1.28, median 0.98; within [1/1.5, 1.5] at 12 of 12 hours; for the sum 1.04 (4892 and 4711 $/h); holds
+      by hour 0 h 0.95, 2 h 0.92, 4 h 0.85, 6 h 0.87, 8 h 1.06, 10 h 1.03, 12 h 1.28, 14 h 0.94, 16 h 1.00, 18 h 0.93, 20 h 1.12, 22 h 1.04
+  prediction from half 1, observed on half 2 without the fit
+    complete formula: ratio of the observed to the predicted extra cost 0.60 to 2.38, median 1.18; within [1/1.5, 1.5] at 4 of 11 hours; for the sum 1.22 (5680 and 4668 $/h); partly
+      by hour 0 h 1.46, 2 h 0.69, 6 h 0.63, 8 h 2.38, 10 h 0.63, 12 h 1.18, 14 h 0.60, 16 h 0.67, 18 h 1.22, 20 h 1.98, 22 h 1.51
+    first-order term alone: ratio of the observed to the predicted extra cost 0.70 to 3.41, median 1.51; within [1/1.5, 1.5] at 5 of 11 hours; for the sum 1.54 (5680 and 3699 $/h); does not hold
+      by hour 0 h 2.23, 2 h 0.98, 6 h 0.97, 8 h 3.41, 10 h 0.73, 12 h 1.51, 14 h 0.70, 16 h 0.80, 18 h 1.52, 20 h 2.48, 22 h 1.89
+    D read along the fitted curve: ratio of the observed to the predicted extra cost 0.55 to 2.21, median 1.00; within [1/1.5, 1.5] at 4 of 11 hours; for the sum 1.13 (5680 and 5038 $/h); partly
+      by hour 0 h 1.30, 2 h 0.62, 6 h 0.55, 8 h 2.21, 10 h 0.61, 12 h 1.00, 14 h 0.58, 16 h 0.64, 18 h 1.14, 20 h 1.83, 22 h 1.40
+  half 2 without the fit for both sides, as in the earlier script, first-order term alone: within the factor at 6 of 11 hours; for the sum 1.66; does not hold
+  half 2 without the fit for both sides, as in the earlier script, D read along the curve: within the factor at 11 of 11 hours; for the sum 1.06; holds
+  the preset rule would give: the complete formula holds (10 of 12 hours, sum 1.03)
+  200 further divisions of the inputs, 200 repetitions each (description)
+    hours that belong to the case 11 to 12
+    half 1 against half 2, complete formula: holds 78%, partly 22%, does not hold 0%; ratio for the sum, median 1.12 (2.5% to 97.5%, 0.97 to 1.32); share of hours within the factor, median 0.91
+    half 1 against half 2, first-order term alone: holds 4%, partly 75%, does not hold 20%; ratio for the sum, median 1.41 (2.5% to 97.5%, 1.23 to 1.65); share of hours within the factor, median 0.58
+    half 1 against half 2, D read along the fitted curve: holds 82%, partly 18%, does not hold 0%; ratio for the sum, median 1.04 (2.5% to 97.5%, 0.91 to 1.21); share of hours within the factor, median 0.91
+    half 2 for both sides, complete formula: holds 100%, partly 0%, does not hold 0%; ratio for the sum, median 1.13 (2.5% to 97.5%, 1.06 to 1.21); share of hours within the factor, median 1.00
+    half 2 for both sides, first-order term alone: holds 5%, partly 89%, does not hold 6%; ratio for the sum, median 1.42 (2.5% to 97.5%, 1.33 to 1.52); share of hours within the factor, median 0.67
+    half 2 for both sides, D read along the fitted curve: holds 100%, partly 0%, does not hold 0%; ratio for the sum, median 1.04 (2.5% to 97.5%, 0.98 to 1.12); share of hours within the factor, median 1.00
+    half 1 against half 2 without the fit, complete formula: holds 0%, partly 75%, does not hold 24%; ratio for the sum, median 1.40 (2.5% to 97.5%, 1.08 to 1.78); share of hours within the factor, median 0.50
+    half 1 against half 2 without the fit, first-order term alone: holds 1%, partly 11%, does not hold 88%; ratio for the sum, median 1.77 (2.5% to 97.5%, 1.37 to 2.26); share of hours within the factor, median 0.50
+    half 1 against half 2 without the fit, D read along the fitted curve: holds 0%, partly 84%, does not hold 15%; ratio for the sum, median 1.30 (2.5% to 97.5%, 0.99 to 1.64); share of hours within the factor, median 0.50
+day 4, stored runs, 12 hours, 2.4e+08 scored inputs, 760361 AC runs, core-hours 1.89 for the fast runs and 5.05 for the AC runs
+====================================================================================================
+Day 4, test
+   0 h  25 preset units (11 without the preset at m = 1.00, 22 at 0.64), energy cost at m = 1.00 90467 $/h (+0.052% by the preset); largest excess over a post-outage limit 2.3 MW
+   0 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 2.21 1.21 0.77 0.99 0.89 0.60 0.60 0.17 0.14 0.21; relative standard error 0.06 0.09 0.09 0.08 0.08 0.09 0.10 0.17 0.19 0.15
+        half 1 2.14 1.22 0.77 0.90 0.86 0.63 0.67 0.18 0.14 0.21; half 2 2.29 1.20 0.78 1.08 0.93 0.57 0.52 0.15 0.13 0.21; deviation from the fits 1.50, 1.87 standard errors
+   2 h  23 preset units (11 without the preset at m = 1.00, 21 at 0.64), energy cost at m = 1.00 85950 $/h (+0.069% by the preset); largest excess over a post-outage limit 0.0 MW
+   2 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 1.60 0.85 0.73 0.78 0.31 0.17 0.21 0.16 0.28 0.01; relative standard error 0.09 0.10 0.09 0.12 0.13 0.17 0.18 0.18 0.15 0.58
+        half 1 1.78 0.84 0.78 0.80 0.29 0.17 0.17 0.15 0.24 0.01; half 2 1.42 0.87 0.68 0.75 0.33 0.17 0.25 0.18 0.32 0.03; deviation from the fits 1.69, 1.57 standard errors
+   4 h  22 preset units (10 without the preset at m = 1.00, 20 at 0.64), energy cost at m = 1.00 84437 $/h (+0.051% by the preset); largest excess over a post-outage limit 0.0 MW
+   4 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 0.89 0.55 0.55 0.38 0.16 0.08 0.07 0.08 0.22 0.00; relative standard error 0.09 0.10 0.16 0.13 0.18 0.26 0.27 0.28 0.16 1.00
+        half 1 0.90 0.52 0.64 0.37 0.16 0.05 0.05 0.06 0.21 0.01; half 2 0.87 0.58 0.47 0.39 0.16 0.10 0.09 0.10 0.23 0.01; deviation from the fits 0.92, 0.22 standard errors
+   6 h  29 preset units (14 without the preset at m = 1.00, 28 at 0.64), energy cost at m = 1.00 103804 $/h (+0.095% by the preset); largest excess over a post-outage limit 12.3 MW
+   6 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 3.54 2.23 1.57 1.18 0.96 0.76 0.47 0.41 0.45 0.35; relative standard error 0.04 0.06 0.07 0.08 0.09 0.10 0.10 0.11 0.11 0.12
+        half 1 3.45 2.15 1.44 1.25 1.03 0.86 0.52 0.45 0.46 0.37; half 2 3.63 2.31 1.69 1.12 0.89 0.66 0.43 0.36 0.44 0.34; deviation from the fits 0.92, 0.97 standard errors
+   8 h  34 preset units (21 without the preset at m = 1.00, 34 at 0.64), energy cost at m = 1.00 129192 $/h (+0.049% by the preset); largest excess over a post-outage limit 37.7 MW
+   8 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 35.55 12.15 4.54 2.62 2.09 1.10 0.52 0.54 0.29 0.19; relative standard error 0.01 0.02 0.04 0.05 0.07 0.07 0.10 0.12 0.17 0.16
+        half 1 35.13 12.17 4.56 2.81 2.28 1.27 0.50 0.51 0.30 0.23; half 2 35.96 12.13 4.51 2.44 1.91 0.94 0.54 0.56 0.28 0.16; deviation from the fits 1.26, 1.11 standard errors
+  10 h  35 preset units (18 without the preset at m = 1.00, 35 at 0.64), energy cost at m = 1.00 120862 $/h (+0.086% by the preset); largest excess over a post-outage limit 43.1 MW
+  10 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 8.54 4.62 3.59 3.35 1.76 1.10 0.73 0.32 0.18 0.19; relative standard error 0.03 0.04 0.04 0.05 0.07 0.09 0.12 0.21 0.24 0.30
+        half 1 8.40 4.66 3.52 3.32 1.61 1.01 0.68 0.29 0.15 0.14; half 2 8.67 4.59 3.66 3.37 1.91 1.19 0.78 0.34 0.20 0.24; deviation from the fits 1.64, 1.41 standard errors
+  12 h  28 preset units (16 without the preset at m = 1.00, 27 at 0.64), energy cost at m = 1.00 102682 $/h (+0.087% by the preset); largest excess over a post-outage limit 35.3 MW
+  12 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 13.65 4.08 3.00 1.66 0.95 0.53 0.61 0.56 0.26 0.39; relative standard error 0.02 0.04 0.05 0.08 0.13 0.16 0.15 0.18 0.30 0.27
+        half 1 13.25 3.94 2.82 1.57 0.98 0.52 0.42 0.42 0.25 0.27; half 2 14.06 4.23 3.19 1.76 0.91 0.55 0.79 0.70 0.27 0.51; deviation from the fits 0.79, 1.50 standard errors
+  14 h  30 preset units (15 without the preset at m = 1.00, 29 at 0.64), energy cost at m = 1.00 105357 $/h (+0.094% by the preset); largest excess over a post-outage limit 32.1 MW
+  14 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 7.44 4.38 2.03 1.42 0.87 0.75 0.46 0.43 0.35 0.42; relative standard error 0.03 0.04 0.06 0.07 0.10 0.12 0.14 0.11 0.13 0.20
+        half 1 7.52 4.23 2.01 1.34 0.93 0.73 0.45 0.37 0.34 0.37; half 2 7.37 4.53 2.06 1.50 0.81 0.76 0.46 0.49 0.36 0.46; deviation from the fits 1.32, 1.89 standard errors
+  16 h  32 preset units (16 without the preset at m = 1.00, 32 at 0.64), energy cost at m = 1.00 121190 $/h (+0.066% by the preset); largest excess over a post-outage limit 32.2 MW
+  16 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 16.86 9.35 3.91 1.91 1.56 1.19 0.26 0.15 0.27 0.26; relative standard error 0.02 0.02 0.04 0.06 0.07 0.09 0.15 0.20 0.17 0.14
+        half 1 16.91 9.48 3.93 1.75 1.52 1.14 0.24 0.10 0.22 0.27; half 2 16.82 9.22 3.89 2.06 1.61 1.25 0.27 0.19 0.32 0.25; deviation from the fits 2.29, 2.16 standard errors
+  18 h  39 preset units (24 without the preset at m = 1.00, 38 at 0.64), energy cost at m = 1.00 141924 $/h (+0.057% by the preset); largest excess over a post-outage limit 38.7 MW
+  18 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 32.81 8.02 2.74 1.88 1.11 0.48 0.67 0.41 0.44 0.31; relative standard error 0.01 0.03 0.05 0.06 0.09 0.12 0.10 0.24 0.28 0.32
+        half 1 33.97 8.37 2.57 1.90 1.10 0.46 0.67 0.34 0.39 0.23; half 2 31.65 7.67 2.91 1.86 1.13 0.51 0.68 0.48 0.49 0.40; deviation from the fits 1.30, 1.34 standard errors
+  20 h  39 preset units (24 without the preset at m = 1.00, 38 at 0.64), energy cost at m = 1.00 142455 $/h (+0.057% by the preset); largest excess over a post-outage limit 38.7 MW
+  20 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 33.18 7.63 2.69 1.78 1.17 0.56 0.71 0.41 0.15 0.08; relative standard error 0.01 0.03 0.05 0.06 0.08 0.15 0.16 0.28 0.48 0.61
+        half 1 32.82 7.71 2.81 1.85 1.22 0.72 0.97 0.58 0.27 0.14; half 2 33.55 7.55 2.57 1.71 1.11 0.39 0.45 0.25 0.02 0.03; deviation from the fits 0.82, 1.30 standard errors
+  22 h  31 preset units (18 without the preset at m = 1.00, 31 at 0.64), energy cost at m = 1.00 116785 $/h (+0.076% by the preset); largest excess over a post-outage limit 21.2 MW
+  22 h  all inputs, risk in multiples of the limit at m = 1.00, 0.96, ..., 0.64 12.37 4.59 1.83 0.93 0.61 0.43 0.13 0.05 0.15 0.26; relative standard error 0.02 0.04 0.07 0.08 0.12 0.18 0.44 0.43 0.21 0.30
+        half 1 12.33 4.79 1.77 0.94 0.55 0.37 0.22 0.08 0.13 0.27; half 2 12.40 4.39 1.90 0.92 0.67 0.49 0.05 0.03 0.17 0.24; deviation from the fits 0.82, 0.81 standard errors
+  hours left out (fitted risk in multiples of the limit at m = 1.00 and 0.64, half 1; half 2) 4 h 0.85 0.01; 0.85 0.01
+   0 h  m at the limit, half 1 0.896, half 2 0.895; D/L 0.295; inputs of a sample 6.38e+06; lambda L 453 $/h, c*''L^2 1316 $/h
+        extra cost $/h, predicted 190.6 (first-order term 133.5, along the curve 228.3), observed 149.0 (standard error 0.49; 0.165% of the dispatch cost), ratio 0.78; returned in 100.0%, above the limit in 0.00%, attempts 1.05
+        curves of half 2 for both sides, predicted 163.9 (first-order term 117.5, along the curve 185.2), ratio 0.91; half 2 without the fit, observed 332.4
+   2 h  m at the limit, half 1 0.953, half 2 0.966; D/L 0.295; inputs of a sample 5.71e+06; lambda L 182 $/h, c*''L^2 387 $/h
+        extra cost $/h, predicted 70.4 (first-order term 53.5, along the curve 77.6), observed 65.7 (standard error 0.18; 0.076% of the dispatch cost), ratio 0.93; returned in 100.0%, above the limit in 0.00%, attempts 1.01
+        curves of half 2 for both sides, predicted 79.0 (first-order term 55.3, along the curve 88.1), ratio 0.83; half 2 without the fit, observed 61.9
+   6 h  m at the limit, half 1 0.844, half 2 0.853; D/L 0.295; inputs of a sample 8.13e+06; lambda L 1046 $/h, c*''L^2 1573 $/h
+        extra cost $/h, predicted 376.4 (first-order term 308.1, along the curve 408.8), observed 327.2 (standard error 0.90; 0.315% of the dispatch cost), ratio 0.87; returned in 100.0%, above the limit in 0.00%, attempts 1.05
+        curves of half 2 for both sides, predicted 311.5 (first-order term 246.3, along the curve 349.5), ratio 1.05; half 2 without the fit, observed 335.6
+   8 h  m at the limit, half 1 0.784, half 2 0.800; D/L 0.295; inputs of a sample 5.67e+06; lambda L 1420 $/h, c*''L^2 1800 $/h
+        extra cost $/h, predicted 496.5 (first-order term 418.4, along the curve 515.6), observed 533.8 (standard error 1.49; 0.413% of the dispatch cost), ratio 1.08; returned in 100.0%, above the limit in 0.00%, attempts 1.04
+        curves of half 2 for both sides, predicted 483.3 (first-order term 399.2, along the curve 506.7), ratio 1.10; half 2 without the fit, observed 398.3
+  10 h  m at the limit, half 1 0.792, half 2 0.775; D/L 0.295; inputs of a sample 6.49e+06; lambda L 1366 $/h, c*''L^2 1762 $/h
+        extra cost $/h, predicted 478.9 (first-order term 402.4, along the curve 512.8), observed 832.4 (standard error 3.27; 0.689% of the dispatch cost), ratio 1.74; returned in 100.0%, above the limit in 0.00%, attempts 1.12
+        curves of half 2 for both sides, predicted 612.2 (first-order term 522.0, along the curve 641.7), ratio 1.36; half 2 without the fit, observed 649.1
+  12 h  m at the limit, half 1 0.835, half 2 0.810; D/L 0.295; inputs of a sample 1.75e+07; lambda L 633 $/h, c*''L^2 989 $/h
+        extra cost $/h, predicted 229.3 (first-order term 186.4, along the curve 250.9), observed 273.4 (standard error 0.70; 0.266% of the dispatch cost), ratio 1.19; returned in 100.0%, above the limit in 0.00%, attempts 1.02
+        curves of half 2 for both sides, predicted 304.7 (first-order term 238.7, along the curve 320.7), ratio 0.90; half 2 without the fit, observed 302.7
+  14 h  m at the limit, half 1 0.837, half 2 0.829; D/L 0.295; inputs of a sample 1.09e+07; lambda L 599 $/h, c*''L^2 1065 $/h
+        extra cost $/h, predicted 222.6 (first-order term 176.4, along the curve 242.8), observed 266.6 (standard error 0.76; 0.253% of the dispatch cost), ratio 1.20; returned in 100.0%, above the limit in 0.00%, attempts 1.05
+        curves of half 2 for both sides, predicted 248.2 (first-order term 199.2, along the curve 272.0), ratio 1.07; half 2 without the fit, observed 384.4
+  16 h  m at the limit, half 1 0.816, half 2 0.808; D/L 0.295; inputs of a sample 6.22e+06; lambda L 1001 $/h, c*''L^2 1022 $/h
+        extra cost $/h, predicted 339.3 (first-order term 294.9, along the curve 352.5), observed 676.9 (standard error 2.44; 0.559% of the dispatch cost), ratio 2.00; returned in 100.0%, above the limit in 0.00%, attempts 1.13
+        curves of half 2 for both sides, predicted 461.3 (first-order term 383.8, along the curve 487.1), ratio 1.47; half 2 without the fit, observed 214.3
+  18 h  m at the limit, half 1 0.828, half 2 0.821; D/L 0.295; inputs of a sample 9.54e+06; lambda L 1533 $/h, c*''L^2 2604 $/h
+        extra cost $/h, predicted 564.6 (first-order term 451.6, along the curve 604.4), observed 620.2 (standard error 1.49; 0.437% of the dispatch cost), ratio 1.10; returned in 100.0%, above the limit in 0.00%, attempts 1.06
+        curves of half 2 for both sides, predicted 595.5 (first-order term 476.0, along the curve 631.6), ratio 1.04; half 2 without the fit, observed 349.7
+  20 h  m at the limit, half 1 0.810, half 2 0.840; D/L 0.295; inputs of a sample 1.64e+07; lambda L 1984 $/h, c*''L^2 3804 $/h
+        extra cost $/h, predicted 749.5 (first-order term 584.5, along the curve 813.8), observed 479.7 (standard error 1.26; 0.337% of the dispatch cost), ratio 0.64; returned in 100.0%, above the limit in 0.00%, attempts 1.04
+        curves of half 2 for both sides, predicted 416.2 (first-order term 348.4, along the curve 439.4), ratio 1.15; half 2 without the fit, observed 239.5
+  22 h  m at the limit, half 1 0.882, half 2 0.876; D/L 0.295; inputs of a sample 5.5e+06; lambda L 411 $/h, c*''L^2 588 $/h
+        extra cost $/h, predicted 146.6 (first-order term 121.1, along the curve 152.7), observed 239.2 (standard error 0.88; 0.205% of the dispatch cost), ratio 1.63; returned in 100.0%, above the limit in 0.00%, attempts 1.08
+        curves of half 2 for both sides, predicted 181.7 (first-order term 148.4, along the curve 192.1), ratio 1.32; half 2 without the fit, observed 378.4
+----------------------------------------------------------------------------------------------------
+  prediction from half 1, observed on half 2 (main comparison)
+    complete formula: ratio of the observed to the predicted extra cost 0.64 to 2.00, median 1.10; within [1/1.5, 1.5] at 7 of 11 hours; for the sum 1.16 (4464 and 3864 $/h); partly
+      by hour 0 h 0.78, 2 h 0.93, 6 h 0.87, 8 h 1.08, 10 h 1.74, 12 h 1.19, 14 h 1.20, 16 h 2.00, 18 h 1.10, 20 h 0.64, 22 h 1.63
+    first-order term alone: ratio of the observed to the predicted extra cost 0.82 to 2.30, median 1.37; within [1/1.5, 1.5] at 7 of 11 hours; for the sum 1.43 (4464 and 3131 $/h); partly
+      by hour 0 h 1.12, 2 h 1.23, 6 h 1.06, 8 h 1.28, 10 h 2.07, 12 h 1.47, 14 h 1.51, 16 h 2.30, 18 h 1.37, 20 h 0.82, 22 h 1.98
+    D read along the fitted curve: ratio of the observed to the predicted extra cost 0.59 to 1.92, median 1.04; within [1/1.5, 1.5] at 6 of 11 hours; for the sum 1.07 (4464 and 4160 $/h); partly
+      by hour 0 h 0.65, 2 h 0.85, 6 h 0.80, 8 h 1.04, 10 h 1.62, 12 h 1.09, 14 h 1.10, 16 h 1.92, 18 h 1.03, 20 h 0.59, 22 h 1.57
+  curves of half 2 for both sides
+    complete formula: ratio of the observed to the predicted extra cost 0.83 to 1.47, median 1.07; within [1/1.5, 1.5] at 11 of 11 hours; for the sum 1.16 (4464 and 3858 $/h); holds
+      by hour 0 h 0.91, 2 h 0.83, 6 h 1.05, 8 h 1.10, 10 h 1.36, 12 h 0.90, 14 h 1.07, 16 h 1.47, 18 h 1.04, 20 h 1.15, 22 h 1.32
+    first-order term alone: ratio of the observed to the predicted extra cost 1.15 to 1.76, median 1.34; within [1/1.5, 1.5] at 8 of 11 hours; for the sum 1.42 (4464 and 3135 $/h); partly
+      by hour 0 h 1.27, 2 h 1.19, 6 h 1.33, 8 h 1.34, 10 h 1.59, 12 h 1.15, 14 h 1.34, 16 h 1.76, 18 h 1.30, 20 h 1.38, 22 h 1.61
+    D read along the fitted curve: ratio of the observed to the predicted extra cost 0.75 to 1.39, median 0.98; within [1/1.5, 1.5] at 11 of 11 hours; for the sum 1.09 (4464 and 4114 $/h); holds
+      by hour 0 h 0.80, 2 h 0.75, 6 h 0.94, 8 h 1.05, 10 h 1.30, 12 h 0.85, 14 h 0.98, 16 h 1.39, 18 h 0.98, 20 h 1.09, 22 h 1.25
+  prediction from half 1, observed on half 2 without the fit
+    complete formula: ratio of the observed to the predicted extra cost 0.32 to 2.58, median 0.89; within [1/1.5, 1.5] at 5 of 11 hours; for the sum 0.94 (3646 and 3864 $/h); partly
+      by hour 0 h 1.74, 2 h 0.88, 6 h 0.89, 8 h 0.80, 10 h 1.36, 12 h 1.32, 14 h 1.73, 16 h 0.63, 18 h 0.62, 20 h 0.32, 22 h 2.58
+    first-order term alone: ratio of the observed to the predicted extra cost 0.41 to 3.13, median 1.16; within [1/1.5, 1.5] at 5 of 11 hours; for the sum 1.16 (3646 and 3131 $/h); partly
+      by hour 0 h 2.49, 2 h 1.16, 6 h 1.09, 8 h 0.95, 10 h 1.61, 12 h 1.62, 14 h 2.18, 16 h 0.73, 18 h 0.77, 20 h 0.41, 22 h 3.13
+    D read along the fitted curve: ratio of the observed to the predicted extra cost 0.29 to 2.48, median 0.82; within [1/1.5, 1.5] at 6 of 11 hours; for the sum 0.88 (3646 and 4160 $/h); partly
+      by hour 0 h 1.46, 2 h 0.80, 6 h 0.82, 8 h 0.77, 10 h 1.27, 12 h 1.21, 14 h 1.58, 16 h 0.61, 18 h 0.58, 20 h 0.29, 22 h 2.48
+  half 2 without the fit for both sides, as in the earlier script, first-order term alone: within the factor at 6 of 11 hours; for the sum 1.58; does not hold
+  half 2 without the fit for both sides, as in the earlier script, D read along the curve: within the factor at 9 of 11 hours; for the sum 1.06; holds
+  OUTCOME BY THE PRESET RULE: the complete formula holds partly (7 of 11 hours, sum 1.16)
+  200 further divisions of the inputs, 200 repetitions each (description)
+    hours that belong to the case 11 to 11
+    half 1 against half 2, complete formula: holds 78%, partly 22%, does not hold 0%; ratio for the sum, median 1.12 (2.5% to 97.5%, 0.95 to 1.30); share of hours within the factor, median 0.82
+    half 1 against half 2, first-order term alone: holds 24%, partly 64%, does not hold 12%; ratio for the sum, median 1.38 (2.5% to 97.5%, 1.18 to 1.60); share of hours within the factor, median 0.73
+    half 1 against half 2, D read along the fitted curve: holds 72%, partly 28%, does not hold 0%; ratio for the sum, median 1.04 (2.5% to 97.5%, 0.86 to 1.22); share of hours within the factor, median 0.82
+    half 2 for both sides, complete formula: holds 100%, partly 0%, does not hold 0%; ratio for the sum, median 1.13 (2.5% to 97.5%, 0.91 to 1.20); share of hours within the factor, median 1.00
+    half 2 for both sides, first-order term alone: holds 66%, partly 33%, does not hold 2%; ratio for the sum, median 1.39 (2.5% to 97.5%, 1.17 to 1.49); share of hours within the factor, median 0.82
+    half 2 for both sides, D read along the fitted curve: holds 100%, partly 0%, does not hold 0%; ratio for the sum, median 1.05 (2.5% to 97.5%, 0.90 to 1.13); share of hours within the factor, median 1.00
+    half 1 against half 2 without the fit, complete formula: holds 0%, partly 100%, does not hold 0%; ratio for the sum, median 0.96 (2.5% to 97.5%, 0.76 to 1.34); share of hours within the factor, median 0.45
+    half 1 against half 2 without the fit, first-order term alone: holds 1%, partly 89%, does not hold 10%; ratio for the sum, median 1.19 (2.5% to 97.5%, 0.94 to 1.63); share of hours within the factor, median 0.45
+    half 1 against half 2 without the fit, D read along the fitted curve: holds 0%, partly 99%, does not hold 1%; ratio for the sum, median 0.90 (2.5% to 97.5%, 0.70 to 1.26); share of hours within the factor, median 0.45
+ended 18:57, elapsed 30 s
+====================================================================================================
+Extra cost of a verified limit with the second-order term; stage direct; started 2026-12-12 18:57
+direct runs, 250000 at each hour and setting, risk in multiples of the limit, and the estimate from the stored runs divided by it
+  m = 1.00: 4119 failures; sum over the hours, ratio 1.024 (standard error 0.017); largest deviation at one hour 2.08 standard errors (20 h); by hour 0 h 2.12 1.04, 2 h 1.44 1.11, 4 h 0.76 1.16, 6 h 3.16 1.12, 8 h 36.44 0.98, 10 h 8.00 1.07, 12 h 13.52 1.01, 14 h 7.00 1.06, 16 h 17.76 0.95, 18 h 32.16 1.02, 20 h 30.72 1.08, 22 h 11.68 1.06
+  m = 0.84: 332 failures; sum over the hours, ratio 0.938 (standard error 0.057); largest deviation at one hour 1.47 standard errors (20 h); by hour 0 h 1.04 0.86, 2 h 0.36 0.86, 4 h 0.16 1.02, 6 h 1.00 0.96, 8 h 2.12 0.99, 10 h 1.60 1.10, 12 h 0.76 1.24, 14 h 1.20 0.73, 16 h 1.72 0.91, 18 h 1.04 1.07, 20 h 1.56 0.75, 22 h 0.72 0.85
+ended 19:05, elapsed 494 s
+====================================================================================================
+Extra cost of a verified limit with the second-order term; stage parts; started 2026-12-12 19:10
+====================================================================================================
+day 3, parts of the ratio of the observed to the predicted extra cost, complete formula, main division
+   0 h  ratio 0.94 = 1.09 on the curves of half 2 x 0.86 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.50; action at the limit 0.34% of the dispatch cost; largest excess over a post-outage limit at the limit 0.0 MW
+   2 h  ratio 1.45 = 1.07 on the curves of half 2 x 1.35 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.50; action at the limit 0.10% of the dispatch cost; largest excess over a post-outage limit at the limit 0.0 MW
+   4 h  ratio 0.73 = 0.88 on the curves of half 2 x 0.83 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.50; action at the limit 0.02% of the dispatch cost; largest excess over a post-outage limit at the limit 0.0 MW
+   6 h  ratio 0.61 = 1.01 on the curves of half 2 x 0.60 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.71, 0.50; action at the limit 0.38% of the dispatch cost; largest excess over a post-outage limit at the limit 0.0 MW
+   8 h  ratio 1.13 = 1.14 on the curves of half 2 x 0.99 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.50; action at the limit 0.78% of the dispatch cost; largest excess over a post-outage limit at the limit 10.6 MW
+  10 h  ratio 1.10 = 1.09 on the curves of half 2 x 1.01 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.64; action at the limit 1.19% of the dispatch cost; largest excess over a post-outage limit at the limit 26.7 MW
+  12 h  ratio 2.11 = 1.34 on the curves of half 2 x 1.58 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.50; action at the limit 1.20% of the dispatch cost; largest excess over a post-outage limit at the limit 26.2 MW
+  14 h  ratio 0.77 = 0.98 on the curves of half 2 x 0.79 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.81, 0.53; action at the limit 1.25% of the dispatch cost; largest excess over a post-outage limit at the limit 27.5 MW
+  16 h  ratio 0.91 = 1.06 on the curves of half 2 x 0.87 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.83, 0.79; action at the limit 1.32% of the dispatch cost; largest excess over a post-outage limit at the limit 21.0 MW
+  18 h  ratio 0.80 = 0.98 on the curves of half 2 x 0.81 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.50; action at the limit 1.64% of the dispatch cost; largest excess over a post-outage limit at the limit 18.4 MW
+  20 h  ratio 1.06 = 1.20 on the curves of half 2 x 0.89 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.53; action at the limit 1.80% of the dispatch cost; largest excess over a post-outage limit at the limit 19.0 MW
+  22 h  ratio 1.05 = 1.10 on the curves of half 2 x 0.96 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.71; action at the limit 1.81% of the dispatch cost; largest excess over a post-outage limit at the limit 15.3 MW
+  sums over the hours on the curves of half 2, relative to the complete formula: first-order term 0.796, D along the curve 1.072, margin of each setting 0.924, the same on the grid of 0.01 1.047, observed 1.107
+  fits with a slope at its lower bound, half 1 9 and half 2 7 of 12; cost of the actions at the limit 1.088% of the dispatch cost of these hours, observed extra cost 0.376%
+  hours within the factor, main division 10; in 200 further divisions 5 in 1, 7 in 2, 8 in 18, 9 in 38, 10 in 66, 11 in 59, 12 in 16; at most 10 in 125
+  share of the hours of 20 divisions at which the extra costs of the two halves differ by more than the factor, without the fit 61.6% (of 224), with the fit 18.2% (of 231)
+====================================================================================================
+day 4, parts of the ratio of the observed to the predicted extra cost, complete formula, main division
+   0 h  ratio 0.78 = 0.91 on the curves of half 2 x 0.86 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.50; action at the limit 0.26% of the dispatch cost; largest excess over a post-outage limit at the limit 0.0 MW
+   2 h  ratio 0.93 = 0.83 on the curves of half 2 x 1.12 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.74, 0.50; action at the limit 0.05% of the dispatch cost; largest excess over a post-outage limit at the limit 0.0 MW
+   6 h  ratio 0.87 = 1.05 on the curves of half 2 x 0.83 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.50; action at the limit 0.50% of the dispatch cost; largest excess over a post-outage limit at the limit 0.0 MW
+   8 h  ratio 1.08 = 1.10 on the curves of half 2 x 0.97 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.98, 0.65; action at the limit 1.49% of the dispatch cost; largest excess over a post-outage limit at the limit 21.3 MW
+  10 h  ratio 1.74 = 1.36 on the curves of half 2 x 1.28 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.50; action at the limit 1.69% of the dispatch cost; largest excess over a post-outage limit at the limit 29.2 MW
+  12 h  ratio 1.19 = 0.90 on the curves of half 2 x 1.33 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.50; action at the limit 0.78% of the dispatch cost; largest excess over a post-outage limit at the limit 17.6 MW
+  14 h  ratio 1.20 = 1.07 on the curves of half 2 x 1.12 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.50; action at the limit 0.60% of the dispatch cost; largest excess over a post-outage limit at the limit 12.3 MW
+  16 h  ratio 2.00 = 1.47 on the curves of half 2 x 1.36 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.69, 0.61; action at the limit 1.15% of the dispatch cost; largest excess over a post-outage limit at the limit 14.9 MW
+  18 h  ratio 1.10 = 1.04 on the curves of half 2 x 1.05 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.50; action at the limit 1.56% of the dispatch cost; largest excess over a post-outage limit at the limit 20.1 MW
+  20 h  ratio 0.64 = 1.15 on the curves of half 2 x 0.56 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.93; action at the limit 1.37% of the dispatch cost; largest excess over a post-outage limit at the limit 18.2 MW
+  22 h  ratio 1.63 = 1.32 on the curves of half 2 x 1.24 from half 1 to half 2; ratio of the slopes at the ends of the fits 0.50, 0.50; action at the limit 0.58% of the dispatch cost; largest excess over a post-outage limit at the limit 0.0 MW
+  sums over the hours on the curves of half 2, relative to the complete formula: first-order term 0.813, D along the curve 1.069, margin of each setting 0.979, the same on the grid of 0.01 1.082, observed 1.157
+  fits with a slope at its lower bound, half 1 8 and half 2 8 of 11; cost of the actions at the limit 0.987% of the dispatch cost of these hours, observed extra cost 0.354%
+  hours within the factor, main division 7; in 200 further divisions 6 in 1, 7 in 8, 8 in 35, 9 in 68, 10 in 58, 11 in 30; at most 7 in 9
+  share of the hours of 20 divisions at which the extra costs of the two halves differ by more than the factor, without the fit 35.5% (of 220), with the fit 11.8% (of 220)
+ended 19:11, elapsed 49 s

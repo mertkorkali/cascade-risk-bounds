@@ -1,0 +1,40 @@
+v = 0.0953; inflation factor k = 1.8781; 2000 sequences of 400 repetitions
+check: log(2/delta), true v, no safeguard reproduces e_anytime_valid.dat: True (n = 400: 2.20% against 2.20%)
+
+true v without safeguard: false acceptance by n = 10 0.00%, n = 40 0.25%, n = 100 0.65%, n = 400 1.00% [0.61, 1.54]; emptied by n = 400 0.00% [0.00, 0.18]
+        at the 20% stop (median n 31, 5th to 95th percentile 31 to 32): inside 99.95% [99.72, 100.00], false acceptance 0.05% [0.00, 0.28], p_F below set 0.00% [0.00, 0.18], emptied first 0.00% [0.00, 0.18], no stop by 400 0.00% [0.00, 0.18]
+
+true v with safeguard: false acceptance by n = 10 0.00%, n = 40 0.25%, n = 100 0.65%, n = 400 1.00% [0.61, 1.54]; emptied by n = 400 0.05% [0.00, 0.28]
+        at the 20% stop (median n 31, 5th to 95th percentile 31 to 32): inside 99.90% [99.64, 99.99], false acceptance 0.00% [0.00, 0.18], p_F below set 0.10% [0.01, 0.36], emptied first 0.00% [0.00, 0.18], no stop by 400 0.00% [0.00, 0.18]
+
+pilot  without safeguard: false acceptance by n = 10 0.00%, n = 40 0.00%, n = 100 0.20%, n = 400 0.40% [0.17, 0.79]; emptied by n = 400 0.00% [0.00, 0.18]
+        at the 20% stop (median n 45, 5th to 95th percentile 31 to 66): inside 100.00% [99.82, 100.00], false acceptance 0.00% [0.00, 0.18], p_F below set 0.00% [0.00, 0.18], emptied first 0.00% [0.00, 0.18], no stop by 400 0.00% [0.00, 0.18]
+
+pilot  with safeguard: false acceptance by n = 10 0.00%, n = 40 0.00%, n = 100 0.20%, n = 400 0.35% [0.14, 0.72]; emptied by n = 400 0.90% [0.53, 1.42]
+        at the 20% stop (median n 45, 5th to 95th percentile 31 to 66): inside 100.00% [99.82, 100.00], false acceptance 0.00% [0.00, 0.18], p_F below set 0.00% [0.00, 0.18], emptied first 0.00% [0.00, 0.18], no stop by 400 0.00% [0.00, 0.18]
+
+v/2    without safeguard: false acceptance by n = 10 0.00%, n = 40 2.20%, n = 100 5.40%, n = 400 9.45% [8.20, 10.82]; emptied by n = 400 0.00% [0.00, 0.18]
+        at the 20% stop (median n 21, 5th to 95th percentile 20 to 21): inside 99.85% [99.56, 99.97], false acceptance 0.05% [0.00, 0.28], p_F below set 0.10% [0.01, 0.36], emptied first 0.00% [0.00, 0.18], no stop by 400 0.00% [0.00, 0.18]
+
+v/2    with safeguard: false acceptance by n = 10 0.00%, n = 40 2.15%, n = 100 4.90%, n = 400 5.90% [4.91, 7.02]; emptied by n = 400 99.75% [99.42, 99.92]
+        at the 20% stop (median n 21, 5th to 95th percentile 20 to 21): inside 99.25% [98.77, 99.58], false acceptance 0.05% [0.00, 0.28], p_F below set 0.70% [0.38, 1.17], emptied first 0.00% [0.00, 0.18], no stop by 400 0.00% [0.00, 0.18]
+
+v/5    without safeguard: false acceptance by n = 10 1.00%, n = 40 12.45%, n = 100 25.65%, n = 400 38.65% [36.51, 40.82]; emptied by n = 400 0.00% [0.00, 0.18]
+        at the 20% stop (median n 13, 5th to 95th percentile 13 to 14): inside 97.15% [96.32, 97.83], false acceptance 1.35% [0.89, 1.96], p_F below set 1.50% [1.01, 2.13], emptied first 0.00% [0.00, 0.18], no stop by 400 0.00% [0.00, 0.18]
+
+v/5    with safeguard: false acceptance by n = 10 1.00%, n = 40 9.85%, n = 100 11.85%, n = 400 11.85% [10.47, 13.35]; emptied by n = 400 100.00% [99.82, 100.00]
+        at the 20% stop (median n 13, 5th to 95th percentile 12 to 14): inside 94.35% [93.25, 95.32], false acceptance 1.35% [0.89, 1.96], p_F below set 3.40% [2.65, 4.29], emptied first 0.90% [0.53, 1.42], no stop by 400 0.00% [0.00, 0.18]
+
+Student-t bound at the 20% stop (median n 10): false acceptance 7.65% [6.52, 8.90], p_F below the interval 5.30%, no stop 0.00%
+wrote tables/method_benchmarks/e_g4_true.dat
+wrote tables/method_benchmarks/e_g4_pilot.dat
+wrote tables/method_benchmarks/e_g4_under2.dat
+wrote tables/summary_figure/e_g4_true_guard.dat
+wrote tables/summary_figure/e_g4_pilot_guard.dat
+wrote tables/method_benchmarks/e_g4_under2_guard.dat
+wrote tables/method_benchmarks/e_g4_under2_empty.dat
+  true v: largest gap between the curves without and with the safeguard 0.00 points; with it, false acceptances added after n = 100: 0.35 points (without: 0.35)
+  pilot : largest gap between the curves without and with the safeguard 0.05 points; with it, false acceptances added after n = 100: 0.15 points (without: 0.20)
+  v/2   : largest gap between the curves without and with the safeguard 3.55 points; with it, false acceptances added after n = 100: 1.00 points (without: 4.05)
+  v/5   : largest gap between the curves without and with the safeguard 26.80 points; with it, false acceptances added after n = 100: 0.00 points (without: 13.00)
+runtime 109 s

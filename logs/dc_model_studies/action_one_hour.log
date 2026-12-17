@@ -1,0 +1,79 @@
+pool: 200 chunks of 100,000 runs x 21 actions, 30 processes
+  pool tasks 60/600, wall 214 s, busy 1.58 core-h
+  pool tasks 120/600, wall 451 s, busy 3.32 core-h
+  pool tasks 180/600, wall 666 s, busy 5.08 core-h
+  pool tasks 240/600, wall 849 s, busy 6.70 core-h
+  pool tasks 300/600, wall 1040 s, busy 8.30 core-h
+  pool tasks 360/600, wall 1231 s, busy 9.90 core-h
+  pool tasks 420/600, wall 1429 s, busy 11.51 core-h
+  pool tasks 480/600, wall 1623 s, busy 13.13 core-h
+  pool tasks 540/600, wall 1826 s, busy 14.85 core-h
+  pool tasks 600/600, wall 2019 s, busy 16.46 core-h
+pool stored in build/action_one_hour/pool.npz (20,000,000 runs for each of 21 actions; 16.46 core-hours, 0.1411 ms per run)
+
+pool: 20,000,000 runs per action; busy 16.46 core-hours
+limit eps = p(0.10)/2 = 3.0930e-04 (no-action risk 6.1860e-04, 12372 failures)
+least-cost action meeting eps: r = 0.18, p = 2.8555e-04, extra cost 1028.3 $/h = 0.732% of 140509 $/h
+ r     cost($/h)  extra(%)   P(ENS>500)  P(ENS>1000)  P(ENS>1500)  p/eps
+ 0.10   140508.7    0.000   1.4664e-02  6.1860e-04  1.5335e-04   2.000
+ 0.11   140626.5    0.084   1.4066e-02  6.1620e-04  1.5520e-04   1.992
+ 0.12   140744.2    0.168   1.3765e-02  6.2425e-04  1.5315e-04   2.018
+ 0.13   140862.0    0.251   1.3347e-02  6.8840e-04  1.4650e-04   2.226
+ 0.14   140979.7    0.335   1.3304e-02  7.7800e-04  1.3520e-04   2.515
+ 0.15   141097.5    0.419   1.2957e-02  8.3985e-04  1.3060e-04   2.715
+ 0.16   141236.0    0.518   1.2946e-02  5.1745e-04  5.1600e-05   1.673
+ 0.17   141386.5    0.625   1.3097e-02  3.1845e-04  3.8150e-05   1.030
+ 0.18   141537.0    0.732   1.2680e-02  2.8555e-04  3.7150e-05   0.923
+ 0.19   141687.5    0.839   1.3220e-02  2.9525e-04  4.4750e-05   0.955
+ 0.20   141842.9    0.950   1.2513e-02  2.6285e-04  2.8000e-06   0.850
+ 0.21   142004.0    1.064   1.2290e-02  2.6500e-04  2.6000e-06   0.857
+ 0.22   142165.0    1.179   1.1863e-02  2.2505e-04  2.1500e-06   0.728
+ 0.23   142326.1    1.293   1.1789e-02  2.1660e-04  1.1500e-06   0.700
+ 0.24   142674.2    1.541   8.5488e-03  1.2145e-04  9.5000e-07   0.393
+ 0.25   143085.4    1.834   5.8209e-03  5.9100e-05  5.0000e-08   0.191
+ 0.26   143496.6    2.126   7.2050e-04  8.2500e-06  0.0000e+00   0.027
+ 0.27   143907.9    2.419   5.5715e-04  6.5500e-06  0.0000e+00   0.021
+ 0.28   144319.2    2.712   6.2385e-04  4.3500e-06  0.0000e+00   0.014
+ 0.29   144730.6    3.005   6.0240e-04  4.5500e-06  0.0000e+00   0.015
+ 0.30   145142.1    3.298   4.8720e-04  1.9500e-06  0.0000e+00   0.006
+sampler check at n = 10^5: largest |z| over the 21 actions = 1.67 (exact sampler against brute-force draws; |F| = 30,859, share of the pool 1.543e-03)
+
+n = 100,000: c_P = 30, c_1..c_8 = [19, 14, 8, 3, -1, -1, -1, -1], k_1..k_8 = [20, 18, 17, 16, 15, 14, 13, 12]
+  point estimate: violations 41.75% [39.58, 43.95] (835 of 2000), none 0, mean p/eps of the returned action 0.936
+  verified:       violations 0.00% [0.00, 0.18] (0 of 2000), none 0, mean p/eps 0.411, accepting check counts [1388, 562, 50, 0, 0, 0, 0, 0], mean samples 2.66e+05
+  extra cost of verified over point (paired, 2000 reps): mean 106.15% [104.12, 108.18], median 110.59%; over a*: mean 109.68%
+  extra dispatch cost, % of the no-action cost: verified 1.534%, point 0.780%, a* 0.732%
+  actions chosen (r: count) verified 0.18:3, 0.19:4, 0.20:17, 0.21:7, 0.22:121, 0.23:110, 0.24:1486, 0.25:243, 0.26:9 | point 0.16:4, 0.17:831, 0.18:532, 0.19:88, 0.20:309, 0.21:57, 0.22:126, 0.23:32, 0.24:21
+
+n = 200,000: c_P = 61, c_1..c_8 = [46, 38, 30, 22, 14, 6, -1, -1], k_1..k_8 = [46, 44, 42, 40, 39, 38, 36, 35]
+  point estimate: violations 40.15% [37.99, 42.34] (803 of 2000), none 0, mean p/eps of the returned action 0.946
+  verified:       violations 0.00% [0.00, 0.18] (0 of 2000), none 0, mean p/eps 0.526, accepting check counts [1149, 726, 122, 3, 0, 0, 0, 0], mean samples 5.96e+05
+  extra cost of verified over point (paired, 2000 reps): mean 92.70% [90.90, 94.49], median 88.69%; over a*: mean 91.73%
+  extra dispatch cost, % of the no-action cost: verified 1.403%, point 0.752%, a* 0.732%
+  actions chosen (r: count) verified 0.18:10, 0.19:5, 0.20:55, 0.21:22, 0.22:471, 0.23:226, 0.24:1193, 0.25:18 | point 0.17:803, 0.18:699, 0.19:69, 0.20:308, 0.21:36, 0.22:77, 0.23:6, 0.24:2
+
+n = 500,000: c_P = 154, c_1..c_8 = [129, 117, 104, 92, 80, 67, 55, 42], k_1..k_8 = [130, 126, 123, 121, 118, 116, 114, 112]
+  point estimate: violations 37.05% [34.93, 39.21] (741 of 2000), none 0, mean p/eps of the returned action 0.952
+  verified:       violations 0.00% [0.00, 0.18] (0 of 2000), none 0, mean p/eps 0.718, accepting check counts [1262, 613, 119, 6, 0, 0, 0, 0], mean samples 1.43e+06
+  extra cost of verified over point (paired, 2000 reps): mean 65.46% [64.04, 66.89], median 61.08%; over a*: mean 61.07%
+  extra dispatch cost, % of the no-action cost: verified 1.179%, point 0.727%, a* 0.732%
+  actions chosen (r: count) verified 0.18:39, 0.19:3, 0.20:327, 0.21:62, 0.22:1142, 0.23:219, 0.24:208 | point 0.17:741, 0.18:957, 0.19:37, 0.20:229, 0.21:9, 0.22:27
+
+n = 1,000,000: c_P = 309, c_1..c_8 = [274, 256, 238, 221, 203, 186, 168, 151], k_1..k_8 = [274, 270, 265, 261, 258, 254, 251, 248]
+  point estimate: violations 31.65% [29.61, 33.74] (633 of 2000), none 0, mean p/eps of the returned action 0.951
+  verified:       violations 0.00% [0.00, 0.18] (0 of 2000), none 0, mean p/eps 0.803, accepting check counts [1324, 571, 98, 7, 0, 0, 0, 0], mean samples 2.79e+06
+  extra cost of verified over point (paired, 2000 reps): mean 46.85% [45.78, 47.93], median 45.41%; over a*: mean 42.06%
+  extra dispatch cost, % of the no-action cost: verified 1.040%, point 0.716%, a* 0.732%
+  actions chosen (r: count) verified 0.18:119, 0.19:2, 0.20:943, 0.21:122, 0.22:779, 0.23:28, 0.24:7 | point 0.17:633, 0.18:1194, 0.19:16, 0.20:157
+
+n = 2,000,000: c_P = 618, c_1..c_8 = [568, 543, 519, 494, 469, 444, 419, 394], k_1..k_8 = [569, 563, 556, 551, 545, 540, 536, 531]
+  point estimate: violations 24.45% [22.58, 26.40] (489 of 2000), none 0, mean p/eps of the returned action 0.948
+  verified:       violations 0.00% [0.00, 0.18] (0 of 2000), none 0, mean p/eps 0.857, accepting check counts [1506, 433, 56, 5, 0, 0, 0, 0], mean samples 5.12e+06
+  extra cost of verified over point (paired, 2000 reps): mean 29.96% [29.16, 30.77], median 29.75%; over a*: mean 25.66%
+  extra dispatch cost, % of the no-action cost: verified 0.920%, point 0.710%, a* 0.732%
+  actions chosen (r: count) verified 0.18:464, 0.19:4, 0.20:1330, 0.21:41, 0.22:161 | point 0.17:489, 0.18:1463, 0.19:8, 0.20:40
+wrote tables/dc_model_studies/f_grid_point_violations.dat
+wrote tables/dc_model_studies/f_grid_verified_violations.dat
+wrote tables/dc_model_studies/f_grid_extra_cost.dat
+wrote tables/dc_model_studies/f_grid_actions.dat
+runtime 2055 s

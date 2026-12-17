@@ -1,0 +1,72 @@
+====================================================================================================
+Voltage-stability margin and the hourly risk of large losses, design data: 5 days, 120 hours
+margins computed, 167 s
+tests at every third hour with the five smallest margins: 13647 load levels in steps of 2 points, 0 below the margin without a solution and 0 above it with one; second power flow for 120 margins, 118 equal, largest difference 0.25 points
+280196 load levels with 96992 without a solution; solutions found from a flat start only 69; 7.3 s of computing for an hour; outages without a solution at forecast load 0
+  day1 as_is: smallest margin 64.75% to 114.50% of the load, mean of the five smallest 87.60% to 154.35%, intact network 130.00% to 201.75%; outage with the smallest margin 100-103 (17 h), 75-118 (2 h), 38-37 (5 h)
+  day2 as_is: smallest margin 58.75% to 114.50% of the load, mean of the five smallest 80.25% to 154.35%, intact network 124.25% to 201.75%; outage with the smallest margin 100-103 (14 h), 75-118 (5 h), 38-37 (5 h)
+  day3 as_is: smallest margin 61.50% to 114.75% of the load, mean of the five smallest 88.20% to 154.35%, intact network 119.75% to 201.75%; outage with the smallest margin 100-103 (17 h), 75-118 (3 h), 38-37 (4 h)
+  day1_spring_units scaled_0.92: smallest margin 62.50% to 130.00% of the load, mean of the five smallest 76.70% to 158.65%, intact network 126.50% to 208.75%; outage with the smallest margin 100-103 (18 h), 75-118 (6 h)
+  day1_fall_units scaled_0.92: smallest margin 43.75% to 100.50% of the load, mean of the five smallest 64.85% to 131.60%, intact network 90.50% to 168.50%; outage with the smallest margin 100-103 (19 h), 75-118 (2 h), 64-65 (3 h)
+  correlation over the hours of the log margin with the log net load, smallest and mean of five: -0.31, -0.60
+----------------------------------------------------------------------------------------------------
+AC model, two line outages, second threshold (1100 MWh for day1, 1100 MWh for day2, 1150 MWh for day3, 1250 MWh for day1_spring_units, 1150 MWh for day1_fall_units)
+  direct risk 0.00e+00 to 1.10e-02, median 8.75e-04; hours without a failure 5; failures over all hours 5626, of which the two collapse rules give different losses in 5626
+  former full model            34 of 120 hours within a factor of 1.5 (expected from sampling error alone 104); median factor 2.098, largest inf (day3 as_is 1 h); share of the variance of the log risk +0.70; whole 95% interval inside 17, outside 27
+  net load alone               39 of 120 hours within a factor of 1.5 (expected from sampling error alone 106); median factor 1.875, largest inf (day3 as_is 1 h); share of the variance of the log risk +0.67; whole 95% interval inside 14, outside 28
+  net load, smallest           46 of 120 hours within a factor of 1.5 (expected from sampling error alone 102); median factor 1.777, largest inf (day3 as_is 1 h); share of the variance of the log risk +0.76; whole 95% interval inside 20, outside 20
+  net load, log smallest       45 of 120 hours within a factor of 1.5 (expected from sampling error alone 103); median factor 1.786, largest inf (day3 as_is 1 h); share of the variance of the log risk +0.76; whole 95% interval inside 20, outside 18
+  net load, mean of five       46 of 120 hours within a factor of 1.5 (expected from sampling error alone 102); median factor 1.741, largest inf (day3 as_is 1 h); share of the variance of the log risk +0.78; whole 95% interval inside 18, outside 15
+  net load, log mean of five   47 of 120 hours within a factor of 1.5 (expected from sampling error alone 102); median factor 1.728, largest inf (day3 as_is 1 h); share of the variance of the log risk +0.78; whole 95% interval inside 18, outside 15
+  all, smallest                39 of 120 hours within a factor of 1.5 (expected from sampling error alone 103); median factor 1.973, largest inf (day3 as_is 1 h); share of the variance of the log risk +0.75; whole 95% interval inside 16, outside 26
+  all, mean of five            39 of 120 hours within a factor of 1.5 (expected from sampling error alone 102); median factor 1.863, largest inf (day3 as_is 1 h); share of the variance of the log risk +0.77; whole 95% interval inside 17, outside 24
+  clock time                   46 of 120 hours within a factor of 1.5 (expected from sampling error alone 98); median factor 1.835, largest inf (day3 as_is 1 h); share of the variance of the log risk +0.70; whole 95% interval inside 13, outside 36
+----------------------------------------------------------------------------------------------------
+AC model, one line outage, second threshold (700 MWh for day1, 450 MWh for day2, 800 MWh for day3, 800 MWh for day1_spring_units, 500 MWh for day1_fall_units)
+  direct risk 0.00e+00 to 8.80e-03, median 9.25e-04; hours without a failure 28; failures over all hours 4065, of which the two collapse rules give different losses in 3792
+  former full model            29 of 120 hours within a factor of 1.5 (expected from sampling error alone 102); median factor 3.017, largest inf (day1 as_is 0 h); share of the variance of the log risk +0.37; whole 95% interval inside 11, outside 56
+  net load alone               29 of 120 hours within a factor of 1.5 (expected from sampling error alone 102); median factor 2.756, largest inf (day1 as_is 0 h); share of the variance of the log risk +0.38; whole 95% interval inside 9, outside 56
+  net load, smallest           33 of 120 hours within a factor of 1.5 (expected from sampling error alone 99); median factor 2.333, largest inf (day1 as_is 0 h); share of the variance of the log risk +0.46; whole 95% interval inside 10, outside 45
+  net load, log smallest       32 of 120 hours within a factor of 1.5 (expected from sampling error alone 99); median factor 2.250, largest inf (day1 as_is 0 h); share of the variance of the log risk +0.45; whole 95% interval inside 11, outside 45
+  net load, mean of five       35 of 120 hours within a factor of 1.5 (expected from sampling error alone 99); median factor 2.326, largest inf (day1 as_is 0 h); share of the variance of the log risk +0.47; whole 95% interval inside 10, outside 41
+  net load, log mean of five   37 of 120 hours within a factor of 1.5 (expected from sampling error alone 100); median factor 2.385, largest inf (day1 as_is 0 h); share of the variance of the log risk +0.47; whole 95% interval inside 9, outside 40
+  all, smallest                30 of 120 hours within a factor of 1.5 (expected from sampling error alone 99); median factor 2.667, largest inf (day1 as_is 0 h); share of the variance of the log risk +0.45; whole 95% interval inside 13, outside 46
+  all, mean of five            31 of 120 hours within a factor of 1.5 (expected from sampling error alone 99); median factor 2.679, largest inf (day1 as_is 0 h); share of the variance of the log risk +0.46; whole 95% interval inside 13, outside 42
+  clock time                   38 of 120 hours within a factor of 1.5 (expected from sampling error alone 104); median factor 4.355, largest inf (day1 as_is 0 h); share of the variance of the log risk +0.18; whole 95% interval inside 15, outside 52
+----------------------------------------------------------------------------------------------------
+AC model, two line outages, threshold 100 MWh
+  direct risk 1.01e-02 to 6.54e-02, median 2.89e-02; hours without a failure 0; failures over all hours 77215, of which the two collapse rules give different losses in 16335
+  former full model           112 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.177, largest 1.76 (day1_spring_units scaled_0.92 22 h); share of the variance of the log risk +0.79; whole 95% interval inside 98, outside 7
+  net load alone              114 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.202, largest 1.70 (day2 as_is 12 h); share of the variance of the log risk +0.80; whole 95% interval inside 103, outside 3
+  net load, smallest          119 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.106, largest 1.55 (day3 as_is 22 h); share of the variance of the log risk +0.89; whole 95% interval inside 111, outside 0
+  net load, log smallest      118 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.102, largest 1.54 (day3 as_is 22 h); share of the variance of the log risk +0.89; whole 95% interval inside 111, outside 0
+  net load, mean of five      117 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.118, largest 1.55 (day2 as_is 12 h); share of the variance of the log risk +0.88; whole 95% interval inside 110, outside 0
+  net load, log mean of five  117 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.111, largest 1.53 (day3 as_is 22 h); share of the variance of the log risk +0.88; whole 95% interval inside 110, outside 0
+  all, smallest               112 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.112, largest 1.73 (day1_spring_units scaled_0.92 17 h); share of the variance of the log risk +0.87; whole 95% interval inside 110, outside 3
+  all, mean of five           112 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.139, largest 1.69 (day1_spring_units scaled_0.92 22 h); share of the variance of the log risk +0.84; whole 95% interval inside 105, outside 5
+  clock time                   95 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.216, largest 2.34 (day2 as_is 12 h); share of the variance of the log risk +0.58; whole 95% interval inside 89, outside 20
+----------------------------------------------------------------------------------------------------
+AC model, one line outage, threshold 100 MWh
+  direct risk 3.70e-03 to 3.00e-02, median 1.16e-02; hours without a failure 0; failures over all hours 32644, of which the two collapse rules give different losses in 5229
+  former full model           103 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.209, largest 2.08 (day1_spring_units scaled_0.92 22 h); share of the variance of the log risk +0.76; whole 95% interval inside 75, outside 7
+  net load alone              100 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.236, largest 1.83 (day2 as_is 12 h); share of the variance of the log risk +0.77; whole 95% interval inside 76, outside 5
+  net load, smallest          112 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.140, largest 1.71 (day1_spring_units scaled_0.92 22 h); share of the variance of the log risk +0.86; whole 95% interval inside 88, outside 0
+  net load, log smallest      112 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.134, largest 1.69 (day1_spring_units scaled_0.92 22 h); share of the variance of the log risk +0.86; whole 95% interval inside 89, outside 0
+  net load, mean of five      111 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.138, largest 1.74 (day1_spring_units scaled_0.92 22 h); share of the variance of the log risk +0.86; whole 95% interval inside 94, outside 2
+  net load, log mean of five  111 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.134, largest 1.72 (day1_spring_units scaled_0.92 22 h); share of the variance of the log risk +0.87; whole 95% interval inside 96, outside 0
+  all, smallest               108 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.149, largest 1.90 (day1_spring_units scaled_0.92 22 h); share of the variance of the log risk +0.85; whole 95% interval inside 91, outside 5
+  all, mean of five           104 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.147, largest 1.98 (day1_spring_units scaled_0.92 22 h); share of the variance of the log risk +0.83; whole 95% interval inside 87, outside 4
+  clock time                   94 of 120 hours within a factor of 1.5 (expected from sampling error alone 120); median factor 1.254, largest 2.65 (day2 as_is 12 h); share of the variance of the log risk +0.57; whole 95% interval inside 74, outside 20
+----------------------------------------------------------------------------------------------------
+hours within the factor, main case first, then the others in the order above, and their sum
+  former full model           [34, 29, 112, 103]  278
+  net load alone              [39, 29, 114, 100]  282
+  net load, smallest          [46, 33, 119, 112]  310
+  net load, log smallest      [45, 32, 118, 112]  307
+  net load, mean of five      [46, 35, 117, 111]  309
+  net load, log mean of five  [47, 37, 117, 111]  312
+  all, smallest               [39, 30, 112, 108]  289
+  all, mean of five           [39, 31, 112, 104]  286
+  clock time                  [46, 38, 95, 94]  273
+rule of the design: most hours in the main case 47; forms within 2 hours of it: net load, smallest, net load, log smallest, net load, mean of five, net load, log mean of five; the one with the largest sum over the four cases: net load, log mean of five
+elapsed 194 s

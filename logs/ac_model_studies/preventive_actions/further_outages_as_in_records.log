@@ -1,0 +1,344 @@
+==============================================================================================================================================================================================
+further_outages_as_in_records.py, sha256 c56017848445e4a374af6225049d59dfe715039fce55f0fa3bcd05ade182df0c; stage all; days 3,4, 24 hours; 16 processes; started 2026-12-14 15:16:58 CST
+p = 0.0230 (all branches), 0.0247 (lines alone), 0.0207 (frequencies by length); propagation_of_outages.py sha256 3aaa4c543510087e, ac_cascade_model.py ae972d1c94500ef4; NumPy 1.24.2; results in build/further_outages_as_in_records
+  propagation: 72 of 576 parts stored, 25 s
+  propagation: 144 of 576 parts stored, 50 s
+  propagation: 216 of 576 parts stored, 80 s
+  propagation: 288 of 576 parts stored, 107 s
+  propagation: 360 of 576 parts stored, 127 s
+  propagation: 432 of 576 parts stored, 154 s
+  propagation: 504 of 576 parts stored, 182 s
+  propagation: 576 of 576 parts stored, 213 s
+==============================================================================================================================================================================================
+PROPAGATION, 48 hours, 1281600 inputs, 1549246 cascades followed, 0.90 core-hours. One, two, and three branches out at the start in 93%, 5%, and 2% of the cascades. 95% intervals as in propagation_of_outages.py
+gen. 0 goes on: share of the cascades with a generation 1. gen. 1 goes on: share of these with a generation 2 (records of both without repeated outages). more than 5 or 10: share of the cascades with more branches out, the initial ones included (records with repeated outages)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+least-cost dispatch; inputs without a branch above its threshold before the outage 99.54%
+    counting               p       rule     generation 1            generation 2            generation 3            generation 4            generation 5            average                 gen. 0 goes on          gen. 1 goes on          more than 5             more than 10            
+    records                                 0.1703                  0.369                   0.5473                  0.625                   0.6706                  0.277                   0.13                    0.31                    0.027                   0.007                   
+    all branches           0.0000  uniform  0.056 (0.055, 0.056)    0.720 (0.709, 0.731)    1.065 (1.037, 1.094)    0.617 (0.591, 0.643)    0.300 (0.284, 0.317)    0.156 (0.153, 0.158)    0.053 (0.052, 0.053)    0.439 (0.434, 0.445)    0.0125 (0.0122, 0.0128) 0.0068 (0.0065, 0.0070) 
+    all branches           0.0000  local    0.056 (0.055, 0.056)    0.730 (0.719, 0.741)    0.990 (0.963, 1.018)    0.671 (0.644, 0.698)    0.309 (0.293, 0.326)    0.156 (0.153, 0.158)    0.053 (0.052, 0.053)    0.455 (0.449, 0.461)    0.0117 (0.0115, 0.0120) 0.0067 (0.0065, 0.0070) 
+    all branches           0.0230  uniform  0.193 (0.192, 0.195)    0.379 (0.373, 0.384)    0.914 (0.892, 0.935)    0.730 (0.705, 0.756)    0.432 (0.411, 0.454)    0.301 (0.298, 0.305)    0.183 (0.182, 0.185)    0.261 (0.257, 0.265)    0.022 (0.022, 0.023)    0.0116 (0.0112, 0.0119) 
+    all branches           0.0230  local    0.193 (0.192, 0.195)    0.381 (0.375, 0.386)    0.878 (0.857, 0.900)    0.742 (0.718, 0.768)    0.465 (0.444, 0.486)    0.302 (0.299, 0.305)    0.183 (0.182, 0.185)    0.265 (0.261, 0.269)    0.021 (0.021, 0.022)    0.0116 (0.0112, 0.0120) 
+    lines alone            0.0000  uniform  0.043 (0.043, 0.044)    0.663 (0.649, 0.677)    0.956 (0.915, 0.997)    0.561 (0.522, 0.603)    0.255 (0.236, 0.275)    0.110 (0.108, 0.112)    0.043 (0.042, 0.043)    0.361 (0.355, 0.367)    0.0083 (0.0081, 0.0085) 0.0042 (0.0040, 0.0044) 
+    lines alone            0.0000  local    0.043 (0.043, 0.044)    0.678 (0.664, 0.691)    0.851 (0.813, 0.890)    0.625 (0.581, 0.672)    0.262 (0.244, 0.282)    0.109 (0.107, 0.112)    0.043 (0.042, 0.043)    0.381 (0.375, 0.388)    0.0075 (0.0073, 0.0077) 0.0042 (0.0040, 0.0044) 
+    lines alone            0.0247  uniform  0.186 (0.185, 0.188)    0.332 (0.326, 0.338)    0.795 (0.770, 0.821)    0.695 (0.662, 0.730)    0.410 (0.385, 0.437)    0.266 (0.263, 0.269)    0.180 (0.178, 0.181)    0.220 (0.216, 0.224)    0.0170 (0.0166, 0.0175) 0.0083 (0.0079, 0.0086) 
+    lines alone            0.0247  local    0.186 (0.185, 0.188)    0.335 (0.329, 0.341)    0.752 (0.728, 0.778)    0.709 (0.676, 0.744)    0.443 (0.417, 0.471)    0.266 (0.263, 0.269)    0.180 (0.178, 0.182)    0.225 (0.221, 0.228)    0.0162 (0.0158, 0.0166) 0.0083 (0.0080, 0.0086) 
+    frequencies by length  0.0000  uniform  0.067 (0.066, 0.068)    0.970 (0.952, 0.988)    1.124 (1.090, 1.159)    0.708 (0.674, 0.744)    0.282 (0.265, 0.300)    0.228 (0.222, 0.233)    0.061 (0.060, 0.062)    0.606 (0.597, 0.615)    0.021 (0.020, 0.022)    0.0138 (0.0130, 0.0145) 
+    frequencies by length  0.0000  local    0.067 (0.066, 0.069)    0.979 (0.961, 0.997)    1.088 (1.055, 1.123)    0.733 (0.698, 0.769)    0.282 (0.266, 0.300)    0.228 (0.222, 0.233)    0.061 (0.060, 0.062)    0.621 (0.612, 0.630)    0.021 (0.020, 0.022)    0.0137 (0.0130, 0.0145) 
+    frequencies by length  0.0207  uniform  0.198 (0.196, 0.200)    0.519 (0.508, 0.529)    1.013 (0.983, 1.043)    0.784 (0.748, 0.823)    0.398 (0.374, 0.424)    0.360 (0.354, 0.365)    0.185 (0.183, 0.187)    0.335 (0.329, 0.340)    0.033 (0.032, 0.034)    0.020 (0.019, 0.021)    
+    frequencies by length  0.0207  local    0.198 (0.196, 0.200)    0.522 (0.511, 0.532)    0.993 (0.964, 1.023)    0.788 (0.751, 0.827)    0.412 (0.389, 0.438)    0.360 (0.355, 0.366)    0.185 (0.183, 0.187)    0.339 (0.334, 0.345)    0.033 (0.032, 0.034)    0.020 (0.019, 0.021)    
+    all branches, p = 0.0230, uniform rule, parts by kind: generation 1: overload and branches opened by the local rule 0.288, further outages of branches next to a lost one 0.712; generation 2: overload and branches opened by the local rule 0.831, further outages of branches next to a lost one 0.169. Outages in generation 2 for each outage in generation 1 (decides nothing): 0.200 after a generation 1 with further outages only (71% of the cascades with a generation 1), 0.796 after one without further outages (25%)
+    all branches, p = 0.0230, local rule, parts by kind: generation 1: overload and branches opened by the local rule 0.289, further outages of branches next to a lost one 0.711; generation 2: overload and branches opened by the local rule 0.832, further outages of branches next to a lost one 0.168. Outages in generation 2 for each outage in generation 1 (decides nothing): 0.200 after a generation 1 with further outages only (71% of the cascades with a generation 1), 0.805 after one without further outages (25%)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+AC N-1 secure dispatch; inputs without a branch above its threshold before the outage 100.00%
+    counting               p       rule     generation 1            generation 2            generation 3            generation 4            generation 5            average                 gen. 0 goes on          gen. 1 goes on          more than 5             more than 10            
+    records                                 0.1703                  0.369                   0.5473                  0.625                   0.6706                  0.277                   0.13                    0.31                    0.027                   0.007                   
+    all branches           0.0000  uniform  0.033 (0.033, 0.034)    0.900 (0.881, 0.919)    0.544 (0.522, 0.567)    0.418 (0.389, 0.448)    0.226 (0.203, 0.252)    0.082 (0.081, 0.084)    0.030 (0.029, 0.030)    0.533 (0.525, 0.542)    0.0086 (0.0083, 0.0089) 0.0015 (0.0014, 0.0016) 
+    all branches           0.0000  local    0.033 (0.033, 0.034)    0.900 (0.881, 0.919)    0.533 (0.512, 0.556)    0.430 (0.401, 0.461)    0.215 (0.192, 0.240)    0.082 (0.081, 0.084)    0.030 (0.029, 0.030)    0.543 (0.535, 0.552)    0.0086 (0.0083, 0.0088) 0.0015 (0.0014, 0.0016) 
+    all branches           0.0230  uniform  0.171 (0.169, 0.173)    0.331 (0.324, 0.337)    0.594 (0.576, 0.612)    0.553 (0.528, 0.579)    0.406 (0.374, 0.442)    0.227 (0.225, 0.230)    0.163 (0.162, 0.165)    0.221 (0.218, 0.225)    0.0162 (0.0158, 0.0166) 0.0038 (0.0036, 0.0040) 
+    all branches           0.0230  local    0.171 (0.169, 0.173)    0.331 (0.324, 0.337)    0.583 (0.565, 0.601)    0.564 (0.539, 0.590)    0.400 (0.367, 0.436)    0.227 (0.224, 0.229)    0.164 (0.162, 0.165)    0.223 (0.219, 0.227)    0.0161 (0.0157, 0.0165) 0.0038 (0.0036, 0.0040) 
+    lines alone            0.0000  uniform  0.028 (0.028, 0.029)    0.681 (0.661, 0.701)    0.528 (0.504, 0.553)    0.527 (0.486, 0.572)    0.105 (0.089, 0.123)    0.060 (0.059, 0.062)    0.026 (0.025, 0.026)    0.433 (0.424, 0.443)    0.0063 (0.0061, 0.0065) 0.0008 (0.0007, 0.0009) 
+    lines alone            0.0000  local    0.028 (0.028, 0.029)    0.684 (0.665, 0.704)    0.517 (0.494, 0.542)    0.528 (0.487, 0.573)    0.095 (0.080, 0.114)    0.060 (0.059, 0.062)    0.026 (0.025, 0.026)    0.445 (0.436, 0.455)    0.0062 (0.0060, 0.0065) 0.0008 (0.0007, 0.0008) 
+    lines alone            0.0247  uniform  0.171 (0.169, 0.172)    0.279 (0.272, 0.285)    0.552 (0.533, 0.573)    0.616 (0.585, 0.648)    0.332 (0.300, 0.369)    0.212 (0.210, 0.215)    0.164 (0.163, 0.166)    0.200 (0.196, 0.204)    0.0135 (0.0131, 0.0140) 0.0026 (0.0024, 0.0028) 
+    lines alone            0.0247  local    0.171 (0.169, 0.172)    0.279 (0.273, 0.285)    0.543 (0.523, 0.563)    0.626 (0.595, 0.659)    0.324 (0.291, 0.360)    0.212 (0.210, 0.214)    0.164 (0.163, 0.166)    0.202 (0.198, 0.206)    0.0135 (0.0131, 0.0139) 0.0026 (0.0024, 0.0028) 
+    frequencies by length  0.0000  uniform  0.041 (0.040, 0.042)    1.287 (1.260, 1.315)    0.487 (0.461, 0.515)    0.741 (0.679, 0.808)    0.156 (0.135, 0.179)    0.127 (0.123, 0.131)    0.035 (0.034, 0.036)    0.754 (0.746, 0.763)    0.0126 (0.0120, 0.0132) 0.0039 (0.0035, 0.0043) 
+    frequencies by length  0.0000  local    0.041 (0.040, 0.042)    1.289 (1.262, 1.317)    0.480 (0.454, 0.508)    0.748 (0.686, 0.816)    0.151 (0.131, 0.174)    0.127 (0.123, 0.131)    0.035 (0.035, 0.036)    0.763 (0.755, 0.771)    0.0126 (0.0120, 0.0132) 0.0038 (0.0035, 0.0043) 
+    frequencies by length  0.0207  uniform  0.172 (0.170, 0.175)    0.472 (0.460, 0.484)    0.590 (0.563, 0.617)    0.748 (0.701, 0.799)    0.374 (0.328, 0.427)    0.268 (0.263, 0.273)    0.163 (0.161, 0.165)    0.286 (0.280, 0.293)    0.023 (0.022, 0.023)    0.0077 (0.0071, 0.0083) 
+    frequencies by length  0.0207  local    0.172 (0.170, 0.175)    0.473 (0.461, 0.485)    0.583 (0.556, 0.610)    0.751 (0.704, 0.802)    0.371 (0.325, 0.424)    0.267 (0.262, 0.272)    0.163 (0.161, 0.165)    0.288 (0.282, 0.295)    0.023 (0.022, 0.023)    0.0076 (0.0070, 0.0082) 
+    all branches, p = 0.0230, uniform rule, parts by kind: generation 1: overload and branches opened by the local rule 0.195, further outages of branches next to a lost one 0.805; generation 2: overload and branches opened by the local rule 0.810, further outages of branches next to a lost one 0.190. Outages in generation 2 for each outage in generation 1 (decides nothing): 0.173 after a generation 1 with further outages only (82% of the cascades with a generation 1), 0.976 after one without further outages (15%)
+    all branches, p = 0.0230, local rule, parts by kind: generation 1: overload and branches opened by the local rule 0.195, further outages of branches next to a lost one 0.805; generation 2: overload and branches opened by the local rule 0.810, further outages of branches next to a lost one 0.190. Outages in generation 2 for each outage in generation 1 (decides nothing): 0.173 after a generation 1 with further outages only (82% of the cascades with a generation 1), 0.975 after one without further outages (15%)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+verified actions; inputs without a branch above its threshold before the outage 100.00%
+    counting               p       rule     generation 1            generation 2            generation 3            generation 4            generation 5            average                 gen. 0 goes on          gen. 1 goes on          more than 5             more than 10            
+    records                                 0.1703                  0.369                   0.5473                  0.625                   0.6706                  0.277                   0.13                    0.31                    0.027                   0.007                   
+    all branches           0.0000  uniform  0.0075 (0.0073, 0.0077) 0.563 (0.541, 0.586)    0.607 (0.572, 0.644)    0.500 (0.460, 0.545)    0.607 (0.546, 0.674)    0.0165 (0.0161, 0.0170) 0.0069 (0.0068, 0.0071) 0.338 (0.326, 0.349)    0.0016 (0.0015, 0.0016) 0.0004 (0.0003, 0.0004) 
+    all branches           0.0000  local    0.0076 (0.0074, 0.0077) 0.555 (0.533, 0.578)    0.609 (0.574, 0.647)    0.529 (0.487, 0.574)    0.610 (0.552, 0.675)    0.0166 (0.0162, 0.0171) 0.0070 (0.0068, 0.0071) 0.336 (0.325, 0.348)    0.0016 (0.0015, 0.0016) 0.0004 (0.0004, 0.0004) 
+    all branches           0.0230  uniform  0.145 (0.144, 0.147)    0.142 (0.138, 0.146)    0.488 (0.464, 0.514)    0.602 (0.555, 0.653)    0.527 (0.468, 0.593)    0.159 (0.157, 0.160)    0.144 (0.143, 0.146)    0.120 (0.116, 0.123)    0.0048 (0.0046, 0.0051) 0.0012 (0.0011, 0.0014) 
+    all branches           0.0230  local    0.145 (0.144, 0.147)    0.142 (0.138, 0.146)    0.487 (0.462, 0.512)    0.601 (0.555, 0.652)    0.548 (0.489, 0.615)    0.159 (0.157, 0.161)    0.144 (0.143, 0.146)    0.120 (0.116, 0.123)    0.0048 (0.0046, 0.0051) 0.0012 (0.0011, 0.0013) 
+    lines alone            0.0000  uniform  0.0069 (0.0067, 0.0070) 0.442 (0.418, 0.467)    0.698 (0.649, 0.752)    0.364 (0.322, 0.412)    0.138 (0.100, 0.191)    0.0128 (0.0123, 0.0132) 0.0064 (0.0062, 0.0065) 0.280 (0.268, 0.292)    0.0013 (0.0012, 0.0013) 0.0002 (0.0002, 0.0002) 
+    lines alone            0.0000  local    0.0069 (0.0067, 0.0071) 0.438 (0.414, 0.462)    0.698 (0.649, 0.752)    0.363 (0.321, 0.411)    0.125 (0.094, 0.166)    0.0128 (0.0124, 0.0132) 0.0064 (0.0063, 0.0066) 0.278 (0.267, 0.290)    0.0013 (0.0012, 0.0013) 0.0002 (0.0002, 0.0002) 
+    lines alone            0.0247  uniform  0.149 (0.147, 0.150)    0.136 (0.132, 0.140)    0.442 (0.418, 0.469)    0.595 (0.540, 0.656)    0.515 (0.436, 0.608)    0.158 (0.156, 0.160)    0.147 (0.146, 0.149)    0.116 (0.112, 0.119)    0.0044 (0.0042, 0.0047) 0.0009 (0.0008, 0.0010) 
+    lines alone            0.0247  local    0.149 (0.147, 0.150)    0.136 (0.132, 0.140)    0.437 (0.413, 0.463)    0.603 (0.548, 0.664)    0.512 (0.434, 0.605)    0.158 (0.156, 0.160)    0.147 (0.146, 0.149)    0.116 (0.113, 0.120)    0.0044 (0.0042, 0.0047) 0.0009 (0.0008, 0.0010) 
+    frequencies by length  0.0000  uniform  0.0070 (0.0068, 0.0073) 0.782 (0.734, 0.832)    0.611 (0.548, 0.680)    0.575 (0.514, 0.643)    0.789 (0.712, 0.875)    0.0198 (0.0188, 0.0208) 0.0063 (0.0061, 0.0066) 0.468 (0.448, 0.489)    0.0018 (0.0017, 0.0019) 0.0005 (0.0005, 0.0006) 
+    frequencies by length  0.0000  local    0.0071 (0.0068, 0.0074) 0.774 (0.727, 0.825)    0.610 (0.547, 0.680)    0.588 (0.526, 0.658)    0.765 (0.695, 0.841)    0.0198 (0.0188, 0.0208) 0.0064 (0.0061, 0.0066) 0.465 (0.445, 0.486)    0.0018 (0.0017, 0.0019) 0.0005 (0.0005, 0.0006) 
+    frequencies by length  0.0207  uniform  0.138 (0.136, 0.140)    0.153 (0.147, 0.160)    0.530 (0.497, 0.566)    0.636 (0.582, 0.696)    0.682 (0.598, 0.777)    0.159 (0.156, 0.162)    0.138 (0.136, 0.139)    0.124 (0.119, 0.129)    0.0054 (0.0051, 0.0058) 0.0017 (0.0015, 0.0019) 
+    frequencies by length  0.0207  local    0.138 (0.136, 0.140)    0.153 (0.147, 0.160)    0.527 (0.494, 0.562)    0.636 (0.582, 0.695)    0.688 (0.605, 0.782)    0.159 (0.156, 0.162)    0.138 (0.136, 0.139)    0.124 (0.120, 0.129)    0.0054 (0.0051, 0.0058) 0.0017 (0.0015, 0.0019) 
+    all branches, p = 0.0230, uniform rule, parts by kind: generation 1: overload and branches opened by the local rule 0.052, further outages of branches next to a lost one 0.948; generation 2: overload and branches opened by the local rule 0.572, further outages of branches next to a lost one 0.428. Outages in generation 2 for each outage in generation 1 (decides nothing): 0.115 after a generation 1 with further outages only (95% of the cascades with a generation 1), 0.628 after one without further outages (4%)
+    all branches, p = 0.0230, local rule, parts by kind: generation 1: overload and branches opened by the local rule 0.052, further outages of branches next to a lost one 0.948; generation 2: overload and branches opened by the local rule 0.572, further outages of branches next to a lost one 0.428. Outages in generation 2 for each outage in generation 1 (decides nothing): 0.115 after a generation 1 with further outages only (95% of the cascades with a generation 1), 0.620 after one without further outages (4%)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+limits after all double outages (S); inputs without a branch above its threshold before the outage 100.00%
+    counting               p       rule     generation 1            generation 2            generation 3            generation 4            generation 5            average                 gen. 0 goes on          gen. 1 goes on          more than 5             more than 10            
+    records                                 0.1703                  0.369                   0.5473                  0.625                   0.6706                  0.277                   0.13                    0.31                    0.027                   0.007                   
+    all branches           0.0000  uniform  0.0174 (0.0170, 0.0178) 0.543 (0.526, 0.559)    0.695 (0.665, 0.726)    0.426 (0.386, 0.469)    0.147 (0.117, 0.185)    0.035 (0.034, 0.036)    0.0165 (0.0161, 0.0168) 0.388 (0.377, 0.399)    0.0039 (0.0037, 0.0041) 0.0003 (0.0003, 0.0003) 
+    all branches           0.0000  local    0.0174 (0.0170, 0.0178) 0.555 (0.538, 0.571)    0.675 (0.646, 0.706)    0.433 (0.394, 0.477)    0.157 (0.126, 0.196)    0.036 (0.035, 0.037)    0.0165 (0.0161, 0.0169) 0.406 (0.395, 0.417)    0.0039 (0.0037, 0.0041) 0.0003 (0.0003, 0.0003) 
+    all branches           0.0230  uniform  0.155 (0.154, 0.157)    0.185 (0.181, 0.190)    0.541 (0.521, 0.561)    0.569 (0.535, 0.605)    0.299 (0.263, 0.340)    0.175 (0.173, 0.177)    0.152 (0.151, 0.154)    0.153 (0.150, 0.157)    0.0081 (0.0078, 0.0084) 0.0011 (0.0010, 0.0013) 
+    all branches           0.0230  local    0.155 (0.154, 0.157)    0.187 (0.182, 0.191)    0.535 (0.516, 0.556)    0.571 (0.537, 0.607)    0.316 (0.279, 0.358)    0.175 (0.173, 0.177)    0.152 (0.151, 0.154)    0.155 (0.152, 0.159)    0.0081 (0.0078, 0.0084) 0.0012 (0.0011, 0.0013) 
+    lines alone            0.0000  uniform  0.0173 (0.0169, 0.0177) 0.460 (0.444, 0.477)    0.843 (0.807, 0.879)    0.415 (0.374, 0.459)    0.097 (0.069, 0.135)    0.034 (0.033, 0.035)    0.0163 (0.0160, 0.0167) 0.350 (0.339, 0.362)    0.0039 (0.0037, 0.0041) 0.0002 (0.0002, 0.0003) 
+    lines alone            0.0000  local    0.0173 (0.0169, 0.0177) 0.475 (0.459, 0.491)    0.812 (0.778, 0.848)    0.414 (0.374, 0.459)    0.096 (0.069, 0.134)    0.034 (0.033, 0.035)    0.0164 (0.0160, 0.0168) 0.369 (0.358, 0.381)    0.0039 (0.0037, 0.0041) 0.0002 (0.0002, 0.0002) 
+    lines alone            0.0247  uniform  0.159 (0.157, 0.161)    0.181 (0.176, 0.185)    0.551 (0.530, 0.573)    0.586 (0.549, 0.624)    0.275 (0.242, 0.314)    0.178 (0.176, 0.180)    0.156 (0.154, 0.157)    0.152 (0.149, 0.156)    0.0083 (0.0080, 0.0086) 0.0011 (0.0010, 0.0012) 
+    lines alone            0.0247  local    0.159 (0.157, 0.161)    0.182 (0.178, 0.187)    0.544 (0.524, 0.566)    0.585 (0.548, 0.623)    0.279 (0.245, 0.318)    0.178 (0.176, 0.180)    0.156 (0.154, 0.157)    0.154 (0.151, 0.158)    0.0083 (0.0080, 0.0086) 0.0011 (0.0010, 0.0012) 
+    frequencies by length  0.0000  uniform  0.0159 (0.0154, 0.0164) 0.776 (0.745, 0.807)    0.761 (0.705, 0.821)    0.605 (0.511, 0.715)    0.096 (0.073, 0.125)    0.042 (0.040, 0.045)    0.0151 (0.0146, 0.0156) 0.544 (0.529, 0.560)    0.0046 (0.0043, 0.0050) 0.0004 (0.0004, 0.0005) 
+    frequencies by length  0.0000  local    0.0159 (0.0154, 0.0164) 0.791 (0.761, 0.822)    0.742 (0.688, 0.801)    0.608 (0.515, 0.719)    0.094 (0.073, 0.122)    0.042 (0.040, 0.045)    0.0151 (0.0146, 0.0156) 0.566 (0.551, 0.581)    0.0047 (0.0043, 0.0050) 0.0004 (0.0004, 0.0005) 
+    frequencies by length  0.0207  uniform  0.147 (0.145, 0.149)    0.204 (0.197, 0.211)    0.603 (0.570, 0.639)    0.667 (0.602, 0.739)    0.309 (0.235, 0.405)    0.175 (0.172, 0.178)    0.145 (0.143, 0.147)    0.164 (0.159, 0.169)    0.0087 (0.0082, 0.0091) 0.0017 (0.0014, 0.0019) 
+    frequencies by length  0.0207  local    0.147 (0.145, 0.149)    0.206 (0.198, 0.213)    0.597 (0.564, 0.632)    0.667 (0.602, 0.739)    0.321 (0.246, 0.417)    0.176 (0.173, 0.179)    0.145 (0.143, 0.147)    0.166 (0.161, 0.171)    0.0087 (0.0082, 0.0092) 0.0017 (0.0014, 0.0020) 
+    all branches, p = 0.0230, uniform rule, parts by kind: generation 1: overload and branches opened by the local rule 0.112, further outages of branches next to a lost one 0.888; generation 2: overload and branches opened by the local rule 0.670, further outages of branches next to a lost one 0.330. Outages in generation 2 for each outage in generation 1 (decides nothing): 0.132 after a generation 1 with further outages only (89% of the cascades with a generation 1), 0.609 after one without further outages (9%)
+    all branches, p = 0.0230, local rule, parts by kind: generation 1: overload and branches opened by the local rule 0.112, further outages of branches next to a lost one 0.888; generation 2: overload and branches opened by the local rule 0.672, further outages of branches next to a lost one 0.328. Outages in generation 2 for each outage in generation 1 (decides nothing): 0.132 after a generation 1 with further outages only (89% of the cascades with a generation 1), 0.619 after one without further outages (9%)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Place of the outages (decides nothing): every further outage of this variant shares a bus with a lost branch. In the records [1], a generation lies next to the former one in 17% of the pairs of successive generations (21% without repeated outages of a line) and farther away in 60% (79%). The variant can thus agree with the records in the number of outages and not in their place
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+OUTCOME A by the rules set in advance, AC N-1 secure dispatch. A generation agrees if its estimate lies within 25% of the record under both collapse rules
+    all branches, generation 2: 0.331 (uniform rule), 0.331 (local rule), record 0.369 (within 0.277 to 0.461): agrees
+    all branches, generation 3: 0.594 (uniform rule), 0.583 (local rule), record 0.547 (within 0.410 to 0.684): agrees
+    all branches, generation 4: 0.553 (uniform rule), 0.564 (local rule), record 0.625 (within 0.469 to 0.781): agrees
+    lines alone, generation 2: 0.279 (uniform rule), 0.279 (local rule), record 0.369 (within 0.277 to 0.461): agrees
+    lines alone, generation 3: 0.552 (uniform rule), 0.543 (local rule), record 0.547 (within 0.410 to 0.684): agrees
+    lines alone, generation 4: 0.616 (uniform rule), 0.626 (local rule), record 0.625 (within 0.469 to 0.781): agrees
+    frequencies by length, generation 2: 0.472 (uniform rule), 0.473 (local rule), record 0.369 (within 0.277 to 0.461): does not agree
+    frequencies by length, generation 3: 0.590 (uniform rule), 0.583 (local rule), record 0.547 (within 0.410 to 0.684): agrees
+    frequencies by length, generation 4: 0.748 (uniform rule), 0.751 (local rule), record 0.625 (within 0.469 to 0.781): agrees
+  THE LATER GENERATIONS AGREE WITH THE RECORDS, ONLY WITH ALL BRANCHES COUNTED ALIKE (another way of counting gives the other word for generation 2)
+  12 of 144 cases stored, 303 s
+  24 of 144 cases stored, 615 s
+  36 of 144 cases stored, 992 s
+  48 of 144 cases stored, 1353 s
+  60 of 144 cases stored, 1712 s
+  72 of 144 cases stored, 2041 s
+  84 of 144 cases stored, 2289 s
+  96 of 144 cases stored, 2564 s
+  108 of 144 cases stored, 2886 s
+  120 of 144 cases stored, 3195 s
+  132 of 144 cases stored, 3549 s
+  144 of 144 cases stored, 3876 s
+==============================================================================================================================================================================================
+RISK Pr(ENS > 500 MWh) with further outages of branches next to a lost one, p = 0.0230; 48 hours; 5.472e+07 runs, 17.1 core-hours; limit 1.142e-05 an hour (one event in ten years)
+outages an hour with one, two, and three branches at the start: BPA 2.023e-02, 1.088e-03, 4.351e-04; NYISO 9.786e-03, 6.313e-04, 1.052e-04; rates of the earlier studies: 0.25 for one random branch, 0.25 for any two
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+AC N-1 secure dispatch: failures with one branch out, two that share a bus, three connected ones, any two: stricter rule, larger loss of the two collapse rules 6382 (6.65e-04), 7906 (4.12e-03), 18517 (9.64e-03), 11492 (2.39e-03); uniform rule alone 6374 (6.64e-04), 7893 (4.11e-03), 18489 (9.63e-03), 11408 (2.38e-03); milder rule, local collapse rule alone 197 (2.05e-05), 309 (1.61e-04), 864 (4.50e-04), 660 (1.38e-04); runs [9600000, 1920000, 1920000, 4800000]; failures (stricter rule) after at least one further outage 82%, 61%, 57%, 75%
+  BPA, stricter rule, larger loss of the two collapse rules: hours above 1.14e-05 by estimate 34 (whole 95% interval above at 34, below at 13) of 48; largest 8.30e-05 [7.79e-05, 8.83e-05] at 19 h of day 4; mean 2.21e-05 [2.18e-05, 2.25e-05], 0.194 events a year; exact upper limit below 1.14e-05 (verified) at 9 hours, jointly with a confidence of at least 97.5%
+  BPA, uniform rule alone: hours above 1.14e-05 by estimate 34 (whole 95% interval above at 34, below at 13) of 48; largest 8.30e-05 [7.79e-05, 8.83e-05] at 19 h of day 4; mean 2.21e-05 [2.17e-05, 2.24e-05], 0.194 events a year; exact upper limit below 1.14e-05 (verified) at 10 hours, jointly with a confidence of at least 97.5%
+  BPA, milder rule, local collapse rule alone: hours above 1.14e-05 by estimate 0 (whole 95% interval above at 0, below at 48) of 48; largest 4.19e-06 [3.25e-06, 5.35e-06] at 9 h of day 3; mean 7.86e-07 [7.25e-07, 8.52e-07], 0.007 events a year; exact upper limit below 1.14e-05 (verified) at 48 hours, jointly with a confidence of at least 97.5%
+    without further outages (stored runs of utility_outage_rates.py), BPA, stricter rule: hours above by estimate 14, mean 9.88e-06, verified at 26
+  NYISO, stricter rule, larger loss of the two collapse rules: hours above 1.14e-05 by estimate 19 (whole 95% interval above at 16, below at 23) of 48; largest 3.88e-05 [3.64e-05, 4.14e-05] at 19 h of day 4; mean 1.01e-05 [9.95e-06, 1.03e-05], 0.089 events a year; exact upper limit below 1.14e-05 (verified) at 20 hours, jointly with a confidence of at least 97.5%
+  NYISO, uniform rule alone: hours above 1.14e-05 by estimate 19 (whole 95% interval above at 16, below at 23) of 48; largest 3.88e-05 [3.64e-05, 4.14e-05] at 19 h of day 4; mean 1.01e-05 [9.94e-06, 1.03e-05], 0.089 events a year; exact upper limit below 1.14e-05 (verified) at 20 hours, jointly with a confidence of at least 97.5%
+  NYISO, milder rule, local collapse rule alone: hours above 1.14e-05 by estimate 0 (whole 95% interval above at 0, below at 48) of 48; largest 1.90e-06 [1.45e-06, 2.48e-06] at 9 h of day 3; mean 3.50e-07 [3.20e-07, 3.82e-07], 0.003 events a year; exact upper limit below 1.14e-05 (verified) at 48 hours, jointly with a confidence of at least 97.5%
+    without further outages (stored runs of utility_outage_rates.py), NYISO, stricter rule: hours above by estimate 2, mean 4.32e-06, verified at 42
+  rates of the earlier studies, stricter rule, larger loss of the two collapse rules: hours above 0.0001 by estimate 48 (whole 95% interval above at 47, below at 0) of 48; largest 2.72e-03 [2.57e-03, 2.87e-03] at 19 h of day 4; mean 7.65e-04 [7.53e-04, 7.77e-04]; exact upper limit below 0.0001 (verified) at 0 hours, jointly with a confidence of at least 97.5%
+  rates of the earlier studies, uniform rule alone: hours above 0.0001 by estimate 48 (whole 95% interval above at 47, below at 0) of 48; largest 2.72e-03 [2.57e-03, 2.87e-03] at 19 h of day 4; mean 7.60e-04 [7.49e-04, 7.72e-04]; exact upper limit below 0.0001 (verified) at 0 hours, jointly with a confidence of at least 97.5%
+  rates of the earlier studies, milder rule, local collapse rule alone: hours above 0.0001 by estimate 2 (whole 95% interval above at 1, below at 43) of 48; largest 2.00e-04 [1.60e-04, 2.47e-04] at 9 h of day 4; mean 3.95e-05 [3.68e-05, 4.23e-05]; exact upper limit below 0.0001 (verified) at 30 hours, jointly with a confidence of at least 97.5%
+    without further outages (stored direct runs, runs without an outage included), rates of the earlier studies, stricter rule: hours above by estimate 37, mean 3.41e-04
+  1 out: 116 of 186 sets failed at least once; most failures after 38-37 (1023), 34-37 (780), 30-17 (473), 35-37 (401), 26-30 (273), 100-103 (257)
+  2 out: 289 of 585 sets failed at least once; most failures after 35-37 + 34-37 (1162), 23-25 + 25-27 (620), 8-30 + 26-30 (600), 77-80 + 81-80 (573), 15-17 + 17-18 (517), 30-17 + 30-38 (462)
+  3 out: 1072 of 2389 sets failed at least once; most failures after 77-80 + 79-80 + 81-80 (616), 77-80 + 77-80 + 81-80 (537), 77-78 + 77-80 + 81-80 (390), 30-17 + 8-30 + 17-31 (386), 30-17 + 38-37 + 30-38 (382), 49-51 + 49-54 + 49-54 (375)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+verified actions: failures with one branch out, two that share a bus, three connected ones, any two: stricter rule, larger loss of the two collapse rules 1145 (1.19e-04), 2044 (1.06e-03), 6349 (3.31e-03), 2034 (4.24e-04); uniform rule alone 1145 (1.19e-04), 2043 (1.06e-03), 6349 (3.31e-03), 2033 (4.24e-04); milder rule, local collapse rule alone 1 (1.04e-07), 8 (4.17e-06), 24 (1.25e-05), 15 (3.13e-06); runs [9600000, 1920000, 1920000, 4800000]; failures (stricter rule) after at least one further outage 99%, 68%, 61%, 90%
+  BPA, stricter rule, larger loss of the two collapse rules: hours above 1.14e-05 by estimate 2 (whole 95% interval above at 0, below at 43) of 48; largest 1.23e-05 [1.06e-05, 1.42e-05] at 6 h of day 4; mean 5.01e-06 [4.86e-06, 5.17e-06], 0.044 events a year; exact upper limit below 1.14e-05 (verified) at 40 hours, jointly with a confidence of at least 97.5%
+  BPA, uniform rule alone: hours above 1.14e-05 by estimate 2 (whole 95% interval above at 0, below at 43) of 48; largest 1.23e-05 [1.06e-05, 1.42e-05] at 6 h of day 4; mean 5.01e-06 [4.86e-06, 5.17e-06], 0.044 events a year; exact upper limit below 1.14e-05 (verified) at 40 hours, jointly with a confidence of at least 97.5%
+  BPA, milder rule, local collapse rule alone: hours above 1.14e-05 by estimate 0 (whole 95% interval above at 0, below at 48) of 48; largest 1.50e-07 [1.83e-08, 6.09e-07] at 13 h of day 3; mean 1.21e-08 [7.12e-09, 2.20e-08], 0.000 events a year; exact upper limit below 1.14e-05 (verified) at 48 hours, jointly with a confidence of at least 97.5%
+    without further outages (stored runs of utility_outage_rates.py), BPA, stricter rule: hours above by estimate 0, mean 1.54e-06, verified at 48
+  NYISO, stricter rule, larger loss of the two collapse rules: hours above 1.14e-05 by estimate 0 (whole 95% interval above at 0, below at 48) of 48; largest 5.56e-06 [4.75e-06, 6.49e-06] at 6 h of day 4; mean 2.19e-06 [2.11e-06, 2.26e-06], 0.019 events a year; exact upper limit below 1.14e-05 (verified) at 48 hours, jointly with a confidence of at least 97.5%
+  NYISO, uniform rule alone: hours above 1.14e-05 by estimate 0 (whole 95% interval above at 0, below at 48) of 48; largest 5.56e-06 [4.75e-06, 6.49e-06] at 6 h of day 4; mean 2.19e-06 [2.11e-06, 2.26e-06], 0.019 events a year; exact upper limit below 1.14e-05 (verified) at 48 hours, jointly with a confidence of at least 97.5%
+  NYISO, milder rule, local collapse rule alone: hours above 1.14e-05 by estimate 0 (whole 95% interval above at 0, below at 48) of 48; largest 7.00e-08 [7.41e-09, 2.93e-07] at 13 h of day 3; mean 4.97e-09 [2.60e-09, 9.84e-09], 0.000 events a year; exact upper limit below 1.14e-05 (verified) at 48 hours, jointly with a confidence of at least 97.5%
+    without further outages (stored runs of utility_outage_rates.py), NYISO, stricter rule: hours above by estimate 0, mean 5.70e-07, verified at 48
+  rates of the earlier studies, stricter rule, larger loss of the two collapse rules: hours above 0.0001 by estimate 32 (whole 95% interval above at 22, below at 5) of 48; largest 2.86e-04 [2.40e-04, 3.40e-04] at 6 h of day 4; mean 1.36e-04 [1.31e-04, 1.41e-04]; exact upper limit below 0.0001 (verified) at 1 hours, jointly with a confidence of at least 97.5%
+  rates of the earlier studies, uniform rule alone: hours above 0.0001 by estimate 32 (whole 95% interval above at 22, below at 5) of 48; largest 2.86e-04 [2.40e-04, 3.40e-04] at 6 h of day 4; mean 1.36e-04 [1.31e-04, 1.41e-04]; exact upper limit below 0.0001 (verified) at 1 hours, jointly with a confidence of at least 97.5%
+  rates of the earlier studies, milder rule, local collapse rule alone: hours above 0.0001 by estimate 0 (whole 95% interval above at 0, below at 48) of 48; largest 1.00e-05 [2.72e-06, 2.56e-05] at 2 h of day 3; mean 8.07e-07 [4.59e-07, 1.32e-06]; exact upper limit below 0.0001 (verified) at 48 hours, jointly with a confidence of at least 97.5%
+    without further outages (stored direct runs, runs without an outage included), rates of the earlier studies, stricter rule: hours above by estimate 0, mean 3.00e-05
+  1 out: 81 of 186 sets failed at least once; most failures after 81-80 (175), 77-80 (166), 23-25 (82), 5-11 (70), 25-27 (67), 4-11 (63)
+  2 out: 176 of 585 sets failed at least once; most failures after 77-80 + 81-80 (463), 23-25 + 25-27 (221), 4-11 + 5-11 (156), 35-37 + 34-37 (99), 30-17 + 30-38 (86), 45-46 + 45-49 (64)
+  3 out: 689 of 2389 sets failed at least once; most failures after 49-51 + 49-54 + 49-54 (367), 77-80 + 79-80 + 81-80 (281), 77-80 + 77-80 + 81-80 (243), 4-11 + 5-11 + 11-12 (210), 23-24 + 23-25 + 25-27 (205), 77-78 + 77-80 + 81-80 (180)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+limits after all double outages (S): failures with one branch out, two that share a bus, three connected ones, any two: stricter rule, larger loss of the two collapse rules 1021 (1.06e-04), 1932 (1.01e-03), 7401 (3.85e-03), 1843 (3.84e-04); uniform rule alone 1021 (1.06e-04), 1931 (1.01e-03), 7400 (3.85e-03), 1840 (3.83e-04); milder rule, local collapse rule alone 12 (1.25e-06), 27 (1.41e-05), 72 (3.75e-05), 47 (9.79e-06); runs [9600000, 1920000, 1920000, 4800000]; failures (stricter rule) after at least one further outage 94%, 77%, 61%, 89%
+  BPA, stricter rule, larger loss of the two collapse rules: hours above 1.14e-05 by estimate 1 (whole 95% interval above at 1, below at 47) of 48; largest 3.00e-05 [2.73e-05, 3.30e-05] at 18 h of day 4; mean 4.92e-06 [4.78e-06, 5.07e-06], 0.043 events a year; exact upper limit below 1.14e-05 (verified) at 43 hours, jointly with a confidence of at least 97.5%
+  BPA, uniform rule alone: hours above 1.14e-05 by estimate 1 (whole 95% interval above at 1, below at 47) of 48; largest 3.00e-05 [2.73e-05, 3.30e-05] at 18 h of day 4; mean 4.92e-06 [4.78e-06, 5.07e-06], 0.043 events a year; exact upper limit below 1.14e-05 (verified) at 43 hours, jointly with a confidence of at least 97.5%
+  BPA, milder rule, local collapse rule alone: hours above 1.14e-05 by estimate 0 (whole 95% interval above at 0, below at 48) of 48; largest 6.28e-07 [2.82e-07, 1.26e-06] at 14 h of day 4; mean 5.69e-08 [4.21e-08, 7.65e-08], 0.000 events a year; exact upper limit below 1.14e-05 (verified) at 48 hours, jointly with a confidence of at least 97.5%
+  NYISO, stricter rule, larger loss of the two collapse rules: hours above 1.14e-05 by estimate 1 (whole 95% interval above at 1, below at 47) of 48; largest 1.37e-05 [1.24e-05, 1.52e-05] at 18 h of day 4; mean 2.08e-06 [2.01e-06, 2.15e-06], 0.018 events a year; exact upper limit below 1.14e-05 (verified) at 47 hours, jointly with a confidence of at least 97.5%
+  NYISO, uniform rule alone: hours above 1.14e-05 by estimate 1 (whole 95% interval above at 1, below at 47) of 48; largest 1.37e-05 [1.24e-05, 1.52e-05] at 18 h of day 4; mean 2.08e-06 [2.01e-06, 2.15e-06], 0.018 events a year; exact upper limit below 1.14e-05 (verified) at 47 hours, jointly with a confidence of at least 97.5%
+  NYISO, milder rule, local collapse rule alone: hours above 1.14e-05 by estimate 0 (whole 95% interval above at 0, below at 48) of 48; largest 2.96e-07 [1.28e-07, 6.04e-07] at 14 h of day 4; mean 2.51e-08 [1.79e-08, 3.47e-08], 0.000 events a year; exact upper limit below 1.14e-05 (verified) at 48 hours, jointly with a confidence of at least 97.5%
+  rates of the earlier studies, stricter rule, larger loss of the two collapse rules: hours above 0.0001 by estimate 20 (whole 95% interval above at 12, below at 12) of 48; largest 1.18e-03 [1.08e-03, 1.29e-03] at 18 h of day 4; mean 1.23e-04 [1.18e-04, 1.27e-04]; exact upper limit below 0.0001 (verified) at 2 hours, jointly with a confidence of at least 97.5%
+  rates of the earlier studies, uniform rule alone: hours above 0.0001 by estimate 20 (whole 95% interval above at 12, below at 12) of 48; largest 1.17e-03 [1.08e-03, 1.28e-03] at 18 h of day 4; mean 1.22e-04 [1.18e-04, 1.27e-04]; exact upper limit below 0.0001 (verified) at 2 hours, jointly with a confidence of at least 97.5%
+  rates of the earlier studies, milder rule, local collapse rule alone: hours above 0.0001 by estimate 0 (whole 95% interval above at 0, below at 48) of 48; largest 5.75e-05 [3.67e-05, 8.60e-05] at 18 h of day 4; mean 2.76e-06 [2.09e-06, 3.59e-06]; exact upper limit below 0.0001 (verified) at 47 hours, jointly with a confidence of at least 97.5%
+    without further outages (stored direct runs, runs without an outage included), rates of the earlier studies, stricter rule: hours above by estimate 1, mean 2.12e-05
+  1 out: 92 of 186 sets failed at least once; most failures after 81-80 (214), 77-80 (187), 34-37 (78), 45-49 (37), 49-54 (35), 100-103 (34)
+  2 out: 207 of 585 sets failed at least once; most failures after 77-80 + 81-80 (534), 35-37 + 34-37 (79), 45-46 + 45-49 (71), 49-54 + 49-54 (65), 77-80 + 81-80 (65), 49-51 + 49-54 (62)
+  3 out: 790 of 2389 sets failed at least once; most failures after 77-80 + 79-80 + 81-80 (625), 77-80 + 77-80 + 81-80 (575), 49-51 + 49-54 + 49-54 (514), 70-75 + 69-75 + 75-77 (179), 4-11 + 5-11 + 11-12 (174), 76-77 + 77-80 + 81-80 (158)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+by hour, rates of BPA and stricter rule, in 1e-6 an hour: estimate [95% interval], exact upper limit; in parentheses the estimate without further outages
+  day 3,  0 h: n1 10.43 [9.00, 12.07], 15.21 (3.91); act 4.43 [3.54, 5.55], 7.80 (1.94); S 2.85 [2.16, 3.76], 5.65
+  day 3,  1 h: n1 5.45 [4.60, 6.50], 8.83 (2.10); act 10.01 [8.55, 11.71], 14.80 (3.50); S 4.03 [3.15, 5.13], 7.31
+  day 3,  2 h: n1 7.04 [5.88, 8.42], 11.09 (2.51); act 3.71 [3.00, 4.62], 6.65 (1.32); S 4.97 [4.00, 6.16], 8.49
+  day 3,  3 h: n1 4.27 [3.50, 5.24], 7.39 (1.73); act 4.55 [3.71, 5.59], 7.78 (1.66); S 2.62 [2.04, 3.40], 5.24
+  day 3,  4 h: n1 5.43 [4.46, 6.63], 8.97 (1.68); act 3.57 [2.83, 4.52], 6.53 (1.31); S 3.54 [2.79, 4.52], 6.54
+  day 3,  5 h: n1 8.13 [6.84, 9.65], 12.48 (2.32); act 4.22 [3.38, 5.28], 7.46 (1.29); S 4.96 [3.97, 6.17], 8.52
+  day 3,  6 h: n1 7.41 [6.26, 8.77], 11.49 (2.25); act 5.13 [4.06, 6.43], 8.81 (1.84); S 3.40 [2.57, 4.47], 6.52
+  day 3,  7 h: n1 13.89 [12.16, 15.84], 19.38 (3.70); act 2.16 [1.53, 3.03], 4.77 (0.64); S 5.88 [4.83, 7.15], 9.67
+  day 3,  8 h: n1 20.53 [18.39, 22.90], 27.09 (6.75); act 3.07 [2.30, 4.08], 6.05 (0.94); S 2.35 [1.80, 3.10], 4.84
+  day 3,  9 h: n1 28.22 [25.63, 31.05], 35.86 (10.22); act 3.61 [2.76, 4.70], 6.79 (1.08); S 6.16 [5.04, 7.51], 10.05
+  day 3, 10 h: n1 21.66 [19.47, 24.08], 28.38 (7.08); act 4.44 [3.46, 5.66], 7.92 (1.24); S 7.82 [6.52, 9.35], 12.15
+  day 3, 11 h: n1 23.16 [20.82, 25.72], 30.13 (11.52); act 6.12 [4.99, 7.48], 10.03 (1.91); S 6.87 [5.69, 8.28], 10.93
+  day 3, 12 h: n1 23.35 [20.91, 26.04], 30.43 (7.93); act 6.34 [5.05, 7.87], 10.40 (2.75); S 5.30 [4.29, 6.54], 8.95
+  day 3, 13 h: n1 24.53 [22.06, 27.23], 31.75 (9.56); act 8.76 [7.38, 10.36], 13.31 (2.06); S 5.96 [4.95, 7.19], 9.69
+  day 3, 14 h: n1 16.97 [15.03, 19.13], 23.01 (5.55); act 7.02 [5.82, 8.46], 11.14 (1.62); S 5.22 [4.23, 6.42], 8.82
+  day 3, 15 h: n1 17.41 [15.39, 19.67], 23.56 (5.29); act 2.45 [1.81, 3.33], 5.14 (0.91); S 8.93 [7.48, 10.62], 13.53
+  day 3, 16 h: n1 31.25 [28.32, 34.43], 39.38 (11.87); act 3.74 [2.89, 4.81], 6.93 (1.19); S 2.15 [1.54, 2.99], 4.75
+  day 3, 17 h: n1 33.73 [30.69, 37.02], 42.13 (16.19); act 2.04 [1.45, 2.87], 4.56 (0.38); S 4.26 [3.41, 5.32], 7.53
+  day 3, 18 h: n1 29.82 [27.03, 32.85], 37.74 (15.41); act 4.80 [3.76, 6.08], 8.41 (1.53); S 3.79 [3.07, 4.72], 6.80
+  day 3, 19 h: n1 37.06 [33.82, 40.56], 45.84 (19.22); act 4.90 [3.84, 6.21], 8.55 (1.29); S 4.71 [3.73, 5.93], 8.17
+  day 3, 20 h: n1 36.94 [33.72, 40.41], 45.69 (18.42); act 1.53 [1.02, 2.28], 3.83 (0.24); S 3.93 [3.13, 4.94], 7.06
+  day 3, 21 h: n1 28.24 [25.48, 31.26], 35.99 (14.99); act 3.47 [2.63, 4.53], 6.60 (0.97); S 3.19 [2.54, 4.04], 6.00
+  day 3, 22 h: n1 32.78 [29.83, 35.97], 41.06 (15.06); act 1.85 [1.26, 2.68], 4.36 (1.00); S 4.52 [3.58, 5.68], 7.94
+  day 3, 23 h: n1 14.28 [12.61, 16.15], 19.72 (4.44); act 1.63 [1.14, 2.36], 3.95 (0.59); S 2.15 [1.69, 2.80], 4.48
+  day 4,  0 h: n1 6.95 [5.83, 8.28], 10.91 (1.74); act 5.46 [4.38, 6.77], 9.22 (1.73); S 3.76 [2.88, 4.88], 7.01
+  day 4,  1 h: n1 6.23 [5.25, 7.42], 9.93 (2.05); act 11.13 [9.55, 12.95], 16.20 (4.05); S 3.40 [2.64, 4.39], 6.45
+  day 4,  2 h: n1 5.28 [4.40, 6.36], 8.69 (1.72); act 2.47 [1.84, 3.32], 5.16 (0.71); S 3.18 [2.47, 4.11], 6.10
+  day 4,  3 h: n1 6.69 [5.63, 7.95], 10.52 (2.40); act 10.11 [8.61, 11.84], 14.96 (3.86); S 4.72 [3.79, 5.86], 8.14
+  day 4,  4 h: n1 6.45 [5.45, 7.65], 10.19 (2.55); act 11.71 [10.10, 13.55], 16.87 (3.79); S 3.03 [2.33, 3.96], 5.92
+  day 4,  5 h: n1 7.53 [6.33, 8.94], 11.64 (2.17); act 2.05 [1.58, 2.72], 4.37 (1.00); S 1.69 [1.29, 2.29], 3.84
+  day 4,  6 h: n1 13.43 [11.80, 15.28], 18.74 (4.13); act 12.26 [10.59, 14.16], 17.52 (3.54); S 2.65 [2.04, 3.48], 5.33
+  day 4,  7 h: n1 25.71 [23.09, 28.56], 33.14 (9.23); act 6.72 [5.47, 8.23], 10.87 (1.99); S 4.38 [3.61, 5.36], 7.52
+  day 4,  8 h: n1 24.35 [21.91, 27.02], 31.53 (7.78); act 3.73 [2.91, 4.77], 6.85 (1.14); S 2.11 [1.54, 2.92], 4.62
+  day 4,  9 h: n1 35.44 [32.24, 38.90], 44.05 (19.87); act 3.03 [2.39, 3.88], 5.81 (1.13); S 3.96 [3.19, 4.94], 7.08
+  day 4, 10 h: n1 20.05 [17.87, 22.46], 26.61 (6.29); act 2.70 [2.06, 3.55], 5.42 (0.82); S 2.67 [2.04, 3.52], 5.38
+  day 4, 11 h: n1 16.85 [14.88, 19.06], 22.91 (5.69); act 4.33 [3.50, 5.37], 7.57 (1.38); S 4.72 [3.81, 5.86], 8.15
+  day 4, 12 h: n1 22.58 [20.24, 25.16], 29.51 (7.59); act 4.11 [3.25, 5.20], 7.39 (1.21); S 5.04 [4.08, 6.21], 8.58
+  day 4, 13 h: n1 25.94 [23.42, 28.70], 33.33 (8.11); act 5.85 [4.71, 7.23], 9.72 (0.92); S 7.24 [5.94, 8.78], 11.45
+  day 4, 14 h: n1 29.82 [27.11, 32.76], 37.67 (8.90); act 4.91 [3.87, 6.19], 8.52 (1.09); S 6.56 [5.43, 7.92], 10.52
+  day 4, 15 h: n1 24.61 [22.19, 27.26], 31.77 (8.11); act 3.80 [2.96, 4.87], 6.97 (1.03); S 4.97 [4.05, 6.11], 8.44
+  day 4, 16 h: n1 27.33 [24.77, 30.13], 34.88 (9.74); act 7.17 [5.90, 8.68], 11.40 (1.77); S 4.66 [3.73, 5.82], 8.11
+  day 4, 17 h: n1 36.45 [33.26, 39.90], 45.17 (15.28); act 4.66 [3.75, 5.79], 8.07 (0.87); S 3.14 [2.50, 3.99], 5.94
+  day 4, 18 h: n1 30.04 [27.27, 33.05], 37.94 (15.90); act 5.13 [4.12, 6.36], 8.71 (1.08); S 30.04 [27.27, 33.05], 37.94
+  day 4, 19 h: n1 82.97 [77.92, 88.29], 95.70 (66.60); act 7.37 [6.18, 8.78], 11.51 (2.45); S 7.86 [6.69, 9.24], 12.00
+  day 4, 20 h: n1 53.50 [49.51, 57.76], 63.89 (36.48); act 4.83 [3.91, 5.97], 8.27 (1.50); S 6.40 [5.34, 7.68], 10.24
+  day 4, 21 h: n1 37.80 [34.57, 41.28], 46.64 (20.85); act 3.73 [2.92, 4.76], 6.86 (0.79); S 3.78 [3.03, 4.73], 6.80
+  day 4, 22 h: n1 24.71 [22.30, 27.35], 31.88 (8.86); act 7.23 [5.93, 8.77], 11.49 (2.22); S 3.30 [2.64, 4.17], 6.09
+  day 4, 23 h: n1 9.33 [8.13, 10.73], 13.66 (2.66); act 2.44 [1.97, 3.11], 4.82 (0.89); S 3.49 [2.78, 4.40], 6.45
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+by hour, rates of New York and stricter rule, in 1e-6 an hour: estimate [95% interval], exact upper limit; in parentheses the estimate without further outages
+  day 3,  0 h: n1 4.52 [3.84, 5.33], 6.77 (1.57); act 1.92 [1.49, 2.46], 3.50 (0.78); S 1.13 [0.81, 1.57], 2.43
+  day 3,  1 h: n1 2.07 [1.67, 2.57], 3.61 (0.52); act 4.43 [3.72, 5.25], 6.68 (1.34); S 1.75 [1.32, 2.28], 3.29
+  day 3,  2 h: n1 2.96 [2.40, 3.63], 4.84 (0.85); act 1.40 [1.07, 1.83], 2.75 (0.32); S 2.07 [1.61, 2.65], 3.71
+  day 3,  3 h: n1 1.62 [1.26, 2.09], 3.05 (0.42); act 1.73 [1.34, 2.23], 3.22 (0.40); S 1.07 [0.80, 1.46], 2.30
+  day 3,  4 h: n1 2.11 [1.65, 2.68], 3.73 (0.42); act 1.35 [1.01, 1.80], 2.71 (0.36); S 1.38 [1.02, 1.84], 2.76
+  day 3,  5 h: n1 3.51 [2.89, 4.25], 5.55 (0.77); act 1.71 [1.31, 2.22], 3.21 (0.31); S 2.13 [1.66, 2.72], 3.80
+  day 3,  6 h: n1 3.10 [2.55, 3.76], 5.00 (0.71); act 2.31 [1.80, 2.95], 4.06 (0.70); S 1.51 [1.10, 2.03], 2.98
+  day 3,  7 h: n1 6.15 [5.32, 7.11], 8.74 (1.20); act 0.90 [0.61, 1.33], 2.13 (0.16); S 2.57 [2.06, 3.19], 4.35
+  day 3,  8 h: n1 9.29 [8.25, 10.45], 12.40 (2.70); act 1.31 [0.94, 1.80], 2.71 (0.31); S 0.86 [0.61, 1.22], 2.00
+  day 3,  9 h: n1 13.03 [11.76, 14.41], 16.67 (4.51); act 1.56 [1.15, 2.09], 3.05 (0.42); S 2.64 [2.10, 3.29], 4.46
+  day 3, 10 h: n1 9.96 [8.89, 11.15], 13.16 (2.88); act 1.99 [1.52, 2.59], 3.64 (0.43); S 3.46 [2.83, 4.20], 5.50
+  day 3, 11 h: n1 10.60 [9.46, 11.85], 13.91 (5.11); act 2.74 [2.19, 3.40], 4.59 (0.78); S 2.96 [2.39, 3.64], 4.86
+  day 3, 12 h: n1 10.75 [9.56, 12.06], 14.11 (3.52); act 2.91 [2.29, 3.65], 4.83 (1.22); S 2.28 [1.80, 2.89], 4.00
+  day 3, 13 h: n1 11.42 [10.21, 12.74], 14.87 (4.23); act 3.99 [3.32, 4.77], 6.15 (0.81); S 2.52 [2.04, 3.12], 4.27
+  day 3, 14 h: n1 7.79 [6.85, 8.86], 10.67 (2.27); act 3.09 [2.51, 3.79], 5.03 (0.56); S 2.24 [1.77, 2.83], 3.93
+  day 3, 15 h: n1 7.89 [6.90, 8.99], 10.80 (2.22); act 0.99 [0.69, 1.42], 2.24 (0.28); S 3.92 [3.22, 4.74], 6.08
+  day 3, 16 h: n1 14.79 [13.36, 16.34], 18.69 (5.40); act 1.61 [1.20, 2.13], 3.10 (0.37); S 0.91 [0.62, 1.32], 2.12
+  day 3, 17 h: n1 15.71 [14.24, 17.32], 19.72 (7.48); act 0.81 [0.53, 1.21], 1.97 (0.11); S 1.78 [1.37, 2.30], 3.31
+  day 3, 18 h: n1 13.94 [12.58, 15.43], 17.73 (6.91); act 2.23 [1.72, 2.86], 3.95 (0.66); S 1.54 [1.19, 1.99], 2.94
+  day 3, 19 h: n1 17.30 [15.73, 19.00], 21.49 (8.65); act 2.29 [1.78, 2.93], 4.04 (0.57); S 1.93 [1.47, 2.51], 3.53
+  day 3, 20 h: n1 17.18 [15.62, 18.87], 21.35 (8.49); act 0.61 [0.37, 0.97], 1.67 (0.07); S 1.57 [1.19, 2.06], 3.02
+  day 3, 21 h: n1 13.11 [11.76, 14.58], 16.79 (6.72); act 1.52 [1.12, 2.04], 3.00 (0.44); S 1.26 [0.96, 1.67], 2.56
+  day 3, 22 h: n1 15.35 [13.92, 16.91], 19.31 (6.81); act 0.81 [0.53, 1.22], 2.00 (0.39); S 1.92 [1.47, 2.49], 3.52
+  day 3, 23 h: n1 6.18 [5.38, 7.10], 8.74 (1.53); act 0.64 [0.41, 1.00], 1.72 (0.16); S 0.82 [0.61, 1.14], 1.90
+  day 4,  0 h: n1 2.84 [2.30, 3.48], 4.67 (0.46); act 2.46 [1.93, 3.10], 4.24 (0.68); S 1.69 [1.26, 2.23], 3.23
+  day 4,  1 h: n1 2.51 [2.04, 3.09], 4.23 (0.52); act 5.20 [4.42, 6.09], 7.62 (1.68); S 1.51 [1.14, 2.00], 2.95
+  day 4,  2 h: n1 2.05 [1.63, 2.57], 3.61 (0.43); act 1.03 [0.73, 1.45], 2.29 (0.21); S 1.32 [0.98, 1.78], 2.69
+  day 4,  3 h: n1 2.67 [2.17, 3.28], 4.45 (0.78); act 4.60 [3.87, 5.45], 6.90 (1.58); S 1.93 [1.49, 2.49], 3.52
+  day 4,  4 h: n1 2.62 [2.14, 3.20], 4.36 (0.80); act 5.45 [4.67, 6.36], 7.92 (1.50); S 1.27 [0.93, 1.72], 2.62
+  day 4,  5 h: n1 3.05 [2.48, 3.73], 4.95 (0.61); act 0.74 [0.52, 1.06], 1.80 (0.26); S 0.67 [0.48, 0.96], 1.67
+  day 4,  6 h: n1 5.67 [4.89, 6.57], 8.15 (1.39); act 5.56 [4.75, 6.49], 8.06 (1.43); S 1.05 [0.76, 1.45], 2.29
+  day 4,  7 h: n1 12.18 [10.90, 13.58], 15.75 (4.24); act 3.14 [2.53, 3.88], 5.13 (0.93); S 1.66 [1.30, 2.12], 3.09
+  day 4,  8 h: n1 11.40 [10.21, 12.71], 14.84 (3.46); act 1.50 [1.11, 2.00], 2.94 (0.37); S 0.82 [0.55, 1.20], 1.98
+  day 4,  9 h: n1 16.66 [15.11, 18.35], 20.78 (9.30); act 1.22 [0.92, 1.64], 2.52 (0.32); S 1.65 [1.28, 2.13], 3.10
+  day 4, 10 h: n1 9.17 [8.10, 10.35], 12.28 (2.64); act 1.07 [0.77, 1.48], 2.32 (0.21); S 1.05 [0.75, 1.46], 2.30
+  day 4, 11 h: n1 7.66 [6.70, 8.74], 10.54 (2.35); act 1.74 [1.34, 2.24], 3.24 (0.42); S 1.98 [1.55, 2.54], 3.59
+  day 4, 12 h: n1 10.35 [9.21, 11.61], 13.64 (3.20); act 1.76 [1.35, 2.29], 3.30 (0.42); S 2.20 [1.74, 2.78], 3.87
+  day 4, 13 h: n1 11.98 [10.75, 13.33], 15.50 (3.48); act 2.59 [2.04, 3.26], 4.42 (0.37); S 3.17 [2.54, 3.91], 5.14
+  day 4, 14 h: n1 13.62 [12.31, 15.06], 17.35 (3.76); act 2.18 [1.68, 2.80], 3.88 (0.40); S 2.79 [2.25, 3.45], 4.64
+  day 4, 15 h: n1 11.11 [9.94, 12.40], 14.50 (3.29); act 1.57 [1.17, 2.09], 3.05 (0.33); S 2.04 [1.60, 2.60], 3.66
+  day 4, 16 h: n1 12.73 [11.47, 14.10], 16.33 (4.32); act 3.30 [2.68, 4.05], 5.32 (0.74); S 1.99 [1.55, 2.56], 3.61
+  day 4, 17 h: n1 17.13 [15.57, 18.80], 21.29 (6.95); act 1.92 [1.49, 2.47], 3.51 (0.30); S 1.26 [0.95, 1.67], 2.56
+  day 4, 18 h: n1 13.70 [12.36, 15.17], 17.45 (7.04); act 2.16 [1.68, 2.75], 3.83 (0.33); S 13.70 [12.36, 15.17], 17.45
+  day 4, 19 h: n1 38.81 [36.36, 41.39], 44.87 (31.28); act 3.15 [2.58, 3.84], 5.09 (0.90); S 3.21 [2.65, 3.88], 5.14
+  day 4, 20 h: n1 24.98 [23.04, 27.05], 29.92 (17.05); act 1.99 [1.55, 2.54], 3.59 (0.50); S 2.64 [2.13, 3.26], 4.42
+  day 4, 21 h: n1 17.59 [16.02, 19.29], 21.81 (9.53); act 1.54 [1.15, 2.03], 2.99 (0.27); S 1.46 [1.10, 1.92], 2.85
+  day 4, 22 h: n1 11.17 [10.00, 12.46], 14.57 (3.75); act 3.37 [2.74, 4.12], 5.41 (1.03); S 1.18 [0.88, 1.59], 2.45
+  day 4, 23 h: n1 3.74 [3.17, 4.42], 5.74 (0.81); act 0.89 [0.67, 1.21], 1.98 (0.23); S 1.45 [1.11, 1.90], 2.83
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+OUTCOME B by the rules set in advance, rates of BPA, stricter rule: verified at 44 or more of 48 hours: hold; at 24 to 43: in part; below 24: do not hold
+  VERIFIED ACTIONS: HOLD IN PART (40 of 48 hours verified; above the limit by estimate at 2)
+  LIMITS AFTER ALL DOUBLE OUTAGES (S): HOLD IN PART (43 of 48 hours verified; above the limit by estimate at 1)
+  AC N-1 secure dispatch (no word is given): above the limit at 34 hours by estimate, verified at 9
+  first attempt not verified at 9 of 48 hours at the level 8.68e-05: 1 h of day 3, 13 h of day 3, 1 h of day 4, 3 h of day 4, 4 h of day 4, 6 h of day 4, 16 h of day 4, 19 h of day 4, 22 h of day 4
+  1 of 9 cases stored, 14 s
+  2 of 9 cases stored, 28 s
+  3 of 9 cases stored, 42 s
+  4 of 9 cases stored, 54 s
+  5 of 9 cases stored, 67 s
+  6 of 9 cases stored, 80 s
+  7 of 9 cases stored, 95 s
+  8 of 9 cases stored, 109 s
+  9 of 9 cases stored, 122 s
+  attempt 2, reserve 0.10, limits after branch outages at 0.60 of the thresholds: 0 hours without a dispatch, not verified at 4 hours: 1 h of day 3, 1 h of day 4, 3 h of day 4, 4 h of day 4
+  1 of 4 cases stored, 13 s
+  2 of 4 cases stored, 25 s
+  3 of 4 cases stored, 36 s
+  4 of 4 cases stored, 48 s
+  attempt 3, reserve 0.15, limits after branch outages at 0.50 of the thresholds: 0 hours without a dispatch, not verified at 0 hours: none
+==============================================================================================================================================================================================
+ATTEMPTS at the rates of BPA, stricter rule. Levels 0.0125/(48 x 3), 0.00625/(48 x 3), 0.00625/(48 x 3) for the three attempts, together 0.025. Settings (reserve, limits after branch outages over the trip thresholds) of the second and third attempt: ((0.1, 0.6), (0.15, 0.5))
+  day 3,  0 h: 1: verified, failures 18, 44, 130, estimate 4.43, upper limit 8.00; energy cost +0.41% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3,  1 h: 1: not verified, failures 50, 85, 243, estimate 10.01, upper limit 15.06; 2: not verified, failures 51, 72, 164, estimate 8.90, upper limit 14.04; 3: verified, failures 0, 0, 13, estimate 0.14, upper limit 1.66; energy cost +1.84% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3,  2 h: 1: verified, failures 10, 28, 178, estimate 3.71, upper limit 6.83; energy cost +0.46% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3,  3 h: 1: verified, failures 15, 29, 206, estimate 4.55, upper limit 7.97; energy cost +0.10% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3,  4 h: 1: verified, failures 12, 21, 164, estimate 3.57, upper limit 6.71; energy cost -0.09% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3,  5 h: 1: verified, failures 16, 32, 159, estimate 4.22, upper limit 7.65; energy cost +0.46% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3,  6 h: 1: verified, failures 28, 42, 106, estimate 5.13, upper limit 9.02; energy cost +0.32% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3,  7 h: 1: verified, failures 10, 15, 68, estimate 2.16, upper limit 4.93; energy cost +0.89% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3,  8 h: 1: verified, failures 15, 22, 88, estimate 3.07, upper limit 6.23; energy cost +1.14% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3,  9 h: 1: verified, failures 18, 27, 97, estimate 3.61, upper limit 6.97; energy cost +1.27% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3, 10 h: 1: verified, failures 24, 36, 95, estimate 4.44, upper limit 8.12; energy cost +1.09% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3, 11 h: 1: verified, failures 30, 57, 141, estimate 6.12, upper limit 10.26; energy cost +1.06% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3, 12 h: 1: verified, failures 43, 35, 95, estimate 6.34, upper limit 10.63; energy cost +1.98% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3, 13 h: 1: not verified, failures 44, 86, 181, estimate 8.76, upper limit 13.56; 2: verified, failures 4, 2, 37, estimate 0.86, upper limit 3.04; energy cost +3.22% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3, 14 h: 1: verified, failures 34, 61, 177, estimate 7.02, upper limit 11.38; energy cost +0.64% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3, 15 h: 1: verified, failures 10, 17, 90, estimate 2.45, upper limit 5.30; energy cost +1.27% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3, 16 h: 1: verified, failures 17, 31, 108, estimate 3.74, upper limit 7.12; energy cost +1.06% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3, 17 h: 1: verified, failures 9, 10, 79, estimate 2.04, upper limit 4.71; energy cost +1.62% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3, 18 h: 1: verified, failures 27, 44, 80, estimate 4.80, upper limit 8.62; energy cost +1.19% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3, 19 h: 1: verified, failures 28, 46, 75, estimate 4.90, upper limit 8.76; energy cost +1.43% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3, 20 h: 1: verified, failures 7, 7, 58, estimate 1.53, upper limit 3.98; energy cost +1.61% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3, 21 h: 1: verified, failures 17, 29, 88, estimate 3.47, upper limit 6.78; energy cost +1.21% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3, 22 h: 1: verified, failures 9, 16, 46, estimate 1.85, upper limit 4.52; energy cost +1.50% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 3, 23 h: 1: verified, failures 6, 11, 67, estimate 1.63, upper limit 4.10; energy cost +1.13% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4,  0 h: 1: verified, failures 28, 49, 119, estimate 5.46, upper limit 9.43; energy cost -0.53% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4,  1 h: 1: not verified, failures 58, 118, 189, estimate 11.13, upper limit 16.48; 2: not verified, failures 57, 73, 193, estimate 9.85, upper limit 15.20; 3: verified, failures 0, 3, 18, estimate 0.28, upper limit 1.92; energy cost +2.26% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4,  2 h: 1: verified, failures 9, 23, 86, estimate 2.47, upper limit 5.32; energy cost -0.21% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4,  3 h: 1: not verified, failures 53, 93, 204, estimate 10.11, upper limit 15.23; 2: not verified, failures 40, 69, 136, estimate 7.40, upper limit 12.16; 3: verified, failures 0, 0, 6, estimate 0.07, upper limit 1.53; energy cost +2.25% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4,  4 h: 1: not verified, failures 59, 128, 208, estimate 11.71, upper limit 17.16; 2: not verified, failures 49, 81, 166, estimate 8.97, upper limit 14.11; 3: verified, failures 1, 1, 6, estimate 0.19, upper limit 1.87; energy cost +2.22% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4,  5 h: 1: verified, failures 4, 16, 111, estimate 2.05, upper limit 4.52; energy cost -0.23% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4,  6 h: 1: not verified, failures 65, 109, 250, estimate 12.26, upper limit 17.81; 2: verified, failures 0, 5, 32, estimate 0.48, upper limit 2.24; energy cost +1.95% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4,  7 h: 1: verified, failures 39, 61, 103, estimate 6.72, upper limit 11.10; energy cost +0.67% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4,  8 h: 1: verified, failures 16, 22, 139, estimate 3.73, upper limit 7.03; energy cost +1.15% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4,  9 h: 1: verified, failures 8, 32, 124, estimate 3.03, upper limit 5.98; energy cost +1.10% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4, 10 h: 1: verified, failures 9, 21, 112, estimate 2.70, upper limit 5.58; energy cost +0.84% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4, 11 h: 1: verified, failures 15, 35, 171, estimate 4.33, upper limit 7.76; energy cost +0.71% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4, 12 h: 1: verified, failures 17, 38, 125, estimate 4.11, upper limit 7.58; energy cost +0.98% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4, 13 h: 1: verified, failures 32, 43, 133, estimate 5.85, upper limit 9.94; energy cost +0.92% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4, 14 h: 1: verified, failures 27, 36, 110, estimate 4.91, upper limit 8.73; energy cost +0.75% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4, 15 h: 1: verified, failures 17, 26, 126, estimate 3.80, upper limit 7.16; energy cost +0.76% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4, 16 h: 1: not verified, failures 39, 67, 129, estimate 7.17, upper limit 11.64; 2: verified, failures 4, 18, 62, estimate 1.57, upper limit 4.10; energy cost +2.31% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4, 17 h: 1: verified, failures 19, 36, 162, estimate 4.66, upper limit 8.27; energy cost +1.25% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4, 18 h: 1: verified, failures 24, 36, 158, estimate 5.13, upper limit 8.92; energy cost +1.46% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4, 19 h: 1: not verified, failures 32, 64, 220, estimate 7.37, upper limit 11.74; 2: verified, failures 32, 52, 155, estimate 6.34, upper limit 10.75; energy cost +4.39% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4, 20 h: 1: verified, failures 19, 39, 170, estimate 4.83, upper limit 8.47; energy cost +1.46% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4, 21 h: 1: verified, failures 15, 29, 131, estimate 3.73, upper limit 7.04; energy cost +1.23% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4, 22 h: 1: not verified, failures 41, 67, 116, estimate 7.23, upper limit 11.73; 2: verified, failures 4, 11, 46, estimate 1.20, upper limit 3.59; energy cost +2.08% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  day 4, 23 h: 1: verified, failures 3, 25, 134, estimate 2.44, upper limit 4.97; energy cost +0.39% against AC N-1 secure dispatch; cases of the AC N-1 criterion that fail, apart from the one that no dispatch changes, 0
+  (estimates and limits in 1e-6 an hour; 3.64e+06 runs of the second and third attempts, 0.7 core-hours)
+  cost against AC N-1 secure dispatch, day 3: energy cost +1.171% (2,708,561 $ to 2,740,282 $); added unit-hours 172, added start-ups 43; with 250 $ for each added unit-hour +2.759%, with 1,000 $ for each added start-up +2.759%, with both +4.346%
+  cost against AC N-1 secure dispatch, day 4: energy cost +1.315% (2,804,908 $ to 2,841,785 $); added unit-hours 200, added start-ups 28; with 250 $ for each added unit-hour +3.097%, with 1,000 $ for each added start-up +2.313%, with both +4.096%
+  cost against AC N-1 secure dispatch, all hours: energy cost +1.244% (5,513,470 $ to 5,582,067 $); added unit-hours 372, added start-ups 71; with 250 $ for each added unit-hour +2.931%, with 1,000 $ for each added start-up +2.532%, with both +4.219%
+  for comparison the first attempts alone, all hours: energy cost +0.889%, with both assumed costs +2.780%
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+OUTCOME C by the rule set in advance: an action verified at 48 of 48 hours after at most three attempts (39 by attempt 1, 5 by attempt 2, 4 by attempt 3), jointly with a confidence of at least 97.5%; mean energy cost +1.24% above AC N-1 secure dispatch. THE METHOD HOLDS FOR THE VARIANT (44 or more of 48 hours are needed)
+elapsed 4276 s
+SUMMARY: p = 0.0230; AC N-1 secure dispatch, all branches, uniform rule, generations 1 to 4 and average 0.171, 0.331, 0.594, 0.553, 0.227 (records 0.170, 0.369, 0.547, 0.625, 0.277), later generations agree (only with all branches counted alike); hours of 48 above one event in ten years by estimate and hours verified below it, stricter rule: BPA n1 34 and 9, act 2 and 40, S 1 and 43; New York n1 19 and 20, act 0 and 48, S 1 and 47, with the outcome at the rates of BPA act hold in part, S hold in part; after at most three attempts verified at 48 of 48 hours, energy cost +1.24% (+4.22% with the assumed no-load and start-up costs) against AC N-1 secure dispatch

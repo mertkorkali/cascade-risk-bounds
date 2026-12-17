@@ -1,0 +1,27 @@
+Cascades without an initiating outage, p = 0.0230; started 2026-12-14 22:27:52 CST
+runs: 2.932e+08; AC N-1 secure dispatch 5.360e+07 at 20 hours; limits after all double outages (S) 1.106e+08 at 47 hours; verified actions 1.163e+08 at 48 hours; actions after up to three attempts 1.270e+07 at 9 hours
+  12 of 124 cases stored, 594 s
+  24 of 124 cases stored, 1261 s
+  36 of 124 cases stored, 2067 s
+  48 of 124 cases stored, 2799 s
+  60 of 124 cases stored, 3483 s
+  72 of 124 cases stored, 4079 s
+  84 of 124 cases stored, 4603 s
+  96 of 124 cases stored, 5328 s
+  108 of 124 cases stored, 6186 s
+  120 of 124 cases stored, 6927 s
+  124 of 124 cases stored, 7085 s
+AC N-1 secure dispatch: 0 failures in 5.360e+07 runs (uniform rule 0, local rule 0); a branch tripped or a collapse rule acted in 12 runs; 8.1 core-hours; hours with a failure: none
+limits after all double outages (S): 0 failures in 1.106e+08 runs (uniform rule 0, local rule 0); a branch tripped or a collapse rule acted in 716 runs; 18.2 core-hours; hours with a failure: none
+verified actions: 31 failures in 1.163e+08 runs (uniform rule 31, local rule 0); a branch tripped or a collapse rule acted in 4060 runs; 18.8 core-hours; hours with a failure: 12 h of day 3: 31 of 3000000
+actions after up to three attempts (only hours with a second or third attempt): 0 failures in 1.270e+07 runs (uniform rule 0, local rule 0); a branch tripped or a collapse rule acted in 4 runs; 2.0 core-hours; hours with a failure: none
+BPA, AC N-1 secure dispatch: verified below one event in ten years at 9 of 48 hours for cascades that start with an outage (97.5% jointly) and at 3 for all cascades (95% jointly); only at the first kind: 2 h of day 3 (no failure, too few runs), 4 h of day 3 (no failure, too few runs), 0 h of day 4 (no failure, too few runs), 1 h of day 4 (no failure, too few runs), 3 h of day 4 (no failure, too few runs), 4 h of day 4 (no failure, too few runs)
+BPA, limits after all double outages (S): verified below one event in ten years at 43 of 48 hours for cascades that start with an outage (97.5% jointly) and at 36 for all cascades (95% jointly); only at the first kind: 7 h of day 3 (no failure, too few runs), 9 h of day 3 (no failure, too few runs), 11 h of day 3 (no failure, too few runs), 12 h of day 3 (no failure, too few runs), 13 h of day 3 (no failure, too few runs), 14 h of day 4 (no failure, too few runs), 20 h of day 4 (no failure, too few runs)
+BPA, verified actions: verified below one event in ten years at 40 of 48 hours for cascades that start with an outage (97.5% jointly) and at 33 for all cascades (95% jointly); only at the first kind: 11 h of day 3 (no failure, too few runs), 12 h of day 3, 14 h of day 3 (no failure, too few runs), 0 h of day 4 (no failure, too few runs), 7 h of day 4 (no failure, too few runs), 13 h of day 4 (no failure, too few runs), 16 h of day 4 (no failure, too few runs)
+BPA, actions after up to three attempts: verified below one event in ten years at 48 of 48 hours for cascades that start with an outage (97.5% jointly) and at 39 for all cascades (95% jointly); only at the first kind: 6 h of day 3 (no failure, too few runs), 11 h of day 3 (no failure, too few runs), 12 h of day 3, 14 h of day 3 (no failure, too few runs), 0 h of day 4 (no failure, too few runs), 7 h of day 4 (no failure, too few runs), 13 h of day 4 (no failure, too few runs), 18 h of day 4 (no failure, too few runs), 19 h of day 4 (no failure, too few runs)
+NYISO, AC N-1 secure dispatch: verified below one event in ten years at 20 of 48 hours for cascades that start with an outage (97.5% jointly) and at 17 for all cascades (95% jointly); only at the first kind: 14 h of day 3 (no failure, too few runs), 15 h of day 3 (no failure, too few runs), 11 h of day 4 (no failure, too few runs)
+NYISO, limits after all double outages (S): verified below one event in ten years at 47 of 48 hours for cascades that start with an outage (97.5% jointly) and at 47 for all cascades (95% jointly)
+NYISO, verified actions: verified below one event in ten years at 48 of 48 hours for cascades that start with an outage (97.5% jointly) and at 47 for all cascades (95% jointly); only at the first kind: 12 h of day 3
+NYISO, actions after up to three attempts: verified below one event in ten years at 48 of 48 hours for cascades that start with an outage (97.5% jointly) and at 47 for all cascades (95% jointly); only at the first kind: 12 h of day 3
+elapsed 7085 s
+SUMMARY: all cascades, hours of 48 verified: BPA n1 3, S 36, act 33, last 39; NYISO n1 17, S 47, act 47, last 47

@@ -1,0 +1,115 @@
+======================================================================================================================================================
+Every outage of one or two branches simulated, days 7 and 8, AC model, stage stored
+45 hours, 9234 direct failures, of which 382 with one branch out, 8852 with two, and 0 among the 45009187 runs without an outage; AC runs made by a chain 243371, training runs 20935
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Equal runs of all pairs and of all single branches, best split of every hour, main form, with the number of direct runs of every outage
+  10% coefficient of variation: AC runs of the baseline 8.535e+06 [8.263e+06, 8.845e+06], of direct sampling 4.98e+07 [4.866e+07, 5.06e+07], of the chains 2.809e+05 [2.347e+05, 3.199e+05], with the training runs 3.018e+05 [2.551e+05, 3.405e+05]
+    direct sampling over the baseline 5.84 [5.66, 5.95]; direct sampling over the chains with the training runs 165.02 [145.43, 193.83]
+    BASELINE OVER THE CHAINS WITH THE TRAINING RUNS 28.28 [24.96, 33.67], without them 30.39 [26.60, 36.57]; with them, day 7 36.58 [33.97, 40.03], day 8 19.47 [16.08, 25.03]
+    by the stricter count, AC runs of the chains with the training runs 3.446e+05 [2.91e+05, 3.854e+05], baseline over them 24.77 [22.05, 29.34]
+    single hours, without the training runs: median 36.0, 5.4 (day 8, 8 h) to 142.7 (day 7, 11 h)
+  accuracy of the chains: AC runs of the baseline 8.089e+06 [7.291e+06, 8.464e+06], of direct sampling 4.767e+07 [4.306e+07, 4.936e+07], of the chains 2.434e+05 [2.245e+05, 2.628e+05], with the training runs 2.643e+05 [2.454e+05, 2.836e+05]
+    direct sampling over the baseline 5.89 [5.67, 6.04]; direct sampling over the chains with the training runs 180.38 [163.65, 186.66]
+    BASELINE OVER THE CHAINS WITH THE TRAINING RUNS 30.61 [27.83, 32.06], without them 33.24 [30.08, 34.92]; with them, day 7 35.67 [31.69, 38.36], day 8 22.26 [19.55, 23.76]
+    single hours, without the training runs: median 33.9, 5.0 (day 8, 8 h) to 138.0 (day 7, 11 h)
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Equal runs of all pairs and of all single branches, best split of every hour, second form, from the failures alone
+  10% coefficient of variation: AC runs of the baseline 8.666e+06 [8.168e+06, 9.066e+06], of direct sampling 5.011e+07 [4.847e+07, 5.112e+07], of the chains 2.802e+05 [2.32e+05, 3.173e+05], with the training runs 3.011e+05 [2.523e+05, 3.379e+05]
+    direct sampling over the baseline 5.78 [5.59, 5.98]; direct sampling over the chains with the training runs 166.41 [147.69, 197.15]
+    BASELINE OVER THE CHAINS WITH THE TRAINING RUNS 28.78 [25.45, 34.00], without them 30.93 [27.15, 36.94]; with them, day 7 36.10 [32.96, 39.85], day 8 20.30 [16.76, 25.89]
+    by the stricter count, AC runs of the chains with the training runs 3.421e+05 [2.869e+05, 3.804e+05], baseline over them 25.33 [22.46, 29.96]
+    single hours, without the training runs: median 35.5, 4.5 (day 8, 8 h) to 139.3 (day 7, 11 h)
+  accuracy of the chains: AC runs of the baseline 8.13e+06 [7.233e+06, 8.538e+06], of direct sampling 4.732e+07 [4.237e+07, 4.886e+07], of the chains 2.434e+05 [2.252e+05, 2.628e+05], with the training runs 2.643e+05 [2.46e+05, 2.836e+05]
+    direct sampling over the baseline 5.82 [5.55, 6.04]; direct sampling over the chains with the training runs 179.02 [162.28, 184.93]
+    BASELINE OVER THE CHAINS WITH THE TRAINING RUNS 30.76 [27.74, 32.31], without them 33.41 [30.03, 35.13]; with them, day 7 35.04 [30.99, 38.11], day 8 23.05 [19.98, 24.86]
+    single hours, without the training runs: median 34.2, 4.2 (day 8, 8 h) to 134.7 (day 7, 11 h)
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Best split for a 10% coefficient of variation: 4.5 to 20.8 runs of every pair (median 9.3), no run of a single branch at 28 of 45 hours
+The same number of runs for all outages: 10% coefficient of variation 2.851e+07 AC runs, 94.5 times the chains with the training runs; accuracy of the chains 2.982e+07 AC runs, 112.8 times the chains with the training runs
+The same split at all hours, 10 runs of a single branch for one of a pair: 10% coefficient of variation 1.015e+07 AC runs, 33.6 times the chains with the training runs; accuracy of the chains 9.784e+06 AC runs, 37.0 times the chains with the training runs
+The same split at all hours, 20 runs of a single branch for one of a pair: 10% coefficient of variation 9.848e+06 AC runs, 32.6 times the chains with the training runs; accuracy of the chains 9.341e+06 AC runs, 35.3 times the chains with the training runs
+The same split at all hours, 30 runs of a single branch for one of a pair: 10% coefficient of variation 1.026e+07 AC runs, 34.0 times the chains with the training runs; accuracy of the chains 9.665e+06 AC runs, 36.6 times the chains with the training runs
+One run of every outage at every hour: 782595 AC runs, 2.96 times those of the chains with the training runs; coefficient of variation of an hour 21% to 188%, median 33%, against 10.4% for the chains
+Processor time at the accuracy of the chains (core-hours, rough): direct sampling 24.58; baseline 7.54 (3.36 ms a run); a chain 5.50, of which AC runs 2.39 (35.3 ms a run), fast runs 1.58, and fits 1.53; training 1.04, of which AC runs 0.22; baseline over a chain with the training 1.15, direct sampling over a chain with the training 3.76; if only the AC runs took time, 2.90 and 9.45
+elapsed 18 s
+======================================================================================================================================================
+Every outage of one or two branches simulated, days 7 and 8, AC model, stage runs
+day 7: 120000 stored direct runs repeated, their 1060 losses above 100 MWh are identical
+day 7: 838860 new AC runs stored, 1270 s since the start (2 processes)
+day 8: 120000 stored direct runs repeated, their 1359 losses above 100 MWh are identical
+day 8: 876990 new AC runs stored, 2665 s since the start (2 processes)
+new AC runs: 1715850 in all, 38130 at every hour
+  all outages: both days 647 failures against 615.1 expected from the direct runs (standard error of the difference 20.0), p = 0.116; day 7 314 failures against 302.6 expected from the direct runs (standard error of the difference 14.3), p = 0.458; day 8 333 failures against 312.5 expected from the direct runs (standard error of the difference 13.9), p = 0.144
+    by hour: smallest p 0.045, chi-square 47.1 over 45 hours (p = 0.387)
+  pairs: both days 646 failures against 612.3 expected from the direct runs (standard error of the difference 19.9), p = 0.094; day 7 313 failures against 300.3 expected from the direct runs (standard error of the difference 14.2), p = 0.398; day 8 333 failures against 312.0 expected from the direct runs (standard error of the difference 13.9), p = 0.134
+  single branches: both days 1 failure against 2.8 expected from the direct runs (standard error of the difference 1.7), p = 0.450; day 7 1 failure against 2.3 expected from the direct runs (standard error of the difference 1.5), p = 0.635; day 8 0 failures against 0.5 expected from the direct runs (standard error of the difference 0.7), p = 1.000
+  sum of the 45 risks from the new runs over that from the direct runs 1.031 (standard error 0.035)
+  variance within the pairs, sum over the hours of S_g / q^2, from the new runs over that from the direct runs 0.976 (standard error 0.066)
+  AC runs for a 10% coefficient of variation from the new runs alone 7.027e+06. The square root of a variance from so few failures is too low on average, so this number is no test.
+elapsed 2683 s
+======================================================================================================================================================
+Every outage of one or two branches simulated, days 7 and 8, AC model, stage learning
+baselines that learn calculated and stored, 676 s
+Baselines that learn where to spend their runs
+  free knowledge from the direct runs of the other hours; at least one run of every outage; 10% coefficient of variation: AC runs 1.22e+06 [1.07e+06, 1.31e+06], over the chains with the training runs 4.04 [3.41, 4.69]
+  free knowledge from the direct runs of the other hours; at least one run of every outage; accuracy of the chains: AC runs 1.28e+06 [1.12e+06, 1.36e+06], over the chains with the training runs 4.83 [4.22, 5.17]
+  free knowledge from the direct runs of the other hours; no least number of runs; 10% coefficient of variation: AC runs 8.73e+05 [7.29e+05, 9.94e+05], over the chains with the training runs 2.89 [2.35, 3.48]
+  free knowledge from the direct runs of the other hours; no least number of runs; accuracy of the chains: AC runs 9.05e+05 [7.59e+05, 1.01e+06], over the chains with the training runs 3.43 [2.88, 3.82]
+  free knowledge also from half of the direct runs of the hour itself; at least one run of every outage; 10% coefficient of variation: AC runs 1.05e+06, over the chains with the training runs 3.48
+  free knowledge also from half of the direct runs of the hour itself; at least one run of every outage; accuracy of the chains: AC runs 1.09e+06, over the chains with the training runs 4.13
+  free knowledge also from half of the direct runs of the hour itself; no least number of runs; 10% coefficient of variation: AC runs 6.6e+05, over the chains with the training runs 2.19
+  free knowledge also from half of the direct runs of the hour itself; no least number of runs; accuracy of the chains: AC runs 6.5e+05, over the chains with the training runs 2.46
+  OWN RUNS ONLY, ALL COUNTED, first stage every outage; 10% coefficient of variation: AC runs 1.6e+06 [1.5e+06, 1.7e+06], over the chains with the training runs 5.30 [4.64, 6.06], day 7 7.29, day 8 3.36; if a failure does not raise the runs of other outages (no b) 2.7e+06, 8.93; standard deviation between the divisions into halves 4%
+  OWN RUNS ONLY, ALL COUNTED, first stage every outage; accuracy of the chains: AC runs 1.55e+06 [1.47e+06, 1.64e+06], over the chains with the training runs 5.86 [5.45, 6.30], day 7 7.14, day 8 4.00; if a failure does not raise the runs of other outages (no b) 2.61e+06, 9.87; standard deviation between the divisions into halves 4%; processor time 3.17 core-hours (7.4 ms a run), 0.48 times that of a chain with the training, 1.22 times if only the AC runs took time
+  OWN RUNS ONLY, ALL COUNTED, first stage 3,000 runs; 10% coefficient of variation: AC runs 1.38e+06 [1.28e+06, 1.49e+06], over the chains with the training runs 4.58 [4.03, 5.20], day 7 6.74, day 8 2.59; if a failure does not raise the runs of other outages (no b) 2.81e+06, 9.32; standard deviation between the divisions into halves 5%
+  OWN RUNS ONLY, ALL COUNTED, first stage 3,000 runs; accuracy of the chains: AC runs 1.34e+06 [1.27e+06, 1.42e+06], over the chains with the training runs 5.07 [4.76, 5.40], day 7 6.72, day 8 3.01; if a failure does not raise the runs of other outages (no b) 2.69e+06, 10.20; standard deviation between the divisions into halves 5%; processor time 3.19 core-hours (8.6 ms a run), 0.49 times that of a chain with the training, 1.22 times if only the AC runs took time
+elapsed 3359 s
+======================================================================================================================================================
+Every outage of one or two branches simulated, days 7 and 8, AC model, stage tables
+By hour: day, hour, threshold (MWh), direct failures (one branch, two), AC runs of the baseline with equal runs for a 10% coefficient of variation and for the accuracy of the chains, of the baselines that learn from their own runs for the accuracy of the chains (first stage: every outage, 3,000 runs), and of a chain; failures of the new AC runs and the number expected
+  7   0  1000     2  148    223449   247003     83709    77388     4787   14  11.4
+  7   1  1000     2  106    416384   386190     62206    58571     5102    8   7.5
+  7   2  1000     0  120    241592   196361     33794    40286     3951    9   8.0
+  7   3  1000     0  181    120697   109182     20864    16031     3223   15  12.1
+  7   4   750     0  303     78125   128420     25044    22110     4784   25  20.2
+  7   5   750     0  292     83879   132324     19853    12634     3980   25  20.0
+  7   6  1000     0  146    162304   221393     19245     8991     3228    8   9.5
+  7   7   750    33  342    157629   224211     55940    53227     3919   25  23.4
+  7   9  1250     1  135    269895   137049     30420    27975     6029    5  10.1
+  7  10  1500    23  190    306186   234278     84083    72318     4009   12  13.0
+  7  11  3750   171  415    154383   251913     64468    61476     1826   40  29.8
+  7  12  1750    39  136    498100   478833     96298   100311     4248   13   9.5
+  7  13  1500    16  148    399542   282359     44328    46060     5134    8  10.6
+  7  14  1250     4  183    249043   335171     52037    58291    14001    9  12.6
+  7  16  1250     0  103    324162   278454     34471    33131     6014    5   6.9
+  7  17  1250    25  236    140018   129467     51075    64231     4506   17  18.6
+  7  18  1500     0  180    151560   138293     30829    25861     5966   11  12.5
+  7  19  1500     0  279    109082   105688     28488    25196     6394   16  19.8
+  7  20  1500     1  202    210402   136570     25005    23508     5249   16  14.8
+  7  21  1500     0  199    172489   157632     23669    21510     3977   11  13.5
+  7  22  1500     0  136    206988   147805     19125    10513     4239   11   9.2
+  7  23  1500     0  140    135908   168726     20806    12048     4234   11   9.6
+  8   0   750     0  260     94905   116762     42924    40553     6596   23  18.0
+  8   1   500     0  216    141514   222314     53155    56582    20893   19  15.1
+  8   2   500    26  262    174668   221025     44335    39355     7500   17  18.8
+  8   3   750     0  101    139146   143126     23751    16168     8255    8   7.4
+  8   4   750     0  105     98416   127654     20020     9043     6594    9   8.0
+  8   5   500    35  260    195487   325573     41017    40142     8752   19  18.1
+  8   6   750     0  249     95861   116615     21295    10874     5398   22  17.9
+  8   7  1000     1  192    191448   217559     45621    48348     4138   11  12.3
+  8   8  1500     0  112    312599    50555     21831    19000    10061    5   7.1
+  8   9  1750     0  237    142433   107456     27902    20668     4699   12  15.2
+  8  10  2000     0  157    200657   115829     24878    19422     3097    7  11.3
+  8  11  2000     0  206    144559   103541     20346    11721     3068   14  14.2
+  8  12  3750     0  213    119925   126055     19371     8585     2956   13  14.9
+  8  13  2000     0  209    163008   195473     21400    13486     3463   18  13.4
+  8  14  1750     1  279    144491   118917     21891    15237     5995   20  18.7
+  8  15  1750     0  247    124305   103516     19207     9637     3200   14  16.6
+  8  16  1750     0  210    140054   117694     20038     9643     2706   17  15.3
+  8  17  1750     1  183    228439   198591     28057    22226     3870   12  12.4
+  8  18  1500     0  191    168141   152099     24195    18467     7498   17  12.9
+  8  19  1500     0  176    159629   109017     19991    11919     4825   13  12.3
+  8  20  1500     0  172    161281    78392     18355     7638     3084   14  11.5
+  8  21  1500     1  178    187459   169053     21153    11061     3241   19  12.6
+  8  22  1500     0  117    194396   224999     21580     8486     4682   10   8.3
+elapsed 3359 s

@@ -1,0 +1,139 @@
+2026-12-14 08:55, stage practice, 8 processes, program 331610cf9b826dd6c5ebe2d8527a3128bb9f90d7f80445210600be2f5898789c
+== operating point A: load 1.05, wind 1.0, solar 1.0 of the case file; load 70465 MW, gas and coal units 55457 MW
+base case: largest loading 0.618 of the trip limit, voltages 0.965 to 1.040 p.u., 168 of 392 regulated buses at a reactive limit
+  repetition 1: 200000 inputs, by class [187930, 7793, 3334, 943]; fast model 665 microseconds for an input; 39 s
+  repetition 2: 200000 inputs, by class [188177, 7714, 3225, 884]; fast model 677 microseconds for an input; 68 s
+  repetition 1, round 1: 520 AC runs, 70 failures; 88 s
+  repetition 2, round 1: 483 AC runs, 70 failures; 88 s
+  repetition 1, round 2: 643 AC runs, 293 failures; 129 s
+  repetition 2, round 2: 680 AC runs, 292 failures; 129 s
+  direct runs: block 1 of 1 stored, 104 s since the start of this stage
+1. Direct sampling: 20000 AC runs, 31 failures, risk 1.550e-03 (standard error 2.8e-04); 25.2 ms of processor time for one run, 229 ms for a failure
+   branches out: 2.56 on average, only the center line in 0.263 of the inputs; failures by number of branches out (1, 2, ...): [2, 7, 9, 8, 3, 1, 0, 0, 1]
+   failures found by a collapse 31, by the loss of separated parts and load shedding 0, by a numerical error 0; by number of topologies solved before the last one (0, 1, ...): [29, 1, 1]
+   runs without a failure: trips in 22, loss above 500 MWh in 7; center lines with a failure: 27
+2. Method: 2 repetitions with 200000 inputs; estimates 1.993e-03 2.393e-03
+   inputs by class (0 to 3) [188054, 7754, 3280, 914]; AC runs by class in round 1 [186, 81, 61, 174] and round 2 [0, 0, 194, 468]; failures [0.0, 0.5, 1.0, 68.5] and [0.0, 0.0, 1.0, 291.5]
+   AC runs of a repetition: 1164 (1164 to 1164), 5820 for a million inputs
+   coefficient of variation from the direct failures: 57.62% 57.20%; own value of the repetitions: 5.53% 21.34%
+3. AC runs of direct sampling with the same mean squared error: 1954. Ratio to the AC runs of the method: 1.7, 95% interval 0.7 to 65.8
+   mean weight of a failure: 102.178; part of the classes 0 to 3: 96.774 3.226 1.408 0.771
+4. Processor time of a repetition: 268 s (setup 5.2, draw 0.5, fast 134.2, ac 128.3, fit 0.1, choice 0.0); fast model 671 microseconds for an input
+   one direct run 25.2 ms from 2400 timed runs during the repetitions. Ratio of the processor times: 0.2, 95% interval 0.1 to 7.2
+5. Mean of the repetitions 2.193e-03 (standard error 6.3e-04), difference from direct sampling +41.5%, z = 0.93, p = 0.350
+   variance between the repetitions over the calculated one: 0.10 (p = 0.498)
+6. Direct failures by class (0 to 3): [3, 1, 4, 23]; share with the smallest probability 0.0968, 95% upper limit 0.2501
+   with a further kind of failure in class 0 that holds the share 0.09211 of the risk: ratio of AC runs 0.9, of processor times 0.1
+7. 2 direct failures have the center line alone, so these inputs cannot be omitted
+Outcome by the rules of the docstring
+   AC runs, above a hundredfold: no
+   processor time, falls by a larger factor than on the 118-bus system (4.4): no
+   processor time, above a tenfold: no
+   difference from direct sampling at the 1% level: no
+operating point A: 234 s
+== operating point B: load 0.95, wind 1.0, solar 1.0 of the case file; load 63754 MW, gas and coal units 48746 MW
+base case: largest loading 0.618 of the trip limit, voltages 0.983 to 1.053 p.u., 163 of 392 regulated buses at a reactive limit
+  repetition 1: 200000 inputs, by class [191578, 5370, 2567, 485]; fast model 651 microseconds for an input; 39 s
+  repetition 2: 200000 inputs, by class [191650, 5237, 2603, 510]; fast model 666 microseconds for an input; 69 s
+  repetition 1, round 1: 405 AC runs, 26 failures; 83 s
+  repetition 2, round 1: 400 AC runs, 26 failures; 83 s
+  repetition 1, round 2: 284 AC runs, 76 failures; 100 s
+  repetition 2, round 2: 318 AC runs, 85 failures; 100 s
+  direct runs: block 1 of 1 stored, 102 s since the start of this stage
+1. Direct sampling: 20000 AC runs, 9 failures, risk 4.500e-04 (standard error 1.5e-04); 24.8 ms of processor time for one run, 191 ms for a failure
+   branches out: 2.59 on average, only the center line in 0.258 of the inputs; failures by number of branches out (1, 2, ...): [0, 4, 3, 2]
+   failures found by a collapse 9, by the loss of separated parts and load shedding 0, by a numerical error 0; by number of topologies solved before the last one (0, 1, ...): [8, 1]
+   runs without a failure: trips in 16, loss above 500 MWh in 0; center lines with a failure: 8
+2. Method: 2 repetitions with 200000 inputs; estimates 6.275e-04 7.056e-04
+   inputs by class (0 to 3) [191614, 5304, 2585, 498]; AC runs by class in round 1 [198, 51, 56, 98] and round 2 [0, 0, 127, 174]; failures [0.0, 0.0, 0.0, 26.0] and [0.0, 0.0, 0.5, 80.0]
+   AC runs of a repetition: 704 (690 to 719), 3522 for a million inputs
+   coefficient of variation from the direct failures: 16.46% 14.46%; own value of the repetitions: 10.64% 16.73%
+3. AC runs of direct sampling with the same mean squared error: 92564. Ratio to the AC runs of the method: 131.4, 95% interval 74.5 to 272.6
+   mean weight of a failure: 2.160; part of the classes 0 to 3: 0.000 0.000 0.000 2.160
+4. Processor time of a repetition: 186 s (setup 5.2, draw 0.5, fast 131.7, ac 48.5, fit 0.1, choice 0.0); fast model 659 microseconds for an input
+   one direct run 24.4 ms from 2400 timed runs during the repetitions. Ratio of the processor times: 12.1, 95% interval 7.0 to 25.7
+5. Mean of the repetitions 6.665e-04 (standard error 4.9e-05), difference from direct sampling +48.1%, z = 1.37, p = 0.170
+   variance between the repetitions over the calculated one: 0.63 (p = 0.856)
+6. Direct failures by class (0 to 3): [0, 0, 0, 9]; share with the smallest probability 0.0000, 95% upper limit 0.3329
+   with a further kind of failure in class 0 that holds the share 0.28313 of the risk: ratio of AC runs 1.0, of processor times 0.1
+7. Against direct sampling that omits the inputs with the center line alone: ratio of AC runs 97.5, of processor times 9.0
+Outcome by the rules of the docstring
+   AC runs, above a hundredfold: in part
+   processor time, falls by a larger factor than on the 118-bus system (4.4): yes
+   processor time, above a tenfold: in part
+   difference from direct sampling at the 1% level: no
+operating point B: 203 s
+== operating point C: load 0.9, wind 1.0, solar 1.0 of the case file; load 60398 MW, gas and coal units 45391 MW
+base case: largest loading 0.617 of the trip limit, voltages 0.989 to 1.073 p.u., 174 of 392 regulated buses at a reactive limit
+  repetition 1: 200000 inputs, by class [188210, 7687, 3389, 714]; fast model 686 microseconds for an input; 38 s
+  repetition 2: 200000 inputs, by class [188067, 7747, 3470, 716]; fast model 698 microseconds for an input; 69 s
+  repetition 1, round 1: 462 AC runs, 18 failures; 84 s
+  repetition 2, round 1: 465 AC runs, 22 failures; 84 s
+  repetition 1, round 2: 355 AC runs, 64 failures; 100 s
+  repetition 2, round 2: 323 AC runs, 53 failures; 100 s
+  direct runs: block 1 of 1 stored, 104 s since the start of this stage
+1. Direct sampling: 20000 AC runs, 12 failures, risk 6.000e-04 (standard error 1.7e-04); 26.1 ms of processor time for one run, 357 ms for a failure
+   branches out: 2.57 on average, only the center line in 0.259 of the inputs; failures by number of branches out (1, 2, ...): [0, 5, 3, 1, 3]
+   failures found by a collapse 12, by the loss of separated parts and load shedding 0, by a numerical error 0; by number of topologies solved before the last one (0, 1, ...): [10, 1, 0, 1]
+   runs without a failure: trips in 13, loss above 500 MWh in 0; center lines with a failure: 12
+2. Method: 2 repetitions with 200000 inputs; estimates 5.888e-04 5.535e-04
+   inputs by class (0 to 3) [188138, 7717, 3430, 715]; AC runs by class in round 1 [180, 82, 62, 139] and round 2 [0, 0, 190, 150]; failures [0.0, 0.0, 0.5, 19.5] and [0.0, 0.0, 0.0, 58.5]
+   AC runs of a repetition: 804 (789 to 818), 4018 for a million inputs
+   coefficient of variation from the direct failures: 84.73% 84.81%; own value of the repetitions: 16.09% 17.93%
+3. AC runs of direct sampling with the same mean squared error: 2318. Ratio to the AC runs of the method: 2.9, 95% interval 0.7 to 244.5
+   mean weight of a failure: 86.242; part of the classes 0 to 3: 83.333 0.000 1.635 1.274
+4. Processor time of a repetition: 190 s (setup 5.2, draw 0.5, fast 138.4, ac 45.7, fit 0.1, choice 0.0); fast model 692 microseconds for an input
+   one direct run 25.9 ms from 2400 timed runs during the repetitions. Ratio of the processor times: 0.3, 95% interval 0.1 to 27.1
+5. Mean of the repetitions 5.712e-04 (standard error 3.6e-04), difference from direct sampling -4.8%, z = -0.07, p = 0.942
+   variance between the repetitions over the calculated one: 0.00 (p = 0.078)
+6. Direct failures by class (0 to 3): [1, 0, 1, 10]; share with the smallest probability 0.0833, 95% upper limit 0.3953
+   with a further kind of failure in class 0 that holds the share 0.22092 of the risk: ratio of AC runs 0.9, of processor times 0.1
+7. Against direct sampling that omits the inputs with the center line alone: ratio of AC runs 2.1, of processor times 0.2
+Outcome by the rules of the docstring
+   AC runs, above a hundredfold: no
+   processor time, falls by a larger factor than on the 118-bus system (4.4): no
+   processor time, above a tenfold: no
+   difference from direct sampling at the 1% level: no
+operating point C: 204 s
+== operating point D: load 0.95, wind 0.8, solar 0.0 of the case file; load 63754 MW, gas and coal units 50941 MW
+base case: largest loading 0.583 of the trip limit, voltages 0.987 to 1.074 p.u., 186 of 392 regulated buses at a reactive limit
+  repetition 1: 200000 inputs, by class [186964, 9646, 2991, 399]; fast model 647 microseconds for an input; 38 s
+  repetition 2: 200000 inputs, by class [186921, 9864, 2828, 387]; fast model 662 microseconds for an input; 67 s
+  repetition 1, round 1: 416 AC runs, 18 failures; 80 s
+  repetition 2, round 1: 417 AC runs, 33 failures; 80 s
+  repetition 1, round 2: 353 AC runs, 77 failures; 98 s
+  repetition 2, round 2: 291 AC runs, 77 failures; 98 s
+  direct runs: block 1 of 1 stored, 102 s since the start of this stage
+1. Direct sampling: 20000 AC runs, 15 failures, risk 7.500e-04 (standard error 1.9e-04); 24.6 ms of processor time for one run, 191 ms for a failure
+   branches out: 2.57 on average, only the center line in 0.264 of the inputs; failures by number of branches out (1, 2, ...): [0, 3, 4, 5, 2, 0, 0, 0, 1]
+   failures found by a collapse 15, by the loss of separated parts and load shedding 0, by a numerical error 0; by number of topologies solved before the last one (0, 1, ...): [13, 2]
+   runs without a failure: trips in 15, loss above 500 MWh in 0; center lines with a failure: 14
+2. Method: 2 repetitions with 200000 inputs; estimates 5.613e-04 5.701e-04
+   inputs by class (0 to 3) [186942, 9755, 2910, 393]; AC runs by class in round 1 [182, 104, 50, 81] and round 2 [0, 0, 169, 153]; failures [0.0, 0.0, 0.5, 25.0] and [0.0, 0.0, 0.0, 77.0]
+   AC runs of a repetition: 740 (709 to 770), 3698 for a million inputs
+   coefficient of variation from the direct failures: 10.09% 10.60%; own value of the repetitions: 11.27% 9.83%
+3. AC runs of direct sampling with the same mean squared error: 124499. Ratio to the AC runs of the method: 168.4, 95% interval 116.5 to 258.2
+   mean weight of a failure: 1.606; part of the classes 0 to 3: 0.000 0.000 0.000 1.606
+4. Processor time of a repetition: 188 s (setup 5.2, draw 0.5, fast 131.0, ac 51.1, fit 0.1, choice 0.0); fast model 655 microseconds for an input
+   one direct run 24.5 ms from 2400 timed runs during the repetitions. Ratio of the processor times: 16.2, 95% interval 10.8 to 24.0
+5. Mean of the repetitions 5.657e-04 (standard error 5.5e-05), difference from direct sampling -24.6%, z = -0.92, p = 0.360
+   variance between the repetitions over the calculated one: 0.01 (p = 0.127)
+6. Direct failures by class (0 to 3): [0, 0, 0, 15]; share with the smallest probability 0.0000, 95% upper limit 0.1997
+   with a further kind of failure in class 0 that holds the share 0.18104 of the risk: ratio of AC runs 1.5, of processor times 0.1
+7. Against direct sampling that omits the inputs with the center line alone: ratio of AC runs 123.9, of processor times 11.9
+Outcome by the rules of the docstring
+   AC runs, above a hundredfold: yes
+   processor time, falls by a larger factor than on the 118-bus system (4.4): yes
+   processor time, above a tenfold: yes
+   difference from direct sampling at the 1% level: no
+operating point D: 201 s
+stage practice, program 331610cf9b826dd6c5ebe2d8527a3128bb9f90d7f80445210600be2f5898789c
+Summary: operating point, risk, direct failures, ratio of the AC runs (95% interval), ratio of the processor times (95% interval), coefficient of variation, difference (z)
+  A (1.05, 1.0, 1.0): 1.55e-03, 31, 2 (1 to 66), 0.2 (0.1 to 7.2), 57.4%, +41.5% (+0.93); above a hundredfold: no; above a tenfold: no; direct failures by class [3, 1, 4, 23]
+  B (0.95, 1.0, 1.0): 4.50e-04, 9, 131 (75 to 273), 12.1 (7.0 to 25.7), 15.5%, +48.1% (+1.37); above a hundredfold: in part; above a tenfold: in part; direct failures by class [0, 0, 0, 9]
+  C (0.9, 1.0, 1.0): 6.00e-04, 12, 3 (1 to 244), 0.3 (0.1 to 27.1), 84.8%, -4.8% (-0.07); above a hundredfold: no; above a tenfold: no; direct failures by class [1, 0, 1, 10]
+  D (0.95, 0.8, 0.0): 7.50e-04, 15, 168 (117 to 258), 16.2 (10.8 to 24.0), 10.3%, -24.6% (-0.92); above a hundredfold: yes; above a tenfold: yes; direct failures by class [0, 0, 0, 15]
+The saving carries over to all four operating points: no
+Bias, four operating points together: chi-square 3.60 with 4 degrees of freedom, p = 0.463; a difference at the 1% level: no
+With the 643000 design runs, one repetition at each of the five operating points: 1794930 direct runs against 653998 AC runs, 2.7 times fewer
+exit 0

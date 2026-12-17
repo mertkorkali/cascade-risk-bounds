@@ -1,0 +1,333 @@
+2026-12-15 00:26, stage test, 18 processes, program 8de6a2992604e0892abc2799f69e203f1f6d15b2ba184b7c0b86ec48a38fa6a9, operating points dd9caaec3b6296f81efff78b11c625a45112c3ff2bc6b08e601e1cf0bd5e04d0
+== operating point P1: load 1.04, wind 0.9, solar 0.5 of the case file; load 69794 MW, gas and coal units 55884 MW, wind and solar units 8267 MW
+base case: largest loading 0.611 of the trip limit, voltages 0.966 to 1.051 p.u., 173 of 392 regulated buses at a reactive limit
+  repetition 1: 2000000 inputs, by class [1875138, 88010, 26865, 9987], 342254 solved on the whole network; 10477 AC runs chosen; fast model 706 microseconds for an input; 103 s
+  repetition 2: 2000000 inputs, by class [1875211, 87820, 27066, 9903], 342239 solved on the whole network; 10363 AC runs chosen; fast model 721 microseconds for an input; 188 s
+  repetition 3: 2000000 inputs, by class [1875654, 87374, 27166, 9806], 341094 solved on the whole network; 10415 AC runs chosen; fast model 719 microseconds for an input; 272 s
+  repetition 4: 2000000 inputs, by class [1875697, 87331, 26934, 10038], 341977 solved on the whole network; 10602 AC runs chosen; fast model 713 microseconds for an input; 352 s
+  repetition 1: 10477 AC runs, 3444 failures; 622 s
+  repetition 2: 10363 AC runs, 3419 failures; 622 s
+  repetition 3: 10415 AC runs, 3467 failures; 622 s
+  repetition 4: 10602 AC runs, 3490 failures; 622 s
+  direct runs: block 1 of 30 stored, 67 s since the start of this stage
+  direct runs: block 2 of 30 stored, 133 s since the start of this stage
+  direct runs: block 3 of 30 stored, 199 s since the start of this stage
+  direct runs: block 4 of 30 stored, 264 s since the start of this stage
+  direct runs: block 5 of 30 stored, 329 s since the start of this stage
+  direct runs: block 6 of 30 stored, 395 s since the start of this stage
+  direct runs: block 7 of 30 stored, 460 s since the start of this stage
+  direct runs: block 8 of 30 stored, 526 s since the start of this stage
+  direct runs: block 9 of 30 stored, 591 s since the start of this stage
+  direct runs: block 10 of 30 stored, 657 s since the start of this stage
+  direct runs: block 11 of 30 stored, 723 s since the start of this stage
+  direct runs: block 12 of 30 stored, 788 s since the start of this stage
+  direct runs: block 13 of 30 stored, 852 s since the start of this stage
+  direct runs: block 14 of 30 stored, 918 s since the start of this stage
+  direct runs: block 15 of 30 stored, 983 s since the start of this stage
+  direct runs: block 16 of 30 stored, 1049 s since the start of this stage
+  direct runs: block 17 of 30 stored, 1115 s since the start of this stage
+  direct runs: block 18 of 30 stored, 1180 s since the start of this stage
+  direct runs: block 19 of 30 stored, 1246 s since the start of this stage
+  direct runs: block 20 of 30 stored, 1312 s since the start of this stage
+  direct runs: block 21 of 30 stored, 1377 s since the start of this stage
+  direct runs: block 22 of 30 stored, 1442 s since the start of this stage
+  direct runs: block 23 of 30 stored, 1508 s since the start of this stage
+  direct runs: block 24 of 30 stored, 1574 s since the start of this stage
+  direct runs: block 25 of 30 stored, 1640 s since the start of this stage
+  direct runs: block 26 of 30 stored, 1705 s since the start of this stage
+  direct runs: block 27 of 30 stored, 1771 s since the start of this stage
+  direct runs: block 28 of 30 stored, 1837 s since the start of this stage
+  direct runs: block 29 of 30 stored, 1901 s since the start of this stage
+  direct runs: block 30 of 30 stored, 1968 s since the start of this stage
+1. Direct sampling: 1500000 AC runs, 2580 failures, risk 1.720e-03 (standard error 3.4e-05); 23.5 ms of processor time for one run, 195 ms for a failure
+   branches out: 2.57 on average, only the center line in 0.261 of the inputs; failures by number of branches out (1, 2, ...): [46, 695, 778, 556, 290, 136, 48, 18, 6, 5, 2]
+   failures found by a collapse 2567, by the loss of separated parts and load shedding 13, by a numerical error 0; by number of topologies solved before the last one (0, 1, ...): [2276, 251, 29, 6, 3, 2, 1, 10, 2]
+   runs without a failure: trips in 1551, loss above 500 MWh in 115; center lines with a failure: 610
+2. Method: 4 repetitions with 2000000 inputs; estimates 1.754e-03 1.730e-03 1.756e-03 1.773e-03
+   inputs by class (0 to 3) [1875425, 87634, 27008, 9934]; AC runs by class in round 1 [1895, 876, 0, 0] and round 2 [0, 0, 1328, 6364]; failures [0.0, 0.0, 0.0, 0.0] and [0.0, 0.0, 0.5, 3454.5]
+   AC runs of a repetition: 10465 (10364 to 10603), 5233 for a million inputs
+   coefficient of variation from the direct failures: 2.76% 2.76% 2.76% 2.76%; own value of the repetitions: 1.79% 1.72% 1.71% 1.78%
+3. AC runs of direct sampling with the same mean squared error: 762663. Ratio to the AC runs of the method: 72.9, 95% interval 41.7 to 176.1
+   mean weight of a failure: 2.620; part of the classes 0 to 3: 1.550 0.039 0.016 1.015
+4. Processor time of a repetition: 2522 s (setup 4.9, draw 3.9, fast 1429.3, choice 0.4, ac 1083.5); fast model 715 microseconds for an input
+   one direct run 23.9 ms from 24000 timed runs during the repetitions. Ratio of the processor times: 7.2, 95% interval 4.1 to 17.4
+5. Mean of the repetitions 1.753e-03 (standard error 2.4e-05), difference from direct sampling +1.9%, z = 0.80, p = 0.423
+   variance between the repetitions over the calculated one: 0.14 (p = 0.127)
+6. Direct failures by class (0 to 3): [4, 1, 2, 2573]; share with the smallest probability 0.0016, 95% upper limit 0.0035
+   with a further kind of failure in class 0 that holds the share 0.00116 of the risk: ratio of AC runs 50.5, of processor times 5.0
+7. 46 direct failures have the center line alone, so these inputs cannot be omitted
+Outcome by the rules of the docstring
+   AC runs, above a hundredfold: no
+   processor time, falls by a larger factor than on the 118-bus system (4.4): in part
+   processor time, above a tenfold: no
+   difference from direct sampling at the 1% level: no
+Inputs solved on the whole network: 17.1%. AC runs for the system-wide measure: none
+operating point P1: 2592 s
+== operating point P2: load 1.02, wind 0.8, solar 1.0 of the case file; load 68451 MW, gas and coal units 55237 MW, wind and solar units 7572 MW
+base case: largest loading 0.602 of the trip limit, voltages 0.970 to 1.070 p.u., 181 of 392 regulated buses at a reactive limit
+  repetition 1: 2000000 inputs, by class [1906140, 61916, 24897, 7047], 277226 solved on the whole network; 8674 AC runs chosen; fast model 639 microseconds for an input; 94 s
+  repetition 2: 2000000 inputs, by class [1906023, 61548, 25231, 7198], 277369 solved on the whole network; 8850 AC runs chosen; fast model 602 microseconds for an input; 166 s
+  repetition 3: 2000000 inputs, by class [1906608, 61259, 25019, 7114], 277087 solved on the whole network; 8656 AC runs chosen; fast model 608 microseconds for an input; 238 s
+  repetition 4: 2000000 inputs, by class [1906330, 61355, 24939, 7376], 277435 solved on the whole network; 8888 AC runs chosen; fast model 602 microseconds for an input; 307 s
+  repetition 1: 8674 AC runs, 2178 failures; 519 s
+  repetition 2: 8850 AC runs, 2283 failures; 519 s
+  repetition 3: 8656 AC runs, 2183 failures; 519 s
+  repetition 4: 8888 AC runs, 2272 failures; 519 s
+  direct runs: block 1 of 30 stored, 67 s since the start of this stage
+  direct runs: block 2 of 30 stored, 135 s since the start of this stage
+  direct runs: block 3 of 30 stored, 202 s since the start of this stage
+  direct runs: block 4 of 30 stored, 269 s since the start of this stage
+  direct runs: block 5 of 30 stored, 336 s since the start of this stage
+  direct runs: block 6 of 30 stored, 404 s since the start of this stage
+  direct runs: block 7 of 30 stored, 471 s since the start of this stage
+  direct runs: block 8 of 30 stored, 537 s since the start of this stage
+  direct runs: block 9 of 30 stored, 605 s since the start of this stage
+  direct runs: block 10 of 30 stored, 671 s since the start of this stage
+  direct runs: block 11 of 30 stored, 738 s since the start of this stage
+  direct runs: block 12 of 30 stored, 804 s since the start of this stage
+  direct runs: block 13 of 30 stored, 871 s since the start of this stage
+  direct runs: block 14 of 30 stored, 938 s since the start of this stage
+  direct runs: block 15 of 30 stored, 1006 s since the start of this stage
+  direct runs: block 16 of 30 stored, 1073 s since the start of this stage
+  direct runs: block 17 of 30 stored, 1140 s since the start of this stage
+  direct runs: block 18 of 30 stored, 1208 s since the start of this stage
+  direct runs: block 19 of 30 stored, 1275 s since the start of this stage
+  direct runs: block 20 of 30 stored, 1341 s since the start of this stage
+  direct runs: block 21 of 30 stored, 1409 s since the start of this stage
+  direct runs: block 22 of 30 stored, 1476 s since the start of this stage
+  direct runs: block 23 of 30 stored, 1543 s since the start of this stage
+  direct runs: block 24 of 30 stored, 1611 s since the start of this stage
+  direct runs: block 25 of 30 stored, 1678 s since the start of this stage
+  direct runs: block 26 of 30 stored, 1745 s since the start of this stage
+  direct runs: block 27 of 30 stored, 1812 s since the start of this stage
+  direct runs: block 28 of 30 stored, 1878 s since the start of this stage
+  direct runs: block 29 of 30 stored, 1946 s since the start of this stage
+  direct runs: block 30 of 30 stored, 2012 s since the start of this stage
+1. Direct sampling: 1500000 AC runs, 1707 failures, risk 1.138e-03 (standard error 2.8e-05); 24.0 ms of processor time for one run, 192 ms for a failure
+   branches out: 2.57 on average, only the center line in 0.261 of the inputs; failures by number of branches out (1, 2, ...): [5, 463, 527, 342, 218, 82, 39, 21, 6, 4]
+   failures found by a collapse 1695, by the loss of separated parts and load shedding 12, by a numerical error 0; by number of topologies solved before the last one (0, 1, ...): [1428, 241, 19, 5, 5, 2, 2, 4, 0, 1]
+   runs without a failure: trips in 1515, loss above 500 MWh in 29; center lines with a failure: 454
+2. Method: 4 repetitions with 2000000 inputs; estimates 1.098e-03 1.149e-03 1.098e-03 1.142e-03
+   inputs by class (0 to 3) [1906275, 61520, 25022, 7184]; AC runs by class in round 1 [1910, 626, 0, 0] and round 2 [0, 0, 1230, 5001]; failures [0.0, 0.0, 0.0, 0.0] and [0.0, 0.0, 0.0, 2229.0]
+   AC runs of a repetition: 8768 (8657 to 8889), 4384 for a million inputs
+   coefficient of variation from the direct failures: 2.67% 2.67% 2.67% 2.67%; own value of the repetitions: 2.15% 2.10% 2.15% 2.10%
+3. AC runs of direct sampling with the same mean squared error: 1229885. Ratio to the AC runs of the method: 140.3, 95% interval 67.3 to 225.6
+   mean weight of a failure: 1.625; part of the classes 0 to 3: 0.586 0.000 0.023 1.016
+4. Processor time of a repetition: 2054 s (setup 4.9, draw 3.9, fast 1225.8, choice 0.3, ac 819.0); fast model 613 microseconds for an input
+   one direct run 24.4 ms from 24000 timed runs during the repetitions. Ratio of the processor times: 14.6, 95% interval 7.0 to 23.6
+5. Mean of the repetitions 1.122e-03 (standard error 1.5e-05), difference from direct sampling -1.4%, z = -0.51, p = 0.607
+   variance between the repetitions over the calculated one: 0.82 (p = 0.969)
+6. Direct failures by class (0 to 3): [1, 0, 2, 1704]; share with the smallest probability 0.0006, 95% upper limit 0.0028
+   with a further kind of failure in class 0 that holds the share 0.00175 of the risk: ratio of AC runs 67.5, of processor times 7.0
+7. 5 direct failures have the center line alone, so these inputs cannot be omitted
+Outcome by the rules of the docstring
+   AC runs, above a hundredfold: in part
+   processor time, falls by a larger factor than on the 118-bus system (4.4): yes
+   processor time, above a tenfold: in part
+   difference from direct sampling at the 1% level: no
+Inputs solved on the whole network: 13.9%. AC runs for the system-wide measure: none
+operating point P2: 2534 s
+== operating point P3: load 0.97, wind 1.0, solar 0.0 of the case file; load 65096 MW, gas and coal units 50491 MW, wind and solar units 8962 MW
+base case: largest loading 0.618 of the trip limit, voltages 0.980 to 1.044 p.u., 164 of 392 regulated buses at a reactive limit
+  repetition 1: 2000000 inputs, by class [1891025, 70525, 30309, 8141], 389556 solved on the whole network; 7752 AC runs chosen; fast model 765 microseconds for an input; 106 s
+  repetition 2: 2000000 inputs, by class [1890819, 70702, 30467, 8012], 389707 solved on the whole network; 7737 AC runs chosen; fast model 773 microseconds for an input; 198 s
+  repetition 3: 2000000 inputs, by class [1890798, 70873, 30136, 8193], 390796 solved on the whole network; 7767 AC runs chosen; fast model 779 microseconds for an input; 289 s
+  repetition 4: 2000000 inputs, by class [1891239, 70467, 30169, 8125], 389048 solved on the whole network; 7718 AC runs chosen; fast model 773 microseconds for an input; 375 s
+  repetition 1: 7752 AC runs, 1452 failures; 520 s
+  repetition 2: 7737 AC runs, 1476 failures; 520 s
+  repetition 3: 7767 AC runs, 1490 failures; 520 s
+  repetition 4: 7718 AC runs, 1485 failures; 520 s
+  direct runs: block 1 of 30 stored, 63 s since the start of this stage
+  direct runs: block 2 of 30 stored, 125 s since the start of this stage
+  direct runs: block 3 of 30 stored, 186 s since the start of this stage
+  direct runs: block 4 of 30 stored, 249 s since the start of this stage
+  direct runs: block 5 of 30 stored, 310 s since the start of this stage
+  direct runs: block 6 of 30 stored, 373 s since the start of this stage
+  direct runs: block 7 of 30 stored, 435 s since the start of this stage
+  direct runs: block 8 of 30 stored, 496 s since the start of this stage
+  direct runs: block 9 of 30 stored, 559 s since the start of this stage
+  direct runs: block 10 of 30 stored, 622 s since the start of this stage
+  direct runs: block 11 of 30 stored, 683 s since the start of this stage
+  direct runs: block 12 of 30 stored, 745 s since the start of this stage
+  direct runs: block 13 of 30 stored, 806 s since the start of this stage
+  direct runs: block 14 of 30 stored, 868 s since the start of this stage
+  direct runs: block 15 of 30 stored, 929 s since the start of this stage
+  direct runs: block 16 of 30 stored, 990 s since the start of this stage
+  direct runs: block 17 of 30 stored, 1051 s since the start of this stage
+  direct runs: block 18 of 30 stored, 1113 s since the start of this stage
+  direct runs: block 19 of 30 stored, 1174 s since the start of this stage
+  direct runs: block 20 of 30 stored, 1236 s since the start of this stage
+  direct runs: block 21 of 30 stored, 1297 s since the start of this stage
+  direct runs: block 22 of 30 stored, 1358 s since the start of this stage
+  direct runs: block 23 of 30 stored, 1420 s since the start of this stage
+  direct runs: block 24 of 30 stored, 1482 s since the start of this stage
+  direct runs: block 25 of 30 stored, 1542 s since the start of this stage
+  direct runs: block 26 of 30 stored, 1604 s since the start of this stage
+  direct runs: block 27 of 30 stored, 1665 s since the start of this stage
+  direct runs: block 28 of 30 stored, 1727 s since the start of this stage
+  direct runs: block 29 of 30 stored, 1788 s since the start of this stage
+  direct runs: block 30 of 30 stored, 1849 s since the start of this stage
+1. Direct sampling: 1500000 AC runs, 1181 failures, risk 7.873e-04 (standard error 2.3e-05); 22.1 ms of processor time for one run, 191 ms for a failure
+   branches out: 2.57 on average, only the center line in 0.261 of the inputs; failures by number of branches out (1, 2, ...): [1, 351, 368, 225, 122, 64, 28, 12, 6, 4]
+   failures found by a collapse 1181, by the loss of separated parts and load shedding 0, by a numerical error 0; by number of topologies solved before the last one (0, 1, ...): [881, 245, 51, 3, 1]
+   runs without a failure: trips in 1293, loss above 500 MWh in 1; center lines with a failure: 296
+2. Method: 4 repetitions with 2000000 inputs; estimates 7.438e-04 7.545e-04 7.617e-04 7.537e-04
+   inputs by class (0 to 3) [1890970, 70642, 30270, 8118]; AC runs by class in round 1 [1874, 730, 0, 0] and round 2 [0, 0, 1550, 3589]; failures [0.0, 0.0, 0.0, 0.0] and [0.0, 0.0, 0.2, 1475.5]
+   AC runs of a repetition: 7744 (7719 to 7768), 3872 for a million inputs
+   coefficient of variation from the direct failures: 2.65% 2.65% 2.65% 2.65%; own value of the repetitions: 2.93% 2.65% 2.65% 2.63%
+3. AC runs of direct sampling with the same mean squared error: 1813213. Ratio to the AC runs of the method: 234.1, 95% interval 218.6 to 247.0
+   mean weight of a failure: 1.103; part of the classes 0 to 3: 0.000 0.000 0.051 1.052
+4. Processor time of a repetition: 2105 s (setup 4.9, draw 3.9, fast 1545.1, choice 0.4, ac 551.1); fast model 773 microseconds for an input
+   one direct run 22.6 ms from 24000 timed runs during the repetitions. Ratio of the processor times: 19.5, 95% interval 18.1 to 20.6
+5. Mean of the repetitions 7.534e-04 (standard error 1.0e-05), difference from direct sampling -4.3%, z = -1.35, p = 0.178
+   variance between the repetitions over the calculated one: 0.12 (p = 0.109)
+6. Direct failures by class (0 to 3): [0, 0, 3, 1178]; share with the smallest probability 0.0000, 95% upper limit 0.0025
+   with a further kind of failure in class 0 that holds the share 0.00253 of the risk: ratio of AC runs 71.0, of processor times 5.9
+7. 1 direct failures have the center line alone, so these inputs cannot be omitted
+Outcome by the rules of the docstring
+   AC runs, above a hundredfold: yes
+   processor time, falls by a larger factor than on the 118-bus system (4.4): yes
+   processor time, above a tenfold: yes
+   difference from direct sampling at the 1% level: no
+Inputs solved on the whole network: 19.5%. AC runs for the system-wide measure: none
+operating point P3: 2371 s
+== operating point P4: load 0.93, wind 0.9, solar 0.0 of the case file; load 62412 MW, gas and coal units 48703 MW, wind and solar units 8066 MW
+base case: largest loading 0.581 of the trip limit, voltages 0.991 to 1.061 p.u., 179 of 392 regulated buses at a reactive limit
+  repetition 1: 2000000 inputs, by class [1870336, 90309, 30505, 8850], 357682 solved on the whole network; 8203 AC runs chosen; fast model 769 microseconds for an input; 107 s
+  repetition 2: 2000000 inputs, by class [1870213, 90512, 30409, 8866], 357496 solved on the whole network; 8220 AC runs chosen; fast model 781 microseconds for an input; 201 s
+  repetition 3: 2000000 inputs, by class [1870961, 89850, 30347, 8842], 356726 solved on the whole network; 8241 AC runs chosen; fast model 785 microseconds for an input; 293 s
+  repetition 4: 2000000 inputs, by class [1870753, 89924, 30276, 9047], 357426 solved on the whole network; 8275 AC runs chosen; fast model 779 microseconds for an input; 381 s
+  repetition 1: 8203 AC runs, 1081 failures; 525 s
+  repetition 2: 8220 AC runs, 1197 failures; 525 s
+  repetition 3: 8241 AC runs, 1175 failures; 525 s
+  repetition 4: 8275 AC runs, 1157 failures; 525 s
+  direct runs: block 1 of 30 stored, 73 s since the start of this stage
+  direct runs: block 2 of 30 stored, 144 s since the start of this stage
+  direct runs: block 3 of 30 stored, 214 s since the start of this stage
+  direct runs: block 4 of 30 stored, 286 s since the start of this stage
+  direct runs: block 5 of 30 stored, 356 s since the start of this stage
+  direct runs: block 6 of 30 stored, 427 s since the start of this stage
+  direct runs: block 7 of 30 stored, 497 s since the start of this stage
+  direct runs: block 8 of 30 stored, 569 s since the start of this stage
+  direct runs: block 9 of 30 stored, 640 s since the start of this stage
+  direct runs: block 10 of 30 stored, 711 s since the start of this stage
+  direct runs: block 11 of 30 stored, 782 s since the start of this stage
+  direct runs: block 12 of 30 stored, 853 s since the start of this stage
+  direct runs: block 13 of 30 stored, 924 s since the start of this stage
+  direct runs: block 14 of 30 stored, 995 s since the start of this stage
+  direct runs: block 15 of 30 stored, 1066 s since the start of this stage
+  direct runs: block 16 of 30 stored, 1138 s since the start of this stage
+  direct runs: block 17 of 30 stored, 1209 s since the start of this stage
+  direct runs: block 18 of 30 stored, 1283 s since the start of this stage
+  direct runs: block 19 of 30 stored, 1353 s since the start of this stage
+  direct runs: block 20 of 30 stored, 1425 s since the start of this stage
+  direct runs: block 21 of 30 stored, 1495 s since the start of this stage
+  direct runs: block 22 of 30 stored, 1567 s since the start of this stage
+  direct runs: block 23 of 30 stored, 1637 s since the start of this stage
+  direct runs: block 24 of 30 stored, 1709 s since the start of this stage
+  direct runs: block 25 of 30 stored, 1780 s since the start of this stage
+  direct runs: block 26 of 30 stored, 1851 s since the start of this stage
+  direct runs: block 27 of 30 stored, 1922 s since the start of this stage
+  direct runs: block 28 of 30 stored, 1992 s since the start of this stage
+  direct runs: block 29 of 30 stored, 2064 s since the start of this stage
+  direct runs: block 30 of 30 stored, 2135 s since the start of this stage
+1. Direct sampling: 1500000 AC runs, 876 failures, risk 5.840e-04 (standard error 2.0e-05); 25.5 ms of processor time for one run, 190 ms for a failure
+   branches out: 2.57 on average, only the center line in 0.261 of the inputs; failures by number of branches out (1, 2, ...): [2, 227, 269, 165, 105, 53, 34, 15, 5, 0, 1]
+   failures found by a collapse 876, by the loss of separated parts and load shedding 0, by a numerical error 0; by number of topologies solved before the last one (0, 1, ...): [741, 92, 37, 5, 1]
+   runs without a failure: trips in 1099, loss above 500 MWh in 3; center lines with a failure: 271
+2. Method: 4 repetitions with 2000000 inputs; estimates 5.514e-04 6.095e-04 6.029e-04 5.879e-04
+   inputs by class (0 to 3) [1870566, 90149, 30384, 8901]; AC runs by class in round 1 [1860, 893, 0, 0] and round 2 [0, 0, 1517, 3966]; failures [0.0, 0.0, 0.0, 0.0] and [0.0, 0.0, 0.0, 1152.5]
+   AC runs of a repetition: 8236 (8204 to 8276), 4118 for a million inputs
+   coefficient of variation from the direct failures: 3.06% 3.06% 3.06% 3.06%; own value of the repetitions: 3.10% 2.92% 3.01% 2.97%
+3. AC runs of direct sampling with the same mean squared error: 1830281. Ratio to the AC runs of the method: 222.2, 95% interval 208.1 to 233.2
+   mean weight of a failure: 1.093; part of the classes 0 to 3: 0.000 0.000 0.023 1.070
+4. Processor time of a repetition: 2110 s (setup 4.9, draw 3.9, fast 1557.1, choice 0.4, ac 543.7); fast model 779 microseconds for an input
+   one direct run 26.3 ms from 24000 timed runs during the repetitions. Ratio of the processor times: 22.8, 95% interval 21.2 to 24.0
+5. Mean of the repetitions 5.879e-04 (standard error 8.9e-06), difference from direct sampling +0.7%, z = 0.18, p = 0.857
+   variance between the repetitions over the calculated one: 2.12 (p = 0.191)
+6. Direct failures by class (0 to 3): [0, 0, 1, 875]; share with the smallest probability 0.0000, 95% upper limit 0.0034
+   with a further kind of failure in class 0 that holds the share 0.00341 of the risk: ratio of AC runs 53.9, of processor times 5.5
+7. 2 direct failures have the center line alone, so these inputs cannot be omitted
+Outcome by the rules of the docstring
+   AC runs, above a hundredfold: yes
+   processor time, falls by a larger factor than on the 118-bus system (4.4): yes
+   processor time, above a tenfold: yes
+   difference from direct sampling at the 1% level: no
+Inputs solved on the whole network: 17.9%. AC runs for the system-wide measure: none
+operating point P4: 2662 s
+== operating point P5: load 0.92, wind 1.0, solar 1.0 of the case file; load 61740 MW, gas and coal units 46733 MW, wind and solar units 9364 MW
+base case: largest loading 0.617 of the trip limit, voltages 0.986 to 1.065 p.u., 166 of 392 regulated buses at a reactive limit
+  repetition 1: 2000000 inputs, by class [1831305, 110304, 46787, 11604], 422986 solved on the whole network; 9527 AC runs chosen; fast model 846 microseconds for an input; 115 s
+  repetition 2: 2000000 inputs, by class [1831379, 110619, 46534, 11468], 422351 solved on the whole network; 9503 AC runs chosen; fast model 856 microseconds for an input; 215 s
+  repetition 3: 2000000 inputs, by class [1832253, 109929, 46086, 11732], 421343 solved on the whole network; 9546 AC runs chosen; fast model 862 microseconds for an input; 316 s
+  repetition 4: 2000000 inputs, by class [1831251, 110396, 46645, 11708], 422667 solved on the whole network; 9601 AC runs chosen; fast model 855 microseconds for an input; 414 s
+  repetition 1: 9527 AC runs, 1144 failures; 565 s
+  repetition 2: 9503 AC runs, 1177 failures; 565 s
+  repetition 3: 9546 AC runs, 1162 failures; 565 s
+  repetition 4: 9601 AC runs, 1098 failures; 565 s
+  direct runs: block 1 of 30 stored, 68 s since the start of this stage
+  direct runs: block 2 of 30 stored, 134 s since the start of this stage
+  direct runs: block 3 of 30 stored, 201 s since the start of this stage
+  direct runs: block 4 of 30 stored, 267 s since the start of this stage
+  direct runs: block 5 of 30 stored, 334 s since the start of this stage
+  direct runs: block 6 of 30 stored, 400 s since the start of this stage
+  direct runs: block 7 of 30 stored, 468 s since the start of this stage
+  direct runs: block 8 of 30 stored, 534 s since the start of this stage
+  direct runs: block 9 of 30 stored, 600 s since the start of this stage
+  direct runs: block 10 of 30 stored, 667 s since the start of this stage
+  direct runs: block 11 of 30 stored, 734 s since the start of this stage
+  direct runs: block 12 of 30 stored, 799 s since the start of this stage
+  direct runs: block 13 of 30 stored, 867 s since the start of this stage
+  direct runs: block 14 of 30 stored, 933 s since the start of this stage
+  direct runs: block 15 of 30 stored, 999 s since the start of this stage
+  direct runs: block 16 of 30 stored, 1066 s since the start of this stage
+  direct runs: block 17 of 30 stored, 1133 s since the start of this stage
+  direct runs: block 18 of 30 stored, 1199 s since the start of this stage
+  direct runs: block 19 of 30 stored, 1266 s since the start of this stage
+  direct runs: block 20 of 30 stored, 1332 s since the start of this stage
+  direct runs: block 21 of 30 stored, 1400 s since the start of this stage
+  direct runs: block 22 of 30 stored, 1466 s since the start of this stage
+  direct runs: block 23 of 30 stored, 1532 s since the start of this stage
+  direct runs: block 24 of 30 stored, 1599 s since the start of this stage
+  direct runs: block 25 of 30 stored, 1666 s since the start of this stage
+  direct runs: block 26 of 30 stored, 1732 s since the start of this stage
+  direct runs: block 27 of 30 stored, 1798 s since the start of this stage
+  direct runs: block 28 of 30 stored, 1864 s since the start of this stage
+  direct runs: block 29 of 30 stored, 1931 s since the start of this stage
+  direct runs: block 30 of 30 stored, 1997 s since the start of this stage
+1. Direct sampling: 1500000 AC runs, 841 failures, risk 5.607e-04 (standard error 1.9e-05); 23.9 ms of processor time for one run, 196 ms for a failure
+   branches out: 2.57 on average, only the center line in 0.261 of the inputs; failures by number of branches out (1, 2, ...): [1, 237, 215, 176, 116, 61, 18, 14, 3]
+   failures found by a collapse 841, by the loss of separated parts and load shedding 0, by a numerical error 0; by number of topologies solved before the last one (0, 1, ...): [689, 116, 34, 2]
+   runs without a failure: trips in 1269, loss above 500 MWh in 0; center lines with a failure: 258
+2. Method: 4 repetitions with 2000000 inputs; estimates 5.866e-04 6.025e-04 5.919e-04 5.632e-04
+   inputs by class (0 to 3) [1831547, 110312, 46513, 11628]; AC runs by class in round 1 [1842, 1107, 0, 0] and round 2 [0, 0, 2316, 4280]; failures [0.0, 0.0, 0.0, 0.0] and [0.0, 0.0, 0.0, 1145.2]
+   AC runs of a repetition: 9545 (9504 to 9602), 4773 for a million inputs
+   coefficient of variation from the direct failures: 3.20% 3.20% 3.20% 3.20%; own value of the repetitions: 2.99% 2.97% 2.96% 3.06%
+3. AC runs of direct sampling with the same mean squared error: 1743463. Ratio to the AC runs of the method: 182.7, 95% interval 166.6 to 196.4
+   mean weight of a failure: 1.147; part of the classes 0 to 3: 0.000 0.000 0.071 1.076
+4. Processor time of a repetition: 2292 s (setup 4.9, draw 3.9, fast 1709.3, choice 0.4, ac 574.0); fast model 855 microseconds for an input
+   one direct run 24.4 ms from 24000 timed runs during the repetitions. Ratio of the processor times: 18.6, 95% interval 16.9 to 19.9
+5. Mean of the repetitions 5.861e-04 (standard error 9.0e-06), difference from direct sampling +4.5%, z = 1.19, p = 0.233
+   variance between the repetitions over the calculated one: 0.86 (p = 0.921)
+6. Direct failures by class (0 to 3): [0, 0, 3, 838]; share with the smallest probability 0.0000, 95% upper limit 0.0036
+   with a further kind of failure in class 0 that holds the share 0.00356 of the risk: ratio of AC runs 44.6, of processor times 4.5
+7. 1 direct failures have the center line alone, so these inputs cannot be omitted
+Outcome by the rules of the docstring
+   AC runs, above a hundredfold: yes
+   processor time, falls by a larger factor than on the 118-bus system (4.4): yes
+   processor time, above a tenfold: yes
+   difference from direct sampling at the 1% level: no
+Inputs solved on the whole network: 21.1%. AC runs for the system-wide measure: none
+operating point P5: 2563 s
+stage test, program 8de6a2992604e0892abc2799f69e203f1f6d15b2ba184b7c0b86ec48a38fa6a9, operating points dd9caaec3b6296f81efff78b11c625a45112c3ff2bc6b08e601e1cf0bd5e04d0
+Operating point (load, wind, solar): risk, direct failures (by class); AC runs of a repetition, AC runs for the system-wide measure, inputs solved on the whole network; ratio of the AC runs (95% interval); ratio of the processor times (95% interval); coefficient of variation; difference from direct sampling (z); above a hundredfold, above a tenfold
+  P1 (1.04, 0.9, 0.5): 1.72e-03, 2580 [4, 1, 2, 2573]; 10465, 0, 17.1%; 73 (42 to 176); 7.2 (4.1 to 17.4); 2.8%; +1.9% (+0.80); no, no
+  P2 (1.02, 0.8, 1.0): 1.14e-03, 1707 [1, 0, 2, 1704]; 8768, 0, 13.9%; 140 (67 to 226); 14.6 (7.0 to 23.6); 2.7%; -1.4% (-0.51); in part, in part
+  P3 (0.97, 1.0, 0.0): 7.87e-04, 1181 [0, 0, 3, 1178]; 7744, 0, 19.5%; 234 (219 to 247); 19.5 (18.1 to 20.6); 2.6%; -4.3% (-1.35); yes, yes
+  P4 (0.93, 0.9, 0.0): 5.84e-04, 876 [0, 0, 1, 875]; 8236, 0, 17.9%; 222 (208 to 233); 22.8 (21.2 to 24.0); 3.1%; +0.7% (+0.18); yes, yes
+  P5 (0.92, 1.0, 1.0): 5.61e-04, 841 [0, 0, 3, 838]; 9545, 0, 21.1%; 183 (167 to 196); 18.6 (16.9 to 19.9); 3.2%; +4.5% (+1.19); yes, yes
+Ratio of the AC runs: smallest 73, largest 234. Ratio of the processor times: smallest 7.2, largest 22.8
+The saving carries over to all 5 operating points: no
+Bias, all operating points together: chi-square 4.18 with 5 degrees of freedom, p = 0.524; a difference at the 1% level: no
+With the design runs counted once (643000 of version 1 and 1034000 of version 2), one repetition at each of the 5 operating points and at that of version 1: 8953100 direct runs against 1729346 AC runs, 5.2 times fewer (without the design runs 171 times fewer)
+With the 3240000 direct runs of the test of version 1 and of its second calculation counted as design runs as well, since their failures were used for the limits of the classes: 1.8 times fewer

@@ -1,0 +1,26 @@
+accurate runs for a 10% CoV: 1,650 (5.04 core-hours at 11 s)
+factor for a 20% anytime-valid half-width: log(4/delta)/2 = 2.191 (without the safeguard, log(2/delta)/2 = 1.844)
+accurate runs for the check: 3,615 (without the safeguard: 3,043); 11.0 core-hours at 11 s; 1.00 core-hours per second of an accurate run
+floor without structure: log(1/delta)/p = 29,957 runs; ratio to the check 8.3
+CVaR ladder of J = 4 rungs at delta/J each, similar relative variances: x1.32
+CVaR ladder of J = 8 rungs at delta/J each, similar relative variances: x1.47
+CVaR ladder of J = 16 rungs at delta/J each, similar relative variances: x1.63
+longest accurate run for 512 core-hours (an arbitrary example): 512 / (4.1 x (11 + 2 x 1.00)) = 9.6 s (without the safeguard: 512 / (4 x (11 + 2 x 0.8)) = 10.2 s)
+------------------------------------------------------------
+accurate runs for a 10% CoV by the miss share chi (direct sampling: 1,000,000):
+  chi 0.0e+00:   1,650 ( 1.00 times as many as without missed failures), gain over direct sampling  606
+  chi 1.0e-04:   2,562 ( 1.55 times as many as without missed failures), gain over direct sampling  390, limit 1/chi 10,000
+  chi 4.0e-04:   3,675 ( 2.23 times as many as without missed failures), gain over direct sampling  272, limit 1/chi 2,500
+  chi 1.0e-03:   5,219 ( 3.16 times as many as without missed failures), gain over direct sampling  192, limit 1/chi 1,000
+  chi 3.5e-03:   9,956 ( 6.03 times as many as without missed failures), gain over direct sampling  100, limit 1/chi 286
+  chi 1.1e-02:  21,171 (12.83 times as many as without missed failures), gain over direct sampling   47, limit 1/chi 91
+CVaR check of one action, 8 rungs at 0.05/8, known variance: 5,331 runs without missed failures, 16,861 at chi = 0.001 (52 core-hours at 11 s)
+  direct sampling with an exact bound 20% above a risk of 0.0001: 8.34e+05 runs at level 0.05, 1.83e+06 at 0.05/8
+one day at chi = 0.001 with declared variances (factor 1.878): 24 joint bounds 7.55e+05 runs, two checks at every hour 2.08e+06, together 2.83e+06
+  direct sampling with exact bounds of the same width and levels: 2.77e+08 runs, 98 times as many
+  at 4 s a run: 3,149 core-hours (bounds alone 838 core-hours)
+  at 11 s a run: 8,660 core-hours (bounds alone 2,306 core-hours)
+------------------------------------------------------------
+accurate runs for a 10% CoV at one hour with the gain of random_accurate_runs.py: 14,578
+CVaR check of one action, 8 rungs at 0.05/8: 47,098 runs at a known variance, 88,451 with a declared one (factor 1.878); direct sampling 1.83e+06, 21 times as many
+one day with declared variances: 24 joint bounds 2.71e+06 runs, two checks at every hour 7.47e+06, together 1.02e+07; 31,118 core-hours at 11 s a run; direct sampling 2.77e+08 runs

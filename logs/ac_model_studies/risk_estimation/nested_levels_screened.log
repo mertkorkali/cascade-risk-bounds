@@ -1,0 +1,218 @@
+== day 4 run
+day 4: screening of 144 schedules, 1619 AC and 37271 fast runs, 39.3 and 13.2 s each, 373 s
+   0 h  n1: 8.92e-05, coefficient of variation 0.137, levels 1 to 1, 208 AC and 424611 fast runs, 8 and 35 s, 421 s
+   0 h   0: 3.18e-04, coefficient of variation 0.101, levels 1 to 1, 352 AC and 425199 fast runs, 11 and 59 s, 447 s
+   0 h   B: 1.07e-04, coefficient of variation 0.065, levels 1 to 1, 236 AC and 424751 fast runs, 10 and 34 s, 462 s
+   0 h act: 1.74e-05, coefficient of variation 0.173, levels 2 to 2, 177 AC and 510619 fast runs, 19 and 32 s, 515 s
+   0 h   F: 7.63e-06, coefficient of variation 0.156, levels 2 to 2, 758 AC and 511583 fast runs, 19 and 28 s, 547 s
+   0 h   S: 4.88e-06, coefficient of variation 0.138, levels 2 to 3, 117 AC and 514854 fast runs, 11 and 26 s, 574 s
+   1 h  n1: 8.97e-05, coefficient of variation 0.110, levels 1 to 1, 182 AC and 424702 fast runs, 8 and 32 s, 606 s
+   1 h   0: 2.97e-04, coefficient of variation 0.129, levels 1 to 1, 407 AC and 425235 fast runs, 9 and 56 s, 613 s
+   1 h   B: 9.65e-05, coefficient of variation 0.124, levels 1 to 1, 219 AC and 424469 fast runs, 8 and 32 s, 639 s
+   1 h act: 2.99e-05, coefficient of variation 0.144, levels 1 to 1, 41 AC and 422684 fast runs, 8 and 19 s, 651 s
+   1 h   F: 1.42e-05, coefficient of variation 0.154, levels 2 to 2, 530 AC and 512579 fast runs, 19 and 38 s, 703 s
+   1 h   S: 5.35e-06, coefficient of variation 0.084, levels 2 to 2, 181 AC and 510991 fast runs, 14 and 28 s, 736 s
+   2 h  n1: 8.09e-05, coefficient of variation 0.138, levels 1 to 1, 212 AC and 424780 fast runs, 9 and 32 s, 775 s
+   2 h   0: 2.27e-04, coefficient of variation 0.124, levels 1 to 1, 376 AC and 424268 fast runs, 8 and 50 s, 782 s
+   2 h   B: 3.25e-05, coefficient of variation 0.089, levels 1 to 1, 216 AC and 424894 fast runs, 10 and 29 s, 796 s
+   2 h act: 2.21e-06, coefficient of variation 0.106, levels 3 to 3, 1492 AC and 598044 fast runs, 82 and 32 s, 906 s
+   2 h   F: 1.06e-05, coefficient of variation 0.101, levels 2 to 2, 366 AC and 512887 fast runs, 27 and 36 s, 960 s
+   2 h   S: 6.20e-06, coefficient of variation 0.188, levels 2 to 2, 131 AC and 511524 fast runs, 17 and 32 s, 997 s
+   3 h   0: 1.71e-04, coefficient of variation 0.206, levels 1 to 1, 308 AC and 424168 fast runs, 9 and 51 s, 1018 s
+   3 h  n1: 5.90e-05, coefficient of variation 0.160, levels 1 to 1, 205 AC and 424814 fast runs, 8 and 40 s, 1038 s
+   3 h   B: 5.59e-05, coefficient of variation 0.164, levels 1 to 1, 226 AC and 424778 fast runs, 9 and 39 s, 1060 s
+   3 h act: 3.04e-05, coefficient of variation 0.197, levels 1 to 1, 40 AC and 423057 fast runs, 6 and 19 s, 1068 s
+   3 h   F: 1.38e-05, coefficient of variation 0.129, levels 2 to 2, 477 AC and 510246 fast runs, 37 and 35 s, 1146 s
+   3 h   S: 6.52e-06, coefficient of variation 0.118, levels 2 to 2, 368 AC and 514733 fast runs, 32 and 37 s, 1211 s
+   4 h   0: 2.82e-04, coefficient of variation 0.193, levels 1 to 1, 320 AC and 424728 fast runs, 11 and 50 s, 1240 s
+   4 h  n1: 8.44e-05, coefficient of variation 0.160, levels 1 to 1, 284 AC and 424435 fast runs, 9 and 37 s, 1246 s
+   4 h   B: 8.48e-05, coefficient of variation 0.138, levels 1 to 1, 296 AC and 424697 fast runs, 9 and 35 s, 1254 s
+   4 h act: 3.05e-05, coefficient of variation 0.184, levels 1 to 1, 37 AC and 422926 fast runs, 6 and 19 s, 1276 s
+   4 h   F: 1.66e-05, coefficient of variation 0.138, levels 2 to 2, 327 AC and 509380 fast runs, 21 and 32 s, 1326 s
+   4 h   S: 4.21e-06, coefficient of variation 0.114, levels 2 to 2, 322 AC and 511396 fast runs, 16 and 29 s, 1367 s
+   5 h  n1: 1.17e-04, coefficient of variation 0.165, levels 1 to 1, 308 AC and 424314 fast runs, 10 and 34 s, 1406 s
+   5 h   0: 3.31e-04, coefficient of variation 0.124, levels 1 to 1, 419 AC and 425126 fast runs, 10 and 63 s, 1417 s
+   5 h   B: 1.38e-04, coefficient of variation 0.148, levels 1 to 1, 326 AC and 424688 fast runs, 11 and 35 s, 1445 s
+   5 h act: 1.99e-05, coefficient of variation 0.143, levels 2 to 2, 265 AC and 513321 fast runs, 14 and 33 s, 1486 s
+   5 h   F: 6.60e-06, coefficient of variation 0.121, levels 2 to 2, 323 AC and 511212 fast runs, 21 and 28 s, 1509 s
+   5 h   S: 5.03e-06, coefficient of variation 0.095, levels 2 to 3, 683 AC and 593422 fast runs, 44 and 32 s, 1587 s
+   6 h  n1: 1.87e-04, coefficient of variation 0.156, levels 1 to 1, 576 AC and 424488 fast runs, 13 and 35 s, 1632 s
+   6 h   0: 5.66e-04, coefficient of variation 0.174, levels 1 to 1, 623 AC and 423593 fast runs, 18 and 84 s, 1661 s
+   6 h   B: 1.80e-04, coefficient of variation 0.119, levels 1 to 1, 658 AC and 424625 fast runs, 13 and 36 s, 1671 s
+   6 h act: 4.71e-05, coefficient of variation 0.153, levels 1 to 1, 94 AC and 423154 fast runs, 8 and 23 s, 1688 s
+   6 h   F: 1.38e-05, coefficient of variation 0.131, levels 2 to 2, 3637 AC and 506169 fast runs, 62 and 33 s, 1775 s
+   6 h   S: 4.77e-06, coefficient of variation 0.123, levels 2 to 3, 1628 AC and 590511 fast runs, 45 and 32 s, 1849 s
+   7 h   0: 1.89e-03, coefficient of variation 0.191, levels 0 to 0, 83 AC and 338000 fast runs, 6 and 39 s, 1862 s
+   7 h  n1: 2.21e-04, coefficient of variation 0.136, levels 1 to 1, 631 AC and 425328 fast runs, 12 and 43 s, 1888 s
+   7 h   B: 2.08e-04, coefficient of variation 0.124, levels 1 to 1, 522 AC and 422995 fast runs, 11 and 31 s, 1890 s
+   7 h act: 3.68e-05, coefficient of variation 0.245, levels 1 to 1, 109 AC and 423244 fast runs, 6 and 28 s, 1919 s
+   7 h   F: 1.87e-05, coefficient of variation 0.100, levels 2 to 2, 1190 AC and 508580 fast runs, 22 and 30 s, 1973 s
+   7 h   S: 1.30e-05, coefficient of variation 0.156, levels 2 to 2, 1363 AC and 509544 fast runs, 21 and 31 s, 2021 s
+   8 h   0: 5.45e-03, coefficient of variation 0.142, levels 0 to 0, 53 AC and 338000 fast runs, 5 and 77 s, 2071 s
+   8 h  n1: 3.52e-04, coefficient of variation 0.223, levels 1 to 1, 711 AC and 424953 fast runs, 16 and 48 s, 2083 s
+   8 h   B: 3.56e-04, coefficient of variation 0.128, levels 1 to 1, 505 AC and 425041 fast runs, 11 and 43 s, 2111 s
+   8 h act: 4.38e-05, coefficient of variation 0.190, levels 1 to 1, 251 AC and 425668 fast runs, 9 and 30 s, 2135 s
+   8 h   F: 1.10e-05, coefficient of variation 0.114, levels 2 to 2, 3320 AC and 508839 fast runs, 51 and 36 s, 2210 s
+   9 h   0: 3.62e-03, coefficient of variation 0.164, levels 0 to 0, 66 AC and 338000 fast runs, 7 and 49 s, 2345 s
+   8 h   S: 6.74e-07, coefficient of variation 0.162, levels 3 to 4, 12787 AC and 678957 fast runs, 146 and 40 s, 2435 s
+   9 h  n1: 9.03e-04, coefficient of variation 0.163, levels 1 to 1, 471 AC and 426264 fast runs, 14 and 62 s, 2440 s
+   9 h   B: 6.05e-04, coefficient of variation 0.177, levels 1 to 1, 556 AC and 425454 fast runs, 10 and 53 s, 2459 s
+   9 h act: 3.23e-05, coefficient of variation 0.248, levels 1 to 1, 203 AC and 424670 fast runs, 9 and 30 s, 2479 s
+   9 h   F: 8.20e-06, coefficient of variation 0.155, levels 2 to 2, 4163 AC and 509841 fast runs, 52 and 39 s, 2581 s
+   9 h   S: 7.53e-06, coefficient of variation 0.078, levels 3 to 3, 11552 AC and 594607 fast runs, 174 and 46 s, 2796 s
+  10 h   0: 1.99e-03, coefficient of variation 0.140, levels 1 to 1, 341 AC and 424451 fast runs, 12 and 112 s, 2831 s
+  10 h  n1: 2.98e-04, coefficient of variation 0.154, levels 1 to 1, 714 AC and 425426 fast runs, 12 and 55 s, 2832 s
+  10 h   B: 6.24e-04, coefficient of variation 0.192, levels 1 to 1, 421 AC and 425948 fast runs, 11 and 128 s, 2937 s
+  10 h act: 3.61e-05, coefficient of variation 0.153, levels 1 to 2, 317 AC and 429599 fast runs, 14 and 37 s, 2938 s
+  10 h   F: 2.21e-05, coefficient of variation 0.135, levels 2 to 2, 904 AC and 507579 fast runs, 22 and 51 s, 3012 s
+  11 h   0: 9.68e-04, coefficient of variation 0.083, levels 1 to 1, 490 AC and 423610 fast runs, 16 and 136 s, 3318 s
+  11 h  n1: 2.37e-04, coefficient of variation 0.139, levels 1 to 1, 620 AC and 423646 fast runs, 13 and 50 s, 3330 s
+  11 h   B: 2.38e-04, coefficient of variation 0.220, levels 1 to 1, 612 AC and 423392 fast runs, 12 and 50 s, 3377 s
+  11 h act: 4.52e-05, coefficient of variation 0.163, levels 1 to 1, 255 AC and 423775 fast runs, 10 and 38 s, 3420 s
+  10 h   S: 1.69e-06, coefficient of variation 0.178, levels 3 to 4, 19316 AC and 648698 fast runs, 262 and 60 s, 3442 s
+  11 h   F: 4.72e-05, coefficient of variation 0.107, levels 2 to 2, 641 AC and 505211 fast runs, 19 and 52 s, 3491 s
+  11 h   S: 4.00e-05, coefficient of variation 0.133, levels 2 to 2, 580 AC and 505789 fast runs, 18 and 39 s, 3547 s
+  12 h  n1: 1.39e-04, coefficient of variation 0.186, levels 1 to 1, 792 AC and 423122 fast runs, 12 and 55 s, 3603 s
+  12 h   0: 1.48e-03, coefficient of variation 0.131, levels 1 to 1, 326 AC and 423785 fast runs, 13 and 112 s, 3626 s
+  12 h   B: 1.01e-04, coefficient of variation 0.183, levels 1 to 1, 610 AC and 422419 fast runs, 13 and 50 s, 3650 s
+  12 h act: 2.98e-05, coefficient of variation 0.085, levels 2 to 2, 1095 AC and 508851 fast runs, 39 and 61 s, 3740 s
+  12 h   F: 4.04e-05, coefficient of variation 0.108, levels 2 to 2, 5074 AC and 508825 fast runs, 91 and 64 s, 3894 s
+  12 h   S: 1.35e-05, coefficient of variation 0.144, levels 2 to 2, 2519 AC and 505807 fast runs, 66 and 48 s, 3989 s
+  13 h  n1: 1.37e-04, coefficient of variation 0.219, levels 1 to 1, 648 AC and 423026 fast runs, 11 and 55 s, 4040 s
+  13 h   0: 1.83e-03, coefficient of variation 0.258, levels 1 to 1, 213 AC and 423875 fast runs, 11 and 136 s, 4052 s
+  13 h   B: 2.47e-04, coefficient of variation 0.182, levels 1 to 1, 484 AC and 423681 fast runs, 9 and 44 s, 4077 s
+  13 h act: 2.99e-05, coefficient of variation 0.093, levels 2 to 2, 931 AC and 509073 fast runs, 44 and 56 s, 4152 s
+  13 h   F: 3.48e-05, coefficient of variation 0.094, levels 2 to 2, 2367 AC and 507417 fast runs, 60 and 41 s, 4252 s
+  13 h   S: 1.26e-05, coefficient of variation 0.167, levels 2 to 2, 2434 AC and 505204 fast runs, 69 and 49 s, 4375 s
+  14 h   0: 1.37e-03, coefficient of variation 0.182, levels 1 to 1, 197 AC and 423182 fast runs, 8 and 123 s, 4421 s
+  14 h  n1: 1.64e-04, coefficient of variation 0.153, levels 1 to 1, 639 AC and 423026 fast runs, 13 and 49 s, 4422 s
+  14 h   B: 2.02e-04, coefficient of variation 0.137, levels 1 to 1, 669 AC and 423929 fast runs, 12 and 35 s, 4438 s
+  14 h act: 2.87e-05, coefficient of variation 0.131, levels 1 to 2, 592 AC and 481332 fast runs, 27 and 58 s, 4536 s
+  14 h   F: 2.28e-05, coefficient of variation 0.097, levels 2 to 2, 1782 AC and 509045 fast runs, 47 and 38 s, 4617 s
+  14 h   S: 2.13e-05, coefficient of variation 0.155, levels 2 to 2, 2193 AC and 506666 fast runs, 52 and 46 s, 4697 s
+  15 h  n1: 1.13e-04, coefficient of variation 0.168, levels 1 to 1, 860 AC and 424256 fast runs, 15 and 45 s, 4731 s
+  15 h   0: 8.02e-04, coefficient of variation 0.156, levels 1 to 1, 429 AC and 423826 fast runs, 11 and 98 s, 4746 s
+  15 h   B: 1.38e-04, coefficient of variation 0.207, levels 1 to 1, 674 AC and 423121 fast runs, 11 and 39 s, 4762 s
+  15 h act: 3.09e-05, coefficient of variation 0.131, levels 1 to 1, 190 AC and 423439 fast runs, 7 and 31 s, 4789 s
+  15 h   F: 2.23e-05, coefficient of variation 0.098, levels 2 to 2, 1067 AC and 508586 fast runs, 36 and 34 s, 4870 s
+  15 h   S: 1.58e-05, coefficient of variation 0.144, levels 2 to 2, 2520 AC and 507923 fast runs, 64 and 41 s, 4955 s
+  16 h   0: 3.34e-03, coefficient of variation 0.089, levels 0 to 0, 76 AC and 338000 fast runs, 6 and 50 s, 4963 s
+  16 h  n1: 2.34e-04, coefficient of variation 0.156, levels 1 to 1, 866 AC and 425251 fast runs, 14 and 43 s, 4994 s
+  16 h   B: 1.67e-04, coefficient of variation 0.253, levels 1 to 1, 511 AC and 423647 fast runs, 11 and 32 s, 4994 s
+  16 h act: 4.13e-05, coefficient of variation 0.145, levels 1 to 1, 129 AC and 424490 fast runs, 8 and 28 s, 5026 s
+  16 h   F: 1.18e-05, coefficient of variation 0.104, levels 2 to 2, 2191 AC and 507083 fast runs, 21 and 33 s, 5085 s
+  16 h   S: 9.30e-06, coefficient of variation 0.138, levels 2 to 2, 1097 AC and 508208 fast runs, 32 and 33 s, 5147 s
+  17 h   0: 3.86e-03, coefficient of variation 0.228, levels 0 to 0, 65 AC and 338000 fast runs, 8 and 49 s, 5164 s
+  17 h  n1: 6.85e-04, coefficient of variation 0.189, levels 1 to 1, 490 AC and 423369 fast runs, 13 and 44 s, 5201 s
+  17 h   B: 3.32e-04, coefficient of variation 0.121, levels 1 to 1, 578 AC and 423982 fast runs, 15 and 38 s, 5201 s
+  17 h act: 2.97e-05, coefficient of variation 0.122, levels 2 to 2, 692 AC and 509478 fast runs, 22 and 35 s, 5262 s
+  17 h   F: 1.69e-05, coefficient of variation 0.131, levels 2 to 2, 1116 AC and 508655 fast runs, 39 and 38 s, 5344 s
+  18 h   0: 3.27e-03, coefficient of variation 0.201, levels 0 to 0, 79 AC and 338000 fast runs, 7 and 33 s, 5389 s
+  17 h   S: 5.73e-06, coefficient of variation 0.103, levels 2 to 3, 1052 AC and 569970 fast runs, 42 and 42 s, 5413 s
+  18 h  n1: 6.00e-04, coefficient of variation 0.204, levels 1 to 1, 253 AC and 422496 fast runs, 8 and 41 s, 5423 s
+  18 h   B: 6.60e-04, coefficient of variation 0.225, levels 1 to 1, 354 AC and 424107 fast runs, 9 and 38 s, 5452 s
+  18 h act: 1.29e-05, coefficient of variation 0.149, levels 2 to 2, 422 AC and 510314 fast runs, 13 and 34 s, 5485 s
+  18 h   F: 5.85e-04, coefficient of variation 0.159, levels 1 to 1, 283 AC and 422208 fast runs, 8 and 38 s, 5527 s
+  18 h   S: 5.79e-04, coefficient of variation 0.179, levels 1 to 1, 267 AC and 422104 fast runs, 7 and 37 s, 5558 s
+  19 h   0: 4.27e-03, coefficient of variation 0.126, levels 0 to 0, 64 AC and 338000 fast runs, 5 and 28 s, 5564 s
+  19 h  n1: 1.89e-03, coefficient of variation 0.173, levels 0 to 0, 72 AC and 338000 fast runs, 4 and 24 s, 5578 s
+  19 h   B: 6.12e-04, coefficient of variation 0.175, levels 1 to 1, 263 AC and 423391 fast runs, 5 and 31 s, 5598 s
+  19 h act: 1.81e-05, coefficient of variation 0.182, levels 2 to 2, 369 AC and 509937 fast runs, 9 and 29 s, 5633 s
+  19 h   F: 2.46e-05, coefficient of variation 0.092, levels 2 to 2, 236 AC and 508190 fast runs, 8 and 33 s, 5670 s
+  19 h   S: 6.98e-06, coefficient of variation 0.109, levels 2 to 2, 424 AC and 513358 fast runs, 11 and 28 s, 5699 s
+  20 h   0: 3.54e-03, coefficient of variation 0.152, levels 0 to 0, 78 AC and 338000 fast runs, 6 and 29 s, 5711 s
+  20 h  n1: 1.09e-03, coefficient of variation 0.169, levels 1 to 1, 226 AC and 422738 fast runs, 7 and 40 s, 5742 s
+  20 h   B: 5.45e-04, coefficient of variation 0.108, levels 1 to 1, 354 AC and 423753 fast runs, 9 and 35 s, 5747 s
+  20 h act: 1.39e-05, coefficient of variation 0.143, levels 2 to 2, 491 AC and 511945 fast runs, 15 and 32 s, 5795 s
+  20 h   F: 1.16e-05, coefficient of variation 0.118, levels 2 to 2, 1751 AC and 507558 fast runs, 60 and 39 s, 5906 s
+  20 h   S: 3.38e-06, coefficient of variation 0.197, levels 2 to 2, 653 AC and 510948 fast runs, 17 and 35 s, 5919 s
+  21 h   0: 3.00e-03, coefficient of variation 0.114, levels 0 to 0, 81 AC and 338000 fast runs, 8 and 37 s, 5941 s
+  21 h  n1: 8.09e-04, coefficient of variation 0.151, levels 1 to 1, 478 AC and 423755 fast runs, 13 and 42 s, 5965 s
+  21 h   B: 3.51e-04, coefficient of variation 0.187, levels 1 to 1, 703 AC and 424619 fast runs, 13 and 36 s, 5985 s
+  21 h act: 3.83e-05, coefficient of variation 0.254, levels 1 to 1, 155 AC and 423907 fast runs, 6 and 22 s, 5998 s
+  21 h   S: 1.18e-06, coefficient of variation 0.248, levels 3 to 4, 18588 AC and 664031 fast runs, 186 and 52 s, 6385 s
+  22 h   0: 1.52e-03, coefficient of variation 0.153, levels 0 to 1, 273 AC and 415446 fast runs, 12 and 62 s, 6390 s
+  21 h   F: 9.08e-06, coefficient of variation 0.093, levels 2 to 3, 5785 AC and 523598 fast runs, 127 and 38 s, 6393 s
+  22 h  n1: 2.03e-04, coefficient of variation 0.180, levels 1 to 1, 766 AC and 424135 fast runs, 11 and 37 s, 6406 s
+  22 h   B: 2.67e-04, coefficient of variation 0.146, levels 1 to 1, 698 AC and 424592 fast runs, 9 and 32 s, 6423 s
+  22 h act: 4.55e-05, coefficient of variation 0.201, levels 1 to 1, 113 AC and 423010 fast runs, 6 and 27 s, 6443 s
+  22 h   F: 3.22e-05, coefficient of variation 0.084, levels 2 to 2, 3783 AC and 512035 fast runs, 69 and 43 s, 6557 s
+  22 h   S: 5.62e-06, coefficient of variation 0.098, levels 3 to 3, 6001 AC and 599126 fast runs, 108 and 36 s, 6708 s
+  23 h  n1: 1.30e-04, coefficient of variation 0.121, levels 1 to 1, 484 AC and 423709 fast runs, 11 and 39 s, 6738 s
+  23 h   B: 1.26e-04, coefficient of variation 0.101, levels 1 to 1, 479 AC and 423784 fast runs, 11 and 36 s, 6749 s
+  23 h   0: 4.04e-04, coefficient of variation 0.189, levels 1 to 1, 497 AC and 424177 fast runs, 16 and 88 s, 6749 s
+  23 h act: 1.47e-05, coefficient of variation 0.157, levels 2 to 2, 510 AC and 508564 fast runs, 25 and 30 s, 6804 s
+  23 h   F: 8.31e-06, coefficient of variation 0.175, levels 2 to 2, 999 AC and 508584 fast runs, 25 and 33 s, 6865 s
+  23 h   S: 5.87e-06, coefficient of variation 0.088, levels 2 to 2, 1850 AC and 509453 fast runs, 29 and 27 s, 6898 s
+day 4: 144 cases stored, 6898 s
+elapsed 6898 s
+== day 4 direct
+   least-cost dispatch: stored direct runs
+   N-1 secure dispatch: stored direct runs
+   limits for pairs that share a bus: stored direct runs
+   verified actions: 2,000,000 new direct runs an hour with the stored ones
+   limits for all pairs at the forecast: 2,000,000 new direct runs an hour with the stored ones
+   limits for all pairs at three net-load levels: 2,000,000 new direct runs an hour with the stored ones
+day 4: scores of 17915 failures stored, 24 s; largest difference from the stored scores of the first version 0.0e+00
+elapsed 24 s
+== tables
+====================================================================================================
+Nested levels with a screened score, day 4, 144 hourly risks, 2160 estimates
+====================================================================================================
+1. Agreement with direct sampling (sum over the hours of each schedule)
+   all direct failures
+      least-cost dispatch                                    mean risk 1.87e-03 (1.7e-04 to 5.5e-03), direct 1.89e-03 (45261 failures), ratio 0.990 (standard error 0.014), z -0.71
+      N-1 secure dispatch                                    mean risk 3.71e-04 (5.9e-05 to 1.9e-03), direct 3.95e-04 (3790 failures), ratio 0.941 (standard error 0.023), z -2.61
+      limits for pairs that share a bus                      mean risk 2.70e-04 (3.3e-05 to 6.6e-04), direct 2.70e-04 (3244 failures), ratio 0.997 (standard error 0.022), z -0.11
+      verified actions                                       mean risk 2.94e-05 (2.2e-06 to 4.7e-05), direct 3.03e-05 (1819 failures), ratio 0.969 (standard error 0.025), z -1.24
+      limits for all pairs at the forecast                   mean risk 4.21e-05 (6.6e-06 to 5.8e-04), direct 4.28e-05 (2566 failures), ratio 0.984 (standard error 0.028), z -0.57
+      limits for all pairs at three net-load levels          mean risk 3.25e-05 (6.7e-07 to 5.8e-04), direct 3.33e-05 (1996 failures), ratio 0.977 (standard error 0.037), z -0.62
+      chi-square 9.6 with 6 degrees of freedom, p = 0.1430; OUTCOME BY THE PRESET RULE (1% level): no difference found
+   direct failures with a score above 0.001
+      least-cost dispatch                                    mean risk 1.87e-03 (1.7e-04 to 5.5e-03), direct 1.87e-03 (4496 failures), ratio 0.997 (standard error 0.020), z -0.17
+      N-1 secure dispatch                                    mean risk 3.71e-04 (5.9e-05 to 1.9e-03), direct 3.94e-04 (3787 failures), ratio 0.941 (standard error 0.023), z -2.58
+      limits for pairs that share a bus                      mean risk 2.70e-04 (3.3e-05 to 6.6e-04), direct 2.70e-04 (3237 failures), ratio 1.000 (standard error 0.023), z -0.02
+      verified actions                                       mean risk 2.94e-05 (2.2e-06 to 4.7e-05), direct 3.02e-05 (1809 failures), ratio 0.975 (standard error 0.025), z -1.02
+      limits for all pairs at the forecast                   mean risk 4.21e-05 (6.6e-06 to 5.8e-04), direct 4.24e-05 (2546 failures), ratio 0.992 (standard error 0.029), z -0.30
+      limits for all pairs at three net-load levels          mean risk 3.25e-05 (6.7e-07 to 5.8e-04), direct 3.30e-05 (1979 failures), ratio 0.986 (standard error 0.037), z -0.39
+      chi-square 8.0 with 6 degrees of freedom, p = 0.2412; OUTCOME BY THE PRESET RULE (1% level): no difference found
+   hourly risks whose direct count lies outside its central 99% range given the estimate (standard error of the estimate not counted): 8 of 144
+2. Accurate runs for a 10% coefficient of variation of one hourly risk
+   slope of the logarithm on that of one over the risk, with the screening: 0.107 [0.031, 0.187] (direct sampling 1)
+   slope of the logarithm on that of one over the risk, without the screening: 0.243 [0.128, 0.355] (direct sampling 1)
+   slope of the logarithm on that of one over the risk, processor time, with the screening: -0.106 [-0.171, -0.040] (direct sampling 1)
+   OUTCOME BY THE PRESET RULE, with the screening: the number of accurate runs hardly depends on the risk
+   OUTCOME BY THE PRESET RULE, without the screening: the number of accurate runs grows more slowly than the square root of one over the risk
+   risks 0.001 to 1: 16 risks, levels 0.4, one estimate 143 accurate and 369592 fast runs, 70 s, coefficient of variation 0.169 (largest 0.258); for 10%: 2100 accurate runs (median 2010, largest 3131) against 4.53e+04 direct ones, ratio 22 [18, 26]; 352 s against 87 s, ratio 0.2 [0.2, 0.3]; fast runs 1.14e+06
+   risks 0.0001 to 0.001: 49 risks, levels 1.0, one estimate 516 accurate and 424096 fast runs, 61 s, coefficient of variation 0.165 (largest 0.253); for 10%: 3122 accurate runs (median 2909, largest 5199) against 4.2e+05 direct ones, ratio 135 [114, 159]; 233 s against 502 s, ratio 2.2 [1.8, 2.7]; fast runs 1.21e+06
+   risks 1e-05 to 0.0001: 56 risks, levels 1.6, one estimate 927 accurate and 475161 fast runs, 61 s, coefficient of variation 0.147 (largest 0.254); for 10%: 3094 accurate runs (median 2541, largest 8448) against 4.28e+06 direct ones, ratio 1384 [1189, 1624]; 147 s against 3922 s, ratio 26.7 [22.6, 31.5]; fast runs 1.02e+06
+   risks 0 to 1e-05: 23 risks, levels 2.5, one estimate 3925 accurate and 552507 fast runs, 101 s, coefficient of variation 0.140 (largest 0.248); for 10%: 12644 accurate runs (median 3538, largest 116097) against 2.85e+07 direct ones, ratio 2257 [1337, 5343]; 246 s against 27724 s, ratio 112.7 [80.5, 173.3]; fast runs 1.12e+06
+   all 144 risks: direct 9.173e+08, levels 6.506e+05, ratio 1410, with the 860503 accurate runs behind the first score counted once 607; coefficient of variation above 0.10 at 126 and above 0.20 at 16 risks; more than 15,000 accurate runs at [(8, 'S'), (10, 'S'), (21, 'S')]; second cascades 9.4% more
+3. Share of the direct failures with a score of at most 0.001 (no accurate run there)
+   this version
+      least-cost dispatch                                    4 of 4500, 0.09% [0.02, 0.23]; hours above 10%: none
+      N-1 secure dispatch                                    3 of 3790, 0.08% [0.02, 0.23]; hours above 10%: none
+      limits for pairs that share a bus                      7 of 3244, 0.22% [0.09, 0.44]; hours above 10%: none
+      verified actions                                       10 of 1819, 0.55% [0.26, 1.01]; hours above 10%: none
+      limits for all pairs at the forecast                   20 of 2566, 0.78% [0.48, 1.20]; hours above 10%: [(8, '9 of 38'), (23, '5 of 26')]
+      limits for all pairs at three net-load levels          17 of 1996, 0.85% [0.50, 1.36]; hours above 10%: [(10, '1 of 6'), (13, '5 of 49'), (20, '3 of 15'), (21, '2 of 5')]
+      all schedules                                          61 of 17915, 0.34% [0.26, 0.44]
+   first version (nested_levels.py)
+      least-cost dispatch                                    5 of 4500, 0.11% [0.04, 0.26]; hours above 10%: none
+      N-1 secure dispatch                                    11 of 3790, 0.29% [0.14, 0.52]; hours above 10%: none
+      limits for pairs that share a bus                      9 of 3244, 0.28% [0.13, 0.53]; hours above 10%: none
+      verified actions                                       11 of 1819, 0.60% [0.30, 1.08]; hours above 10%: none
+      limits for all pairs at the forecast                   35 of 2566, 1.36% [0.95, 1.89]; hours above 10%: [(8, '5 of 38'), (10, '6 of 55'), (23, '3 of 26')]
+      limits for all pairs at three net-load levels          38 of 1996, 1.90% [1.35, 2.60]; hours above 10%: [(13, '8 of 49'), (14, '10 of 53'), (15, '8 of 48'), (20, '4 of 15'), (21, '3 of 5')]
+      all schedules                                          109 of 17915, 0.61% [0.50, 0.73]
+   OUTCOME BY THE PRESET RULE: a missed share of at most 10% holds for every schedule
+4. Rehearsal of the verification of Pr(ENS > 500 MWh) <= 0.0001 with the declared relative variance 0.1 and missed share 0.1, level 5.21e-04 for each hour
+   least-cost dispatch                                    limit shown at 0 of 24 hours; hours whose direct risk lies above the limit (95% interval): 24, shown there 0
+   N-1 secure dispatch                                    limit shown at 0 of 24 hours; hours whose direct risk lies above the limit (95% interval): 16, shown there 0
+   limits for pairs that share a bus                      limit shown at 1 of 24 hours with 3195 accurate runs (3195 to 3195), 7.0 estimates, and 311 s each; hours whose direct risk lies above the limit (95% interval): 17, shown there 0
+   verified actions                                       limit shown at 24 of 24 hours with 3935 accurate runs (836 to 9340), 7.3 estimates, and 380 s each; hours whose direct risk lies above the limit (95% interval): 0, shown there 0
+   limits for all pairs at the forecast                   limit shown at 23 of 24 hours with 12452 accurate runs (3116 to 46728), 6.0 estimates, and 489 s each; hours whose direct risk lies above the limit (95% interval): 1, shown there 0; not shown at [18]
+   limits for all pairs at three net-load levels          limit shown at 23 of 24 hours with 20956 accurate runs (1419 to 99908), 5.3 estimates, and 547 s each; hours whose direct risk lies above the limit (95% interval): 1, shown there 0; not shown at [18]
+   OUTCOME BY THE PRESET RULE: the limit was shown at no hour whose direct risk lies above it; risks with an estimated relative variance above 0.1: 0 of 144
+5. Screening of a schedule: 1619 accurate and 37271 fast runs, 39.3 and 13.2 s; accepted moves 38%; processor time of all estimates 42.6 core-hours
+elapsed 0 s

@@ -1,0 +1,129 @@
+stage all, day 4, 24 processes, Dec 14, 20:55; nested_levels_complete.py 941799c7dfcf, nested_levels_screened.py a2b63e75ccb9, nested_levels.py afc6d25d6280
+   24 of 144 schedules stored, 16 s
+   48 of 144 schedules stored, 25 s
+   72 of 144 schedules stored, 33 s
+   96 of 144 schedules stored, 40 s
+   120 of 144 schedules stored, 49 s
+   144 of 144 schedules stored, 57 s
+day 4: 30,240,000 new inputs of 144 schedules in the fast model, 0.042 ms each; 99.26% of the inputs lie outside the levels, E[r; outside] 0.0337 (constant rule 0.7426); 57 s
+day 4: 660 tasks for 12 risks, 0 of them stored; 182,540,610 inputs to go
+   50 of 660 tasks stored, 161 s
+    2 h act: 60,000,000 inputs, 1,714,261 accurate runs, 0 failures outside the levels, 3778 s of processor time, 179 s
+   100 of 660 tasks stored, 196 s
+   150 of 660 tasks stored, 236 s
+   200 of 660 tasks stored, 272 s
+   18 h act: 15,050,340 inputs, 380,249 accurate runs, 15 failures outside the levels, 1018 s of processor time, 303 s
+   250 of 660 tasks stored, 310 s
+   300 of 660 tasks stored, 355 s
+   350 of 660 tasks stored, 416 s
+   400 of 660 tasks stored, 500 s
+   450 of 660 tasks stored, 575 s
+   500 of 660 tasks stored, 644 s
+   14 h act: 12,268,580 inputs, 351,850 accurate runs, 0 failures outside the levels, 888 s of processor time, 662 s
+   550 of 660 tasks stored, 668 s
+   10 h act: 11,799,860 inputs, 346,465 accurate runs, 1 failures outside the levels, 929 s of processor time, 672 s
+   22 h act: 11,427,120 inputs, 346,208 accurate runs, 0 failures outside the levels, 835 s of processor time, 675 s
+   600 of 660 tasks stored, 678 s
+   14 h  n1: 10,060,890 inputs, 343,108 accurate runs, 3 failures outside the levels, 1352 s of processor time, 679 s
+    6 h  n1: 10,053,370 inputs, 381,820 accurate runs, 0 failures outside the levels, 1198 s of processor time, 679 s
+   22 h  n1: 10,049,210 inputs, 387,444 accurate runs, 4 failures outside the levels, 1210 s of processor time, 680 s
+   650 of 660 tasks stored, 680 s
+   10 h  n1: 10,033,550 inputs, 378,992 accurate runs, 1 failures outside the levels, 1626 s of processor time, 680 s
+    6 h act: 11,379,460 inputs, 350,155 accurate runs, 0 failures outside the levels, 802 s of processor time, 680 s
+   18 h  n1: 10,016,670 inputs, 384,048 accurate runs, 3 failures outside the levels, 1521 s of processor time, 680 s
+    2 h  n1: 10,401,560 inputs, 317,023 accurate runs, 0 failures outside the levels, 943 s of processor time, 680 s
+day 4: outside parts of 12 risks stored, 4.47 core-hours of processor time, 680 s
+====================================================================================================
+Nested levels with random accurate runs outside them, day 4, 144 hourly risks
+====================================================================================================
+1. Failures outside the levels in the direct runs (score at most 0.001), and their mean of 1/r
+   least-cost dispatch                            4 of 4500, mean of 1/r 1.20, largest 1.3, E[Y/r; outside] 0.11% of the failures; without an initiating outage 0; E[r; outside] 0.0402
+   N-1 secure dispatch                            3 of 3790, mean of 1/r 1.31, largest 1.6, E[Y/r; outside] 0.10% of the failures; without an initiating outage 0; E[r; outside] 0.0363
+   limits for pairs that share a bus              7 of 3244, mean of 1/r 1.23, largest 1.7, E[Y/r; outside] 0.26% of the failures; without an initiating outage 0; E[r; outside] 0.0360
+   verified actions                               10 of 1819, mean of 1/r 2.65, largest 7.6, E[Y/r; outside] 1.45% of the failures; without an initiating outage 0; E[r; outside] 0.0290
+   limits for all pairs at the forecast           20 of 2566, mean of 1/r 3.41, largest 11.8, E[Y/r; outside] 2.66% of the failures; without an initiating outage 0; E[r; outside] 0.0310
+   limits for all pairs at three net-load levels  17 of 1996, mean of 1/r 2.25, largest 11.0, E[Y/r; outside] 1.91% of the failures; without an initiating outage 0; E[r; outside] 0.0299
+   all schedules                                  61 of 17915, mean of 1/r 2.46, largest 11.8, E[Y/r; outside] 0.84% of the failures; without an initiating outage 0; E[r; outside] 0.0337
+2. Accurate runs for a 10% coefficient of variation, direct sampling over the complete estimator (share 0.4 of the allowed variance for the outside part, screening included), 95% intervals
+   risks 0.001 to 1: 16 risks, ratio 19 [18, 20], with the 860,503 training runs counted once 1 [1, 1]; constant r 18 [16, 20]; levels alone, which miss the failures outside, 22
+      mean runs for one risk: direct 4.53e+04, complete 2379 = levels 678 + outside 8 + screening 1693, inputs outside 211; failures outside 4 of 5380 direct ones; processor time 87 s against 496 s, ratio 0.2 [0.1, 0.2]
+      with whole numbers of estimates and inputs, the ratio is 19, and 14 if the second cascades of the levels and of the screening count as further runs; the smallest risk, 1.1e-03, has 13% of the direct runs
+      ratio if a kind of failure that is not among the 17915 direct failures of the day (share at most 1.67e-04) exists and has the smallest r: 19, if it has an initiating outage 19; with the limit 5.57e-04 from the 5380 failures of these risks alone 18
+   risks 0.0001 to 0.001: 49 risks, ratio 101 [90, 110], with the 860,503 training runs counted once 19 [19, 20]; constant r 83 [57, 97]; levels alone, which miss the failures outside, 135
+      mean runs for one risk: direct 4.2e+05, complete 4144 = levels 2393 + outside 64 + screening 1686, inputs outside 1.73e+03; failures outside 11 of 8727 direct ones; processor time 502 s against 344 s, ratio 1.5 [1.3, 1.6]
+      with whole numbers of estimates and inputs, the ratio is 95, and 84 if the second cascades of the levels and of the screening count as further runs; the smallest risk, 1.0e-04, has 5% of the direct runs
+      ratio if a kind of failure that is not among the 17915 direct failures of the day (share at most 1.67e-04) exists and has the smallest r: 92, if it has an initiating outage 97; with the limit 3.43e-04 from the 8727 failures of these risks alone 85
+   risks 1e-05 to 0.0001: 56 risks, ratio 156 [92, 259], with the 860,503 training runs counted once 100 [69, 134]; constant r 20 [13, 30]; levels alone, which miss the failures outside, 1384
+      mean runs for one risk: direct 4.28e+06, complete 27379 = levels 2507 + outside 23283 + screening 1589, inputs outside 7.74e+05; failures outside 35 of 3472 direct ones; processor time 3922 s against 288 s, ratio 13.6 [11.4, 15.7]
+      with whole numbers of estimates and inputs, the ratio is 154, and 151 if the second cascades of the levels and of the screening count as further runs; the smallest risk, 1.1e-05, has 4% of the direct runs
+      ratio if a kind of failure that is not among the 17915 direct failures of the day (share at most 1.67e-04) exists and has the smallest r: 139, if it has an initiating outage 147; with the limit 8.62e-04 from the 3472 failures of these risks alone 95
+   risks 0 to 1e-05: 23 risks, ratio 22 [7, 83], with the 860,503 training runs counted once 22 [7, 75]; constant r 4 [1, 13]; levels alone, which miss the failures outside, 2257
+      mean runs for one risk: direct 2.85e+07, complete 1285745 = levels 18584 + outside 1265667 + screening 1494, inputs outside 4.03e+07; failures outside 11 of 336 direct ones; processor time 27724 s against 3683 s, ratio 7.5 [2.7, 22.4]
+      with whole numbers of estimates and inputs, the ratio is 22, and 22 if the second cascades of the levels and of the screening count as further runs; the smallest risk, 6.7e-07, has 23% of the direct runs
+      ratio if a kind of failure that is not among the 17915 direct failures of the day (share at most 1.67e-04) exists and has the smallest r: 22, if it has an initiating outage 22; with the limit 8.88e-03 from the 336 failures of these risks alone 12
+   risks 3e-05 to 0.0003: 54 risks, ratio 319 [236, 371], with the 860,503 training runs counted once 69 [64, 71]; constant r 167 [84, 266]; levels alone, which miss the failures outside, 484
+      mean runs for one risk: direct 1.39e+06, complete 4370 = levels 2061 + outside 670 + screening 1640, inputs outside 2.16e+04; failures outside 6 of 4108 direct ones; processor time 1333 s against 263 s, ratio 5.1 [4.6, 5.6]
+      with whole numbers of estimates and inputs, the ratio is 299, and 272 if the second cascades of the levels and of the screening count as further runs; the smallest risk, 3.0e-05, has 4% of the direct runs
+      ratio if a kind of failure that is not among the 17915 direct failures of the day (share at most 1.67e-04) exists and has the smallest r: 252, if it has an initiating outage 281; with the limit 7.29e-04 from the 4108 failures of these risks alone 147
+   all risks: 144 risks, ratio 29 [11, 95], with the 860,503 training runs counted once 28 [11, 87]; constant r 5 [2, 15]; levels alone, which miss the failures outside, 1410
+      mean runs for one risk: direct 6.37e+06, complete 217684 = levels 4833 + outside 211232 + screening 1619, inputs outside 6.74e+06; failures outside 61 of 17915 direct ones; processor time 6134 s against 872 s, ratio 7.0 [3.3, 12.8]
+      with whole numbers of estimates and inputs, the ratio is 29, and 29 if the second cascades of the levels and of the screening count as further runs; the smallest risk, 6.7e-07, has 16% of the direct runs
+      ratio if a kind of failure that is not among the 17915 direct failures of the day (share at most 1.67e-04) exists and has the smallest r: 29, if it has an initiating outage 29; with the limit 1.67e-04 from the 17915 failures of these risks alone 29
+   risk of exactly 0.0001, from the 54 risks between 3e-05 and 0.0003: ratio 249 [214, 274]; levels 2090, outside 286, and screening 1645 accurate runs against 999900 direct ones
+   OUTCOME BY THE PRESET RULE, risks between 3e-05 and 0.0003, without a declared missed share, training runs not counted: YES: at least a hundredfold fewer accurate runs
+   OUTCOME BY THE PRESET RULE, risks below 1e-05, without a declared missed share, training runs not counted: NO: the ratio is not above 100
+   ratio with other shares of the variance for the outside part (3e-05 to 0.0003, below 1e-05, all): 0.2: 308, 11, 15; 0.3: 324, 17, 22; 0.4: 319, 22, 29; 0.5: 300, 28, 36; 0.6: 269, 33, 43; 0.7: 227, 37, 48
+3. Rehearsal of the verification of Pr(ENS > 500 MWh) <= 0.0001 with the estimates of nested_levels_screened.py (levels alone), the declared relative variance 0.1, and larger declared missed shares, level 5.21e-04 for each hour
+   declared share 0.1
+      least-cost dispatch                            shown at 0 of 24 hours; wrong at 0 of the 24 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      N-1 secure dispatch                            shown at 0 of 24 hours; wrong at 0 of the 16 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      limits for pairs that share a bus              shown at 1 of 24 hours with 3195 accurate runs an hour (3195 to 3195); wrong at 0 of the 17 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      verified actions                               shown at 24 of 24 hours with 3935 accurate runs an hour (836 to 9340); wrong at 0 of the 0 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      limits for all pairs at the forecast           shown at 23 of 24 hours with 12452 accurate runs an hour (3116 to 46728); wrong at 0 of the 1 hours whose direct risk lies above the limit; direct missed share above the declared one at 2 hours [8, 23], with its whole 95% interval at 1
+      limits for all pairs at three net-load levels  shown at 23 of 24 hours with 20956 accurate runs an hour (1419 to 99908); wrong at 0 of the 1 hours whose direct risk lies above the limit; direct missed share above the declared one at 4 hours [10, 13, 20, 21], with its whole 95% interval at 0
+   declared share 0.2
+      least-cost dispatch                            shown at 0 of 24 hours; wrong at 0 of the 24 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      N-1 secure dispatch                            shown at 0 of 24 hours; wrong at 0 of the 16 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      limits for pairs that share a bus              shown at 1 of 24 hours with 3412 accurate runs an hour (3412 to 3412); wrong at 0 of the 17 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      verified actions                               shown at 24 of 24 hours with 4096 accurate runs an hour (836 to 9340); wrong at 0 of the 0 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      limits for all pairs at the forecast           shown at 23 of 24 hours with 13103 accurate runs an hour (3350 to 51704); wrong at 0 of the 1 hours whose direct risk lies above the limit; direct missed share above the declared one at 1 hours [8], with its whole 95% interval at 0
+      limits for all pairs at three net-load levels  shown at 23 of 24 hours with 21154 accurate runs an hour (1419 to 99908); wrong at 0 of the 1 hours whose direct risk lies above the limit; direct missed share above the declared one at 1 hours [21], with its whole 95% interval at 0
+   declared share 0.3
+      least-cost dispatch                            shown at 0 of 24 hours; wrong at 0 of the 24 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      N-1 secure dispatch                            shown at 0 of 24 hours; wrong at 0 of the 16 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      limits for pairs that share a bus              shown at 1 of 24 hours with 3636 accurate runs an hour (3636 to 3636); wrong at 0 of the 17 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      verified actions                               shown at 24 of 24 hours with 4384 accurate runs an hour (870 to 10318); wrong at 0 of the 0 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      limits for all pairs at the forecast           shown at 23 of 24 hours with 14575 accurate runs an hour (3350 to 61293); wrong at 0 of the 1 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      limits for all pairs at three net-load levels  shown at 23 of 24 hours with 21306 accurate runs an hour (1419 to 99908); wrong at 0 of the 1 hours whose direct risk lies above the limit; direct missed share above the declared one at 1 hours [21], with its whole 95% interval at 0
+   declared share 0.4
+      least-cost dispatch                            shown at 0 of 24 hours; wrong at 0 of the 24 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      N-1 secure dispatch                            shown at 0 of 24 hours; wrong at 0 of the 16 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      limits for pairs that share a bus              shown at 0 of 24 hours; wrong at 0 of the 17 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      verified actions                               shown at 20 of 24 hours with 4728 accurate runs an hour (902 to 11483); wrong at 0 of the 0 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      limits for all pairs at the forecast           shown at 22 of 24 hours with 16528 accurate runs an hour (3350 to 92126); wrong at 0 of the 1 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      limits for all pairs at three net-load levels  shown at 23 of 24 hours with 21488 accurate runs an hour (1419 to 99908); wrong at 0 of the 1 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+   declared share 0.5
+      least-cost dispatch                            shown at 0 of 24 hours; wrong at 0 of the 24 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      N-1 secure dispatch                            shown at 0 of 24 hours; wrong at 0 of the 16 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      limits for pairs that share a bus              shown at 0 of 24 hours; wrong at 0 of the 17 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      verified actions                               shown at 16 of 24 hours with 5834 accurate runs an hour (1011 to 16047); wrong at 0 of the 0 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      limits for all pairs at the forecast           shown at 21 of 24 hours with 16005 accurate runs an hour (3350 to 59103); wrong at 0 of the 1 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+      limits for all pairs at three net-load levels  shown at 22 of 24 hours with 22167 accurate runs an hour (1419 to 99908); wrong at 0 of the 1 hours whose direct risk lies above the limit; direct missed share above the declared one at 0 hours, with its whole 95% interval at 0
+4. Complete estimates with real accurate runs outside the levels
+    2 h act: 20 complete estimates with 2,500,000 inputs and 71413 accurate runs outside for each, mean 2.209e-06, coefficient of variation 0.106 (levels alone 0.106); direct 2.400e-06 (6 failures); outside the levels 60,000,000 inputs give 0.00e+00 (standard error 1.7e-08, 0 failures found) and E[Y/r; outside] 0.00e+00, the direct runs 0.00e+00 (0 failures) and 0.00e+00
+    6 h act: 20 complete estimates with 68,973 inputs and 2112 accurate runs outside for each, mean 4.712e-05, coefficient of variation 0.153 (levels alone 0.153); direct 4.360e-05 (109 failures); outside the levels 11,379,460 inputs give 0.00e+00 (standard error 8.8e-08, 0 failures found) and E[Y/r; outside] 0.00e+00, the direct runs 0.00e+00 (0 failures) and 0.00e+00
+   10 h act: 20 complete estimates with 89,993 inputs and 2636 accurate runs outside for each, mean 3.611e-05, coefficient of variation 0.153 (levels alone 0.153); direct 4.400e-05 (110 failures); outside the levels 11,799,860 inputs give 3.68e-07 (standard error 3.7e-07, 1 failures found) and E[Y/r; outside] 1.59e-06, the direct runs 0.00e+00 (0 failures) and 0.00e+00
+   14 h act: 20 complete estimates with 113,429 inputs and 3240 accurate runs outside for each, mean 2.865e-05, coefficient of variation 0.131 (levels alone 0.131); direct 2.720e-05 (68 failures); outside the levels 12,268,580 inputs give 0.00e+00 (standard error 8.2e-08, 0 failures found) and E[Y/r; outside] 0.00e+00, the direct runs 0.00e+00 (0 failures) and 0.00e+00
+   18 h act: 20 complete estimates with 252,517 inputs and 6362 accurate runs outside for each, mean 1.402e-05, coefficient of variation 0.214 (levels alone 0.149); direct 1.680e-05 (42 failures); outside the levels 15,050,340 inputs give 1.50e-06 (standard error 4.0e-07, 15 failures found) and E[Y/r; outside] 2.45e-06, the direct runs 1.60e-06 (4 failures) and 2.48e-06
+   22 h act: 20 complete estimates with 71,356 inputs and 2165 accurate runs outside for each, mean 4.555e-05, coefficient of variation 0.201 (levels alone 0.201); direct 4.360e-05 (109 failures); outside the levels 11,427,120 inputs give 0.00e+00 (standard error 8.8e-08, 0 failures found) and E[Y/r; outside] 0.00e+00, the direct runs 0.00e+00 (0 failures) and 0.00e+00
+    2 h  n1: 10 complete estimates with 40,156 inputs and 1194 accurate runs outside for each, mean 8.094e-05, coefficient of variation 0.138 (levels alone 0.138); direct 8.750e-05 (35 failures); outside the levels 10,401,560 inputs give 0.00e+00 (standard error 9.6e-08, 0 failures found) and E[Y/r; outside] 0.00e+00, the direct runs 0.00e+00 (0 failures) and 0.00e+00
+    6 h  n1: 10 complete estimates with 5,337 inputs and 209 accurate runs outside for each, mean 1.874e-04, coefficient of variation 0.156 (levels alone 0.156); direct 1.625e-04 (65 failures); outside the levels 10,053,370 inputs give 0.00e+00 (standard error 9.9e-08, 0 failures found) and E[Y/r; outside] 0.00e+00, the direct runs 0.00e+00 (0 failures) and 0.00e+00
+   10 h  n1: 10 complete estimates with 3,355 inputs and 129 accurate runs outside for each, mean 2.981e-04, coefficient of variation 0.154 (levels alone 0.154); direct 3.550e-04 (142 failures); outside the levels 10,033,550 inputs give 1.46e-07 (standard error 1.5e-07, 1 failures found) and E[Y/r; outside] 2.15e-07, the direct runs 0.00e+00 (0 failures) and 0.00e+00
+   14 h  n1: 10 complete estimates with 6,089 inputs and 209 accurate runs outside for each, mean 1.642e-04, coefficient of variation 0.153 (levels alone 0.153); direct 1.200e-04 (48 failures); outside the levels 10,060,890 inputs give 6.40e-07 (standard error 4.1e-07, 3 failures found) and E[Y/r; outside] 1.67e-06, the direct runs 0.00e+00 (0 failures) and 0.00e+00
+   18 h  n1: 10 complete estimates with 1,667 inputs and 58 accurate runs outside for each, mean 5.999e-04, coefficient of variation 0.204 (levels alone 0.204); direct 5.775e-04 (231 failures); outside the levels 10,016,670 inputs give 5.27e-07 (standard error 3.1e-07, 3 failures found) and E[Y/r; outside] 9.87e-07, the direct runs 2.50e-06 (1 failures) and 3.18e-06
+   22 h  n1: 10 complete estimates with 4,921 inputs and 190 accurate runs outside for each, mean 2.032e-04, coefficient of variation 0.180 (levels alone 0.180); direct 2.475e-04 (99 failures); outside the levels 10,049,210 inputs give 1.64e-06 (standard error 1.0e-06, 4 failures found) and E[Y/r; outside] 9.96e-06, the direct runs 2.50e-06 (1 failures) and 4.05e-06
+   complete estimates, sum over 12 risks: 1.7075e-03, direct 1.7276e-03, ratio 0.988, z -0.19; OUTCOME BY THE PRESET RULE (1% level): no difference found
+   the same with all inputs for the outside part: ratio 0.991, z -0.21
+   outside part alone: the outside parts predict 5.9 (standard error 1.5) failures outside the levels for the direct runs of these risks, which hold 6; p = 1.000; OUTCOME BY THE PRESET RULE (1% level): no difference found
+   accurate runs outside: 5,681,623 made, 5,679,324 expected; 0.043 ms for a fast run and 1.45 ms for an accurate run; processor time 4.5 core-hours
+SUMMARY accurate runs, direct sampling over the complete estimator, without a declared share: risks 3e-5 to 3e-4 319 [236, 371] (with training runs 69 [64, 71]), risks below 1e-5 22 [7, 83] (with training runs 22 [7, 75]); processor time 5.1 [4.6, 5.6] and 7.5 [2.7, 22.4]; at 1e-4 249 [214, 274]; limit shown for the verified actions with the declared shares 0.1, 0.3, and 0.5 at 24, 24, 16 hours

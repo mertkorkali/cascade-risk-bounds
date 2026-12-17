@@ -1,0 +1,5691 @@
+{
+ "title": "Data and styling of five Matplotlib panels for drawing them again with pgfplots; panels b, c, and e belong to the summary figure, and panels a and d do not",
+ "generated_by": "export_benchmark_tables.py",
+ "generated_at": "2026-12-13 12:18:11 CST",
+ "source": {
+  "scripts": "repository folder",
+  "run_dir": "build/pgf_run",
+  "captures": "build/pgf_capture"
+ },
+ "table_format": "plain text; first row = column names; space-separated; no comment lines; floats in Python repr (round-trip exact); read with \\addplot table[x=<col>, y=<col>] {tables/<file>}",
+ "units": {
+  "bp": "PostScript point, 1/72 in: Matplotlib's point; use bp (or in) in TikZ for exact sizes",
+  "texpt": "TeX point, 1/72.27 in",
+  "fontsize_bp": "font sizes in bp (8 bp = 8.03 TeX pt)",
+  "em": "legend spacings are in units of the legend font size",
+  "coordinates": "positions are data coordinates unless 'coords' says 'axes fraction' (0..1 of the axes box)",
+  "rendered_bbox_bp": "[x0, y0, x1, y1] from the figure's lower left corner, measured by Matplotlib (Agg)"
+ },
+ "fonts": "Matplotlib used Times New Roman (TimesNewRomanPSMT) for text and STIX for math (mathtext.fontset stix).",
+ "panels": {
+  "a": {
+   "panel": "panel (a)",
+   "title": "Hourly ENS exceedance at 7, 12, and 19 h (not in the summary figure)",
+   "script": "dc_model_studies/hourly_risk.py --figs-only",
+   "output_file": "hourly_risk.pdf",
+   "reference_pdf": "summary_figure/reference_figures/hourly_risk.pdf",
+   "figure": {
+    "size_in": [
+     2.12,
+     1.62
+    ],
+    "size_bp": [
+     152.64000000000001,
+     116.64000000000001
+    ],
+    "size_texpt": [
+     153.2124,
+     117.0774
+    ],
+    "facecolor": {
+     "hex": "#ffffff",
+     "alpha": 1.0
+    },
+    "dpi_for_layout": 100.0,
+    "note": "Matplotlib sizes are in PostScript points (1/72 in, TikZ unit bp); the saved PDF page is exactly size_bp (no bbox_inches cropping)."
+   },
+   "axes": {
+    "position_figure_fraction": [
+     0.235,
+     0.215,
+     0.725,
+     0.745
+    ],
+    "box_bp": {
+     "left": 35.8704,
+     "bottom": 25.0776,
+     "width": 110.66399999999999,
+     "height": 86.89680000000001
+    },
+    "facecolor": {
+     "hex": "#ffffff",
+     "alpha": 1.0
+    },
+    "axisbelow": true,
+    "x": {
+     "scale": "log",
+     "limits": [
+      10.0,
+      4000.0
+     ],
+     "major_ticks": [
+      10.0,
+      100.0,
+      1000.0
+     ],
+     "major_tick_labels": [
+      "10",
+      "100",
+      "1000"
+     ],
+     "major_tick_labels_tex": [
+      "10",
+      "100",
+      "1000"
+     ],
+     "major_tick_label_bbox_bp": [
+      [
+       32.1354,
+       10.8776,
+       39.605399999999996,
+       18.0776
+      ],
+      [
+       72.8197807094442,
+       10.8776,
+       83.9797807094442,
+       18.0776
+      ],
+      [
+       113.5041614188884,
+       10.8776,
+       128.3541614188884,
+       18.0776
+      ]
+     ],
+     "minor_ticks": [
+      20.0,
+      30.0,
+      40.0,
+      50.0,
+      60.0,
+      70.0,
+      80.0,
+      90.0,
+      200.0,
+      300.0,
+      400.0,
+      500.0,
+      600.0,
+      700.0,
+      800.0,
+      900.0,
+      2000.0,
+      3000.0,
+      4000.0
+     ],
+     "minor_tick_labels": null,
+     "major_tick_style": {
+      "direction": "out",
+      "length_bp": 3.5,
+      "width_bp": 0.6,
+      "color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "on_low_side": true,
+      "on_high_side": false,
+      "labels_low_side": true,
+      "labels_high_side": false,
+      "label_fontsize_bp": 7.5,
+      "label_color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "label_font": "Times New Roman",
+      "label_pad_bp": 3.5
+     },
+     "minor_tick_style": {
+      "direction": "out",
+      "length_bp": 2.0,
+      "width_bp": 0.4,
+      "color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "on_low_side": true,
+      "on_high_side": false,
+      "labels_low_side": true,
+      "labels_high_side": false,
+      "label_fontsize_bp": 7.5,
+      "label_color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "label_font": "Times New Roman",
+      "label_pad_bp": 3.4
+     },
+     "matplotlib_locator": "FixedLocator",
+     "matplotlib_formatter": "FuncFormatter",
+     "label": {
+      "text": "ENS threshold $\\ell$ (MWh)",
+      "tex": "ENS threshold $\\ell$ (MWh)",
+      "fontsize_bp": 8.0,
+      "color": {
+       "hex": "#0b0b0b",
+       "alpha": 1.0
+      },
+      "labelpad_bp": 1.0,
+      "font": "Times New Roman",
+      "rotation_deg": 0.0,
+      "rendered_bbox_bp": [
+       50.83532907714843,
+       0.04509999999999906,
+       131.56947092285154,
+       9.8776
+      ]
+     },
+     "grid": {
+      "on": "major ticks",
+      "color": {
+       "hex": "#e1e0d9",
+       "alpha": 1.0
+      },
+      "width_bp": 0.5,
+      "linestyle": "solid",
+      "alpha": 1.0,
+      "zorder": 0.5,
+      "note": "drawn with its axis (zorder = axis zorder; 0.5 with axisbelow=True, i.e., below all data)"
+     }
+    },
+    "y": {
+     "scale": "log",
+     "limits": [
+      1.5e-05,
+      0.3
+     ],
+     "major_ticks": [
+      0.0001,
+      0.001,
+      0.01,
+      0.1
+     ],
+     "major_tick_labels": [
+      "$\\mathdefault{10^{-4}}$",
+      "$\\mathdefault{10^{-3}}$",
+      "$\\mathdefault{10^{-2}}$",
+      "$\\mathdefault{10^{-1}}$"
+     ],
+     "major_tick_labels_tex": [
+      "$10^{-4}$",
+      "$10^{-3}$",
+      "$10^{-2}$",
+      "$10^{-1}$"
+     ],
+     "major_tick_label_bbox_bp": [
+      [
+       14.43496689453125,
+       35.54540165726705,
+       28.8704,
+       46.46183915726705
+      ],
+      [
+       14.738716894531251,
+       55.74912032177385,
+       28.8704,
+       66.66555782177386
+      ],
+      [
+       14.502466894531251,
+       75.95283898628065,
+       28.8704,
+       86.86927648628065
+      ],
+      [
+       14.90746689453125,
+       96.15655765078748,
+       28.8704,
+       107.07299515078746
+      ]
+     ],
+     "minor_ticks": [
+      2e-05,
+      3.0000000000000004e-05,
+      4e-05,
+      5e-05,
+      6.000000000000001e-05,
+      7.000000000000001e-05,
+      8e-05,
+      9e-05,
+      0.0002,
+      0.00030000000000000003,
+      0.0004,
+      0.0005,
+      0.0006000000000000001,
+      0.0007,
+      0.0008,
+      0.0009000000000000001,
+      0.002,
+      0.003,
+      0.004,
+      0.005,
+      0.006,
+      0.007,
+      0.008,
+      0.009000000000000001,
+      0.02,
+      0.03,
+      0.04,
+      0.05,
+      0.06,
+      0.07,
+      0.08,
+      0.09,
+      0.2,
+      0.30000000000000004
+     ],
+     "minor_tick_labels": null,
+     "major_tick_style": {
+      "direction": "out",
+      "length_bp": 3.5,
+      "width_bp": 0.6,
+      "color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "on_low_side": true,
+      "on_high_side": false,
+      "labels_low_side": true,
+      "labels_high_side": false,
+      "label_fontsize_bp": 7.5,
+      "label_color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "label_font": "Times New Roman",
+      "label_pad_bp": 3.5
+     },
+     "minor_tick_style": {
+      "direction": "out",
+      "length_bp": 2.0,
+      "width_bp": 0.4,
+      "color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "on_low_side": true,
+      "on_high_side": false,
+      "labels_low_side": true,
+      "labels_high_side": false,
+      "label_fontsize_bp": 7.5,
+      "label_color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "label_font": "Times New Roman",
+      "label_pad_bp": 3.4
+     },
+     "matplotlib_locator": "FixedLocator",
+     "matplotlib_formatter": "LogFormatterSciNotation",
+     "label": {
+      "text": "$\\Pr(\\mathrm{ENS}>\\ell)$",
+      "tex": "$\\Pr(\\mathrm{ENS}>\\ell)$",
+      "fontsize_bp": 8.0,
+      "color": {
+       "hex": "#0b0b0b",
+       "alpha": 1.0
+      },
+      "labelpad_bp": 1.0,
+      "font": "Times New Roman",
+      "rotation_deg": 90.0,
+      "rendered_bbox_bp": [
+       3.4674668945312495,
+       47.95349963378904,
+       13.43496689453125,
+       89.09850036621093
+      ]
+     },
+     "grid": {
+      "on": "major ticks",
+      "color": {
+       "hex": "#e1e0d9",
+       "alpha": 1.0
+      },
+      "width_bp": 0.5,
+      "linestyle": "solid",
+      "alpha": 1.0,
+      "zorder": 0.5,
+      "note": "drawn with its axis (zorder = axis zorder; 0.5 with axisbelow=True, i.e., below all data)"
+     }
+    },
+    "spines": {
+     "left": {
+      "visible": true,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     },
+     "right": {
+      "visible": false,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     },
+     "bottom": {
+      "visible": true,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     },
+     "top": {
+      "visible": false,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     }
+    }
+   },
+   "rcparams_nondefault": {
+    "axes.edgecolor": "#c3c2b7",
+    "axes.labelcolor": "#0b0b0b",
+    "axes.labelsize": 8.0,
+    "axes.linewidth": 0.6,
+    "font.family": [
+     "serif"
+    ],
+    "font.serif": [
+     "Times New Roman",
+     "Times",
+     "DejaVu Serif"
+    ],
+    "font.size": 8.0,
+    "legend.fontsize": 7.0,
+    "lines.linewidth": 1.4,
+    "mathtext.fontset": "stix",
+    "pdf.fonttype": 42,
+    "xtick.color": "#52514e",
+    "xtick.labelsize": 7.5,
+    "xtick.major.width": 0.6,
+    "xtick.minor.width": 0.4,
+    "ytick.color": "#52514e",
+    "ytick.labelsize": 7.5,
+    "ytick.major.width": 0.6,
+    "ytick.minor.width": 0.4
+   },
+   "call_sequence": [
+    {
+     "index": 0,
+     "owner": "Figure",
+     "method": "__init__"
+    },
+    {
+     "index": 1,
+     "owner": "Figure",
+     "method": "add_axes"
+    },
+    {
+     "index": 2,
+     "owner": "Axes",
+     "method": "grid"
+    },
+    {
+     "index": 3,
+     "owner": "Axes",
+     "method": "set_axisbelow"
+    },
+    {
+     "index": 4,
+     "owner": "Spine",
+     "method": "set_visible"
+    },
+    {
+     "index": 5,
+     "owner": "Spine",
+     "method": "set_visible"
+    },
+    {
+     "index": 6,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 7,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 8,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 9,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 10,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 11,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 12,
+     "owner": "Axes",
+     "method": "axvline"
+    },
+    {
+     "index": 13,
+     "owner": "Axes",
+     "method": "text"
+    },
+    {
+     "index": 14,
+     "owner": "Axes",
+     "method": "set_xscale"
+    },
+    {
+     "index": 15,
+     "owner": "Axes",
+     "method": "set_yscale"
+    },
+    {
+     "index": 16,
+     "owner": "Axes",
+     "method": "set_xlim"
+    },
+    {
+     "index": 17,
+     "owner": "Axes",
+     "method": "set_ylim"
+    },
+    {
+     "index": 18,
+     "owner": "Axes",
+     "method": "set_xticks"
+    },
+    {
+     "index": 19,
+     "owner": "Axes",
+     "method": "set_xticklabels"
+    },
+    {
+     "index": 20,
+     "owner": "Axes",
+     "method": "set_yticks"
+    },
+    {
+     "index": 21,
+     "owner": "Axes",
+     "method": "set_xlabel"
+    },
+    {
+     "index": 22,
+     "owner": "Axes",
+     "method": "set_ylabel"
+    },
+    {
+     "index": 23,
+     "owner": "Axes",
+     "method": "legend"
+    },
+    {
+     "index": 24,
+     "owner": "Axes",
+     "method": "text"
+    },
+    {
+     "index": 25,
+     "owner": "Figure",
+     "method": "savefig"
+    }
+   ],
+   "series": [
+    {
+     "id": "a_h07_hourly",
+     "table": "dc_model_studies/a_h07_hourly.dat",
+     "columns": {
+      "x": "ell",
+      "y": "prob"
+     },
+     "units": {
+      "ell": "MWh",
+      "prob": "probability"
+     },
+     "rows": 54,
+     "plot_type": "line",
+     "color": {
+      "hex": "#2a78d6",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "solid",
+      "matplotlib_linestyle": "-",
+      "width_bp": 1.3,
+      "dash_pattern_bp": null,
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": null,
+      "capstyle": "projecting",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "marker": null,
+     "zorder": 2.0,
+     "legend_label": "7 h",
+     "legend_label_tex": "7 h",
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 6,
+     "matplotlib_call": "plot",
+     "matplotlib_call_style": {
+      "color": "#2a78d6",
+      "lw": 1.3
+     },
+     "matplotlib_fmt": "-",
+     "artist_id": 6064008464,
+     "description": "Pr(ENS > ell) at 7 h under the hourly copula C_h (direct Monte Carlo, 100000 samples, stored in hourly_risk_results.json main_mc['7_C_h'].curve); points with ell >= 10 MWh and at least 5 exceedances (prob * N >= 5) only"
+    },
+    {
+     "id": "a_h07_annual",
+     "table": "dc_model_studies/a_h07_annual.dat",
+     "columns": {
+      "x": "ell",
+      "y": "prob"
+     },
+     "units": {
+      "ell": "MWh",
+      "prob": "probability"
+     },
+     "rows": 56,
+     "plot_type": "line",
+     "color": {
+      "hex": "#2a78d6",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "dashed",
+      "matplotlib_linestyle": "--",
+      "width_bp": 1.0,
+      "dash_pattern_bp": [
+       3.7,
+       1.6
+      ],
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": "dash pattern=on 3.7bp off 1.6bp",
+      "capstyle": "butt",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "marker": null,
+     "zorder": 2.0,
+     "legend_label": null,
+     "legend_label_tex": null,
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 7,
+     "matplotlib_call": "plot",
+     "matplotlib_call_style": {
+      "color": "#2a78d6",
+      "lw": 1.0
+     },
+     "matplotlib_fmt": "--",
+     "artist_id": 6064009136,
+     "description": "Pr(ENS > ell) at 7 h under the annual copula C_ann (direct Monte Carlo, 100000 samples, stored in hourly_risk_results.json main_mc['7_C_ann'].curve); points with ell >= 10 MWh and at least 5 exceedances (prob * N >= 5) only"
+    },
+    {
+     "id": "a_h12_hourly",
+     "table": "dc_model_studies/a_h12_hourly.dat",
+     "columns": {
+      "x": "ell",
+      "y": "prob"
+     },
+     "units": {
+      "ell": "MWh",
+      "prob": "probability"
+     },
+     "rows": 55,
+     "plot_type": "line",
+     "color": {
+      "hex": "#eb6834",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "solid",
+      "matplotlib_linestyle": "-",
+      "width_bp": 1.3,
+      "dash_pattern_bp": null,
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": null,
+      "capstyle": "projecting",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "marker": null,
+     "zorder": 2.0,
+     "legend_label": "12 h",
+     "legend_label_tex": "12 h",
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 8,
+     "matplotlib_call": "plot",
+     "matplotlib_call_style": {
+      "color": "#eb6834",
+      "lw": 1.3
+     },
+     "matplotlib_fmt": "-",
+     "artist_id": 6064009808,
+     "description": "Pr(ENS > ell) at 12 h under the hourly copula C_h (direct Monte Carlo, 100000 samples, stored in hourly_risk_results.json main_mc['12_C_h'].curve); points with ell >= 10 MWh and at least 5 exceedances (prob * N >= 5) only"
+    },
+    {
+     "id": "a_h12_annual",
+     "table": "dc_model_studies/a_h12_annual.dat",
+     "columns": {
+      "x": "ell",
+      "y": "prob"
+     },
+     "units": {
+      "ell": "MWh",
+      "prob": "probability"
+     },
+     "rows": 56,
+     "plot_type": "line",
+     "color": {
+      "hex": "#eb6834",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "dashed",
+      "matplotlib_linestyle": "--",
+      "width_bp": 1.0,
+      "dash_pattern_bp": [
+       3.7,
+       1.6
+      ],
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": "dash pattern=on 3.7bp off 1.6bp",
+      "capstyle": "butt",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "marker": null,
+     "zorder": 2.0,
+     "legend_label": null,
+     "legend_label_tex": null,
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 9,
+     "matplotlib_call": "plot",
+     "matplotlib_call_style": {
+      "color": "#eb6834",
+      "lw": 1.0
+     },
+     "matplotlib_fmt": "--",
+     "artist_id": 6064010480,
+     "description": "Pr(ENS > ell) at 12 h under the annual copula C_ann (direct Monte Carlo, 100000 samples, stored in hourly_risk_results.json main_mc['12_C_ann'].curve); points with ell >= 10 MWh and at least 5 exceedances (prob * N >= 5) only"
+    },
+    {
+     "id": "a_h19_hourly",
+     "table": "dc_model_studies/a_h19_hourly.dat",
+     "columns": {
+      "x": "ell",
+      "y": "prob"
+     },
+     "units": {
+      "ell": "MWh",
+      "prob": "probability"
+     },
+     "rows": 60,
+     "plot_type": "line",
+     "color": {
+      "hex": "#1baf7a",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "solid",
+      "matplotlib_linestyle": "-",
+      "width_bp": 1.3,
+      "dash_pattern_bp": null,
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": null,
+      "capstyle": "projecting",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "marker": null,
+     "zorder": 2.0,
+     "legend_label": "19 h",
+     "legend_label_tex": "19 h",
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 10,
+     "matplotlib_call": "plot",
+     "matplotlib_call_style": {
+      "color": "#1baf7a",
+      "lw": 1.3
+     },
+     "matplotlib_fmt": "-",
+     "artist_id": 6064011152,
+     "description": "Pr(ENS > ell) at 19 h under the hourly copula C_h (direct Monte Carlo, 100000 samples, stored in hourly_risk_results.json main_mc['19_C_h'].curve); points with ell >= 10 MWh and at least 5 exceedances (prob * N >= 5) only"
+    },
+    {
+     "id": "a_h19_annual",
+     "table": "dc_model_studies/a_h19_annual.dat",
+     "columns": {
+      "x": "ell",
+      "y": "prob"
+     },
+     "units": {
+      "ell": "MWh",
+      "prob": "probability"
+     },
+     "rows": 60,
+     "plot_type": "line",
+     "color": {
+      "hex": "#1baf7a",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "dashed",
+      "matplotlib_linestyle": "--",
+      "width_bp": 1.0,
+      "dash_pattern_bp": [
+       3.7,
+       1.6
+      ],
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": "dash pattern=on 3.7bp off 1.6bp",
+      "capstyle": "butt",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "marker": null,
+     "zorder": 2.0,
+     "legend_label": null,
+     "legend_label_tex": null,
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 11,
+     "matplotlib_call": "plot",
+     "matplotlib_call_style": {
+      "color": "#1baf7a",
+      "lw": 1.0
+     },
+     "matplotlib_fmt": "--",
+     "artist_id": 6064011824,
+     "description": "Pr(ENS > ell) at 19 h under the annual copula C_ann (direct Monte Carlo, 100000 samples, stored in hourly_risk_results.json main_mc['19_C_ann'].curve); points with ell >= 10 MWh and at least 5 exceedances (prob * N >= 5) only"
+    }
+   ],
+   "reference_lines": [
+    {
+     "kind": "vertical",
+     "x": 100,
+     "y_span_axes_fraction": [
+      0,
+      1
+     ],
+     "color": {
+      "hex": "#52514e",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "dotted",
+      "matplotlib_linestyle": ":",
+      "width_bp": 0.6,
+      "dash_pattern_bp": [
+       0.6,
+       0.9899999999999999
+      ],
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": "dash pattern=on 0.6bp off 0.99bp",
+      "capstyle": "butt",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "zorder": 1.0,
+     "call_index": 12,
+     "matplotlib_call": "axvline",
+     "artist_id": 4965441712
+    }
+   ],
+   "annotations": [
+    {
+     "text": "100 MWh",
+     "tex": "100 MWh",
+     "x": 110.00000000000001,
+     "y": 0.27,
+     "coords": "data",
+     "ha": "left",
+     "va": "top",
+     "rotation_deg": 0.0,
+     "fontsize_bp": 6.3,
+     "color": {
+      "hex": "#52514e",
+      "alpha": 1.0
+     },
+     "zorder": 3.0,
+     "font": "Times New Roman",
+     "rendered_bbox_bp": [
+      80.1601859751245,
+      105.2899285339183,
+      106.0801859751245,
+      111.0499285339183
+     ],
+     "call_index": 13,
+     "matplotlib_call": "text"
+    },
+    {
+     "text": "solid: $C_h$, dashed: $C_{\\mathrm{ann}}$",
+     "tex": "solid: $C_h$, dashed: $C_{\\mathrm{ann}}$",
+     "x": 0.02,
+     "y": 0.02,
+     "coords": "axes fraction",
+     "ha": "left",
+     "va": "bottom",
+     "rotation_deg": 0.0,
+     "fontsize_bp": 6.3,
+     "color": {
+      "hex": "#52514e",
+      "alpha": 1.0
+     },
+     "zorder": 3.0,
+     "font": "Times New Roman",
+     "rendered_bbox_bp": [
+      38.083679999999994,
+      26.815535999999998,
+      96.29115692871092,
+      34.488036
+     ],
+     "call_index": 24,
+     "matplotlib_call": "text"
+    }
+   ],
+   "legend": {
+    "entries": [
+     {
+      "label": "7 h",
+      "tex": "7 h",
+      "series": "a_h07_hourly",
+      "handle": {
+       "line": {
+        "style": "solid",
+        "matplotlib_linestyle": "-",
+        "width_bp": 1.3,
+        "dash_pattern_bp": null,
+        "dash_offset_bp": 0.0,
+        "pgfplots_dash": null,
+        "capstyle": "projecting",
+        "joinstyle": "round",
+        "drawstyle": "default"
+       },
+       "color": {
+        "hex": "#2a78d6",
+        "alpha": 1.0
+       },
+       "marker": null
+      }
+     },
+     {
+      "label": "12 h",
+      "tex": "12 h",
+      "series": "a_h12_hourly",
+      "handle": {
+       "line": {
+        "style": "solid",
+        "matplotlib_linestyle": "-",
+        "width_bp": 1.3,
+        "dash_pattern_bp": null,
+        "dash_offset_bp": 0.0,
+        "pgfplots_dash": null,
+        "capstyle": "projecting",
+        "joinstyle": "round",
+        "drawstyle": "default"
+       },
+       "color": {
+        "hex": "#eb6834",
+        "alpha": 1.0
+       },
+       "marker": null
+      }
+     },
+     {
+      "label": "19 h",
+      "tex": "19 h",
+      "series": "a_h19_hourly",
+      "handle": {
+       "line": {
+        "style": "solid",
+        "matplotlib_linestyle": "-",
+        "width_bp": 1.3,
+        "dash_pattern_bp": null,
+        "dash_offset_bp": 0.0,
+        "pgfplots_dash": null,
+        "capstyle": "projecting",
+        "joinstyle": "round",
+        "drawstyle": "default"
+       },
+       "color": {
+        "hex": "#1baf7a",
+        "alpha": 1.0
+       },
+       "marker": null
+      }
+     }
+    ],
+    "loc": "lower left",
+    "ncols": 3,
+    "frameon": false,
+    "fontsize_bp": 7.0,
+    "handlelength_em": 1.2,
+    "handleheight_em": 0.7,
+    "handletextpad_em": 0.4,
+    "columnspacing_em": 0.7,
+    "labelspacing_em": 0.5,
+    "borderaxespad_em": 0.0,
+    "borderpad_em": 0.4,
+    "numpoints": 1,
+    "markerscale": 1.0,
+    "zorder": 5.0,
+    "bbox_to_anchor_axes": [
+     -0.020000000000000018,
+     0.09000000000000002,
+     -0.020000000000000018,
+     0.09000000000000002
+    ],
+    "rendered_bbox_bp": [
+     33.657120000000006,
+     32.898312,
+     116.04712,
+     45.698311999999994
+    ],
+    "fill_order": "column-major (Matplotlib fills each column top to bottom)",
+    "matplotlib_kwargs": {
+     "frameon": false,
+     "loc": "lower left",
+     "bbox_to_anchor": [
+      -0.02,
+      0.09
+     ],
+     "ncol": 3,
+     "handlelength": 1.2,
+     "columnspacing": 0.7,
+     "handletextpad": 0.4,
+     "borderaxespad": 0.0
+    },
+    "call_index": 23,
+    "em_note": "lengths in units of the legend font size (em), as Matplotlib uses them"
+   },
+   "support_tables": [
+    {
+     "table": "dc_model_studies/a_curves_full_grid.dat",
+     "description": "unmasked exceedance curves on the full grid LGRID (ell = 0 and 97 log-spaced values from 1 to 4000 MWh), from hourly_risk_results.json; not plotted"
+    }
+   ],
+   "printed_numbers": [
+    {
+     "text": "100 MWh",
+     "where": "label of the vertical dotted line",
+     "value": 100,
+     "rule": "the line sits at ell = L100 = 100 MWh (hourly_risk.py), the text is placed at (110, 0.27)"
+    },
+    {
+     "text": "7 h, 12 h, 19 h",
+     "where": "legend",
+     "rule": "hours of the solid C_h curves"
+    }
+   ],
+   "notes": [
+    "Seed 20261021; N = 1e5 direct Monte Carlo samples for each hour and copula in the DC QSS cascade model of the IEEE 118-bus system (hourly_risk_results.json from hourly_risk.py; --figs-only redraws from it).",
+    "Solid lines (width 1.3): hourly copula C_h; dashed lines (width 1.0): annual copula C_ann. Color by hour: 7 h #2a78d6, 12 h #eb6834, 19 h #1baf7a. Only the solid lines have legend labels (one legend row, ncol = 3).",
+    "Curves are cut where fewer than 5 of the 1e5 samples exceed ell (prob < 5e-5) and below ell = 10 MWh.",
+    "Dotted vertical line at ell = 100 MWh (width 0.6, zorder 1) with the label '100 MWh' at data (110, 0.27), left/top aligned; note 'solid: C_h, dashed: C_ann' at axes (0.02, 0.02), left/bottom aligned.",
+    "Both axes logarithmic; x ticks 10, 100, 1000 with plain labels; y ticks 1e-4 ... 1e-1 as powers of ten; Matplotlib's default log minor ticks (2..9 per decade) are drawn without labels."
+   ],
+   "capture": {
+    "file": "build/pgf_capture/panel_a.json",
+    "runtime_s": 0.8,
+    "files_saved_by_script": [
+     "hourly_risk.pdf",
+     "subset_simulation.pdf"
+    ],
+    "kept": [
+     "hourly_risk.pdf"
+    ],
+    "thread_env": {
+     "OMP_NUM_THREADS": "1",
+     "OPENBLAS_NUM_THREADS": "1",
+     "MKL_NUM_THREADS": "1",
+     "VECLIB_MAXIMUM_THREADS": "1",
+     "NUMEXPR_NUM_THREADS": null,
+     "MPLBACKEND": "Agg"
+    }
+   }
+  },
+  "b": {
+   "panel": "panel (b)",
+   "title": "Joint calibration gain, synthetic errors",
+   "script": "method_benchmarks/joint_calibration.py",
+   "output_file": "joint_calibration.pdf",
+   "reference_pdf": "summary_figure/reference_figures/joint_calibration.pdf",
+   "figure": {
+    "size_in": [
+     2.12,
+     1.62
+    ],
+    "size_bp": [
+     152.64000000000001,
+     116.64000000000001
+    ],
+    "size_texpt": [
+     153.2124,
+     117.0774
+    ],
+    "facecolor": {
+     "hex": "#ffffff",
+     "alpha": 1.0
+    },
+    "dpi_for_layout": 100.0,
+    "note": "Matplotlib sizes are in PostScript points (1/72 in, TikZ unit bp); the saved PDF page is exactly size_bp (no bbox_inches cropping)."
+   },
+   "axes": {
+    "position_figure_fraction": [
+     0.235,
+     0.215,
+     0.725,
+     0.745
+    ],
+    "box_bp": {
+     "left": 35.8704,
+     "bottom": 25.0776,
+     "width": 110.66399999999999,
+     "height": 86.89680000000001
+    },
+    "facecolor": {
+     "hex": "#ffffff",
+     "alpha": 1.0
+    },
+    "axisbelow": true,
+    "x": {
+     "scale": "log",
+     "limits": [
+      0.0008,
+      0.125
+     ],
+     "major_ticks": [
+      0.001,
+      0.01,
+      0.1
+     ],
+     "major_tick_labels": [
+      "$\\mathdefault{10^{-3}}$",
+      "$\\mathdefault{10^{-2}}$",
+      "$\\mathdefault{10^{-1}}$"
+     ],
+     "major_tick_labels_tex": [
+      "$10^{-3}$",
+      "$10^{-2}$",
+      "$10^{-1}$"
+     ],
+     "major_tick_label_bbox_bp": [
+      [
+       33.6930404340942,
+       7.1611625000000005,
+       47.824723539562946,
+       18.0776
+      ],
+      [
+       84.01843344726564,
+       7.1611625000000005,
+       98.38636655273437,
+       18.0776
+      ],
+      [
+       134.66445146043708,
+       7.1611625000000005,
+       148.6273845659058,
+       18.0776
+      ]
+     ],
+     "minor_ticks": [
+      0.0008,
+      0.0009000000000000001,
+      0.002,
+      0.003,
+      0.004,
+      0.005,
+      0.006,
+      0.007,
+      0.008,
+      0.009000000000000001,
+      0.02,
+      0.03,
+      0.04,
+      0.05,
+      0.06,
+      0.07,
+      0.08,
+      0.09
+     ],
+     "minor_tick_labels": null,
+     "major_tick_style": {
+      "direction": "out",
+      "length_bp": 3.5,
+      "width_bp": 0.6,
+      "color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "on_low_side": true,
+      "on_high_side": false,
+      "labels_low_side": true,
+      "labels_high_side": false,
+      "label_fontsize_bp": 7.5,
+      "label_color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "label_font": "Times New Roman",
+      "label_pad_bp": 3.5
+     },
+     "minor_tick_style": {
+      "direction": "out",
+      "length_bp": 2.0,
+      "width_bp": 0.4,
+      "color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "on_low_side": true,
+      "on_high_side": false,
+      "labels_low_side": true,
+      "labels_high_side": false,
+      "label_fontsize_bp": 7.5,
+      "label_color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "label_font": "Times New Roman",
+      "label_pad_bp": 3.4
+     },
+     "matplotlib_locator": "FixedLocator",
+     "matplotlib_formatter": "LogFormatterSciNotation",
+     "label": {
+      "text": "Miss level $\\alpha$",
+      "tex": "Miss level $\\alpha$",
+      "fontsize_bp": 8.0,
+      "color": {
+       "hex": "#0b0b0b",
+       "alpha": 1.0
+      },
+      "labelpad_bp": 1.0,
+      "font": "Times New Roman",
+      "rotation_deg": 0.0,
+      "rendered_bbox_bp": [
+       70.706394140625,
+       -2.4788375,
+       111.69840585937499,
+       6.1611625
+      ]
+     },
+     "grid": {
+      "on": "major ticks",
+      "color": {
+       "hex": "#e1e0d9",
+       "alpha": 1.0
+      },
+      "width_bp": 0.5,
+      "linestyle": "solid",
+      "alpha": 1.0,
+      "zorder": 0.5,
+      "note": "drawn with its axis (zorder = axis zorder; 0.5 with axisbelow=True, i.e., below all data)"
+     }
+    },
+    "y": {
+     "scale": "linear",
+     "limits": [
+      0.85,
+      3.0
+     ],
+     "major_ticks": [
+      1.0,
+      1.5,
+      2.0,
+      2.5
+     ],
+     "major_tick_labels": [
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5"
+     ],
+     "major_tick_labels_tex": [
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5"
+     ],
+     "major_tick_label_bbox_bp": [
+      [
+       19.5104,
+       26.820167441860466,
+       28.8704,
+       34.020167441860465
+      ],
+      [
+       19.5104,
+       47.02872558139535,
+       28.8704,
+       54.228725581395345
+      ],
+      [
+       19.5104,
+       67.23728372093022,
+       28.8704,
+       74.43728372093022
+      ],
+      [
+       19.5104,
+       87.44584186046511,
+       28.8704,
+       94.6458418604651
+      ]
+     ],
+     "minor_ticks": [],
+     "minor_tick_labels": null,
+     "major_tick_style": {
+      "direction": "out",
+      "length_bp": 3.5,
+      "width_bp": 0.6,
+      "color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "on_low_side": true,
+      "on_high_side": false,
+      "labels_low_side": true,
+      "labels_high_side": false,
+      "label_fontsize_bp": 7.5,
+      "label_color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "label_font": "Times New Roman",
+      "label_pad_bp": 3.5
+     },
+     "minor_tick_style": null,
+     "matplotlib_locator": "FixedLocator",
+     "matplotlib_formatter": "ScalarFormatter",
+     "label": {
+      "text": "Gain $\\alpha_4\\,/\\,(\\alpha/4)$",
+      "tex": "Gain $\\alpha_4\\,/\\,(\\alpha/4)$",
+      "fontsize_bp": 8.0,
+      "color": {
+       "hex": "#0b0b0b",
+       "alpha": 1.0
+      },
+      "labelpad_bp": 1.0,
+      "font": "Times New Roman",
+      "rotation_deg": 90.0,
+      "rendered_bbox_bp": [
+       8.5429,
+       45.3195499364868,
+       18.5104,
+       91.73245006351317
+      ]
+     },
+     "grid": {
+      "on": "major ticks",
+      "color": {
+       "hex": "#e1e0d9",
+       "alpha": 1.0
+      },
+      "width_bp": 0.5,
+      "linestyle": "solid",
+      "alpha": 1.0,
+      "zorder": 0.5,
+      "note": "drawn with its axis (zorder = axis zorder; 0.5 with axisbelow=True, i.e., below all data)"
+     }
+    },
+    "spines": {
+     "left": {
+      "visible": true,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     },
+     "right": {
+      "visible": false,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     },
+     "bottom": {
+      "visible": true,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     },
+     "top": {
+      "visible": false,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     }
+    }
+   },
+   "rcparams_nondefault": {
+    "axes.edgecolor": "#c3c2b7",
+    "axes.labelcolor": "#0b0b0b",
+    "axes.labelsize": 8.0,
+    "axes.linewidth": 0.6,
+    "font.family": [
+     "serif"
+    ],
+    "font.serif": [
+     "Times New Roman",
+     "Times",
+     "DejaVu Serif"
+    ],
+    "font.size": 8.0,
+    "legend.fontsize": 7.0,
+    "lines.linewidth": 1.4,
+    "mathtext.fontset": "stix",
+    "pdf.fonttype": 42,
+    "xtick.color": "#52514e",
+    "xtick.labelsize": 7.5,
+    "xtick.major.width": 0.6,
+    "xtick.minor.width": 0.4,
+    "ytick.color": "#52514e",
+    "ytick.labelsize": 7.5,
+    "ytick.major.width": 0.6,
+    "ytick.minor.width": 0.4
+   },
+   "call_sequence": [
+    {
+     "index": 0,
+     "owner": "Figure",
+     "method": "__init__"
+    },
+    {
+     "index": 1,
+     "owner": "Figure",
+     "method": "add_axes"
+    },
+    {
+     "index": 2,
+     "owner": "Axes",
+     "method": "grid"
+    },
+    {
+     "index": 3,
+     "owner": "Axes",
+     "method": "set_axisbelow"
+    },
+    {
+     "index": 4,
+     "owner": "Spine",
+     "method": "set_visible"
+    },
+    {
+     "index": 5,
+     "owner": "Spine",
+     "method": "set_visible"
+    },
+    {
+     "index": 6,
+     "owner": "Axes",
+     "method": "axhline"
+    },
+    {
+     "index": 7,
+     "owner": "Axes",
+     "method": "text"
+    },
+    {
+     "index": 8,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 9,
+     "owner": "Axes",
+     "method": "errorbar"
+    },
+    {
+     "index": 10,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 11,
+     "owner": "Axes",
+     "method": "errorbar"
+    },
+    {
+     "index": 12,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 13,
+     "owner": "Axes",
+     "method": "errorbar"
+    },
+    {
+     "index": 14,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 15,
+     "owner": "Axes",
+     "method": "errorbar"
+    },
+    {
+     "index": 16,
+     "owner": "Axes",
+     "method": "set_xscale"
+    },
+    {
+     "index": 17,
+     "owner": "Axes",
+     "method": "set_xlim"
+    },
+    {
+     "index": 18,
+     "owner": "Axes",
+     "method": "set_ylim"
+    },
+    {
+     "index": 19,
+     "owner": "Axes",
+     "method": "set_yticks"
+    },
+    {
+     "index": 20,
+     "owner": "Axes",
+     "method": "set_xticks"
+    },
+    {
+     "index": 21,
+     "owner": "Axes",
+     "method": "set_xlabel"
+    },
+    {
+     "index": 22,
+     "owner": "Axes",
+     "method": "set_ylabel"
+    },
+    {
+     "index": 23,
+     "owner": "Axes",
+     "method": "legend"
+    },
+    {
+     "index": 24,
+     "owner": "Figure",
+     "method": "savefig"
+    }
+   ],
+   "series": [
+    {
+     "id": "b_gauss_r05_curve",
+     "table": "summary_figure/b_gauss_r05_curve.dat",
+     "columns": {
+      "x": "alpha",
+      "y": "gain"
+     },
+     "units": {
+      "alpha": "miss level",
+      "gain": "ratio"
+     },
+     "rows": 14,
+     "plot_type": "line",
+     "color": {
+      "hex": "#eb6834",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "solid",
+      "matplotlib_linestyle": "-",
+      "width_bp": 1.4,
+      "dash_pattern_bp": null,
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": null,
+      "capstyle": "projecting",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "marker": null,
+     "zorder": 3.0,
+     "legend_label": "Gauss $r$=0.5",
+     "legend_label_tex": "Gauss $r$=0.5",
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 8,
+     "matplotlib_call": "plot",
+     "matplotlib_call_style": {
+      "ls": "-",
+      "color": "#eb6834",
+      "zorder": 3
+     },
+     "matplotlib_fmt": null,
+     "artist_id": 6169659280,
+     "description": "mean over 20 seeds of the simulated gain alpha_4 / (alpha/4) at fixed depth K = 4 (Gauss $r$=0.5), on the alpha grid np.unique(logspace(-3, -1, 13) U {0.1, 0.05, 0.01, 0.001})"
+    },
+    {
+     "id": "b_gauss_r05_points",
+     "table": "summary_figure/b_gauss_r05_points.dat",
+     "columns": {
+      "x": "alpha",
+      "y": "gain",
+      "y_error": "se"
+     },
+     "units": {
+      "alpha": "miss level",
+      "gain": "ratio",
+      "se": "ratio"
+     },
+     "rows": 4,
+     "plot_type": "errorbar",
+     "color": {
+      "hex": "#eb6834",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": null,
+     "marker": {
+      "matplotlib_marker": "s",
+      "shape": "square",
+      "size_bp": 3.0,
+      "half_width_bp": 1.5,
+      "half_height_bp": 1.5,
+      "filled": true,
+      "face": {
+       "hex": "#eb6834",
+       "alpha": 1.0
+      },
+      "edge": {
+       "hex": "#ffffff",
+       "alpha": 1.0
+      },
+      "edge_width_bp": 0.5,
+      "fillstyle": "full",
+      "pgfplots_mark": "square*",
+      "pgfplots_mark_size_bp": 1.5,
+      "size_note": "pgfplots mark size = half side = size_bp/2",
+      "vertices_bp": [
+       [
+        -1.5,
+        -1.5
+       ],
+       [
+        1.5,
+        -1.5
+       ],
+       [
+        1.5,
+        1.5
+       ],
+       [
+        -1.5,
+        1.5
+       ],
+       [
+        -1.5,
+        -1.5
+       ]
+      ],
+      "path_codes": [
+       1,
+       2,
+       2,
+       2,
+       79
+      ]
+     },
+     "zorder": 5.1,
+     "legend_label": null,
+     "legend_label_tex": null,
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 9,
+     "matplotlib_call": "errorbar",
+     "matplotlib_call_style": {
+      "fmt": "s",
+      "ms": 3.0,
+      "color": "#eb6834",
+      "mec": "white",
+      "mew": 0.5,
+      "ecolor": "#eb6834",
+      "elinewidth": 0.6,
+      "capsize": 1.2,
+      "zorder": 5
+     },
+     "matplotlib_fmt": null,
+     "artist_id": 6169659952,
+     "description": "same mean gain at alpha in {0.1, 0.05, 0.01, 0.001} (marker) with +/- 1 standard error over the 20 seeds (sd with ddof = 1 divided by sqrt(20))",
+     "error_bars": {
+      "direction": "y",
+      "symmetric": true,
+      "color": {
+       "hex": "#eb6834",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "zorder": 5.0,
+      "cap": {
+       "half_width_bp": 1.2,
+       "line_width_bp": 0.5,
+       "color": {
+        "hex": "#eb6834",
+        "alpha": 1.0
+       },
+       "zorder": 5.0,
+       "matplotlib_capsize_bp": 1.2
+      },
+      "note": "marker drawn above the bar and caps (marker zorder = errorbar zorder + 0.1)"
+     }
+    },
+    {
+     "id": "b_t3_r05_curve",
+     "table": "summary_figure/b_t3_r05_curve.dat",
+     "columns": {
+      "x": "alpha",
+      "y": "gain"
+     },
+     "units": {
+      "alpha": "miss level",
+      "gain": "ratio"
+     },
+     "rows": 14,
+     "plot_type": "line",
+     "color": {
+      "hex": "#8a5cc7",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "dashed",
+      "matplotlib_linestyle": "--",
+      "width_bp": 1.4,
+      "dash_pattern_bp": [
+       5.18,
+       2.2399999999999998
+      ],
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": "dash pattern=on 5.18bp off 2.24bp",
+      "capstyle": "butt",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "marker": null,
+     "zorder": 3.0,
+     "legend_label": "$t_3$ $r$=0.5",
+     "legend_label_tex": "$t_3$ $r$=0.5",
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 10,
+     "matplotlib_call": "plot",
+     "matplotlib_call_style": {
+      "ls": "--",
+      "color": "#8a5cc7",
+      "zorder": 3
+     },
+     "matplotlib_fmt": null,
+     "artist_id": 6169663072,
+     "description": "mean over 20 seeds of the simulated gain alpha_4 / (alpha/4) at fixed depth K = 4 ($t_3$ $r$=0.5), on the alpha grid np.unique(logspace(-3, -1, 13) U {0.1, 0.05, 0.01, 0.001})"
+    },
+    {
+     "id": "b_t3_r05_points",
+     "table": "summary_figure/b_t3_r05_points.dat",
+     "columns": {
+      "x": "alpha",
+      "y": "gain",
+      "y_error": "se"
+     },
+     "units": {
+      "alpha": "miss level",
+      "gain": "ratio",
+      "se": "ratio"
+     },
+     "rows": 4,
+     "plot_type": "errorbar",
+     "color": {
+      "hex": "#8a5cc7",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": null,
+     "marker": {
+      "matplotlib_marker": "o",
+      "shape": "circle",
+      "size_bp": 3.0,
+      "half_width_bp": 1.5,
+      "half_height_bp": 1.5,
+      "filled": true,
+      "face": {
+       "hex": "#8a5cc7",
+       "alpha": 1.0
+      },
+      "edge": {
+       "hex": "#ffffff",
+       "alpha": 1.0
+      },
+      "edge_width_bp": 0.5,
+      "fillstyle": "full",
+      "pgfplots_mark": "*",
+      "pgfplots_mark_size_bp": 1.5,
+      "size_note": "pgfplots mark size = radius = size_bp/2",
+      "vertices_bp": [
+       [
+        0.0,
+        -1.5
+       ],
+       [
+        0.397805,
+        -1.5
+       ],
+       [
+        0.77937,
+        -1.341951
+       ],
+       [
+        1.06066,
+        -1.06066
+       ],
+       [
+        1.341951,
+        -0.77937
+       ],
+       [
+        1.5,
+        -0.397805
+       ],
+       [
+        1.5,
+        0.0
+       ],
+       [
+        1.5,
+        0.397805
+       ],
+       [
+        1.341951,
+        0.77937
+       ],
+       [
+        1.06066,
+        1.06066
+       ],
+       [
+        0.77937,
+        1.341951
+       ],
+       [
+        0.397805,
+        1.5
+       ],
+       [
+        0.0,
+        1.5
+       ],
+       [
+        -0.397805,
+        1.5
+       ],
+       [
+        -0.77937,
+        1.341951
+       ],
+       [
+        -1.06066,
+        1.06066
+       ],
+       [
+        -1.341951,
+        0.77937
+       ],
+       [
+        -1.5,
+        0.397805
+       ],
+       [
+        -1.5,
+        0.0
+       ],
+       [
+        -1.5,
+        -0.397805
+       ],
+       [
+        -1.341951,
+        -0.77937
+       ],
+       [
+        -1.06066,
+        -1.06066
+       ],
+       [
+        -0.77937,
+        -1.341951
+       ],
+       [
+        -0.397805,
+        -1.5
+       ],
+       [
+        0.0,
+        -1.5
+       ],
+       [
+        0.0,
+        -1.5
+       ]
+      ],
+      "path_codes": [
+       1,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       79
+      ]
+     },
+     "zorder": 5.1,
+     "legend_label": null,
+     "legend_label_tex": null,
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 11,
+     "matplotlib_call": "errorbar",
+     "matplotlib_call_style": {
+      "fmt": "o",
+      "ms": 3.0,
+      "color": "#8a5cc7",
+      "mec": "white",
+      "mew": 0.5,
+      "ecolor": "#8a5cc7",
+      "elinewidth": 0.6,
+      "capsize": 1.2,
+      "zorder": 5
+     },
+     "matplotlib_fmt": null,
+     "artist_id": 6169663744,
+     "description": "same mean gain at alpha in {0.1, 0.05, 0.01, 0.001} (marker) with +/- 1 standard error over the 20 seeds (sd with ddof = 1 divided by sqrt(20))",
+     "error_bars": {
+      "direction": "y",
+      "symmetric": true,
+      "color": {
+       "hex": "#8a5cc7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "zorder": 5.0,
+      "cap": {
+       "half_width_bp": 1.2,
+       "line_width_bp": 0.5,
+       "color": {
+        "hex": "#8a5cc7",
+        "alpha": 1.0
+       },
+       "zorder": 5.0,
+       "matplotlib_capsize_bp": 1.2
+      },
+      "note": "marker drawn above the bar and caps (marker zorder = errorbar zorder + 0.1)"
+     }
+    },
+    {
+     "id": "b_gauss_r08_curve",
+     "table": "summary_figure/b_gauss_r08_curve.dat",
+     "columns": {
+      "x": "alpha",
+      "y": "gain"
+     },
+     "units": {
+      "alpha": "miss level",
+      "gain": "ratio"
+     },
+     "rows": 14,
+     "plot_type": "line",
+     "color": {
+      "hex": "#1baf7a",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "solid",
+      "matplotlib_linestyle": "-",
+      "width_bp": 1.4,
+      "dash_pattern_bp": null,
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": null,
+      "capstyle": "projecting",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "marker": null,
+     "zorder": 3.0,
+     "legend_label": "Gauss $r$=0.8",
+     "legend_label_tex": "Gauss $r$=0.8",
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 12,
+     "matplotlib_call": "plot",
+     "matplotlib_call_style": {
+      "ls": "-",
+      "color": "#1baf7a",
+      "zorder": 3
+     },
+     "matplotlib_fmt": null,
+     "artist_id": 6169666864,
+     "description": "mean over 20 seeds of the simulated gain alpha_4 / (alpha/4) at fixed depth K = 4 (Gauss $r$=0.8), on the alpha grid np.unique(logspace(-3, -1, 13) U {0.1, 0.05, 0.01, 0.001})"
+    },
+    {
+     "id": "b_gauss_r08_points",
+     "table": "summary_figure/b_gauss_r08_points.dat",
+     "columns": {
+      "x": "alpha",
+      "y": "gain",
+      "y_error": "se"
+     },
+     "units": {
+      "alpha": "miss level",
+      "gain": "ratio",
+      "se": "ratio"
+     },
+     "rows": 4,
+     "plot_type": "errorbar",
+     "color": {
+      "hex": "#1baf7a",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": null,
+     "marker": {
+      "matplotlib_marker": "^",
+      "shape": "triangle up (apex up, base width = size)",
+      "size_bp": 3.4,
+      "half_width_bp": 1.7,
+      "half_height_bp": 1.7,
+      "filled": true,
+      "face": {
+       "hex": "#1baf7a",
+       "alpha": 1.0
+      },
+      "edge": {
+       "hex": "#ffffff",
+       "alpha": 1.0
+      },
+      "edge_width_bp": 0.5,
+      "fillstyle": "full",
+      "pgfplots_mark": "triangle*",
+      "pgfplots_mark_size_bp": null,
+      "size_note": "isosceles triangle, apex (0, +size/2), base (+/-size/2, -size/2): not pgfplots' equilateral triangle*; declare a custom mark from vertices_bp",
+      "vertices_bp": [
+       [
+        0.0,
+        1.7
+       ],
+       [
+        -1.7,
+        -1.7
+       ],
+       [
+        1.7,
+        -1.7
+       ],
+       [
+        0.0,
+        1.7
+       ]
+      ],
+      "path_codes": [
+       1,
+       2,
+       2,
+       79
+      ]
+     },
+     "zorder": 5.1,
+     "legend_label": null,
+     "legend_label_tex": null,
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 13,
+     "matplotlib_call": "errorbar",
+     "matplotlib_call_style": {
+      "fmt": "^",
+      "ms": 3.4,
+      "color": "#1baf7a",
+      "mec": "white",
+      "mew": 0.5,
+      "ecolor": "#1baf7a",
+      "elinewidth": 0.6,
+      "capsize": 1.2,
+      "zorder": 5
+     },
+     "matplotlib_fmt": null,
+     "artist_id": 6169667536,
+     "description": "same mean gain at alpha in {0.1, 0.05, 0.01, 0.001} (marker) with +/- 1 standard error over the 20 seeds (sd with ddof = 1 divided by sqrt(20))",
+     "error_bars": {
+      "direction": "y",
+      "symmetric": true,
+      "color": {
+       "hex": "#1baf7a",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "zorder": 5.0,
+      "cap": {
+       "half_width_bp": 1.2,
+       "line_width_bp": 0.5,
+       "color": {
+        "hex": "#1baf7a",
+        "alpha": 1.0
+       },
+       "zorder": 5.0,
+       "matplotlib_capsize_bp": 1.2
+      },
+      "note": "marker drawn above the bar and caps (marker zorder = errorbar zorder + 0.1)"
+     }
+    },
+    {
+     "id": "b_t3_r08_curve",
+     "table": "summary_figure/b_t3_r08_curve.dat",
+     "columns": {
+      "x": "alpha",
+      "y": "gain"
+     },
+     "units": {
+      "alpha": "miss level",
+      "gain": "ratio"
+     },
+     "rows": 14,
+     "plot_type": "line",
+     "color": {
+      "hex": "#2a78d6",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "dashed",
+      "matplotlib_linestyle": "--",
+      "width_bp": 1.4,
+      "dash_pattern_bp": [
+       5.18,
+       2.2399999999999998
+      ],
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": "dash pattern=on 5.18bp off 2.24bp",
+      "capstyle": "butt",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "marker": null,
+     "zorder": 3.0,
+     "legend_label": "$t_3$ $r$=0.8",
+     "legend_label_tex": "$t_3$ $r$=0.8",
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 14,
+     "matplotlib_call": "plot",
+     "matplotlib_call_style": {
+      "ls": "--",
+      "color": "#2a78d6",
+      "zorder": 3
+     },
+     "matplotlib_fmt": null,
+     "artist_id": 6169670608,
+     "description": "mean over 20 seeds of the simulated gain alpha_4 / (alpha/4) at fixed depth K = 4 ($t_3$ $r$=0.8), on the alpha grid np.unique(logspace(-3, -1, 13) U {0.1, 0.05, 0.01, 0.001})"
+    },
+    {
+     "id": "b_t3_r08_points",
+     "table": "summary_figure/b_t3_r08_points.dat",
+     "columns": {
+      "x": "alpha",
+      "y": "gain",
+      "y_error": "se"
+     },
+     "units": {
+      "alpha": "miss level",
+      "gain": "ratio",
+      "se": "ratio"
+     },
+     "rows": 4,
+     "plot_type": "errorbar",
+     "color": {
+      "hex": "#2a78d6",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": null,
+     "marker": {
+      "matplotlib_marker": "D",
+      "shape": "diamond (square rotated 45 deg)",
+      "size_bp": 2.6,
+      "half_width_bp": 1.8384776310850235,
+      "half_height_bp": 1.8384776310850235,
+      "filled": true,
+      "face": {
+       "hex": "#2a78d6",
+       "alpha": 1.0
+      },
+      "edge": {
+       "hex": "#ffffff",
+       "alpha": 1.0
+      },
+      "edge_width_bp": 0.5,
+      "fillstyle": "full",
+      "pgfplots_mark": "square*, rotate=45",
+      "pgfplots_mark_size_bp": 1.3,
+      "size_note": "square of side size_bp rotated 45 deg: mark=square*, mark options={rotate=45}, mark size = size_bp/2",
+      "vertices_bp": [
+       [
+        -0.0,
+        -1.838478
+       ],
+       [
+        1.838478,
+        0.0
+       ],
+       [
+        0.0,
+        1.838478
+       ],
+       [
+        -1.838478,
+        0.0
+       ],
+       [
+        -0.0,
+        -1.838478
+       ]
+      ],
+      "path_codes": [
+       1,
+       2,
+       2,
+       2,
+       79
+      ]
+     },
+     "zorder": 5.1,
+     "legend_label": null,
+     "legend_label_tex": null,
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 15,
+     "matplotlib_call": "errorbar",
+     "matplotlib_call_style": {
+      "fmt": "D",
+      "ms": 2.6,
+      "color": "#2a78d6",
+      "mec": "white",
+      "mew": 0.5,
+      "ecolor": "#2a78d6",
+      "elinewidth": 0.6,
+      "capsize": 1.2,
+      "zorder": 5
+     },
+     "matplotlib_fmt": null,
+     "artist_id": 6169671280,
+     "description": "same mean gain at alpha in {0.1, 0.05, 0.01, 0.001} (marker) with +/- 1 standard error over the 20 seeds (sd with ddof = 1 divided by sqrt(20))",
+     "error_bars": {
+      "direction": "y",
+      "symmetric": true,
+      "color": {
+       "hex": "#2a78d6",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "zorder": 5.0,
+      "cap": {
+       "half_width_bp": 1.2,
+       "line_width_bp": 0.5,
+       "color": {
+        "hex": "#2a78d6",
+        "alpha": 1.0
+       },
+       "zorder": 5.0,
+       "matplotlib_capsize_bp": 1.2
+      },
+      "note": "marker drawn above the bar and caps (marker zorder = errorbar zorder + 0.1)"
+     }
+    }
+   ],
+   "reference_lines": [
+    {
+     "kind": "horizontal",
+     "y": 1.0,
+     "x_span_axes_fraction": [
+      0,
+      1
+     ],
+     "color": {
+      "hex": "#52514e",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "dashed",
+      "matplotlib_linestyle": "--",
+      "width_bp": 0.7,
+      "dash_pattern_bp": [
+       2.59,
+       1.1199999999999999
+      ],
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": "dash pattern=on 2.59bp off 1.12bp",
+      "capstyle": "butt",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "zorder": 1.0,
+     "call_index": 6,
+     "matplotlib_call": "axhline",
+     "artist_id": 6169212816
+    }
+   ],
+   "annotations": [
+    {
+     "text": "union bound",
+     "tex": "union bound",
+     "x": 0.105,
+     "y": 1.025,
+     "coords": "data",
+     "ha": "right",
+     "va": "bottom",
+     "rotation_deg": 0.0,
+     "fontsize_bp": 6.3,
+     "color": {
+      "hex": "#898781",
+      "alpha": 1.0
+     },
+     "zorder": 3.0,
+     "font": "Times New Roman",
+     "rendered_bbox_bp": [
+      111.30478080249233,
+      32.15059534883721,
+      142.71478080249233,
+      37.910595348837205
+     ],
+     "call_index": 7,
+     "matplotlib_call": "text"
+    }
+   ],
+   "legend": {
+    "entries": [
+     {
+      "label": "Gauss $r$=0.5",
+      "tex": "Gauss $r$=0.5",
+      "series": "b_gauss_r05_curve",
+      "handle": {
+       "line": {
+        "style": "solid",
+        "matplotlib_linestyle": "-",
+        "width_bp": 1.4,
+        "dash_pattern_bp": null,
+        "dash_offset_bp": 0.0,
+        "pgfplots_dash": null,
+        "capstyle": "projecting",
+        "joinstyle": "round",
+        "drawstyle": "default"
+       },
+       "color": {
+        "hex": "#eb6834",
+        "alpha": 1.0
+       },
+       "marker": null
+      }
+     },
+     {
+      "label": "$t_3$ $r$=0.5",
+      "tex": "$t_3$ $r$=0.5",
+      "series": "b_t3_r05_curve",
+      "handle": {
+       "line": {
+        "style": "dashed",
+        "matplotlib_linestyle": "--",
+        "width_bp": 1.4,
+        "dash_pattern_bp": [
+         5.18,
+         2.2399999999999998
+        ],
+        "dash_offset_bp": 0.0,
+        "pgfplots_dash": "dash pattern=on 5.18bp off 2.24bp",
+        "capstyle": "butt",
+        "joinstyle": "round",
+        "drawstyle": "default"
+       },
+       "color": {
+        "hex": "#8a5cc7",
+        "alpha": 1.0
+       },
+       "marker": null
+      }
+     },
+     {
+      "label": "Gauss $r$=0.8",
+      "tex": "Gauss $r$=0.8",
+      "series": "b_gauss_r08_curve",
+      "handle": {
+       "line": {
+        "style": "solid",
+        "matplotlib_linestyle": "-",
+        "width_bp": 1.4,
+        "dash_pattern_bp": null,
+        "dash_offset_bp": 0.0,
+        "pgfplots_dash": null,
+        "capstyle": "projecting",
+        "joinstyle": "round",
+        "drawstyle": "default"
+       },
+       "color": {
+        "hex": "#1baf7a",
+        "alpha": 1.0
+       },
+       "marker": null
+      }
+     },
+     {
+      "label": "$t_3$ $r$=0.8",
+      "tex": "$t_3$ $r$=0.8",
+      "series": "b_t3_r08_curve",
+      "handle": {
+       "line": {
+        "style": "dashed",
+        "matplotlib_linestyle": "--",
+        "width_bp": 1.4,
+        "dash_pattern_bp": [
+         5.18,
+         2.2399999999999998
+        ],
+        "dash_offset_bp": 0.0,
+        "pgfplots_dash": "dash pattern=on 5.18bp off 2.24bp",
+        "capstyle": "butt",
+        "joinstyle": "round",
+        "drawstyle": "default"
+       },
+       "color": {
+        "hex": "#2a78d6",
+        "alpha": 1.0
+       },
+       "marker": null
+      }
+     }
+    ],
+    "loc": "upper left",
+    "ncols": 2,
+    "frameon": false,
+    "fontsize_bp": 6.6,
+    "handlelength_em": 1.6,
+    "handleheight_em": 0.7,
+    "handletextpad_em": 0.4,
+    "columnspacing_em": 0.8,
+    "labelspacing_em": 0.2,
+    "borderaxespad_em": 0.0,
+    "borderpad_em": 0.4,
+    "numpoints": 1,
+    "markerscale": 1.0,
+    "zorder": 5.0,
+    "bbox_to_anchor_axes": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "rendered_bbox_bp": [
+     35.8704,
+     90.11039999999998,
+     139.22842734374998,
+     111.97439999999999
+    ],
+    "fill_order": "column-major (Matplotlib fills each column top to bottom)",
+    "matplotlib_kwargs": {
+     "frameon": false,
+     "loc": "upper left",
+     "handlelength": 1.6,
+     "borderaxespad": 0.0,
+     "labelspacing": 0.2,
+     "fontsize": 6.6,
+     "ncol": 2,
+     "columnspacing": 0.8,
+     "handletextpad": 0.4
+    },
+    "call_index": 23,
+    "em_note": "lengths in units of the legend font size (em), as Matplotlib uses them"
+   },
+   "support_tables": [
+    {
+     "table": "method_benchmarks/b_gain_by_seed.dat",
+     "description": "gain alpha_4/(alpha/4) of each seed at the four tabulated alpha values (config gaussr05 = Gaussian copula r = 0.5, t3r05 = t_3 copula r = 0.5, and so on); the markers and error bars are the mean and the standard error of these 20 values; not plotted"
+    }
+   ],
+   "printed_numbers": [
+    {
+     "text": "union bound",
+     "where": "label of the dashed line at gain 1",
+     "value": 1.0,
+     "rule": "gain 1 = the union bound alpha/4"
+    }
+   ],
+   "notes": [
+    "Copula benchmark (not a power-grid result): K = 4 generations, one calibration on n = 1e5 cascades, test on 1e6, 20 seeds (SeedSequence [20261021, s]).",
+    "Lines: mean gain over seeds on 14 alpha values; markers with error bars: the same mean at alpha = 0.001, 0.01, 0.05, 0.1 with +/- 1 standard error over the 20 seeds; error-bar caps are 2 x 1.2 bp wide.",
+    "Styles: Gauss r = 0.5 #eb6834 solid, square marker; Gauss r = 0.8 #1baf7a solid, triangle; t3 r = 0.5 #8a5cc7 dashed, circle; t3 r = 0.8 #2a78d6 dashed, diamond. Markers have white edges of 0.5 bp.",
+    "Legend: two columns filled column by column (column 1: Gauss r=0.5, t3 r=0.5; column 2: Gauss r=0.8, t3 r=0.8); the legend handles are lines without markers.",
+    "Dashed gray line at gain 1 (union bound, width 0.7, zorder 1) labeled 'union bound' at data (0.105, 1.025), right/bottom aligned, in #898781.",
+    "x logarithmic from 8e-4 to 0.125 (ticks 1e-3, 1e-2, 1e-1); y linear from 0.85 to 3 = ceil((max curve + 0.4) * 2) / 2 with max curve 2.1356."
+   ],
+   "capture": {
+    "file": "build/pgf_capture/panel_b.json",
+    "runtime_s": 55.3,
+    "files_saved_by_script": [
+     "joint_calibration.pdf",
+     "joint_calibration.png"
+    ],
+    "kept": [
+     "joint_calibration.pdf"
+    ],
+    "thread_env": {
+     "OMP_NUM_THREADS": null,
+     "OPENBLAS_NUM_THREADS": null,
+     "MKL_NUM_THREADS": null,
+     "VECLIB_MAXIMUM_THREADS": null,
+     "NUMEXPR_NUM_THREADS": null,
+     "MPLBACKEND": "Agg"
+    }
+   }
+  },
+  "c": {
+   "panel": "panel (c)",
+   "title": "Random accurate runs remove the bias",
+   "script": "method_benchmarks/surrogate_bias_and_cost.py",
+   "output_file": "surrogate_bias.pdf",
+   "reference_pdf": "summary_figure/reference_figures/surrogate_bias.pdf",
+   "figure": {
+    "size_in": [
+     2.12,
+     1.62
+    ],
+    "size_bp": [
+     152.64000000000001,
+     116.64000000000001
+    ],
+    "size_texpt": [
+     153.2124,
+     117.0774
+    ],
+    "facecolor": {
+     "hex": "#ffffff",
+     "alpha": 1.0
+    },
+    "dpi_for_layout": 100.0,
+    "note": "Matplotlib sizes are in PostScript points (1/72 in, TikZ unit bp); the saved PDF page is exactly size_bp (no bbox_inches cropping)."
+   },
+   "axes": {
+    "position_figure_fraction": [
+     0.235,
+     0.215,
+     0.725,
+     0.745
+    ],
+    "box_bp": {
+     "left": 35.8704,
+     "bottom": 25.0776,
+     "width": 110.66399999999999,
+     "height": 86.89680000000001
+    },
+    "facecolor": {
+     "hex": "#ffffff",
+     "alpha": 1.0
+    },
+    "axisbelow": true,
+    "x": {
+     "scale": "linear",
+     "limits": [
+      0.5,
+      4.5
+     ],
+     "major_ticks": [
+      1.0,
+      2.0,
+      3.0,
+      4.0
+     ],
+     "major_tick_labels": [
+      "Surrogate\nonly",
+      "Preset\nmargin",
+      "Random\nrouting",
+      "Direct\nMC"
+     ],
+     "major_tick_labels_tex": [
+      "Surrogate\\\\only",
+      "Preset\\\\margin",
+      "Random\\\\routing",
+      "Direct\\\\MC"
+     ],
+     "major_tick_label_bbox_bp": [
+      [
+       36.3384,
+       11.193599999999996,
+       63.0684,
+       23.577599999999997
+      ],
+      [
+       67.78439999999999,
+       11.193599999999996,
+       86.95439999999999,
+       23.577599999999997
+      ],
+      [
+       93.4254,
+       11.193599999999996,
+       116.6454,
+       23.577599999999997
+      ],
+      [
+       124.1514,
+       11.193599999999996,
+       141.2514,
+       23.577599999999997
+      ]
+     ],
+     "minor_ticks": [],
+     "minor_tick_labels": null,
+     "major_tick_style": {
+      "direction": "out",
+      "length_bp": 0.0,
+      "width_bp": 0.6,
+      "color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "on_low_side": true,
+      "on_high_side": false,
+      "labels_low_side": true,
+      "labels_high_side": false,
+      "label_fontsize_bp": 6.8,
+      "label_color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "label_font": "Times New Roman",
+      "label_pad_bp": 1.5
+     },
+     "minor_tick_style": null,
+     "matplotlib_locator": "FixedLocator",
+     "matplotlib_formatter": "FuncFormatter",
+     "label": {
+      "text": "",
+      "tex": "",
+      "fontsize_bp": 8.0,
+      "color": {
+       "hex": "#0b0b0b",
+       "alpha": 1.0
+      },
+      "labelpad_bp": 4.0,
+      "font": "Times New Roman",
+      "rotation_deg": 0.0,
+      "rendered_bbox_bp": [
+       91.20239999999998,
+       7.193599999999997,
+       91.20239999999998,
+       7.193599999999997
+      ]
+     },
+     "grid": {
+      "on": "major ticks",
+      "color": {
+       "hex": "#e1e0d9",
+       "alpha": 1.0
+      },
+      "width_bp": 0.5,
+      "linestyle": "solid",
+      "alpha": 1.0,
+      "zorder": 0.5,
+      "note": "drawn with its axis (zorder = axis zorder; 0.5 with axisbelow=True, i.e., below all data)"
+     }
+    },
+    "y": {
+     "scale": "linear",
+     "limits": [
+      -75.0,
+      75.0
+     ],
+     "major_ticks": [
+      -50.0,
+      0.0,
+      50.0
+     ],
+     "major_tick_labels": [
+      "\u221250",
+      "0",
+      "50"
+     ],
+     "major_tick_labels_tex": [
+      "$-$50",
+      "0",
+      "50"
+     ],
+     "major_tick_label_bbox_bp": [
+      [
+       17.2604,
+       35.24039999999999,
+       28.8704,
+       42.44039999999999
+      ],
+      [
+       25.1804,
+       64.20599999999999,
+       28.8704,
+       71.40599999999999
+      ],
+      [
+       21.4904,
+       93.17159999999998,
+       28.8704,
+       100.37159999999997
+      ]
+     ],
+     "minor_ticks": [],
+     "minor_tick_labels": null,
+     "major_tick_style": {
+      "direction": "out",
+      "length_bp": 3.5,
+      "width_bp": 0.6,
+      "color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "on_low_side": true,
+      "on_high_side": false,
+      "labels_low_side": true,
+      "labels_high_side": false,
+      "label_fontsize_bp": 7.5,
+      "label_color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "label_font": "Times New Roman",
+      "label_pad_bp": 3.5
+     },
+     "minor_tick_style": null,
+     "matplotlib_locator": "AutoLocator",
+     "matplotlib_formatter": "ScalarFormatter",
+     "label": {
+      "text": "Relative error (%)",
+      "tex": "Relative error (\\%)",
+      "fontsize_bp": 8.0,
+      "color": {
+       "hex": "#0b0b0b",
+       "alpha": 1.0
+      },
+      "labelpad_bp": 1.0,
+      "font": "Times New Roman",
+      "rotation_deg": 90.0,
+      "rendered_bbox_bp": [
+       8.82415,
+       39.63599999999999,
+       16.260400000000004,
+       97.41599999999998
+      ]
+     },
+     "grid": {
+      "on": "major ticks",
+      "color": {
+       "hex": "#e1e0d9",
+       "alpha": 1.0
+      },
+      "width_bp": 0.5,
+      "linestyle": "solid",
+      "alpha": 1.0,
+      "zorder": 0.5,
+      "note": "drawn with its axis (zorder = axis zorder; 0.5 with axisbelow=True, i.e., below all data)"
+     }
+    },
+    "spines": {
+     "left": {
+      "visible": true,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     },
+     "right": {
+      "visible": false,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     },
+     "bottom": {
+      "visible": true,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     },
+     "top": {
+      "visible": false,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     }
+    }
+   },
+   "rcparams_nondefault": {
+    "axes.edgecolor": "#c3c2b7",
+    "axes.labelcolor": "#0b0b0b",
+    "axes.labelsize": 8.0,
+    "axes.linewidth": 0.6,
+    "font.family": [
+     "serif"
+    ],
+    "font.serif": [
+     "Times New Roman",
+     "Times",
+     "DejaVu Serif"
+    ],
+    "font.size": 8.0,
+    "legend.fontsize": 7.0,
+    "lines.linewidth": 1.4,
+    "mathtext.fontset": "stix",
+    "pdf.fonttype": 42,
+    "xtick.color": "#52514e",
+    "xtick.labelsize": 7.5,
+    "xtick.major.width": 0.6,
+    "xtick.minor.width": 0.4,
+    "ytick.color": "#52514e",
+    "ytick.labelsize": 7.5,
+    "ytick.major.width": 0.6,
+    "ytick.minor.width": 0.4
+   },
+   "call_sequence": [
+    {
+     "index": 0,
+     "owner": "Figure",
+     "method": "__init__"
+    },
+    {
+     "index": 1,
+     "owner": "Figure",
+     "method": "add_axes"
+    },
+    {
+     "index": 2,
+     "owner": "Axes",
+     "method": "grid"
+    },
+    {
+     "index": 3,
+     "owner": "Axes",
+     "method": "set_axisbelow"
+    },
+    {
+     "index": 4,
+     "owner": "Spine",
+     "method": "set_visible"
+    },
+    {
+     "index": 5,
+     "owner": "Spine",
+     "method": "set_visible"
+    },
+    {
+     "index": 6,
+     "owner": "Axes",
+     "method": "boxplot"
+    },
+    {
+     "index": 7,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 8,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 9,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 10,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 11,
+     "owner": "Axes",
+     "method": "axhline"
+    },
+    {
+     "index": 12,
+     "owner": "Axes",
+     "method": "set_xticks"
+    },
+    {
+     "index": 13,
+     "owner": "Axes",
+     "method": "set_xticklabels"
+    },
+    {
+     "index": 14,
+     "owner": "Axes",
+     "method": "tick_params"
+    },
+    {
+     "index": 15,
+     "owner": "Axes",
+     "method": "set_ylabel"
+    },
+    {
+     "index": 16,
+     "owner": "Axes",
+     "method": "set_ylim"
+    },
+    {
+     "index": 17,
+     "owner": "Axes",
+     "method": "text"
+    },
+    {
+     "index": 18,
+     "owner": "Axes",
+     "method": "text"
+    },
+    {
+     "index": 19,
+     "owner": "Axes",
+     "method": "text"
+    },
+    {
+     "index": 20,
+     "owner": "Axes",
+     "method": "text"
+    },
+    {
+     "index": 21,
+     "owner": "Figure",
+     "method": "savefig"
+    }
+   ],
+   "boxplots": {
+    "stats_table": "summary_figure/c_boxstats.dat",
+    "boxes": [
+     {
+      "name": "Surrogate only",
+      "id": "c_box_surrogate_only",
+      "position": 1,
+      "raw_table": "method_benchmarks/c_relerr_surrogate_only.dat",
+      "n": 400,
+      "q1": -62.097565325960936,
+      "median": -57.63845536430928,
+      "q3": -53.17934540265763,
+      "iqr": 8.918219923303305,
+      "whislo": -74.360117720503,
+      "whishi": -40.91679300811558,
+      "mean": -57.755507000802645,
+      "min": -75.4748952109159,
+      "max": -36.45768304646392,
+      "n_beyond_low_whisker": 2,
+      "n_beyond_high_whisker": 4,
+      "box_left": 0.725,
+      "box_right": 1.275,
+      "cap_left": 0.8625,
+      "cap_right": 1.1375,
+      "face": {
+       "hex": "#898781",
+       "alpha": 0.55
+      },
+      "edge": {
+       "hex": "#52514e",
+       "alpha": 0.55
+      },
+      "edge_width_bp": 0.6,
+      "patch_alpha": 0.55,
+      "zorder": 2.0
+     },
+     {
+      "name": "Preset margin",
+      "id": "c_box_preset_margin",
+      "position": 2,
+      "raw_table": "method_benchmarks/c_relerr_preset_margin.dat",
+      "n": 400,
+      "q1": -35.34290555605102,
+      "median": -29.769018103986443,
+      "q3": -23.08035316150896,
+      "iqr": 12.262552394542062,
+      "whislo": -53.17934540265763,
+      "whishi": -5.243913314902338,
+      "mean": -29.18097297779363,
+      "min": -53.17934540265763,
+      "max": -4.129135824489428,
+      "n_beyond_low_whisker": 0,
+      "n_beyond_high_whisker": 1,
+      "box_left": 1.725,
+      "box_right": 2.275,
+      "cap_left": 1.8625,
+      "cap_right": 2.1375,
+      "face": {
+       "hex": "#eb6834",
+       "alpha": 0.55
+      },
+      "edge": {
+       "hex": "#52514e",
+       "alpha": 0.55
+      },
+      "edge_width_bp": 0.6,
+      "patch_alpha": 0.55,
+      "zorder": 2.0
+     },
+     {
+      "name": "Random routing",
+      "id": "c_box_random_routing",
+      "position": 3,
+      "raw_table": "method_benchmarks/c_relerr_random_routing.dat",
+      "n": 400,
+      "q1": -15.276910728618564,
+      "median": -3.014358334076528,
+      "q3": 10.362971550878463,
+      "iqr": 25.639882279497026,
+      "whislo": -44.26112547935433,
+      "whishi": 44.921073753678755,
+      "mean": -1.367274591991437,
+      "min": -44.26112547935433,
+      "max": 72.7905110140016,
+      "n_beyond_low_whisker": 0,
+      "n_beyond_high_whisker": 5,
+      "box_left": 2.725,
+      "box_right": 3.275,
+      "cap_left": 2.8625,
+      "cap_right": 3.1375,
+      "face": {
+       "hex": "#1baf7a",
+       "alpha": 0.55
+      },
+      "edge": {
+       "hex": "#52514e",
+       "alpha": 0.55
+      },
+      "edge_width_bp": 0.6,
+      "patch_alpha": 0.55,
+      "zorder": 2.0
+     },
+     {
+      "name": "Direct MC",
+      "id": "c_box_direct_mc",
+      "position": 4,
+      "raw_table": "method_benchmarks/c_relerr_direct_mc.dat",
+      "n": 400,
+      "q1": -7.4734682957281695,
+      "median": -1.8995808436635953,
+      "q3": 5.9038615892268,
+      "iqr": 13.37732988495497,
+      "whislo": -26.424685632747703,
+      "whishi": 23.74030143583341,
+      "mean": -0.5897172924284294,
+      "min": -26.424685632747703,
+      "max": 36.00285383037547,
+      "n_beyond_low_whisker": 0,
+      "n_beyond_high_whisker": 1,
+      "box_left": 3.725,
+      "box_right": 4.275,
+      "cap_left": 3.8625,
+      "cap_right": 4.1375,
+      "face": {
+       "hex": "#2a78d6",
+       "alpha": 0.55
+      },
+      "edge": {
+       "hex": "#52514e",
+       "alpha": 0.55
+      },
+      "edge_width_bp": 0.6,
+      "patch_alpha": 0.55,
+      "zorder": 2.0
+     }
+    ],
+    "positions": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "widths": 0.55,
+    "cap_width": 0.2749999999999999,
+    "whis": 1.5,
+    "notch": false,
+    "vertical": true,
+    "rule": "matplotlib.cbook.boxplot_stats (Axes.boxplot defaults): q1, median, q3 by np.percentile (linear interpolation); IQR = q3 - q1; whiskers end at the most extreme data point within 1.5 IQR of the box (Tukey); caps span half the box width; showfliers=False, so the points beyond the whiskers (counts n_beyond_*) are not drawn; no notches; boxes at x = 1..4, width 0.55",
+    "median_line": {
+     "color": {
+      "hex": "#0b0b0b",
+      "alpha": 1.0
+     },
+     "line": {
+      "style": "solid",
+      "matplotlib_linestyle": "-",
+      "width_bp": 0.9,
+      "dash_pattern_bp": null,
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": null,
+      "capstyle": "projecting",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "zorder": 2.1
+    },
+    "whisker_line": {
+     "color": {
+      "hex": "#52514e",
+      "alpha": 1.0
+     },
+     "line": {
+      "style": "solid",
+      "matplotlib_linestyle": "-",
+      "width_bp": 0.6,
+      "dash_pattern_bp": null,
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": null,
+      "capstyle": "projecting",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "zorder": 2.0
+    },
+    "cap_line": {
+     "color": {
+      "hex": "#52514e",
+      "alpha": 1.0
+     },
+     "line": {
+      "style": "solid",
+      "matplotlib_linestyle": "-",
+      "width_bp": 0.6,
+      "dash_pattern_bp": null,
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": null,
+      "capstyle": "projecting",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "zorder": 2.0
+    },
+    "box_style_note": "each box: face color at alpha 0.55 and edge #52514e also at alpha 0.55 (Patch.set_alpha after set_facecolor applies to both), edge width 0.6 bp",
+    "matplotlib_call": {
+     "method": "boxplot",
+     "kwargs": {
+      "widths": 0.55,
+      "patch_artist": true,
+      "showfliers": false,
+      "medianprops": {
+       "color": "#0b0b0b",
+       "lw": 0.9
+      },
+      "whiskerprops": {
+       "color": "#52514e",
+       "lw": 0.6
+      },
+      "capprops": {
+       "color": "#52514e",
+       "lw": 0.6
+      }
+     }
+    },
+    "call_index": 6
+   },
+   "series": [
+    {
+     "id": "c_means",
+     "table": "summary_figure/c_means.dat",
+     "columns": {
+      "x": "pos",
+      "y": "mean"
+     },
+     "units": {
+      "pos": "box position 1..4",
+      "mean": "percent"
+     },
+     "rows": 1,
+     "plot_type": "markers",
+     "color": {
+      "hex": "#0b0b0b",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": null,
+     "marker": {
+      "matplotlib_marker": "D",
+      "shape": "diamond (square rotated 45 deg)",
+      "size_bp": 3.0,
+      "half_width_bp": 2.1213203435596424,
+      "half_height_bp": 2.1213203435596424,
+      "filled": true,
+      "face": {
+       "hex": "#0b0b0b",
+       "alpha": 1.0
+      },
+      "edge": {
+       "hex": "#0b0b0b",
+       "alpha": 1.0
+      },
+      "edge_width_bp": 1.0,
+      "fillstyle": "full",
+      "pgfplots_mark": "square*, rotate=45",
+      "pgfplots_mark_size_bp": 1.5,
+      "size_note": "square of side size_bp rotated 45 deg: mark=square*, mark options={rotate=45}, mark size = size_bp/2",
+      "vertices_bp": [
+       [
+        -0.0,
+        -2.12132
+       ],
+       [
+        2.12132,
+        0.0
+       ],
+       [
+        0.0,
+        2.12132
+       ],
+       [
+        -2.12132,
+        0.0
+       ],
+       [
+        -0.0,
+        -2.12132
+       ]
+      ],
+      "path_codes": [
+       1,
+       2,
+       2,
+       2,
+       79
+      ]
+     },
+     "zorder": 5.0,
+     "legend_label": null,
+     "legend_label_tex": null,
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 7,
+     "matplotlib_call": "plot",
+     "matplotlib_call_style": {
+      "ms": 3,
+      "color": "#0b0b0b",
+      "zorder": 5
+     },
+     "matplotlib_fmt": "D",
+     "artist_id": 485396869712,
+     "description": "mean relative error (%) of each estimator over the 400 repetitions (black diamond); the script draws the four diamonds with four single-point plot calls of identical style, merged here",
+     "call_indices": [
+      7,
+      8,
+      9,
+      10
+     ]
+    }
+   ],
+   "reference_lines": [
+    {
+     "kind": "horizontal",
+     "y": 0,
+     "x_span_axes_fraction": [
+      0,
+      1
+     ],
+     "color": {
+      "hex": "#52514e",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "dashed",
+      "matplotlib_linestyle": "--",
+      "width_bp": 0.7,
+      "dash_pattern_bp": [
+       2.59,
+       1.1199999999999999
+      ],
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": "dash pattern=on 2.59bp off 1.12bp",
+      "capstyle": "butt",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "zorder": 1.0,
+     "call_index": 11,
+     "matplotlib_call": "axhline",
+     "artist_id": 485393791536
+    }
+   ],
+   "annotations": [
+    {
+     "text": "0%",
+     "tex": "0\\%",
+     "x": 1,
+     "y": 70,
+     "coords": "data",
+     "ha": "center",
+     "va": "top",
+     "rotation_deg": 0.0,
+     "fontsize_bp": 6.5,
+     "color": {
+      "hex": "#52514e",
+      "alpha": 1.0
+     },
+     "zorder": 3.0,
+     "font": "Times New Roman",
+     "rendered_bbox_bp": [
+      45.3384,
+      103.31783999999999,
+      54.0684,
+      109.07783999999998
+     ],
+     "call_index": 17,
+     "matplotlib_call": "text"
+    },
+    {
+     "text": "0.4%",
+     "tex": "0.4\\%",
+     "x": 2,
+     "y": 70,
+     "coords": "data",
+     "ha": "center",
+     "va": "top",
+     "rotation_deg": 0.0,
+     "fontsize_bp": 6.5,
+     "color": {
+      "hex": "#52514e",
+      "alpha": 1.0
+     },
+     "zorder": 3.0,
+     "font": "Times New Roman",
+     "rendered_bbox_bp": [
+      70.5744,
+      103.31783999999999,
+      84.1644,
+      109.07783999999998
+     ],
+     "call_index": 18,
+     "matplotlib_call": "text"
+    },
+    {
+     "text": "10%",
+     "tex": "10\\%",
+     "x": 3,
+     "y": 70,
+     "coords": "data",
+     "ha": "center",
+     "va": "top",
+     "rotation_deg": 0.0,
+     "fontsize_bp": 6.5,
+     "color": {
+      "hex": "#52514e",
+      "alpha": 1.0
+     },
+     "zorder": 3.0,
+     "font": "Times New Roman",
+     "rendered_bbox_bp": [
+      99.0504,
+      103.31783999999999,
+      111.0204,
+      109.07783999999998
+     ],
+     "call_index": 19,
+     "matplotlib_call": "text"
+    },
+    {
+     "text": "100%",
+     "tex": "100\\%",
+     "x": 4,
+     "y": 70,
+     "coords": "data",
+     "ha": "center",
+     "va": "top",
+     "rotation_deg": 0.0,
+     "fontsize_bp": 6.5,
+     "color": {
+      "hex": "#52514e",
+      "alpha": 1.0
+     },
+     "zorder": 3.0,
+     "font": "Times New Roman",
+     "rendered_bbox_bp": [
+      125.0964,
+      103.31783999999999,
+      140.3064,
+      109.07783999999998
+     ],
+     "call_index": 20,
+     "matplotlib_call": "text"
+    }
+   ],
+   "legend": null,
+   "share_labels": {
+    "table": "method_benchmarks/c_shares.dat",
+    "labels": [
+     "0%",
+     "0.4%",
+     "10%",
+     "100%"
+    ],
+    "labels_tex": [
+     "0\\%",
+     "0.4\\%",
+     "10\\%",
+     "100\\%"
+    ],
+    "rule": "100 x share with one decimal when 0 < share < 1%, otherwise no decimals",
+    "annotation_call_indices": [
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   "support_tables": [
+    {
+     "table": "method_benchmarks/c_share_by_repetition.dat",
+     "description": "fraction of the 2e4 samples sent to the accurate model in each of the 400 repetitions: preset margin (|g_lo| <= 0.30) and randomized routing (margin samples plus each other sample with probability 0.10); their means are the printed shares; not plotted"
+    }
+   ],
+   "printed_numbers": [
+    {
+     "text": "0%",
+     "where": "above box 1 (Surrogate only)",
+     "value": 0.0,
+     "rule": "share of samples evaluated with the accurate model, mean over the 400 repetitions (0 by construction)"
+    },
+    {
+     "text": "0.4%",
+     "where": "above box 2 (Preset margin)",
+     "value": 0.003505875,
+     "rule": "share of samples evaluated with the accurate model, mean over the 400 repetitions = mean of c_share_by_repetition.dat column preset"
+    },
+    {
+     "text": "10%",
+     "where": "above box 3 (Random routing)",
+     "value": 0.10331525,
+     "rule": "share of samples evaluated with the accurate model, mean over the 400 repetitions = mean of c_share_by_repetition.dat column random"
+    },
+    {
+     "text": "100%",
+     "where": "above box 4 (Direct MC)",
+     "value": 1.0,
+     "rule": "share of samples evaluated with the accurate model, mean over the 400 repetitions (1 by construction)"
+    }
+   ],
+   "notes": [
+    "Four-branch series-system benchmark with two standard normal inputs, p_true = 0.0044852 from 1e7 samples; 400 repetitions of N = 2e4 samples; seed 20261018 (shared with surrogate_bias_and_cost.py panels a-b, which run first).",
+    "Each box summarizes 100 x (p_hat / p_true - 1) over the 400 repetitions; the raw values are in c_relerr_*.dat and the drawn statistics in c_boxstats.dat.",
+    "Box plots use Matplotlib defaults except widths=0.55, patch_artist=True and showfliers=False: whiskers at the most extreme point within 1.5 IQR, no outlier markers. Medians #0b0b0b width 0.9; whiskers and caps #52514e width 0.6.",
+    "Black diamonds (marker size 3 bp, edge width 1.0 bp, zorder 5) mark the mean of each box.",
+    "Dashed line at 0 (#52514e, width 0.7, zorder 1). The x axis has no tick marks (length 0, pad 1.5) and two-line category labels at font size 6.8; x limits 0.5 to 4.5 come from boxplot's own autoscaling.",
+    "Numbers at y = 70 (top aligned, 6.5 bp, #52514e) give the share of samples sent to the accurate model."
+   ],
+   "capture": {
+    "file": "build/pgf_capture/panel_c.json",
+    "runtime_s": 59.8,
+    "files_saved_by_script": [
+     "computing_cost.pdf",
+     "analytical_allowance.pdf",
+     "surrogate_bias.pdf"
+    ],
+    "kept": [
+     "surrogate_bias.pdf"
+    ],
+    "thread_env": {
+     "OMP_NUM_THREADS": null,
+     "OPENBLAS_NUM_THREADS": null,
+     "MKL_NUM_THREADS": null,
+     "VECLIB_MAXIMUM_THREADS": null,
+     "NUMEXPR_NUM_THREADS": null,
+     "MPLBACKEND": "Agg"
+    }
+   }
+  },
+  "d": {
+   "panel": "panel (d)",
+   "title": "Warm starts cut the sweep ninefold (not in the summary figure)",
+   "script": "method_benchmarks/warm_start.py",
+   "output_file": "warm_start.pdf",
+   "reference_pdf": "summary_figure/reference_figures/warm_start.pdf",
+   "figure": {
+    "size_in": [
+     2.12,
+     1.62
+    ],
+    "size_bp": [
+     152.64000000000001,
+     116.64000000000001
+    ],
+    "size_texpt": [
+     153.2124,
+     117.0774
+    ],
+    "facecolor": {
+     "hex": "#ffffff",
+     "alpha": 1.0
+    },
+    "dpi_for_layout": 100.0,
+    "note": "Matplotlib sizes are in PostScript points (1/72 in, TikZ unit bp); the saved PDF page is exactly size_bp (no bbox_inches cropping)."
+   },
+   "axes": {
+    "position_figure_fraction": [
+     0.235,
+     0.215,
+     0.725,
+     0.745
+    ],
+    "box_bp": {
+     "left": 35.8704,
+     "bottom": 25.0776,
+     "width": 110.66399999999999,
+     "height": 86.89680000000001
+    },
+    "facecolor": {
+     "hex": "#ffffff",
+     "alpha": 1.0
+    },
+    "axisbelow": true,
+    "x": {
+     "scale": "linear",
+     "limits": [
+      -0.5,
+      23.5
+     ],
+     "major_ticks": [
+      0.0,
+      6.0,
+      12.0,
+      18.0,
+      23.0
+     ],
+     "major_tick_labels": [
+      "0",
+      "6",
+      "12",
+      "18",
+      "23"
+     ],
+     "major_tick_labels_tex": [
+      "0",
+      "6",
+      "12",
+      "18",
+      "23"
+     ],
+     "major_tick_label_bbox_bp": [
+      [
+       36.3309,
+       10.8776,
+       40.0209,
+       18.0776
+      ],
+      [
+       63.951899999999995,
+       10.8776,
+       67.7319,
+       18.0776
+      ],
+      [
+       89.7279,
+       10.8776,
+       97.2879,
+       18.0776
+      ],
+      [
+       117.39389999999999,
+       10.8776,
+       124.95389999999999,
+       18.0776
+      ],
+      [
+       140.4939,
+       10.8776,
+       147.9639,
+       18.0776
+      ]
+     ],
+     "minor_ticks": [],
+     "minor_tick_labels": null,
+     "major_tick_style": {
+      "direction": "out",
+      "length_bp": 3.5,
+      "width_bp": 0.6,
+      "color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "on_low_side": true,
+      "on_high_side": false,
+      "labels_low_side": true,
+      "labels_high_side": false,
+      "label_fontsize_bp": 7.5,
+      "label_color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "label_font": "Times New Roman",
+      "label_pad_bp": 3.5
+     },
+     "minor_tick_style": null,
+     "matplotlib_locator": "FixedLocator",
+     "matplotlib_formatter": "ScalarFormatter",
+     "label": {
+      "text": "Hour of day",
+      "tex": "Hour of day",
+      "fontsize_bp": 8.0,
+      "color": {
+       "hex": "#0b0b0b",
+       "alpha": 1.0
+      },
+      "labelpad_bp": 1.0,
+      "font": "Times New Roman",
+      "rotation_deg": 0.0,
+      "rendered_bbox_bp": [
+       71.9874,
+       2.677599999999999,
+       110.41739999999999,
+       9.8776
+      ]
+     },
+     "grid": {
+      "on": "major ticks",
+      "color": {
+       "hex": "#e1e0d9",
+       "alpha": 1.0
+      },
+      "width_bp": 0.5,
+      "linestyle": "solid",
+      "alpha": 1.0,
+      "zorder": 0.5,
+      "note": "drawn with its axis (zorder = axis zorder; 0.5 with axisbelow=True, i.e., below all data)"
+     }
+    },
+    "y": {
+     "scale": "log",
+     "limits": [
+      100.0,
+      1000000.0
+     ],
+     "major_ticks": [
+      100.0,
+      1000.0,
+      10000.0,
+      100000.0,
+      1000000.0
+     ],
+     "major_tick_labels": [
+      "$\\mathdefault{10^{2}}$",
+      "$\\mathdefault{10^{3}}$",
+      "$\\mathdefault{10^{4}}$",
+      "$\\mathdefault{10^{5}}$",
+      "$\\mathdefault{10^{6}}$"
+     ],
+     "major_tick_labels_tex": [
+      "$10^{2}$",
+      "$10^{3}$",
+      "$10^{4}$",
+      "$10^{5}$",
+      "$10^{6}$"
+     ],
+     "major_tick_label_bbox_bp": [
+      [
+       17.4514390625,
+       18.899381249999998,
+       28.8704,
+       29.81581875
+      ],
+      [
+       17.687689062500002,
+       40.623581249999994,
+       28.8704,
+       51.54001875
+      ],
+      [
+       17.3839390625,
+       62.34778124999998,
+       28.8704,
+       73.26421874999998
+      ],
+      [
+       17.5414390625,
+       84.07198125,
+       28.8704,
+       94.98841874999998
+      ],
+      [
+       17.4851890625,
+       105.79618124999999,
+       28.8704,
+       116.71261874999998
+      ]
+     ],
+     "minor_ticks": [
+      200.0,
+      300.0,
+      400.0,
+      500.0,
+      600.0,
+      700.0,
+      800.0,
+      900.0,
+      2000.0,
+      3000.0,
+      4000.0,
+      5000.0,
+      6000.0,
+      7000.0,
+      8000.0,
+      9000.0,
+      20000.0,
+      30000.0,
+      40000.0,
+      50000.0,
+      60000.0,
+      70000.0,
+      80000.0,
+      90000.0,
+      200000.0,
+      300000.0,
+      400000.0,
+      500000.0,
+      600000.0,
+      700000.0,
+      800000.0,
+      900000.0
+     ],
+     "minor_tick_labels": null,
+     "major_tick_style": {
+      "direction": "out",
+      "length_bp": 3.5,
+      "width_bp": 0.6,
+      "color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "on_low_side": true,
+      "on_high_side": false,
+      "labels_low_side": true,
+      "labels_high_side": false,
+      "label_fontsize_bp": 7.5,
+      "label_color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "label_font": "Times New Roman",
+      "label_pad_bp": 3.5
+     },
+     "minor_tick_style": {
+      "direction": "out",
+      "length_bp": 2.0,
+      "width_bp": 0.4,
+      "color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "on_low_side": true,
+      "on_high_side": false,
+      "labels_low_side": true,
+      "labels_high_side": false,
+      "label_fontsize_bp": 7.5,
+      "label_color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "label_font": "Times New Roman",
+      "label_pad_bp": 3.4
+     },
+     "matplotlib_locator": "FixedLocator",
+     "matplotlib_formatter": "LogFormatterSciNotation",
+     "label": {
+      "text": "Evaluations for 10% CoV",
+      "tex": "Evaluations for 10\\% CoV",
+      "fontsize_bp": 8.0,
+      "color": {
+       "hex": "#0b0b0b",
+       "alpha": 1.0
+      },
+      "labelpad_bp": 1.0,
+      "font": "Times New Roman",
+      "rotation_deg": 90.0,
+      "rendered_bbox_bp": [
+       9.183939062499999,
+       27.44099999999999,
+       16.3839390625,
+       109.61099999999999
+      ]
+     },
+     "grid": {
+      "on": "major ticks",
+      "color": {
+       "hex": "#e1e0d9",
+       "alpha": 1.0
+      },
+      "width_bp": 0.5,
+      "linestyle": "solid",
+      "alpha": 1.0,
+      "zorder": 0.5,
+      "note": "drawn with its axis (zorder = axis zorder; 0.5 with axisbelow=True, i.e., below all data)"
+     }
+    },
+    "spines": {
+     "left": {
+      "visible": true,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     },
+     "right": {
+      "visible": false,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     },
+     "bottom": {
+      "visible": true,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     },
+     "top": {
+      "visible": false,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     }
+    }
+   },
+   "rcparams_nondefault": {
+    "axes.edgecolor": "#c3c2b7",
+    "axes.labelcolor": "#0b0b0b",
+    "axes.labelsize": 8.0,
+    "axes.linewidth": 0.6,
+    "font.family": [
+     "serif"
+    ],
+    "font.serif": [
+     "Times New Roman",
+     "Times",
+     "DejaVu Serif"
+    ],
+    "font.size": 8.0,
+    "legend.fontsize": 7.0,
+    "lines.linewidth": 1.4,
+    "mathtext.fontset": "stix",
+    "pdf.fonttype": 42,
+    "xtick.color": "#52514e",
+    "xtick.labelsize": 7.5,
+    "xtick.major.width": 0.6,
+    "xtick.minor.width": 0.4,
+    "ytick.color": "#52514e",
+    "ytick.labelsize": 7.5,
+    "ytick.major.width": 0.6,
+    "ytick.minor.width": 0.4
+   },
+   "call_sequence": [
+    {
+     "index": 0,
+     "owner": "Figure",
+     "method": "__init__"
+    },
+    {
+     "index": 1,
+     "owner": "Figure",
+     "method": "add_axes"
+    },
+    {
+     "index": 2,
+     "owner": "Axes",
+     "method": "grid"
+    },
+    {
+     "index": 3,
+     "owner": "Axes",
+     "method": "set_axisbelow"
+    },
+    {
+     "index": 4,
+     "owner": "Spine",
+     "method": "set_visible"
+    },
+    {
+     "index": 5,
+     "owner": "Spine",
+     "method": "set_visible"
+    },
+    {
+     "index": 6,
+     "owner": "Axes",
+     "method": "semilogy"
+    },
+    {
+     "index": 7,
+     "owner": "Axes",
+     "method": "semilogy"
+    },
+    {
+     "index": 8,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 9,
+     "owner": "Axes",
+     "method": "text"
+    },
+    {
+     "index": 10,
+     "owner": "Axes",
+     "method": "set_xlim"
+    },
+    {
+     "index": 11,
+     "owner": "Axes",
+     "method": "set_xticks"
+    },
+    {
+     "index": 12,
+     "owner": "Axes",
+     "method": "set_ylim"
+    },
+    {
+     "index": 13,
+     "owner": "Axes",
+     "method": "set_yticks"
+    },
+    {
+     "index": 14,
+     "owner": "Axes",
+     "method": "set_xlabel"
+    },
+    {
+     "index": 15,
+     "owner": "Axes",
+     "method": "set_ylabel"
+    },
+    {
+     "index": 16,
+     "owner": "Axes",
+     "method": "legend"
+    },
+    {
+     "index": 17,
+     "owner": "Figure",
+     "method": "savefig"
+    }
+   ],
+   "series": [
+    {
+     "id": "d_independent_sus",
+     "table": "method_benchmarks/d_independent_sus.dat",
+     "columns": {
+      "x": "hour",
+      "y": "evals"
+     },
+     "units": {
+      "hour": "hour of day",
+      "evals": "limit-state evaluations"
+     },
+     "rows": 24,
+     "plot_type": "line+markers",
+     "color": {
+      "hex": "#eb6834",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "solid",
+      "matplotlib_linestyle": "-",
+      "width_bp": 1.4,
+      "dash_pattern_bp": null,
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": null,
+      "capstyle": "projecting",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "marker": {
+      "matplotlib_marker": "o",
+      "shape": "circle",
+      "size_bp": 2.6,
+      "half_width_bp": 1.3,
+      "half_height_bp": 1.3,
+      "filled": true,
+      "face": {
+       "hex": "#eb6834",
+       "alpha": 1.0
+      },
+      "edge": {
+       "hex": "#ffffff",
+       "alpha": 1.0
+      },
+      "edge_width_bp": 0.5,
+      "fillstyle": "full",
+      "pgfplots_mark": "*",
+      "pgfplots_mark_size_bp": 1.3,
+      "size_note": "pgfplots mark size = radius = size_bp/2",
+      "vertices_bp": [
+       [
+        0.0,
+        -1.3
+       ],
+       [
+        0.344764,
+        -1.3
+       ],
+       [
+        0.675454,
+        -1.163024
+       ],
+       [
+        0.919239,
+        -0.919239
+       ],
+       [
+        1.163024,
+        -0.675454
+       ],
+       [
+        1.3,
+        -0.344764
+       ],
+       [
+        1.3,
+        0.0
+       ],
+       [
+        1.3,
+        0.344764
+       ],
+       [
+        1.163024,
+        0.675454
+       ],
+       [
+        0.919239,
+        0.919239
+       ],
+       [
+        0.675454,
+        1.163024
+       ],
+       [
+        0.344764,
+        1.3
+       ],
+       [
+        0.0,
+        1.3
+       ],
+       [
+        -0.344764,
+        1.3
+       ],
+       [
+        -0.675454,
+        1.163024
+       ],
+       [
+        -0.919239,
+        0.919239
+       ],
+       [
+        -1.163024,
+        0.675454
+       ],
+       [
+        -1.3,
+        0.344764
+       ],
+       [
+        -1.3,
+        0.0
+       ],
+       [
+        -1.3,
+        -0.344764
+       ],
+       [
+        -1.163024,
+        -0.675454
+       ],
+       [
+        -0.919239,
+        -0.919239
+       ],
+       [
+        -0.675454,
+        -1.163024
+       ],
+       [
+        -0.344764,
+        -1.3
+       ],
+       [
+        0.0,
+        -1.3
+       ],
+       [
+        0.0,
+        -1.3
+       ]
+      ],
+      "path_codes": [
+       1,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       79
+      ]
+     },
+     "zorder": 2.0,
+     "legend_label": "Independent SuS",
+     "legend_label_tex": "Independent SuS",
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 6,
+     "matplotlib_call": "semilogy",
+     "matplotlib_call_style": {
+      "color": "#eb6834",
+      "ms": 2.6,
+      "mec": "white",
+      "mew": 0.5
+     },
+     "matplotlib_fmt": "-o",
+     "artist_id": 5015744912,
+     "description": "evaluations for a 10% CoV in each hour, independent fixed-level SuS each hour (work-normalized C10 = mean fixed cost + mean variable cost x (CoV / 0.1)^2 over the 30 sweeps)"
+    },
+    {
+     "id": "d_warm_start",
+     "table": "method_benchmarks/d_warm_start.dat",
+     "columns": {
+      "x": "hour",
+      "y": "evals"
+     },
+     "units": {
+      "hour": "hour of day",
+      "evals": "limit-state evaluations"
+     },
+     "rows": 24,
+     "plot_type": "line+markers",
+     "color": {
+      "hex": "#2a78d6",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "solid",
+      "matplotlib_linestyle": "-",
+      "width_bp": 1.4,
+      "dash_pattern_bp": null,
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": null,
+      "capstyle": "projecting",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "marker": {
+      "matplotlib_marker": "s",
+      "shape": "square",
+      "size_bp": 2.6,
+      "half_width_bp": 1.3,
+      "half_height_bp": 1.3,
+      "filled": true,
+      "face": {
+       "hex": "#2a78d6",
+       "alpha": 1.0
+      },
+      "edge": {
+       "hex": "#ffffff",
+       "alpha": 1.0
+      },
+      "edge_width_bp": 0.5,
+      "fillstyle": "full",
+      "pgfplots_mark": "square*",
+      "pgfplots_mark_size_bp": 1.3,
+      "size_note": "pgfplots mark size = half side = size_bp/2",
+      "vertices_bp": [
+       [
+        -1.3,
+        -1.3
+       ],
+       [
+        1.3,
+        -1.3
+       ],
+       [
+        1.3,
+        1.3
+       ],
+       [
+        -1.3,
+        1.3
+       ],
+       [
+        -1.3,
+        -1.3
+       ]
+      ],
+      "path_codes": [
+       1,
+       2,
+       2,
+       2,
+       79
+      ]
+     },
+     "zorder": 2.0,
+     "legend_label": "Warm start",
+     "legend_label_tex": "Warm start",
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 7,
+     "matplotlib_call": "semilogy",
+     "matplotlib_call_style": {
+      "color": "#2a78d6",
+      "ms": 2.6,
+      "mec": "white",
+      "mew": 0.5
+     },
+     "matplotlib_fmt": "-s",
+     "artist_id": 5015745632,
+     "description": "the same for the warm-started importance-sampling sweep (hour 0 runs SuS)"
+    },
+    {
+     "id": "d_returned_to_sus",
+     "table": "method_benchmarks/d_returned_to_sus.dat",
+     "columns": {
+      "x": "hour",
+      "y": "evals"
+     },
+     "units": {
+      "hour": "hour of day",
+      "evals": "limit-state evaluations"
+     },
+     "rows": 7,
+     "plot_type": "markers",
+     "color": {
+      "hex": "#0b0b0b",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": null,
+     "marker": {
+      "matplotlib_marker": "x",
+      "shape": "x cross",
+      "size_bp": 4.0,
+      "half_width_bp": 2.0,
+      "half_height_bp": 2.0,
+      "filled": false,
+      "face": {
+       "hex": "#0b0b0b",
+       "alpha": 1.0
+      },
+      "edge": {
+       "hex": "#0b0b0b",
+       "alpha": 1.0
+      },
+      "edge_width_bp": 0.8,
+      "fillstyle": "full",
+      "pgfplots_mark": "x",
+      "pgfplots_mark_size_bp": 2.0,
+      "size_note": "arms reach +/- size_bp/2 in x and y: mark=x, mark size = size_bp/2",
+      "vertices_bp": [
+       [
+        -2.0,
+        -2.0
+       ],
+       [
+        2.0,
+        2.0
+       ],
+       [
+        -2.0,
+        2.0
+       ],
+       [
+        2.0,
+        -2.0
+       ]
+      ],
+      "path_codes": [
+       1,
+       2,
+       1,
+       2
+      ]
+     },
+     "zorder": 6.0,
+     "legend_label": "Returned to SuS",
+     "legend_label_tex": "Returned to SuS",
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 8,
+     "matplotlib_call": "plot",
+     "matplotlib_call_style": {
+      "color": "#0b0b0b",
+      "ms": 4,
+      "mew": 0.8,
+      "zorder": 6
+     },
+     "matplotlib_fmt": "x",
+     "artist_id": 5015746304,
+     "description": "hours in which at least one of the 30 warm-start sweeps returned to SuS (pilot ESS below 3.92, i.e., a predicted batch above 5000 samples), drawn at that hour's warm-start value; the number of sweeps per hour is in d_fallbacks_by_hour.dat"
+    }
+   ],
+   "reference_lines": [],
+   "annotations": [
+    {
+     "text": "sweep 9.1x fewer evaluations",
+     "tex": "sweep 9.1x fewer evaluations",
+     "x": 23.3,
+     "y": 130.0,
+     "coords": "data",
+     "ha": "right",
+     "va": "bottom",
+     "rotation_deg": 0.0,
+     "fontsize_bp": 6.8,
+     "color": {
+      "hex": "#52514e",
+      "alpha": 1.0
+     },
+     "zorder": 3.0,
+     "font": "Times New Roman",
+     "rendered_bbox_bp": [
+      64.25219999999999,
+      27.552928174184185,
+      145.61219999999997,
+      33.31292817418419
+     ],
+     "call_index": 9,
+     "matplotlib_call": "text"
+    }
+   ],
+   "legend": {
+    "entries": [
+     {
+      "label": "Independent SuS",
+      "tex": "Independent SuS",
+      "series": "d_independent_sus",
+      "handle": {
+       "line": {
+        "style": "solid",
+        "matplotlib_linestyle": "-",
+        "width_bp": 1.4,
+        "dash_pattern_bp": null,
+        "dash_offset_bp": 0.0,
+        "pgfplots_dash": null,
+        "capstyle": "projecting",
+        "joinstyle": "round",
+        "drawstyle": "default"
+       },
+       "color": {
+        "hex": "#eb6834",
+        "alpha": 1.0
+       },
+       "marker": {
+        "matplotlib_marker": "o",
+        "shape": "circle",
+        "size_bp": 2.6,
+        "half_width_bp": 1.3,
+        "half_height_bp": 1.3,
+        "filled": true,
+        "face": {
+         "hex": "#eb6834",
+         "alpha": 1.0
+        },
+        "edge": {
+         "hex": "#ffffff",
+         "alpha": 1.0
+        },
+        "edge_width_bp": 0.5,
+        "fillstyle": "full",
+        "pgfplots_mark": "*",
+        "pgfplots_mark_size_bp": 1.3,
+        "size_note": "pgfplots mark size = radius = size_bp/2",
+        "vertices_bp": [
+         [
+          0.0,
+          -1.3
+         ],
+         [
+          0.344764,
+          -1.3
+         ],
+         [
+          0.675454,
+          -1.163024
+         ],
+         [
+          0.919239,
+          -0.919239
+         ],
+         [
+          1.163024,
+          -0.675454
+         ],
+         [
+          1.3,
+          -0.344764
+         ],
+         [
+          1.3,
+          0.0
+         ],
+         [
+          1.3,
+          0.344764
+         ],
+         [
+          1.163024,
+          0.675454
+         ],
+         [
+          0.919239,
+          0.919239
+         ],
+         [
+          0.675454,
+          1.163024
+         ],
+         [
+          0.344764,
+          1.3
+         ],
+         [
+          0.0,
+          1.3
+         ],
+         [
+          -0.344764,
+          1.3
+         ],
+         [
+          -0.675454,
+          1.163024
+         ],
+         [
+          -0.919239,
+          0.919239
+         ],
+         [
+          -1.163024,
+          0.675454
+         ],
+         [
+          -1.3,
+          0.344764
+         ],
+         [
+          -1.3,
+          0.0
+         ],
+         [
+          -1.3,
+          -0.344764
+         ],
+         [
+          -1.163024,
+          -0.675454
+         ],
+         [
+          -0.919239,
+          -0.919239
+         ],
+         [
+          -0.675454,
+          -1.163024
+         ],
+         [
+          -0.344764,
+          -1.3
+         ],
+         [
+          0.0,
+          -1.3
+         ],
+         [
+          0.0,
+          -1.3
+         ]
+        ],
+        "path_codes": [
+         1,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         79
+        ]
+       }
+      }
+     },
+     {
+      "label": "Warm start",
+      "tex": "Warm start",
+      "series": "d_warm_start",
+      "handle": {
+       "line": {
+        "style": "solid",
+        "matplotlib_linestyle": "-",
+        "width_bp": 1.4,
+        "dash_pattern_bp": null,
+        "dash_offset_bp": 0.0,
+        "pgfplots_dash": null,
+        "capstyle": "projecting",
+        "joinstyle": "round",
+        "drawstyle": "default"
+       },
+       "color": {
+        "hex": "#2a78d6",
+        "alpha": 1.0
+       },
+       "marker": {
+        "matplotlib_marker": "s",
+        "shape": "square",
+        "size_bp": 2.6,
+        "half_width_bp": 1.3,
+        "half_height_bp": 1.3,
+        "filled": true,
+        "face": {
+         "hex": "#2a78d6",
+         "alpha": 1.0
+        },
+        "edge": {
+         "hex": "#ffffff",
+         "alpha": 1.0
+        },
+        "edge_width_bp": 0.5,
+        "fillstyle": "full",
+        "pgfplots_mark": "square*",
+        "pgfplots_mark_size_bp": 1.3,
+        "size_note": "pgfplots mark size = half side = size_bp/2",
+        "vertices_bp": [
+         [
+          -1.3,
+          -1.3
+         ],
+         [
+          1.3,
+          -1.3
+         ],
+         [
+          1.3,
+          1.3
+         ],
+         [
+          -1.3,
+          1.3
+         ],
+         [
+          -1.3,
+          -1.3
+         ]
+        ],
+        "path_codes": [
+         1,
+         2,
+         2,
+         2,
+         79
+        ]
+       }
+      }
+     },
+     {
+      "label": "Returned to SuS",
+      "tex": "Returned to SuS",
+      "series": "d_returned_to_sus",
+      "handle": {
+       "line": {
+        "style": "none",
+        "matplotlib_linestyle": "None",
+        "width_bp": 1.4,
+        "dash_pattern_bp": null,
+        "dash_offset_bp": 0.0,
+        "pgfplots_dash": null,
+        "capstyle": "projecting",
+        "joinstyle": "round",
+        "drawstyle": "default"
+       },
+       "color": {
+        "hex": "#0b0b0b",
+        "alpha": 1.0
+       },
+       "marker": {
+        "matplotlib_marker": "x",
+        "shape": "x cross",
+        "size_bp": 4.0,
+        "half_width_bp": 2.0,
+        "half_height_bp": 2.0,
+        "filled": false,
+        "face": {
+         "hex": "#0b0b0b",
+         "alpha": 1.0
+        },
+        "edge": {
+         "hex": "#0b0b0b",
+         "alpha": 1.0
+        },
+        "edge_width_bp": 0.8,
+        "fillstyle": "full",
+        "pgfplots_mark": "x",
+        "pgfplots_mark_size_bp": 2.0,
+        "size_note": "arms reach +/- size_bp/2 in x and y: mark=x, mark size = size_bp/2",
+        "vertices_bp": [
+         [
+          -2.0,
+          -2.0
+         ],
+         [
+          2.0,
+          2.0
+         ],
+         [
+          -2.0,
+          2.0
+         ],
+         [
+          2.0,
+          -2.0
+         ]
+        ],
+        "path_codes": [
+         1,
+         2,
+         1,
+         2
+        ]
+       }
+      }
+     }
+    ],
+    "loc": "upper right",
+    "ncols": 1,
+    "frameon": false,
+    "fontsize_bp": 7.0,
+    "handlelength_em": 1.3,
+    "handleheight_em": 0.7,
+    "handletextpad_em": 0.8,
+    "columnspacing_em": 2.0,
+    "labelspacing_em": 0.2,
+    "borderaxespad_em": 0.0,
+    "borderpad_em": 0.4,
+    "numpoints": 1,
+    "markerscale": 1.0,
+    "zorder": 5.0,
+    "bbox_to_anchor_axes": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "rendered_bbox_bp": [
+     78.2644,
+     81.97439999999997,
+     146.53439999999998,
+     111.97439999999999
+    ],
+    "fill_order": null,
+    "matplotlib_kwargs": {
+     "frameon": false,
+     "loc": "upper right",
+     "handlelength": 1.3,
+     "borderaxespad": 0.0,
+     "labelspacing": 0.2
+    },
+    "call_index": 16,
+    "em_note": "lengths in units of the legend font size (em), as Matplotlib uses them"
+   },
+   "support_tables": [
+    {
+     "table": "method_benchmarks/d_fallbacks_by_hour.dat",
+     "description": "number of the 30 warm-start sweeps that returned to SuS in each hour (R['fb'].sum(0)); hours with nfallback > 0 have a cross; not plotted"
+    }
+   ],
+   "printed_numbers": [
+    {
+     "text": "sweep 9.1x fewer evaluations",
+     "where": "annotation at the lower right",
+     "value": 9.061056258652725,
+     "rule": "sum over the 24 hours of d_independent_sus.evals divided by the sum of d_warm_start.evals, formatted %.1f"
+    }
+   ],
+   "notes": [
+    "Ten-dimensional four-branch benchmark whose failure region rotates 5 deg an hour (speed 1x, about 0.3 sigma an hour), std inflation 1.5, 30 repetitions of the 24-hour sweep, seed 20261021; p_F(h) from 1e-4 (7 h) to 1e-3 (19 h).",
+    "Independent SuS: #eb6834 solid line with circles; warm start: #2a78d6 solid line with squares (markers 2.6 bp with white 0.5-bp edges; lines 1.4 bp).",
+    "Crosses (#0b0b0b, 4 bp, edge 0.8 bp, zorder 6, label 'Returned to SuS') mark the hours [3, 6, 7, 9, 10, 11, 15] in which at least one sweep fell back to SuS (9 of 690 warm hours in all).",
+    "The annotation 'sweep 9.1x fewer evaluations' is right/bottom aligned at data (23.3, 130), 6.8 bp, #52514e.",
+    "y logarithmic from 1e2 to 1e6 with ticks at every decade (default log minor ticks); x linear from -0.5 to 23.5 with ticks 0, 6, 12, 18, 23."
+   ],
+   "capture": {
+    "file": "build/pgf_capture/panel_d.json",
+    "runtime_s": 141.9,
+    "files_saved_by_script": [
+     "warm_start.pdf"
+    ],
+    "kept": [
+     "warm_start.pdf"
+    ],
+    "thread_env": {
+     "OMP_NUM_THREADS": "1",
+     "OPENBLAS_NUM_THREADS": "1",
+     "MKL_NUM_THREADS": "1",
+     "VECLIB_MAXIMUM_THREADS": "1",
+     "NUMEXPR_NUM_THREADS": "1",
+     "MPLBACKEND": "Agg"
+    }
+   }
+  },
+  "e": {
+   "panel": "panel (e)",
+   "title": "Classical bounds fail at adaptive stops (the summary figure draws the curve with the estimated variance next to those of variance_safeguard.py)",
+   "script": "method_benchmarks/early_stopping.py",
+   "output_file": "false_acceptances.pdf",
+   "reference_pdf": "summary_figure/reference_figures/false_acceptances.pdf",
+   "figure": {
+    "size_in": [
+     2.75,
+     1.62
+    ],
+    "size_bp": [
+     198.0,
+     116.64000000000001
+    ],
+    "size_texpt": [
+     198.74249999999998,
+     117.0774
+    ],
+    "facecolor": {
+     "hex": "#ffffff",
+     "alpha": 1.0
+    },
+    "dpi_for_layout": 100.0,
+    "note": "Matplotlib sizes are in PostScript points (1/72 in, TikZ unit bp); the saved PDF page is exactly size_bp (no bbox_inches cropping)."
+   },
+   "axes": {
+    "position_figure_fraction": [
+     0.17,
+     0.215,
+     0.79,
+     0.745
+    ],
+    "box_bp": {
+     "left": 33.660000000000004,
+     "bottom": 25.0776,
+     "width": 156.42000000000002,
+     "height": 86.89680000000001
+    },
+    "facecolor": {
+     "hex": "#ffffff",
+     "alpha": 1.0
+    },
+    "axisbelow": true,
+    "x": {
+     "scale": "log",
+     "limits": [
+      2.0,
+      400.0
+     ],
+     "major_ticks": [
+      10.0,
+      100.0
+     ],
+     "major_tick_labels": [
+      "$\\mathdefault{10^{1}}$",
+      "$\\mathdefault{10^{2}}$"
+     ],
+     "major_tick_labels_tex": [
+      "$10^{1}$",
+      "$10^{2}$"
+     ],
+     "major_tick_label_bbox_bp": [
+      [
+       75.66777956665369,
+       7.1611625000000005,
+       86.68174050415368,
+       18.0776
+      ],
+      [
+       143.44353291178825,
+       7.1611625000000005,
+       154.86249384928826,
+       18.0776
+      ]
+     ],
+     "minor_ticks": [
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      20.0,
+      30.0,
+      40.0,
+      50.0,
+      60.0,
+      70.0,
+      80.0,
+      90.0,
+      200.0,
+      300.0,
+      400.0
+     ],
+     "minor_tick_labels": null,
+     "major_tick_style": {
+      "direction": "out",
+      "length_bp": 3.5,
+      "width_bp": 0.8,
+      "color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "on_low_side": true,
+      "on_high_side": false,
+      "labels_low_side": true,
+      "labels_high_side": false,
+      "label_fontsize_bp": 7.5,
+      "label_color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "label_font": "Times New Roman",
+      "label_pad_bp": 3.5
+     },
+     "minor_tick_style": {
+      "direction": "out",
+      "length_bp": 2.0,
+      "width_bp": 0.6,
+      "color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "on_low_side": true,
+      "on_high_side": false,
+      "labels_low_side": true,
+      "labels_high_side": false,
+      "label_fontsize_bp": 7.5,
+      "label_color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "label_font": "Times New Roman",
+      "label_pad_bp": 3.4
+     },
+     "matplotlib_locator": "LogLocator",
+     "matplotlib_formatter": "LogFormatterSciNotation",
+     "label": {
+      "text": "Repetitions $n$",
+      "tex": "Repetitions $n$",
+      "fontsize_bp": 8.0,
+      "color": {
+       "hex": "#0b0b0b",
+       "alpha": 1.0
+      },
+      "labelpad_bp": 1.0,
+      "font": "Times New Roman",
+      "rotation_deg": 0.0,
+      "rendered_bbox_bp": [
+       90.00402099609374,
+       -3.9188375,
+       133.73597900390624,
+       6.1611625
+      ]
+     },
+     "grid": {
+      "on": "major ticks",
+      "color": {
+       "hex": "#e1e0d9",
+       "alpha": 1.0
+      },
+      "width_bp": 0.5,
+      "linestyle": "solid",
+      "alpha": 1.0,
+      "zorder": 0.5,
+      "note": "drawn with its axis (zorder = axis zorder; 0.5 with axisbelow=True, i.e., below all data)"
+     }
+    },
+    "y": {
+     "scale": "linear",
+     "limits": [
+      0.0,
+      62.0
+     ],
+     "major_ticks": [
+      0.0,
+      20.0,
+      40.0,
+      60.0
+     ],
+     "major_tick_labels": [
+      "0",
+      "20",
+      "40",
+      "60"
+     ],
+     "major_tick_labels_tex": [
+      "0",
+      "20",
+      "40",
+      "60"
+     ],
+     "major_tick_label_bbox_bp": [
+      [
+       22.97,
+       20.757599999999996,
+       26.66,
+       27.9576
+      ],
+      [
+       19.19,
+       48.788825806451605,
+       26.66,
+       55.9888258064516
+      ],
+      [
+       19.19,
+       76.82005161290321,
+       26.66,
+       84.0200516129032
+      ],
+      [
+       19.19,
+       104.85127741935483,
+       26.66,
+       112.05127741935483
+      ]
+     ],
+     "minor_ticks": [],
+     "minor_tick_labels": null,
+     "major_tick_style": {
+      "direction": "out",
+      "length_bp": 3.5,
+      "width_bp": 0.8,
+      "color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "on_low_side": true,
+      "on_high_side": false,
+      "labels_low_side": true,
+      "labels_high_side": false,
+      "label_fontsize_bp": 7.5,
+      "label_color": {
+       "hex": "#52514e",
+       "alpha": 1.0
+      },
+      "label_font": "Times New Roman",
+      "label_pad_bp": 3.5
+     },
+     "minor_tick_style": null,
+     "matplotlib_locator": "FixedLocator",
+     "matplotlib_formatter": "ScalarFormatter",
+     "label": {
+      "text": "False acceptances (%)",
+      "tex": "False acceptances (\\%)",
+      "fontsize_bp": 8.0,
+      "color": {
+       "hex": "#0b0b0b",
+       "alpha": 1.0
+      },
+      "labelpad_bp": 1.0,
+      "font": "Times New Roman",
+      "rotation_deg": 90.0,
+      "rendered_bbox_bp": [
+       10.753749999999997,
+       33.155999999999985,
+       18.19,
+       103.89599999999999
+      ]
+     },
+     "grid": {
+      "on": "major ticks",
+      "color": {
+       "hex": "#e1e0d9",
+       "alpha": 1.0
+      },
+      "width_bp": 0.5,
+      "linestyle": "solid",
+      "alpha": 1.0,
+      "zorder": 0.5,
+      "note": "drawn with its axis (zorder = axis zorder; 0.5 with axisbelow=True, i.e., below all data)"
+     }
+    },
+    "spines": {
+     "left": {
+      "visible": true,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     },
+     "right": {
+      "visible": false,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     },
+     "bottom": {
+      "visible": true,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     },
+     "top": {
+      "visible": false,
+      "color": {
+       "hex": "#c3c2b7",
+       "alpha": 1.0
+      },
+      "width_bp": 0.6,
+      "linestyle": "solid",
+      "zorder": 2.5,
+      "capstyle": "projecting"
+     }
+    }
+   },
+   "rcparams_nondefault": {
+    "axes.edgecolor": "#c3c2b7",
+    "axes.labelcolor": "#0b0b0b",
+    "axes.labelsize": 8.0,
+    "axes.linewidth": 0.6,
+    "font.family": [
+     "serif"
+    ],
+    "font.serif": [
+     "Times New Roman",
+     "Times",
+     "DejaVu Serif"
+    ],
+    "font.size": 8.0,
+    "legend.fontsize": 7.0,
+    "lines.linewidth": 1.4,
+    "mathtext.fontset": "stix",
+    "pdf.fonttype": 42,
+    "xtick.color": "#52514e",
+    "xtick.labelsize": 7.5,
+    "ytick.color": "#52514e",
+    "ytick.labelsize": 7.5
+   },
+   "call_sequence": [
+    {
+     "index": 0,
+     "owner": "Figure",
+     "method": "__init__"
+    },
+    {
+     "index": 1,
+     "owner": "Figure",
+     "method": "add_axes"
+    },
+    {
+     "index": 2,
+     "owner": "Axes",
+     "method": "grid"
+    },
+    {
+     "index": 3,
+     "owner": "Axes",
+     "method": "set_axisbelow"
+    },
+    {
+     "index": 4,
+     "owner": "Spine",
+     "method": "set_visible"
+    },
+    {
+     "index": 5,
+     "owner": "Spine",
+     "method": "set_visible"
+    },
+    {
+     "index": 6,
+     "owner": "Axes",
+     "method": "axhline"
+    },
+    {
+     "index": 7,
+     "owner": "Axes",
+     "method": "text"
+    },
+    {
+     "index": 8,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 9,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 10,
+     "owner": "Axes",
+     "method": "plot"
+    },
+    {
+     "index": 11,
+     "owner": "Axes",
+     "method": "set_xscale"
+    },
+    {
+     "index": 12,
+     "owner": "Axes",
+     "method": "set_xlim"
+    },
+    {
+     "index": 13,
+     "owner": "Axes",
+     "method": "set_ylim"
+    },
+    {
+     "index": 14,
+     "owner": "Axes",
+     "method": "set_yticks"
+    },
+    {
+     "index": 15,
+     "owner": "Axes",
+     "method": "set_xlabel"
+    },
+    {
+     "index": 16,
+     "owner": "Axes",
+     "method": "set_ylabel"
+    },
+    {
+     "index": 17,
+     "owner": "Axes",
+     "method": "legend"
+    },
+    {
+     "index": 18,
+     "owner": "Figure",
+     "method": "savefig"
+    }
+   ],
+   "series": [
+    {
+     "id": "e_estimated_variance",
+     "table": "summary_figure/e_estimated_variance.dat",
+     "columns": {
+      "x": "n",
+      "y": "pct"
+     },
+     "units": {
+      "n": "repetitions",
+      "pct": "percent"
+     },
+     "rows": 399,
+     "plot_type": "line",
+     "color": {
+      "hex": "#8a5cc7",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "solid",
+      "matplotlib_linestyle": "-",
+      "width_bp": 1.4,
+      "dash_pattern_bp": null,
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": null,
+      "capstyle": "projecting",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "marker": null,
+     "zorder": 2.0,
+     "legend_label": "Nonsequential, estimated variance (29.9%)",
+     "legend_label_tex": "Nonsequential, estimated variance (29.9\\%)",
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 8,
+     "matplotlib_call": "plot",
+     "matplotlib_call_style": {
+      "color": "#8a5cc7"
+     },
+     "matplotlib_fmt": null,
+     "artist_id": 484741011760,
+     "description": "percentage of the 2000 sequences whose upper bound has fallen below the true p_F by repetition n (cumulative), n = 2..400: fixed-sample bound with the sample standard deviation and Student-t quantiles"
+    },
+    {
+     "id": "e_known_v",
+     "table": "method_benchmarks/e_known_v.dat",
+     "columns": {
+      "x": "n",
+      "y": "pct"
+     },
+     "units": {
+      "n": "repetitions",
+      "pct": "percent"
+     },
+     "rows": 399,
+     "plot_type": "line",
+     "color": {
+      "hex": "#eb6834",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "solid",
+      "matplotlib_linestyle": "-",
+      "width_bp": 1.4,
+      "dash_pattern_bp": null,
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": null,
+      "capstyle": "projecting",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "marker": null,
+     "zorder": 2.0,
+     "legend_label": "Nonsequential, same $v$ (21.9%)",
+     "legend_label_tex": "Nonsequential, same $v$ (21.9\\%)",
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 9,
+     "matplotlib_call": "plot",
+     "matplotlib_call_style": {
+      "color": "#eb6834"
+     },
+     "matplotlib_fmt": null,
+     "artist_id": 484741012432,
+     "description": "percentage of the 2000 sequences whose upper bound has fallen below the true p_F by repetition n (cumulative), n = 2..400: fixed-sample bound with the known relative variance v: Zbar_n / (1 - 1.96 sqrt(v/n))"
+    },
+    {
+     "id": "e_anytime_valid",
+     "table": "method_benchmarks/e_anytime_valid.dat",
+     "columns": {
+      "x": "n",
+      "y": "pct"
+     },
+     "units": {
+      "n": "repetitions",
+      "pct": "percent"
+     },
+     "rows": 399,
+     "plot_type": "line",
+     "color": {
+      "hex": "#2a78d6",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "solid",
+      "matplotlib_linestyle": "-",
+      "width_bp": 1.4,
+      "dash_pattern_bp": null,
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": null,
+      "capstyle": "projecting",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "marker": null,
+     "zorder": 2.0,
+     "legend_label": "Anytime-valid sequence (2.2%)",
+     "legend_label_tex": "Anytime-valid sequence (2.2\\%)",
+     "clip_to_axes": true,
+     "coordinates": "data",
+     "call_index": 10,
+     "matplotlib_call": "plot",
+     "matplotlib_call_style": {
+      "color": "#2a78d6"
+     },
+     "matplotlib_fmt": null,
+     "artist_id": 484741013104,
+     "description": "percentage of the 2000 sequences whose upper bound has fallen below the true p_F by repetition n (cumulative), n = 2..400: anytime-valid Catoni-style confidence sequence (bets tuned to n* = 100)"
+    }
+   ],
+   "reference_lines": [
+    {
+     "kind": "horizontal",
+     "y": 2.5,
+     "x_span_axes_fraction": [
+      0,
+      1
+     ],
+     "color": {
+      "hex": "#52514e",
+      "alpha": 1.0
+     },
+     "alpha": null,
+     "line": {
+      "style": "dashed",
+      "matplotlib_linestyle": "--",
+      "width_bp": 0.7,
+      "dash_pattern_bp": [
+       2.59,
+       1.1199999999999999
+      ],
+      "dash_offset_bp": 0.0,
+      "pgfplots_dash": "dash pattern=on 2.59bp off 1.12bp",
+      "capstyle": "butt",
+      "joinstyle": "round",
+      "drawstyle": "default"
+     },
+     "zorder": 2.0,
+     "call_index": 6,
+     "matplotlib_call": "axhline",
+     "artist_id": 484741010416
+    }
+   ],
+   "annotations": [
+    {
+     "text": "nominal 2.5%",
+     "tex": "nominal 2.5\\%",
+     "x": 400,
+     "y": 3.7,
+     "coords": "data",
+     "ha": "right",
+     "va": "bottom",
+     "rotation_deg": 0.0,
+     "fontsize_bp": 6.5,
+     "color": {
+      "hex": "#52514e",
+      "alpha": 1.0
+     },
+     "zorder": 3.0,
+     "font": "Times New Roman",
+     "rendered_bbox_bp": [
+      153.45,
+      30.263376774193546,
+      190.07999999999998,
+      36.023376774193544
+     ],
+     "call_index": 7,
+     "matplotlib_call": "text"
+    }
+   ],
+   "legend": {
+    "entries": [
+     {
+      "label": "Anytime-valid sequence (2.2%)",
+      "tex": "Anytime-valid sequence (2.2\\%)",
+      "series": "e_anytime_valid",
+      "handle": {
+       "line": {
+        "style": "solid",
+        "matplotlib_linestyle": "-",
+        "width_bp": 1.4,
+        "dash_pattern_bp": null,
+        "dash_offset_bp": 0.0,
+        "pgfplots_dash": null,
+        "capstyle": "projecting",
+        "joinstyle": "round",
+        "drawstyle": "default"
+       },
+       "color": {
+        "hex": "#2a78d6",
+        "alpha": 1.0
+       },
+       "marker": null
+      }
+     },
+     {
+      "label": "Nonsequential, same $v$ (21.9%)",
+      "tex": "Nonsequential, same $v$ (21.9\\%)",
+      "series": "e_known_v",
+      "handle": {
+       "line": {
+        "style": "solid",
+        "matplotlib_linestyle": "-",
+        "width_bp": 1.4,
+        "dash_pattern_bp": null,
+        "dash_offset_bp": 0.0,
+        "pgfplots_dash": null,
+        "capstyle": "projecting",
+        "joinstyle": "round",
+        "drawstyle": "default"
+       },
+       "color": {
+        "hex": "#eb6834",
+        "alpha": 1.0
+       },
+       "marker": null
+      }
+     },
+     {
+      "label": "Nonsequential, estimated variance (29.9%)",
+      "tex": "Nonsequential, estimated variance (29.9\\%)",
+      "series": "e_estimated_variance",
+      "handle": {
+       "line": {
+        "style": "solid",
+        "matplotlib_linestyle": "-",
+        "width_bp": 1.4,
+        "dash_pattern_bp": null,
+        "dash_offset_bp": 0.0,
+        "pgfplots_dash": null,
+        "capstyle": "projecting",
+        "joinstyle": "round",
+        "drawstyle": "default"
+       },
+       "color": {
+        "hex": "#8a5cc7",
+        "alpha": 1.0
+       },
+       "marker": null
+      }
+     }
+    ],
+    "loc": "upper left",
+    "ncols": 1,
+    "frameon": false,
+    "fontsize_bp": 7.0,
+    "handlelength_em": 1.3,
+    "handleheight_em": 0.7,
+    "handletextpad_em": 0.8,
+    "columnspacing_em": 2.0,
+    "labelspacing_em": 0.25,
+    "borderaxespad_em": 0.1,
+    "borderpad_em": 0.4,
+    "numpoints": 1,
+    "markerscale": 1.0,
+    "zorder": 5.0,
+    "bbox_to_anchor_axes": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "rendered_bbox_bp": [
+     34.36000000000001,
+     77.51439999999998,
+     175.97999999999996,
+     111.27439999999997
+    ],
+    "fill_order": null,
+    "matplotlib_kwargs": {
+     "frameon": false,
+     "loc": "upper left",
+     "handlelength": 1.3,
+     "borderaxespad": 0.1,
+     "labelspacing": 0.25
+    },
+    "call_index": 17,
+    "em_note": "lengths in units of the legend font size (em), as Matplotlib uses them"
+   },
+   "support_tables": [],
+   "printed_numbers": [
+    {
+     "text": "Nonsequential, estimated variance (29.9%)",
+     "where": "legend",
+     "value": 29.95,
+     "rule": "last row (n = 400) of the series table, formatted %.1f%%"
+    },
+    {
+     "text": "Nonsequential, same $v$ (21.9%)",
+     "where": "legend",
+     "value": 21.85,
+     "rule": "last row (n = 400) of the series table, formatted %.1f%%"
+    },
+    {
+     "text": "Anytime-valid sequence (2.2%)",
+     "where": "legend",
+     "value": 2.1999999999999997,
+     "rule": "last row (n = 400) of the series table, formatted %.1f%%"
+    },
+    {
+     "text": "nominal 2.5%",
+     "where": "label of the dashed line",
+     "value": 2.5,
+     "rule": "the dashed line's y value"
+    }
+   ],
+   "notes": [
+    "Known p_F = 0.0001, relative variance v = 0.0953, 2000 sequences of up to 400 repetitions of n = 50 importance samples each; seed 20261018.",
+    "Lines (1.4 bp, no markers): anytime-valid sequence #2a78d6, fixed-sample bound with known v #eb6834, Student-t bound #8a5cc7; plotted for n = 2..400 on a log x axis (minor ticks without labels).",
+    "Legend entries are in reverse plotting order (the script passes h[::-1], l[::-1]); the percentages in the legend are each curve's value at n = 400 (44, 437 and 599 of the 2000 sequences). The legend shows 21.9 and 29.9 for 21.85 and 29.95, since their binary values round that way.",
+    "Dashed line at 2.5% (#52514e, width 0.7, default zorder 2, drawn before the curves) labeled 'nominal 2.5%' at data (400, 3.7), right/bottom aligned, 6.5 bp.",
+    "This panel uses Matplotlib's default tick widths (major 0.8 bp, minor 0.6 bp), unlike panels a-d (0.6 and 0.4), since early_stopping.py does not set them."
+   ],
+   "capture": {
+    "file": "build/pgf_capture/panel_e.json",
+    "runtime_s": 16.6,
+    "files_saved_by_script": [
+     "false_acceptances.pdf"
+    ],
+    "kept": [
+     "false_acceptances.pdf"
+    ],
+    "thread_env": {
+     "OMP_NUM_THREADS": null,
+     "OPENBLAS_NUM_THREADS": null,
+     "MKL_NUM_THREADS": null,
+     "VECLIB_MAXIMUM_THREADS": null,
+     "NUMEXPR_NUM_THREADS": null,
+     "MPLBACKEND": "Agg"
+    }
+   }
+  }
+ },
+ "palette": {
+  "INK": "#0b0b0b",
+  "INK2": "#52514e",
+  "MUTED": "#898781",
+  "GRID": "#e1e0d9",
+  "AXIS": "#c3c2b7",
+  "S1": "#2a78d6",
+  "S2": "#eb6834",
+  "S3": "#1baf7a",
+  "S4": "#8a5cc7",
+  "roles": "INK text/median, INK2 secondary text/ticks/reference lines, MUTED muted text, GRID grid lines, AXIS axis spines, S1-S4 series colors"
+ },
+ "environment": {
+  "python": "3.10.9",
+  "numpy": "1.24.2",
+  "scipy": "1.10.1",
+  "matplotlib": "3.7.1"
+ },
+ "tables": [
+  "dc_model_studies/a_h07_hourly.dat",
+  "dc_model_studies/a_h07_annual.dat",
+  "dc_model_studies/a_h12_hourly.dat",
+  "dc_model_studies/a_h12_annual.dat",
+  "dc_model_studies/a_h19_hourly.dat",
+  "dc_model_studies/a_h19_annual.dat",
+  "dc_model_studies/a_curves_full_grid.dat",
+  "summary_figure/b_gauss_r05_curve.dat",
+  "summary_figure/b_gauss_r05_points.dat",
+  "summary_figure/b_t3_r05_curve.dat",
+  "summary_figure/b_t3_r05_points.dat",
+  "summary_figure/b_gauss_r08_curve.dat",
+  "summary_figure/b_gauss_r08_points.dat",
+  "summary_figure/b_t3_r08_curve.dat",
+  "summary_figure/b_t3_r08_points.dat",
+  "method_benchmarks/b_gain_by_seed.dat",
+  "method_benchmarks/c_relerr_surrogate_only.dat",
+  "method_benchmarks/c_relerr_preset_margin.dat",
+  "method_benchmarks/c_relerr_random_routing.dat",
+  "method_benchmarks/c_relerr_direct_mc.dat",
+  "summary_figure/c_boxstats.dat",
+  "summary_figure/c_means.dat",
+  "method_benchmarks/c_shares.dat",
+  "method_benchmarks/c_share_by_repetition.dat",
+  "method_benchmarks/d_independent_sus.dat",
+  "method_benchmarks/d_warm_start.dat",
+  "method_benchmarks/d_returned_to_sus.dat",
+  "method_benchmarks/d_fallbacks_by_hour.dat",
+  "summary_figure/e_estimated_variance.dat",
+  "method_benchmarks/e_known_v.dat",
+  "method_benchmarks/e_anytime_valid.dat"
+ ],
+ "capture_problems": []
+}

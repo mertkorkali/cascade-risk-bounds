@@ -1,0 +1,33 @@
+====================================================================================================
+Gains of the random routing to the AC model from the failures of the direct runs, days 3 and 4, started 2026-12-12 16:49
+----------------------------------------------------------------------------------------------------
+day 3, 23 hours, 2938 direct failures, 22 of them below the level: direct 2.1886e+07, A 3.346e+05 [2.956e+05, 3.864e+05], B 1.021e+05 [9.225e+04, 1.150e+05] AC runs
+    A over B 3.28 [2.99, 3.61]
+    direct over A 65.4 [57.8, 74.4], with the training runs 43.9 [40.4, 48.0]; direct over B 214.3 [193.9, 237.3], with the training runs 82.3 [79.0, 86.9]
+    against direct sampling that omits the inputs without an outage, with the training runs: A 22.0 [20.2, 24.0], B 41.1 [39.5, 43.5]
+    B at an equal mean squared error 1.062e+05 AC runs, direct over B with the training runs 81.0; level exceeded by 3% of the inputs, 9 failures below it, direct over B with the training runs 76.3; level exceeded by 1% of the inputs, 68 failures below it, direct over B with the training runs 97.0; level exceeded by 0.5% of the inputs, 99 failures below it, direct over B with the training runs 104.8
+    stored routed runs with the lowest routing probability: 107627 of 261677 (41%), with 0 failures
+    direct over A and over B at single hours, without the training runs: A 21.6 (12 h) to 231 (3 h), above 100 at 10 hours, B 100.3 (12 h) to 673 (0 h), above 100 at 23 hours
+----------------------------------------------------------------------------------------------------
+day 4, 24 hours, 2728 direct failures, 22 of them below the level: direct 2.4127e+07, A 3.656e+05 [3.164e+05, 4.308e+05], B 1.113e+05 [9.880e+04, 1.278e+05] AC runs
+    A over B 3.29 [2.96, 3.67]
+    direct over A 66.0 [57.3, 76.6], with the training runs 45.6 [41.3, 50.7]; direct over B 216.9 [193.0, 244.2], with the training runs 87.7 [83.6, 93.4]
+    against direct sampling that omits the inputs without an outage, with the training runs: A 22.8 [20.7, 25.4], B 43.9 [41.8, 46.7]
+    B at an equal mean squared error 1.184e+05 AC runs, direct over B with the training runs 85.5; level exceeded by 3% of the inputs, 8 failures below it, direct over B with the training runs 80.0; level exceeded by 1% of the inputs, 58 failures below it, direct over B with the training runs 103.2; level exceeded by 0.5% of the inputs, 110 failures below it, direct over B with the training runs 113.4
+    stored routed runs with the lowest routing probability: 125354 of 253414 (49%), with 0 failures
+    direct over A and over B at single hours, without the training runs: A 23.5 (13 h) to 240 (0 h), above 100 at 13 hours, B 80.9 (13 h) to 801 (0 h), above 100 at 23 hours
+----------------------------------------------------------------------------------------------------
+both days, training runs counted once
+    A over B 3.28 [3.06, 3.53]
+    direct over A 65.7 [59.8, 72.5], with the training runs 53.3 [49.4, 57.7]; direct over B 215.6 [199.4, 233.6], with the training runs 122.0 [117.0, 128.5]
+    against direct sampling that omits the inputs without an outage, with the training runs: A 26.6 [24.7, 28.8], B 61.0 [58.5, 64.2]
+----------------------------------------------------------------------------------------------------
+day 3, A, gain of the population 43.9 with the training runs: from the routed failures of 300 samples, median 49.9, 95% of the estimates 37.2 to 60.1; the interval contains the gain in 33%, lies above it in 67%, below it in 0%
+day 3, A, gain of the population 43.9 with the training runs: from the direct failures of 300 samples, median 43.9, 95% of the estimates 40.4 to 47.7; the interval contains the gain in 96%, lies above it in 3%, below it in 1%
+day 3, B, gain of the population 82.3 with the training runs: from the routed failures of 300 samples, median 86.4, 95% of the estimates 76.5 to 95.2; the interval contains the gain in 50%, lies above it in 50%, below it in 0%
+day 3, B, gain of the population 82.3 with the training runs: from the direct failures of 300 samples, median 83.3, 95% of the estimates 79.0 to 87.4; the interval contains the gain in 90%, lies above it in 9%, below it in 1%
+day 4, A, gain of the population 45.6 with the training runs: from the routed failures of 300 samples, median 54.7, 95% of the estimates 40.5 to 69.7; the interval contains the gain in 25%, lies above it in 75%, below it in 0%
+day 4, A, gain of the population 45.6 with the training runs: from the direct failures of 300 samples, median 45.8, 95% of the estimates 41.7 to 51.7; the interval contains the gain in 93%, lies above it in 6%, below it in 1%
+day 4, B, gain of the population 87.7 with the training runs: from the routed failures of 300 samples, median 93.8, 95% of the estimates 81.3 to 104.6; the interval contains the gain in 39%, lies above it in 61%, below it in 0%
+day 4, B, gain of the population 87.7 with the training runs: from the direct failures of 300 samples, median 88.3, 95% of the estimates 83.4 to 94.3; the interval contains the gain in 91%, lies above it in 8%, below it in 0%
+elapsed 56 s

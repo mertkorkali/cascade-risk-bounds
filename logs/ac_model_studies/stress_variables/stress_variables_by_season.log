@@ -1,0 +1,162 @@
+====================================================================================================
+Hourly risk from three stress variables, test data: 8 days, 192 hours; the larger loss of the two collapse rules counts
+schedules stored, 2 s
+  winter weekday: forecast load 0.578 to 0.980 of the annual peak; units in operation 10 to 25; hours with an excess over a post-outage limit 3, largest 3.8 MW; base cases: lowest voltage 0.943 p.u., largest loading 0.74, load shed 0.0 MW, losses covered to 0.00 MW
+  winter weekend: forecast load 0.577 to 0.902 of the annual peak; units in operation 10 to 21; hours with an excess over a post-outage limit 0, largest 0.0 MW; base cases: lowest voltage 0.943 p.u., largest loading 0.74, load shed 0.0 MW, losses covered to 0.00 MW
+  spring weekday: forecast load 0.534 to 0.920 of the annual peak; units in operation 10 to 22; hours with an excess over a post-outage limit 0, largest 0.0 MW; base cases: lowest voltage 0.943 p.u., largest loading 0.84, load shed 0.0 MW, losses covered to 0.00 MW
+  spring weekend: forecast load 0.550 to 0.846 of the annual peak; units in operation 10 to 20; hours with an excess over a post-outage limit 0, largest 0.0 MW; base cases: lowest voltage 0.943 p.u., largest loading 0.84, load shed 0.0 MW, losses covered to 0.00 MW
+  summer weekday: forecast load 0.538 to 0.960 of the annual peak; units in operation 9 to 21; hours with an excess over a post-outage limit 3, largest 0.9 MW; base cases: lowest voltage 0.943 p.u., largest loading 0.87, load shed 0.0 MW, losses covered to 0.00 MW
+  summer weekend: forecast load 0.548 to 0.883 of the annual peak; units in operation 9 to 21; hours with an excess over a post-outage limit 0, largest 0.0 MW; base cases: lowest voltage 0.943 p.u., largest loading 0.75, load shed 0.0 MW, losses covered to 0.00 MW
+  fall weekday: forecast load 0.545 to 0.940 of the annual peak; units in operation 12 to 25; hours with an excess over a post-outage limit 0, largest 0.0 MW; base cases: lowest voltage 0.943 p.u., largest loading 0.93, load shed 0.0 MW, losses covered to 0.00 MW
+  fall weekend: forecast load 0.562 to 0.865 of the annual peak; units in operation 12 to 23; hours with an excess over a post-outage limit 0, largest 0.0 MW; base cases: lowest voltage 0.944 p.u., largest loading 0.92, load shed 0.0 MW, losses covered to 0.00 MW
+  ac runs of winter weekday stored, 388 s
+  ac runs of winter weekend stored, 801 s
+  ac runs of spring weekday stored, 1413 s
+  ac runs of spring weekend stored, 2041 s
+  ac runs of summer weekday stored, 2631 s
+  ac runs of summer weekend stored, 3131 s
+  ac runs of fall weekday stored, 3963 s
+  ac runs of fall weekend stored, 4562 s
+AC model: 40000 runs for each hour and family, 15360000 in all; mean time 1.84 ms with one outage, 3.21 ms with two, 0.05 ms for the variables; 10.90 core-hours
+  dc runs of winter weekday stored, 184 s
+  dc runs of winter weekend stored, 338 s
+  dc runs of spring weekday stored, 482 s
+  dc runs of spring weekend stored, 638 s
+  dc runs of summer weekday stored, 778 s
+  dc runs of summer weekend stored, 917 s
+  dc runs of fall weekday stored, 1041 s
+  dc runs of fall weekend stored, 1160 s
+DC model: 200000 runs for each hour and family, 76800000 in all; mean time 0.01 ms with one outage, 0.16 ms with two, 0.06 ms for the variables; 2.51 core-hours
+----------------------------------------------------------------------------------------------------
+AC model, one line outage, threshold 100 MWh
+  direct risk over the 192 hours: 1.28e-03 [9.5e-04, 1.7e-03] (spring weekday 3 h) to 4.70e-02 [4.5e-02, 4.9e-02] (fall weekday 10 h), median 9.89e-03; failures at an hour 51 to 1879, hours without a failure 0; 95% interval narrower than the band at 192 hours
+  full model       within a factor of 1.5 at 160 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 127, outside 17, undecided 48; median factor 1.25, largest 4.71 (spring weekday 3 h); share of the variance of the log risk 0.63
+  net load alone   within a factor of 1.5 at 155 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 111, outside 14, undecided 67; median factor 1.29, largest 4.53 (spring weekday 3 h); share of the variance of the log risk 0.61
+  pooled value     within a factor of 1.5 at 105 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 87, outside 70, undecided 35; median factor 1.42, largest 9.38 (spring weekday 3 h); share of the variance of the log risk -0.13
+  clock time       within a factor of 1.5 at 125 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 94, outside 48, undecided 50; median factor 1.36, largest 4.07 (spring weekday 3 h); share of the variance of the log risk 0.38
+  full, no penalty within a factor of 1.5 at 154 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 130, outside 21, undecided 41; median factor 1.26, largest 4.99 (spring weekday 3 h); share of the variance of the log risk 0.62
+  hours within the band by season left out: full model winter 45 of 48, spring 36 of 48, summer 42 of 48, fall 37 of 48; net load alone winter 42 of 48, spring 41 of 48, summer 31 of 48, fall 41 of 48
+  share of the variance of the log risk that sampling error makes up 0.010; relative standard error of the full model's prediction from the runs, median 0.007, largest 0.014
+  coefficients without winter: log net load +2.04, reserve margin +0.20, U95 +2.55, U95 above 0.42 +1.94; net load alone +2.53
+  coefficients without spring: log net load +1.72, reserve margin -0.39, U95 +3.38, U95 above 0.42 +3.30; net load alone +2.42
+  coefficients without summer: log net load +2.25, reserve margin -0.11, U95 +2.19, U95 above 0.42 +1.27; net load alone +2.75
+  coefficients without fall: log net load +2.17, reserve margin -0.50, U95 +2.22, U95 above 0.42 +1.22; net load alone +2.69
+  for comparison, fitted to all hours, so not out of sample: within the band at 173 hours (full model), 161 (net load alone)
+  rule set in advance: the full model lies within the band at every hour: no; net load alone is clearly worse: no; the hypothesis is not supported in this model for this family
+  the two conditions for the full model with almost no penalty, as information only: within the band at every hour: no; net load alone clearly worse: no
+  uniform collapse rule alone: within the band at 160 hours (full model), 157 (net load alone); largest factor 4.74, 4.56
+  local collapse rule alone: within the band at 157 hours (full model), 155 (net load alone); largest factor 4.28, 4.27
+----------------------------------------------------------------------------------------------------
+AC model, one line outage, second threshold (median risk of the training hours nearest to 1e-3): 350 MWh for winter, 400 MWh for spring, 650 MWh for summer, 200 MWh for fall
+  the range, the median, and the variance shares of this block combine hours with different thresholds if the thresholds above differ
+  direct risk over the 192 hours: 0.00e+00 [0.0e+00, 9.2e-05] (winter weekday 1 h) to 2.51e-02 [2.4e-02, 2.7e-02] (fall weekday 9 h), median 1.03e-03; failures at an hour 0 to 1006, hours without a failure 37; 95% interval narrower than the band at 113 hours
+  full model       within a factor of 1.5 at 42 of 192 hours (expected 182 from sampling error alone if the prediction were exact); whole 95% interval inside the band 19, outside 118, undecided 55; median factor 3.21, largest inf (winter weekday 1 h); share of the variance of the log risk 0.23
+  net load alone   within a factor of 1.5 at 35 of 192 hours (expected 183 from sampling error alone if the prediction were exact); whole 95% interval inside the band 14, outside 119, undecided 59; median factor 2.62, largest inf (winter weekday 1 h); share of the variance of the log risk 0.22
+  pooled value     within a factor of 1.5 at 49 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 28, outside 124, undecided 40; median factor 2.82, largest inf (winter weekday 1 h); share of the variance of the log risk -0.29
+  clock time       within a factor of 1.5 at 43 of 192 hours (expected 181 from sampling error alone if the prediction were exact); whole 95% interval inside the band 12, outside 128, undecided 52; median factor 3.48, largest inf (winter weekday 1 h); share of the variance of the log risk -0.15
+  full, no penalty within a factor of 1.5 at 42 of 192 hours (expected 179 from sampling error alone if the prediction were exact); whole 95% interval inside the band 19, outside 120, undecided 53; median factor 3.32, largest inf (winter weekday 1 h); share of the variance of the log risk 0.25
+  hours within the band by season left out: full model winter 9 of 48, spring 14 of 48, summer 11 of 48, fall 8 of 48; net load alone winter 10 of 48, spring 10 of 48, summer 7 of 48, fall 8 of 48
+  share of the variance of the log risk that sampling error makes up 0.089; relative standard error of the full model's prediction from the runs, median 0.020, largest 0.036
+  coefficients without winter: log net load +4.82, reserve margin +1.44, U95 +2.70, U95 above 0.42 +5.36; net load alone +5.04
+  coefficients without spring: log net load +4.07, reserve margin +0.05, U95 +5.57, U95 above 0.42 +4.96; net load alone +5.06
+  coefficients without summer: log net load +4.64, reserve margin +0.92, U95 +4.66, U95 above 0.42 +3.84; net load alone +5.47
+  coefficients without fall: log net load +6.23, reserve margin -1.87, U95 +2.93, U95 above 0.42 -1.25; net load alone +6.75
+----------------------------------------------------------------------------------------------------
+AC model, two line outages, threshold 100 MWh
+  direct risk over the 192 hours: 4.68e-03 [4.0e-03, 5.4e-03] (spring weekday 3 h) to 8.59e-02 [8.3e-02, 8.9e-02] (fall weekday 9 h), median 2.48e-02; failures at an hour 187 to 3435, hours without a failure 0; 95% interval narrower than the band at 192 hours
+  full model       within a factor of 1.5 at 170 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 160, outside 15, undecided 17; median factor 1.21, largest 3.08 (spring weekday 3 h); share of the variance of the log risk 0.70
+  net load alone   within a factor of 1.5 at 173 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 160, outside 10, undecided 22; median factor 1.21, largest 3.01 (spring weekday 3 h); share of the variance of the log risk 0.70
+  pooled value     within a factor of 1.5 at 108 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 92, outside 74, undecided 26; median factor 1.41, largest 6.05 (spring weekday 3 h); share of the variance of the log risk -0.12
+  clock time       within a factor of 1.5 at 133 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 121, outside 42, undecided 29; median factor 1.28, largest 2.82 (spring weekday 3 h); share of the variance of the log risk 0.43
+  full, no penalty within a factor of 1.5 at 172 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 155, outside 13, undecided 24; median factor 1.22, largest 3.23 (spring weekday 3 h); share of the variance of the log risk 0.69
+  hours within the band by season left out: full model winter 45 of 48, spring 37 of 48, summer 44 of 48, fall 44 of 48; net load alone winter 48 of 48, spring 43 of 48, summer 38 of 48, fall 44 of 48
+  share of the variance of the log risk that sampling error makes up 0.005; relative standard error of the full model's prediction from the runs, median 0.005, largest 0.009
+  coefficients without winter: log net load +2.03, reserve margin +0.18, U95 +2.20, U95 above 0.42 +1.52; net load alone +2.43
+  coefficients without spring: log net load +1.74, reserve margin -0.40, U95 +2.77, U95 above 0.42 +2.84; net load alone +2.33
+  coefficients without summer: log net load +2.24, reserve margin -0.16, U95 +1.61, U95 above 0.42 +0.66; net load alone +2.61
+  coefficients without fall: log net load +2.08, reserve margin -0.42, U95 +1.74, U95 above 0.42 +1.13; net load alone +2.50
+  for comparison, fitted to all hours, so not out of sample: within the band at 180 hours (full model), 179 (net load alone)
+  rule set in advance: the full model lies within the band at every hour: no; net load alone is clearly worse: no; the hypothesis is not supported in this model for this family
+  the two conditions for the full model with almost no penalty, as information only: within the band at every hour: no; net load alone clearly worse: no
+  uniform collapse rule alone: within the band at 171 hours (full model), 174 (net load alone); largest factor 3.10, 3.03
+  local collapse rule alone: within the band at 168 hours (full model), 165 (net load alone); largest factor 3.11, 3.13
+----------------------------------------------------------------------------------------------------
+AC model, two line outages, second threshold (median risk of the training hours nearest to 1e-3): 900 MWh for winter, 1000 MWh for spring, 1000 MWh for summer, 900 MWh for fall
+  the range, the median, and the variance shares of this block combine hours with different thresholds if the thresholds above differ
+  direct risk over the 192 hours: 0.00e+00 [0.0e+00, 9.2e-05] (fall weekday 4 h) to 1.56e-02 [1.4e-02, 1.7e-02] (fall weekday 9 h), median 1.00e-03; failures at an hour 0 to 624, hours without a failure 1; 95% interval narrower than the band at 115 hours
+  full model       within a factor of 1.5 at 75 of 192 hours (expected 183 from sampling error alone if the prediction were exact); whole 95% interval inside the band 35, outside 57, undecided 100; median factor 1.71, largest inf (fall weekday 4 h); share of the variance of the log risk 0.71
+  net load alone   within a factor of 1.5 at 68 of 192 hours (expected 184 from sampling error alone if the prediction were exact); whole 95% interval inside the band 32, outside 69, undecided 91; median factor 1.85, largest inf (fall weekday 4 h); share of the variance of the log risk 0.66
+  pooled value     within a factor of 1.5 at 22 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 8, outside 155, undecided 29; median factor 3.27, largest inf (fall weekday 4 h); share of the variance of the log risk -0.36
+  clock time       within a factor of 1.5 at 57 of 192 hours (expected 178 from sampling error alone if the prediction were exact); whole 95% interval inside the band 26, outside 76, undecided 90; median factor 1.88, largest inf (fall weekday 4 h); share of the variance of the log risk 0.52
+  full, no penalty within a factor of 1.5 at 88 of 192 hours (expected 177 from sampling error alone if the prediction were exact); whole 95% interval inside the band 34, outside 58, undecided 100; median factor 1.63, largest inf (fall weekday 4 h); share of the variance of the log risk 0.75
+  hours within the band by season left out: full model winter 22 of 48, spring 16 of 48, summer 17 of 48, fall 20 of 48; net load alone winter 17 of 48, spring 18 of 48, summer 14 of 48, fall 19 of 48
+  share of the variance of the log risk that sampling error makes up 0.034; relative standard error of the full model's prediction from the runs, median 0.018, largest 0.031
+  coefficients without winter: log net load +6.12, reserve margin +1.15, U95 +4.32, U95 above 0.42 +2.76; net load alone +6.48
+  coefficients without spring: log net load +5.56, reserve margin -0.14, U95 +5.17, U95 above 0.42 +2.18; net load alone +6.42
+  coefficients without summer: log net load +5.71, reserve margin +0.03, U95 +4.61, U95 above 0.42 +0.95; net load alone +6.52
+  coefficients without fall: log net load +5.68, reserve margin +0.09, U95 +3.24, U95 above 0.42 +2.26; net load alone +6.26
+----------------------------------------------------------------------------------------------------
+DC model, one line outage, threshold 100 MWh
+  direct risk over the 192 hours: 1.27e-03 [1.1e-03, 1.4e-03] (spring weekday 3 h) to 1.97e-02 [1.9e-02, 2.0e-02] (winter weekday 9 h), median 8.04e-03; failures at an hour 253 to 3949, hours without a failure 0; 95% interval narrower than the band at 192 hours
+  full model       within a factor of 1.5 at 149 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 137, outside 31, undecided 24; median factor 1.20, largest 3.87 (spring weekday 3 h); share of the variance of the log risk 0.41
+  net load alone   within a factor of 1.5 at 160 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 153, outside 22, undecided 17; median factor 1.19, largest 4.04 (spring weekday 3 h); share of the variance of the log risk 0.49
+  pooled value     within a factor of 1.5 at 127 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 121, outside 53, undecided 18; median factor 1.26, largest 6.96 (spring weekday 3 h); share of the variance of the log risk -0.15
+  clock time       within a factor of 1.5 at 165 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 155, outside 20, undecided 17; median factor 1.25, largest 3.50 (spring weekday 3 h); share of the variance of the log risk 0.44
+  full, no penalty within a factor of 1.5 at 144 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 133, outside 38, undecided 21; median factor 1.23, largest 3.99 (spring weekday 3 h); share of the variance of the log risk 0.36
+  hours within the band by season left out: full model winter 35 of 48, spring 38 of 48, summer 37 of 48, fall 39 of 48; net load alone winter 41 of 48, spring 43 of 48, summer 37 of 48, fall 39 of 48
+  share of the variance of the log risk that sampling error makes up 0.004; relative standard error of the full model's prediction from the runs, median 0.004, largest 0.008
+  coefficients without winter: log net load +1.05, reserve margin -0.11, U95 +2.31, U95 above 0.42 -0.59; net load alone +1.43
+  coefficients without spring: log net load +1.41, reserve margin -0.79, U95 +2.08, U95 above 0.42 +0.35; net load alone +1.86
+  coefficients without summer: log net load +1.87, reserve margin -0.43, U95 +0.71, U95 above 0.42 -2.04; net load alone +1.97
+  coefficients without fall: log net load +1.72, reserve margin -0.36, U95 +1.71, U95 above 0.42 -1.32; net load alone +1.99
+  for comparison, fitted to all hours, so not out of sample: within the band at 169 hours (full model), 166 (net load alone)
+  rule set in advance: the full model lies within the band at every hour: no; net load alone is clearly worse: no; the hypothesis is not supported in this model for this family
+  the two conditions for the full model with almost no penalty, as information only: within the band at every hour: no; net load alone clearly worse: no
+----------------------------------------------------------------------------------------------------
+DC model, one line outage, second threshold (median risk of the training hours nearest to 1e-3): 150 MWh for winter, 150 MWh for spring, 150 MWh for summer, 150 MWh for fall
+  the range, the median, and the variance shares of this block combine hours with different thresholds if the thresholds above differ
+  direct risk over the 192 hours: 0.00e+00 [0.0e+00, 1.8e-05] (winter weekday 2 h) to 1.62e-02 [1.6e-02, 1.7e-02] (winter weekday 11 h), median 2.51e-03; failures at an hour 0 to 3236, hours without a failure 52; 95% interval narrower than the band at 124 hours
+  full model       within a factor of 1.5 at 43 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 38, outside 139, undecided 15; median factor 2.53, largest inf (winter weekday 2 h); share of the variance of the log risk 0.01
+  net load alone   within a factor of 1.5 at 56 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 48, outside 132, undecided 12; median factor 2.77, largest inf (winter weekday 2 h); share of the variance of the log risk -0.03
+  pooled value     within a factor of 1.5 at 32 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 20, outside 153, undecided 19; median factor 3.46, largest inf (winter weekday 2 h); share of the variance of the log risk -0.47
+  clock time       within a factor of 1.5 at 67 of 192 hours (expected 173 from sampling error alone if the prediction were exact); whole 95% interval inside the band 63, outside 87, undecided 42; median factor 2.74, largest inf (winter weekday 1 h); share of the variance of the log risk 0.58
+  full, no penalty within a factor of 1.5 at 45 of 192 hours (expected 189 from sampling error alone if the prediction were exact); whole 95% interval inside the band 36, outside 141, undecided 15; median factor 2.64, largest inf (winter weekday 2 h); share of the variance of the log risk 0.26
+  hours within the band by season left out: full model winter 18 of 48, spring 8 of 48, summer 7 of 48, fall 10 of 48; net load alone winter 23 of 48, spring 15 of 48, summer 9 of 48, fall 9 of 48
+  share of the variance of the log risk that sampling error makes up 0.047; relative standard error of the full model's prediction from the runs, median 0.006, largest 0.011
+  coefficients without winter: log net load +3.85, reserve margin +0.78, U95 +7.69, U95 above 0.42 +0.49; net load alone +4.70
+  coefficients without spring: log net load +3.70, reserve margin -0.99, U95 +8.95, U95 above 0.42 -2.12; net load alone +4.96
+  coefficients without summer: log net load +5.15, reserve margin -0.52, U95 +5.66, U95 above 0.42 -3.73; net load alone +5.82
+  coefficients without fall: log net load +4.37, reserve margin +0.27, U95 +7.00, U95 above 0.42 -2.69; net load alone +5.09
+----------------------------------------------------------------------------------------------------
+DC model, two line outages, threshold 100 MWh
+  direct risk over the 192 hours: 3.68e-03 [3.4e-03, 4.0e-03] (spring weekday 3 h) to 4.43e-02 [4.3e-02, 4.5e-02] (winter weekday 9 h), median 1.99e-02; failures at an hour 736 to 8862, hours without a failure 0; 95% interval narrower than the band at 192 hours
+  full model       within a factor of 1.5 at 158 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 150, outside 29, undecided 13; median factor 1.17, largest 3.23 (spring weekday 3 h); share of the variance of the log risk 0.49
+  net load alone   within a factor of 1.5 at 166 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 163, outside 19, undecided 10; median factor 1.17, largest 3.37 (spring weekday 3 h); share of the variance of the log risk 0.57
+  pooled value     within a factor of 1.5 at 132 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 129, outside 54, undecided 9; median factor 1.25, largest 5.80 (spring weekday 3 h); share of the variance of the log risk -0.15
+  clock time       within a factor of 1.5 at 168 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 161, outside 24, undecided 7; median factor 1.23, largest 2.96 (spring weekday 3 h); share of the variance of the log risk 0.45
+  full, no penalty within a factor of 1.5 at 153 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 146, outside 35, undecided 11; median factor 1.21, largest 3.29 (spring weekday 3 h); share of the variance of the log risk 0.44
+  hours within the band by season left out: full model winter 40 of 48, spring 40 of 48, summer 38 of 48, fall 40 of 48; net load alone winter 42 of 48, spring 44 of 48, summer 40 of 48, fall 40 of 48
+  share of the variance of the log risk that sampling error makes up 0.002; relative standard error of the full model's prediction from the runs, median 0.002, largest 0.005
+  coefficients without winter: log net load +1.21, reserve margin -0.10, U95 +1.99, U95 above 0.42 -0.28; net load alone +1.56
+  coefficients without spring: log net load +1.46, reserve margin -0.71, U95 +1.67, U95 above 0.42 +0.77; net load alone +1.86
+  coefficients without summer: log net load +1.88, reserve margin -0.43, U95 +0.42, U95 above 0.42 -1.67; net load alone +1.96
+  coefficients without fall: log net load +1.73, reserve margin -0.36, U95 +1.34, U95 above 0.42 -0.95; net load alone +1.96
+  for comparison, fitted to all hours, so not out of sample: within the band at 176 hours (full model), 178 (net load alone)
+  rule set in advance: the full model lies within the band at every hour: no; net load alone is clearly worse: no; the hypothesis is not supported in this model for this family
+  the two conditions for the full model with almost no penalty, as information only: within the band at every hour: no; net load alone clearly worse: no
+----------------------------------------------------------------------------------------------------
+DC model, two line outages, second threshold (median risk of the training hours nearest to 1e-3): 300 MWh for winter, 300 MWh for spring, 300 MWh for summer, 300 MWh for fall
+  the range, the median, and the variance shares of this block combine hours with different thresholds if the thresholds above differ
+  direct risk over the 192 hours: 1.05e-04 [6.5e-05, 1.6e-04] (fall weekday 3 h) to 1.04e-02 [9.9e-03, 1.1e-02] (winter weekday 9 h), median 1.18e-03; failures at an hour 21 to 2074, hours without a failure 0; 95% interval narrower than the band at 189 hours
+  full model       within a factor of 1.5 at 99 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 70, outside 66, undecided 56; median factor 1.46, largest 4.75 (spring weekend 6 h); share of the variance of the log risk 0.63
+  net load alone   within a factor of 1.5 at 70 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 47, outside 88, undecided 57; median factor 1.68, largest 5.63 (spring weekend 6 h); share of the variance of the log risk 0.55
+  pooled value     within a factor of 1.5 at 69 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 58, outside 109, undecided 25; median factor 1.96, largest 15.55 (fall weekday 3 h); share of the variance of the log risk -0.24
+  clock time       within a factor of 1.5 at 88 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 56, outside 77, undecided 59; median factor 1.63, largest 7.45 (spring weekend 9 h); share of the variance of the log risk 0.48
+  full, no penalty within a factor of 1.5 at 92 of 192 hours (expected 192 from sampling error alone if the prediction were exact); whole 95% interval inside the band 63, outside 77, undecided 52; median factor 1.53, largest 4.46 (spring weekend 4 h); share of the variance of the log risk 0.61
+  hours within the band by season left out: full model winter 34 of 48, spring 18 of 48, summer 30 of 48, fall 17 of 48; net load alone winter 18 of 48, spring 20 of 48, summer 19 of 48, fall 13 of 48
+  share of the variance of the log risk that sampling error makes up 0.009; relative standard error of the full model's prediction from the runs, median 0.010, largest 0.016
+  coefficients without winter: log net load +2.66, reserve margin -0.19, U95 +4.98, U95 above 0.42 +5.27; net load alone +4.06
+  coefficients without spring: log net load +2.67, reserve margin -1.46, U95 +5.84, U95 above 0.42 +0.76; net load alone +3.76
+  coefficients without summer: log net load +3.33, reserve margin -1.30, U95 +4.09, U95 above 0.42 +0.39; net load alone +4.43
+  coefficients without fall: log net load +3.31, reserve margin -1.43, U95 +4.29, U95 above 0.42 +1.16; net load alone +4.31
+elapsed 5746 s

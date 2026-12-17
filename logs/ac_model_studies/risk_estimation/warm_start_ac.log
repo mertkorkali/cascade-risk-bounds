@@ -1,0 +1,317 @@
+==============================================================================================================================================================================================
+Importance sampling guided from hour to hour by the failures of the earlier hours, AC model, started 2026-12-13 01:34
+20000 AC runs of a chain at each hour, chains {'W': 4, 'D': 1, 'P': 1}, mixture {'own': 0.1, 'one': 0.05, 'two': 0.2, 'line': 0.25, 'near': 0.5, 'unit': 0.5, 'library': 0.3, 'prior': 1.0}, limit of the rule 0.3
+==============================================================================================================================================================================================
+Day 3, used for the design: 23 hours, 2938 direct failures from 380 families, 0 of them without an outage and 295 from single outages; hours left out 7 h (41 failures above 1250 MWh)
+  h: hour, l: threshold (MWh), units: units on (changed since the hour before), failed: direct failures, then the shares of them whose family or branch had failed at the hour before, the shares from new families, the
+  ratios of direct sampling to each estimator (*: hour at which the rule replaces the chain), runs that the chains predict over the calculated ones, share of new families by the rule, chains replaced, and the risks in 1e-4
+   h     l   units   failed | family branch | new W     D     P |     W  lowest highest      L       D        P        A | predicted   rule  replaced | risk W    (se)  direct      z
+   0  1000  12 ( 0)     80  |   nan    nan  |  0.00  1.00  1.00 |  51.9    51.9    51.9   51.9     1.0      1.0    138.7 |    1.30     0.20    0 of 4  |   0.62  (0.04)   0.80  -1.82
+   1   750  11 ( 1)    123  |  0.46   0.98  |  0.02  0.06  0.06 |  82.2    81.8    82.9   38.5    36.6     36.6     76.4 |    0.61     0.10    0 of 4  |   1.27  (0.03)   1.23   0.30
+   2   750  10 ( 1)     93  |  0.78   0.99  |  0.10  0.29  0.29 |  44.8    43.5    48.0   32.1     4.2*     4.1*    50.6 |    1.26     0.25    1 of 4  |   0.94  (0.06)   0.93   0.08
+   3   500  10 ( 0)     97  |  0.56   0.76  |  0.02  0.04  0.10 |  87.9    69.0   121.2   33.8    70.1*    62.0*    34.0 |    0.58     0.05    0 of 4  |   0.96  (0.03)   0.97  -0.11
+   4   500  10 ( 0)    102  |  0.80   1.00  |  0.03  0.16  0.06 | 127.9    95.0   228.6   38.6    38.8     77.5     32.9 |    1.28     0.04    0 of 4  |   0.99  (0.04)   1.02  -0.30
+   5   750  10 ( 0)     83  |  0.84   1.00  |  0.02  0.11  0.11 | 163.6   108.7   222.7   33.2    90.9     56.3     45.2 |    1.02     0.05    0 of 4  |   0.86  (0.03)   0.83   0.34
+   6  1000  12 ( 2)     74  |  0.54   0.57  |  0.00  0.00  0.07 | 241.6   236.3   246.1   52.3   628.4     32.8*   157.3 |    1.30     0.07    0 of 4  |   0.66  (0.02)   0.74  -0.86
+   8  1500  16 ( 4)    133  |  0.19   0.95  |  0.02  0.63  0.68 |  58.9    58.7    59.2   44.8     7.3*     6.1*    65.7 |    1.01     0.06    0 of 4  |   1.25  (0.05)   1.33  -0.60
+   9  4000  17 ( 1)    547  |  0.14   1.00  |  0.26  0.93  0.92 |  50.1    49.4    50.8   51.3     0.9*     1.0*    83.1 |    1.13     0.21    0 of 4  |   5.84  (0.13)   5.47   1.38
+  10  1750  18 ( 1)    112  |  0.43   1.00  |  0.03  0.33  0.42 |  39.3    36.9    44.4   26.2     4.2*     2.8*   102.6 |    0.80     0.36    3 of 4  |   1.01  (0.05)   1.12  -0.95
+  11  1500  18 ( 0)    106  |  0.66   1.00  |  0.14  0.41  0.54 |  21.3    19.6    24.5   12.5     6.4*     4.1*    27.8 |    1.00     0.27    0 of 4  |   1.12  (0.08)   1.06   0.48
+  12  1500  16 ( 2)     96  |  0.81   1.00  |  0.14  0.21  0.49 |  25.6    24.5    27.4   15.1     4.9*     2.9*    31.7 |    1.00     0.27    2 of 4  |   0.99  (0.07)   0.96   0.23
+  13  1500  18 ( 2)    113  |  0.81   1.00  |  0.07  0.16  0.23 |  38.1    32.2    42.8   15.2     8.9*     7.9*    55.2 |    1.01     0.28    1 of 4  |   1.08  (0.06)   1.13  -0.38
+  14  1750  18 ( 0)     89  |  0.67   1.00  |  0.03  0.11  0.18 |  32.7    27.8    36.1   19.6     7.7      5.2     81.3 |    0.45     0.09    0 of 4  |   0.98  (0.04)   0.89   0.89
+  15  4000  18 ( 0)    263  |  0.52   1.00  |  0.10  0.56  0.76 |  56.0    55.3    56.6   45.1     1.0      1.0    100.2 |    1.13     0.00    0 of 4  |   2.41  (0.07)   2.63  -1.24
+  16  2000  21 ( 5)    105  |  0.83   1.00  |  0.00  0.11  0.10 |  63.7    59.6    66.3   30.9    57.7*    62.3*   128.2 |    0.94     0.03    0 of 4  |   1.11  (0.05)   1.05   0.57
+  17  1750  22 ( 1)    102  |  0.69   0.91  |  0.05  0.11  0.25 |  35.6    34.1    37.0   26.2    23.3*     6.9*    56.4 |    1.06     0.08    0 of 4  |   1.11  (0.07)   1.02   0.78
+  18  1750  23 ( 1)     89  |  0.88   1.00  |  0.03  0.20  0.28 |  38.9    33.9    42.4   31.7    12.6      9.0     64.0 |    0.82     0.03    0 of 4  |   1.02  (0.06)   0.89   1.21
+  19  1750  23 ( 0)     90  |  0.94   1.00  |  0.00  0.08  0.18 |  48.1    42.3    55.8   31.9    28.1      7.4     74.8 |    0.90     0.01    0 of 4  |   0.94  (0.05)   0.90   0.34
+  20  1750  23 ( 0)     89  |  0.99   1.00  |  0.00  0.01  0.19 |  55.7    52.7    59.2   35.4    50.5      6.3    118.5 |    1.11     0.02    0 of 4  |   0.86  (0.05)   0.89  -0.27
+  21  1750  23 ( 0)     89  |  0.93   1.00  |  0.00  0.09  0.34 |  46.0    37.3    51.0   28.8    18.4      4.4     50.4 |    0.99     0.02    0 of 4  |   0.88  (0.05)   0.89  -0.10
+  22  1500  20 ( 3)    109  |  0.55   0.98  |  0.00  0.00  0.20 |  54.7    53.6    56.0   35.5    59.9      9.4     56.5 |    1.14     0.01    0 of 4  |   0.95  (0.05)   1.09  -1.25
+  23  1000  14 ( 8)    154  |  0.36   0.92  |  0.01  0.00  0.42 |  32.8    32.1    33.7   25.2    51.2      4.4*   110.0 |    0.85     0.13    0 of 4  |   1.58  (0.07)   1.54   0.27
+  AC runs for a 10% coefficient of variation, summed over the hours: direct 2.189e+07 [2.116e+07, 2.313e+07], W 4.543e+05 [4.199e+05, 5.064e+05], L 7.807e+05 [7.379e+05, 8.427e+05], D 3.385e+06 [3.022e+06, 3.882e+06], P 4.679e+06 [4.259e+06, 5.254e+06], A 3.701e+05 [3.358e+05, 4.167e+05], W+ 4.729e+05 [4.392e+05, 5.231e+05], D+ 2.466e+06 [2.196e+06, 2.840e+06], P+ 3.158e+06 [2.846e+06, 3.592e+06]; library 20935
+  direct over W 48.2 [44.1, 52.2], with the library 46.1 [42.3, 49.8], with the library and at least 20000 runs at each hour 37.8 [35.2, 40.1]; with the library, against direct sampling that omits the inputs without an outage 23.0 [21.2, 24.9]
+  direct over W+ 46.3 [42.7, 49.9], with the library 44.3 [41.0, 47.7], with the library and at least 20000 runs at each hour 36.6 [34.3, 38.9]; with the library, against direct sampling that omits the inputs without an outage 22.2 [20.5, 23.9]
+  direct over L 28.0 [26.7, 29.5], with the library 27.3 [26.0, 28.7]; direct over A 59.1 [53.8, 65.3], with its training runs (the library) 56.0 [51.2, 61.4]
+  direct over D 6.5 [5.8, 7.3], without the first hour 9.7 [8.4, 11.3]; direct over P 4.7 [4.2, 5.2], without the first hour 6.0 [5.4, 6.8]; direct over D+ 8.8 [7.8, 9.9], without the first hour 16.7 [14.5, 19.2]; direct over P+ 6.9 [6.2, 7.7], without the first hour 10.7 [9.4, 12.2] (D+ and P+ with the training runs of A)
+  with the library where it is used: L over W 1.69 [1.58, 1.80], D over W 7.12 [6.32, 8.05], P over D 1.38 [1.30, 1.48], W over W+ 0.96 [0.94, 0.99], D over D+ 1.36 [1.25, 1.49], P over P+ 1.47 [1.37, 1.60], A over W 0.82 [0.74, 0.92], A over W+ 0.79 [0.71, 0.88]
+  hours with more AC runs than direct sampling: W 0, L 0, D 2 (9 h, 15 h), P 2 (9 h, 15 h), A 0, W+ 0, D+ 1 (15 h), P+ 1 (15 h); hours at which W needs fewer runs than A: 5
+  new families after the first hour: W 8.4% of the failures, 24% of the AC runs, D 34.6% of the failures, 93% of the AC runs, P 44.1% of the failures, 97% of the AC runs
+  low ratio of W: 11 h, 21.3; new families hold 14% of the failures and 51% of the weights, 0% of this part from single outages; branch 122 in 62%; branch 96 in 35%; branch 158 in 27%
+  low ratio of W: 12 h, 25.6; new families hold 14% of the failures and 49% of the weights, 0% of this part from single outages; branch 122 in 57%; branch 96 in 33%; branch 104 in 15%
+  low ratio of W: 14 h, 32.7; new families hold 3% of the failures and 17% of the weights, 0% of this part from single outages; branch 31 in 57%; branch 57 in 57%; branch 122 in 26%
+  low ratio of W: 23 h, 32.8; new families hold 1% of the failures and 2% of the weights, 0% of this part from single outages; branch 96 in 51%; branch 31 in 49%; branch 103 in 49%
+  low ratio of D:  9 h, 0.9; new families hold 93% of the failures and 100% of the weights, 95% of this part from single outages; branch 93 in 54%; branch 92 in 46%; branch 103 in 0%
+  low ratio of D: 15 h, 1.0; new families hold 56% of the failures and 100% of the weights, 98% of this part from single outages; branch 93 in 57%; branch 92 in 43%; branch 63 in 0%
+  low ratio of D: 10 h, 4.2; new families hold 33% of the failures and 98% of the weights, 76% of this part from single outages; branch 93 in 77%; branch 96 in 14%; branch 75 in 11%
+  low ratio of D:  2 h, 4.2; new families hold 29% of the failures and 100% of the weights, 0% of this part from single outages; branch 140 in 95%; branch 128 in 45%; branch 154 in 35%
+  low ratio of P:  9 h, 1.0; new families hold 92% of the failures and 100% of the weights, 97% of this part from single outages; branch 93 in 55%; branch 92 in 45%; branch 103 in 0%
+  low ratio of P: 15 h, 1.0; new families hold 76% of the failures and 100% of the weights, 95% of this part from single outages; branch 93 in 57%; branch 92 in 42%; branch 103 in 0%
+  low ratio of P: 10 h, 2.8; new families hold 42% of the failures and 99% of the weights, 67% of this part from single outages; branch 93 in 51%; branch 96 in 27%; branch 122 in 14%
+  low ratio of P: 12 h, 2.9; new families hold 49% of the failures and 100% of the weights, 80% of this part from single outages; branch 122 in 42%; branch 96 in 37%; branch 93 in 11%
+  hours at which the rule replaces W: 2 h in 1 of 4, 10 h in 3 of 4, 12 h in 2 of 4, 13 h in 1 of 4
+  hours at which the rule replaces D: 2 h, 3 h, 8 h, 9 h, 10 h, 11 h, 12 h, 13 h, 16 h, 17 h
+  hours at which the rule replaces P: 2 h, 3 h, 6 h, 8 h, 9 h, 10 h, 11 h, 12 h, 13 h, 16 h, 17 h, 23 h
+  direct failures whose family had failed at the hour before 0.55, with a branch that had failed there 0.97; with another failure of the same family at the same hour 0.86, of the same branch 1.00; rank correlation of the number of changed units with the first share -0.38, with the ratio of P 0.01, with the ratio of W -0.09
+  estimates of the 4 chains W against direct sampling: chi-square 14.5 over 23 hours (p = 0.91), largest |z| 1.82, sum of the risks over the direct one 1.002 (standard error 0.021)
+  AC runs that the chains predict over the calculated ones 0.96 (single chains 0.99, 0.96, 0.93, 0.96); variance between the chains over the calculated one 0.63 (standard error for normal errors 0.19)
+  processor time: direct 5.65 core-hours (0.93 ms a run), W 0.96 (7.58 ms a run), library 1.04; direct over W 5.9 [5.4, 6.4], with the library 2.8 [2.7, 3.0]
+elapsed 1 s
+  day 4, 0 h, 4 chains, 11 s
+  day 4, 1 h, 6 chains, 69 s
+  day 4, 2 h, 6 chains, 114 s
+  day 4, 3 h, 6 chains, 152 s
+  day 4, 4 h, 6 chains, 200 s
+  day 4, 5 h, 6 chains, 251 s
+  day 4, 6 h, 6 chains, 293 s
+  day 4, 7 h, 6 chains, 347 s
+  day 4, 8 h, 6 chains, 458 s
+  day 4, 9 h, 6 chains, 532 s
+  day 4, 10 h, 6 chains, 578 s
+  day 4, 11 h, 6 chains, 623 s
+  day 4, 12 h, 6 chains, 716 s
+  day 4, 13 h, 6 chains, 802 s
+  day 4, 14 h, 6 chains, 839 s
+  day 4, 15 h, 6 chains, 872 s
+  day 4, 16 h, 6 chains, 947 s
+  day 4, 17 h, 6 chains, 1073 s
+  day 4, 18 h, 6 chains, 1156 s
+  day 4, 19 h, 6 chains, 1265 s
+  day 4, 20 h, 6 chains, 1364 s
+  day 4, 21 h, 6 chains, 1454 s
+  day 4, 22 h, 6 chains, 1498 s
+  day 4, 23 h, 6 chains, 1519 s
+==============================================================================================================================================================================================
+Day 4, test day: 24 hours, 2728 direct failures from 344 families, 0 of them without an outage and 236 from single outages; hours left out none
+  h: hour, l: threshold (MWh), units: units on (changed since the hour before), failed: direct failures, then the shares of them whose family or branch had failed at the hour before, the shares from new families, the
+  ratios of direct sampling to each estimator (*: hour at which the rule replaces the chain), runs that the chains predict over the calculated ones, share of new families by the rule, chains replaced, and the risks in 1e-4
+   h     l   units   failed | family branch | new W     D     P |     W  lowest highest      L       D        P        A | predicted   rule  replaced | risk W    (se)  direct      z
+   0  1000  11 ( 0)     74  |   nan    nan  |  0.01  1.00  1.00 |  60.5    60.5    60.5   60.5     1.0      1.0    162.1 |    0.92     0.17    0 of 4  |   0.75  (0.04)   0.74   0.13
+   1  1000  11 ( 0)     97  |  0.99   1.00  |  0.00  0.00  0.00 | 246.8   217.9   264.8   65.6   581.5    581.5    157.4 |    1.16     0.06    0 of 4  |   0.82  (0.02)   0.97  -1.52
+   2   750  11 ( 0)    117  |  0.50   0.97  |  0.03  0.07  0.07 |  76.6    75.4    79.3   34.7    75.5     91.0     65.0 |    0.81     0.01    0 of 4  |   1.33  (0.05)   1.17   1.36
+   3   750  10 ( 1)     89  |  0.76   1.00  |  0.06  0.22  0.26 |  70.1    64.6    92.7   38.0    23.5*     4.9*    47.5 |    1.30     0.36    4 of 4  |   0.91  (0.05)   0.89   0.16
+   4   750  10 ( 0)    123  |  0.85   0.98  |  0.03  0.15  0.24 | 103.1    76.1   124.2   29.2    23.6*    24.2*    35.2 |    1.64     0.11    0 of 4  |   1.30  (0.06)   1.23   0.59
+   5  1000  12 ( 2)     57  |  0.70   0.81  |  0.00  0.02  0.09 | 164.9   144.0   193.2   48.4   279.4     59.1*    70.7 |    0.84     0.03    0 of 4  |   0.58  (0.02)   0.57   0.09
+   6  1250  14 ( 2)     68  |  0.94   0.99  |  0.01  0.06  0.06 |  87.5    86.7    89.0   29.1    47.5*    48.8*   168.3 |    1.21     0.25    0 of 4  |   0.55  (0.03)   0.68  -1.51
+   7  1500  18 ( 4)    136  |  0.33   0.74  |  0.01  0.64  0.68 |  59.7    58.6    60.4   41.0     3.2*     2.6*    68.5 |    0.99     0.02    0 of 4  |   1.26  (0.05)   1.36  -0.81
+   8  1750  21 ( 5)    106  |  0.42   0.91  |  0.07  0.40  0.65 |  28.7    28.4    29.1   21.4     9.0*     3.0*    61.4 |    1.03     0.09    0 of 4  |   0.86  (0.06)   1.06  -1.69
+   9  4000  19 ( 4)    115  |  0.89   1.00  |  0.00  0.54  0.81 | 299.8   295.0   304.5  152.6    16.1      5.2*   177.9 |    1.27     0.15    1 of 4  |   1.16  (0.02)   1.15   0.08
+  10  2500  18 ( 3)    100  |  0.68   1.00  |  0.05  0.43  0.37 |  49.9    49.2    51.0   39.7     5.2      3.4*   135.4 |    1.51     0.04    0 of 4  |   0.99  (0.07)   1.00  -0.09
+  11  2000  18 ( 0)     88  |  0.68   0.94  |  0.05  0.28  0.66 |  37.8    36.1    39.9   23.4    13.7      2.3*    48.3 |    0.86     0.06    0 of 4  |   0.82  (0.05)   0.88  -0.58
+  12  4000  16 ( 2)    253  |  0.49   1.00  |  0.32  0.73  0.96 |  39.3    38.0    41.6   44.6     1.5*     0.7*   179.6 |    1.01     0.28    2 of 4  |   2.42  (0.09)   2.53  -0.60
+  13  4000  16 ( 0)    122  |  0.66   1.00  |  0.24  0.61  0.70 |  46.0    42.3    49.9   43.0     2.3*     0.9*   103.5 |    0.81     0.20    0 of 4  |   1.40  (0.06)   1.22   1.43
+  14  3750  15 ( 1)    295  |  0.41   0.96  |  0.07  0.17  0.28 |  63.0    62.6    63.6   37.7    42.2      2.1     81.3 |    0.86     0.06    0 of 4  |   3.42  (0.08)   2.95   2.46
+  15  1750  16 ( 1)     91  |  0.63   1.00  |  0.00  0.00  0.05 |  78.6    77.9    79.6   55.5   106.3    139.2*   139.1 |    1.03     0.01    0 of 4  |   0.88  (0.04)   0.91  -0.26
+  16  1750  16 ( 0)    142  |  0.73   0.96  |  0.01  0.01  0.24 |  70.1    68.8    70.9   42.6    88.7     12.6*    57.3 |    0.98     0.01    0 of 4  |   1.29  (0.05)   1.42  -1.02
+  17  1750  20 ( 6)    101  |  0.70   0.86  |  0.05  0.15  0.31 |  29.2    28.5    29.6   26.4    10.3      4.3*    67.3 |    1.03     0.01    0 of 4  |   0.81  (0.05)   1.01  -1.77
+  18  1750  24 ( 6)     79  |  0.56   0.99  |  0.11  0.53  0.87 |  33.0    32.7    33.2   33.5     2.2      1.6*    21.6 |    1.53     0.10    0 of 4  |   0.58  (0.05)   0.79  -2.02
+  19  1750  25 ( 1)     76  |  0.84   0.96  |  0.09  0.22  0.38 |  34.1    29.5    39.3   28.4     6.7      5.3     28.1 |    0.90     0.07    0 of 4  |   0.82  (0.05)   0.76   0.57
+  20  1500  24 ( 1)    110  |  0.72   0.96  |  0.01  0.12  0.31 |  49.6    43.7    54.4   35.7    13.2      4.7     17.4 |    1.06     0.04    0 of 4  |   1.13  (0.06)   1.10   0.24
+  21  1500  21 ( 5)     86  |  0.33   1.00  |  0.00  0.01  0.74 |  42.2    41.2    43.7   36.5    31.5      1.6*    60.0 |    1.01     0.00    0 of 4  |   0.99  (0.06)   0.86   1.18
+  22  1250  18 ( 5)    121  |  0.50   0.78  |  0.01  0.00  0.47 |  60.1    59.9    60.5   37.6    66.8      4.2     48.5 |    0.95     0.04    0 of 4  |   1.20  (0.05)   1.21  -0.09
+  23  1000  13 ( 5)     82  |  0.50   1.00  |  0.02  0.01  0.52 |  67.7    65.3    70.0   41.0    77.3      4.0*   102.5 |    0.98     0.10    0 of 4  |   0.88  (0.04)   0.82   0.56
+  AC runs for a 10% coefficient of variation, summed over the hours: direct 2.413e+07 [2.331e+07, 2.558e+07], W 4.329e+05 [4.066e+05, 4.722e+05], L 6.521e+05 [6.180e+05, 7.058e+05], D 3.795e+06 [3.419e+06, 4.314e+06], P 7.652e+06 [7.102e+06, 8.439e+06], A 4.253e+05 [3.627e+05, 5.053e+05], W+ 4.722e+05 [4.456e+05, 5.111e+05], D+ 2.963e+06 [2.643e+06, 3.429e+06], P+ 2.775e+06 [2.484e+06, 3.211e+06]; library 20935
+  direct over W 55.7 [52.5, 59.1], with the library 53.2 [50.2, 56.3], with the library and at least 20000 runs at each hour 41.3 [39.4, 43.3]; with the library, against direct sampling that omits the inputs without an outage 26.6 [25.1, 28.2]
+  direct over W+ 51.1 [48.4, 54.0], with the library 48.9 [46.5, 51.6], with the library and at least 20000 runs at each hour 39.5 [37.8, 41.4]; with the library, against direct sampling that omits the inputs without an outage 24.5 [23.2, 25.8]
+  direct over L 37.0 [35.4, 38.7], with the library 35.8 [34.3, 37.4]; direct over A 56.7 [48.5, 66.6], with its training runs (the library) 54.1 [46.5, 62.9]
+  direct over D 6.4 [5.7, 7.1], without the first hour 9.3 [8.3, 10.5]; direct over P 3.2 [2.9, 3.4], without the first hour 3.6 [3.3, 3.9]; direct over D+ 8.1 [7.2, 9.1], without the first hour 14.0 [12.3, 15.9]; direct over P+ 8.6 [7.6, 9.7], without the first hour 15.8 [14.1, 17.7] (D+ and P+ with the training runs of A)
+  with the library where it is used: L over W 1.48 [1.43, 1.54], D over W 8.36 [7.48, 9.41], P over D 2.02 [1.86, 2.20], W over W+ 0.92 [0.90, 0.94], D over D+ 1.27 [1.20, 1.35], P over P+ 2.74 [2.46, 3.05], A over W 0.98 [0.84, 1.14], A over W+ 0.90 [0.78, 1.05]
+  hours with more AC runs than direct sampling: W 0, L 0, D 0, P 2 (12 h, 13 h), A 0, W+ 0, D+ 0, P+ 0; hours at which W needs fewer runs than A: 11
+  new families after the first hour: W 7.1% of the failures, 24% of the AC runs, D 26.8% of the failures, 90% of the AC runs, P 45.1% of the failures, 99% of the AC runs
+  low ratio of W:  8 h, 28.7; new families hold 7% of the failures and 24% of the weights, 0% of this part from single outages; branch 92 in 47%; branch 77 in 47%; branch 33 in 41%
+  low ratio of W: 17 h, 29.2; new families hold 5% of the failures and 30% of the weights, 0% of this part from single outages; branch 33 in 90%; branch 35 in 90%; branch 92 in 10%
+  low ratio of W: 18 h, 33.0; new families hold 11% of the failures and 34% of the weights, 0% of this part from single outages; branch 35 in 73%; branch 33 in 73%; branch 50 in 27%
+  low ratio of W: 19 h, 34.1; new families hold 9% of the failures and 34% of the weights, 0% of this part from single outages; branch 50 in 64%; branch 30 in 64%; branch 35 in 36%
+  low ratio of D: 12 h, 1.5; new families hold 73% of the failures and 100% of the weights, 92% of this part from single outages; branch 93 in 96%; branch 92 in 4%; branch 20 in 0%
+  low ratio of D: 18 h, 2.2; new families hold 53% of the failures and 90% of the weights, 0% of this part from single outages; branch 37 in 71%; branch 6 in 37%; branch 8 in 34%
+  low ratio of D: 13 h, 2.3; new families hold 61% of the failures and 99% of the weights, 93% of this part from single outages; branch 93 in 97%; branch 92 in 3%; branch 54 in 0%
+  low ratio of D:  7 h, 3.2; new families hold 64% of the failures and 100% of the weights, 0% of this part from single outages; branch 122 in 63%; branch 125 in 34%; branch 126 in 29%
+  low ratio of P: 12 h, 0.7; new families hold 96% of the failures and 100% of the weights, 98% of this part from single outages; branch 92 in 55%; branch 93 in 45%; branch 17 in 0%
+  low ratio of P: 13 h, 0.9; new families hold 70% of the failures and 100% of the weights, 99% of this part from single outages; branch 92 in 64%; branch 93 in 36%; branch 64 in 0%
+  low ratio of P: 21 h, 1.6; new families hold 74% of the failures and 99% of the weights, 19% of this part from single outages; branch 93 in 58%; branch 92 in 31%; branch 80 in 24%
+  low ratio of P: 18 h, 1.6; new families hold 87% of the failures and 100% of the weights, 0% of this part from single outages; branch 37 in 48%; branch 6 in 27%; branch 8 in 23%
+  hours at which the rule replaces W: 3 h in 4 of 4, 9 h in 1 of 4, 12 h in 2 of 4
+  hours at which the rule replaces D: 3 h, 4 h, 6 h, 7 h, 8 h, 12 h, 13 h
+  hours at which the rule replaces P: 3 h, 4 h, 5 h, 6 h, 7 h, 8 h, 9 h, 10 h, 11 h, 12 h, 13 h, 15 h, 16 h, 17 h, 18 h, 21 h, 23 h
+  direct failures whose family had failed at the hour before 0.61, with a branch that had failed there 0.95; with another failure of the same family at the same hour 0.84, of the same branch 1.00; rank correlation of the number of changed units with the first share -0.41, with the ratio of P -0.38, with the ratio of W -0.39
+  estimates of the 4 chains W against direct sampling: chi-square 29.6 over 24 hours (p = 0.20), largest |z| 2.46, sum of the risks over the direct one 0.995 (standard error 0.021)
+  AC runs that the chains predict over the calculated ones 1.07 (single chains 1.16, 1.17, 0.93, 1.02); variance between the chains over the calculated one 0.89 (standard error for normal errors 0.19)
+  processor time: direct 6.30 core-hours (0.94 ms a run), W 1.11 (9.27 ms a run), library 1.04; direct over W 5.7 [5.2, 6.1], with the library 2.9 [2.8, 3.1]
+elapsed 1563 s
+  day 5, 0 h, 4 chains, 19 s
+  day 5, 1 h, 6 chains, 45 s
+  day 5, 3 h, 6 chains, 73 s
+  day 5, 4 h, 6 chains, 109 s
+  day 5, 5 h, 6 chains, 152 s
+  day 5, 6 h, 6 chains, 193 s
+  day 5, 7 h, 6 chains, 238 s
+  day 5, 8 h, 6 chains, 278 s
+  day 5, 9 h, 6 chains, 354 s
+  day 5, 10 h, 6 chains, 407 s
+  day 5, 11 h, 6 chains, 458 s
+  day 5, 12 h, 6 chains, 551 s
+  day 5, 13 h, 6 chains, 609 s
+  day 5, 14 h, 6 chains, 668 s
+  day 5, 15 h, 6 chains, 732 s
+  day 5, 16 h, 6 chains, 828 s
+  day 5, 17 h, 6 chains, 936 s
+  day 5, 18 h, 6 chains, 1059 s
+  day 5, 19 h, 6 chains, 1191 s
+  day 5, 20 h, 6 chains, 1299 s
+  day 5, 21 h, 6 chains, 1456 s
+  day 5, 22 h, 6 chains, 1588 s
+  day 5, 23 h, 6 chains, 1682 s
+==============================================================================================================================================================================================
+Day 5, test day: 23 hours, 2632 direct failures from 218 families, 0 of them without an outage and 67 from single outages; hours left out 2 h (46 failures above 1000 MWh)
+  h: hour, l: threshold (MWh), units: units on (changed since the hour before), failed: direct failures, then the shares of them whose family or branch had failed at the hour before, the shares from new families, the
+  ratios of direct sampling to each estimator (*: hour at which the rule replaces the chain), runs that the chains predict over the calculated ones, share of new families by the rule, chains replaced, and the risks in 1e-4
+   h     l   units   failed | family branch | new W     D     P |     W  lowest highest      L       D        P        A | predicted   rule  replaced | risk W    (se)  direct      z
+   0  1250  17 ( 0)     99  |   nan    nan  |  0.00  1.00  1.00 |  41.7    41.7    41.7   41.7     1.0      1.0     40.8 |    1.05     0.09    0 of 4  |   1.07  (0.06)   0.99   0.65
+   1  1250  14 ( 3)     66  |  0.47   0.55  |  0.00  0.45  0.45 |  40.1    38.0    42.1   25.6     2.9*     2.9*   149.6 |    1.17     0.18    0 of 4  |   0.55  (0.04)   0.66  -1.22
+   3   750  13 ( 1)    175  |  0.19   0.91  |  0.14  0.39  0.44 |  32.1    31.5    32.4   25.5    17.3*     3.6     77.4 |    0.99     0.05    0 of 4  |   1.91  (0.09)   1.75   0.99
+   4   750  12 ( 1)    181  |  0.86   1.00  |  0.07  0.32  0.36 |  56.3    50.6    61.6   29.7    42.3      6.6     64.9 |    0.99     0.05    0 of 4  |   2.17  (0.08)   1.81   2.34
+   5   750  12 ( 0)    181  |  0.86   1.00  |  0.01  0.07  0.11 |  97.9    94.1   102.6   30.9    81.6     18.2     79.1 |    1.03     0.03    0 of 4  |   1.89  (0.05)   1.81   0.59
+   6   750  13 ( 1)    198  |  0.86   1.00  |  0.05  0.07  0.19 |  61.4    60.8    61.9   26.4    71.4      5.0     85.1 |    0.90     0.04    0 of 4  |   1.77  (0.05)   1.98  -1.40
+   7  1000  13 ( 0)     53  |  0.77   0.85  |  0.02  0.13  0.15 | 119.5   115.9   123.9   42.3    34.4     25.4    166.8 |    0.65     0.12    0 of 4  |   0.64  (0.02)   0.53   1.41
+   8  1250  16 ( 3)     70  |  0.59   0.87  |  0.05  0.10  0.30 |  49.7    45.7    57.0   26.9    51.3      4.0*    32.2 |    0.66     0.08    0 of 4  |   0.74  (0.04)   0.70   0.45
+   9  1750  16 ( 0)     87  |  0.23   1.00  |  0.01  0.47  0.82 |  60.3    53.8    66.4   40.7     8.0      4.2*    35.9 |    1.06     0.03    0 of 4  |   0.92  (0.04)   0.87   0.44
+  10  1750  16 ( 0)    128  |  0.86   1.00  |  0.00  0.20  0.31 |  76.1    72.9    79.2   51.4    17.6     14.9*    83.3 |    0.93     0.03    0 of 4  |   1.39  (0.05)   1.28   0.87
+  11  2500  16 ( 0)    101  |  0.92   1.00  |  0.02  0.10  0.36 |  86.7    83.9    90.1   56.7    39.5     29.7    137.2 |    0.93     0.02    0 of 4  |   1.00  (0.04)   1.01  -0.07
+  12  3750  16 ( 0)    104  |  0.96   1.00  |  0.00  0.06  0.28 | 353.6   330.8   380.1  113.7   179.2     67.3    196.0 |    1.33     0.03    0 of 4  |   0.87  (0.02)   1.04  -1.60
+  13  1500  16 ( 0)    134  |  0.38   0.88  |  0.00  0.00  0.13 | 110.3   108.2   111.3   46.0   145.3     20.0     63.7 |    0.96     0.04    0 of 4  |   1.49  (0.04)   1.34   1.22
+  14  1500  16 ( 0)    130  |  0.94   1.00  |  0.00  0.00  0.08 | 127.9   125.9   129.8   52.8   161.4     20.8*    90.6 |    1.07     0.05    0 of 4  |   1.29  (0.04)   1.30  -0.08
+  15  1500  16 ( 0)    118  |  0.87   1.00  |  0.00  0.01  0.11 | 110.6   106.0   119.3   44.6   121.9     58.0*    37.7 |    0.83     0.04    0 of 4  |   1.37  (0.04)   1.18   1.67
+  16  1750  20 ( 6)    105  |  0.79   0.95  |  0.01  0.08  0.11 |  72.3    71.2    73.7   42.6    35.6     28.9*    99.9 |    0.99     0.03    0 of 4  |   1.05  (0.04)   1.05  -0.02
+  17  1750  25 ( 7)     80  |  0.30   1.00  |  0.13  0.47  0.64 |  29.6    27.9    35.6   26.7     3.5      3.2*    51.9 |    0.64     0.14    0 of 4  |   0.82  (0.05)   0.80   0.21
+  18  1750  25 ( 0)     82  |  0.96   0.98  |  0.04  0.21  0.63 |  42.6    42.0    43.2   35.8    12.1      2.9     54.0 |    0.83     0.10    0 of 4  |   0.93  (0.05)   0.82   1.04
+  19  1500  25 ( 0)    106  |  0.69   0.96  |  0.01  0.14  0.33 |  62.1    61.1    64.4   44.6    12.9      4.9     37.9 |    0.94     0.04    0 of 4  |   1.12  (0.05)   1.06   0.54
+  20  1500  24 ( 3)    104  |  0.54   0.84  |  0.00  0.11  0.65 |  42.9    42.1    43.7   28.7    12.6      2.3     28.5 |    0.96     0.01    0 of 4  |   1.09  (0.06)   1.04   0.40
+  21  1750  23 ( 1)     78  |  0.81   1.00  |  0.01  0.14  0.71 |  37.5    37.0    37.9   28.2     7.9      3.5     89.8 |    0.76     0.00    0 of 4  |   0.90  (0.05)   0.78   1.15
+  22  1500  20 ( 3)     98  |  0.45   0.98  |  0.01  0.06  0.42 |  54.5    53.3    55.5   37.3    19.2      7.4     71.1 |    0.86     0.00    0 of 4  |   0.99  (0.04)   0.98   0.09
+  23  1250  19 ( 3)    154  |  0.32   1.00  |  0.00  0.01  0.14 |  53.5    52.5    53.9   32.4    57.3     15.6     44.4 |    0.97     0.00    0 of 4  |   1.47  (0.06)   1.54  -0.48
+  AC runs for a 10% coefficient of variation, summed over the hours: direct 2.254e+07 [2.171e+07, 2.397e+07], W 3.985e+05 [3.706e+05, 4.433e+05], L 6.290e+05 [5.918e+05, 6.895e+05], D 2.764e+06 [2.553e+06, 3.164e+06], P 4.803e+06 [4.451e+06, 5.390e+06], A 3.737e+05 [3.284e+05, 4.355e+05], W+ 3.985e+05 [3.706e+05, 4.433e+05], D+ 2.271e+06 [2.126e+06, 2.581e+06], P+ 3.447e+06 [3.244e+06, 3.822e+06]; library 20935
+  direct over W 56.6 [52.2, 60.5], with the library 53.7 [49.8, 57.3], with the library and at least 20000 runs at each hour 40.3 [38.0, 42.6]; with the library, against direct sampling that omits the inputs without an outage 26.9 [24.9, 28.6]
+  direct over W+ 56.6 [52.2, 60.5], with the library 53.7 [49.8, 57.3], with the library and at least 20000 runs at each hour 40.3 [38.0, 42.6]; with the library, against direct sampling that omits the inputs without an outage 26.9 [24.9, 28.6]
+  direct over L 35.8 [33.7, 37.8], with the library 34.7 [32.7, 36.5]; direct over A 60.3 [52.8, 68.9], with its training runs (the library) 57.1 [50.3, 64.9]
+  direct over D 8.2 [7.3, 8.8], without the first hour 12.3 [10.7, 14.1]; direct over P 4.7 [4.3, 5.1], without the first hour 5.7 [5.1, 6.3]; direct over D+ 9.8 [8.8, 10.6], without the first hour 16.8 [14.7, 19.1]; direct over P+ 6.5 [6.0, 7.0], without the first hour 8.8 [8.0, 9.7] (D+ and P+ with the training runs of A)
+  with the library where it is used: L over W 1.55 [1.49, 1.61], D over W 6.59 [5.98, 7.44], P over D 1.74 [1.60, 1.89], W over W+ 1.00 [1.00, 1.00], D over D+ 1.21 [1.13, 1.30], P over P+ 1.38 [1.29, 1.51], A over W 0.94 [0.82, 1.08], A over W+ 0.94 [0.82, 1.08]
+  hours with more AC runs than direct sampling: W 0, L 0, D 0, P 0, A 0, W+ 0, D+ 0, P+ 0; hours at which W needs fewer runs than A: 11
+  new families after the first hour: W 3.0% of the failures, 17% of the AC runs, D 15.2% of the failures, 89% of the AC runs, P 31.9% of the failures, 98% of the AC runs
+  low ratio of W: 17 h, 29.6; new families hold 13% of the failures and 48% of the weights, 0% of this part from single outages; branch 35 in 43%; branch 70 in 42%; branch 69 in 42%
+  low ratio of W:  3 h, 32.1; new families hold 14% of the failures and 34% of the weights, 0% of this part from single outages; branch 31 in 56%; branch 96 in 44%; branch 91 in 15%
+  low ratio of W: 21 h, 37.5; new families hold 1% of the failures and 16% of the weights, 0% of this part from single outages; branch 23 in 100%; branch 50 in 100%
+  low ratio of W:  1 h, 40.1; new families hold 0% of the failures and 0% of the weights, 0% of this part from single outages
+  low ratio of D:  1 h, 2.9; new families hold 45% of the failures and 99% of the weights, 0% of this part from single outages; branch 95 in 100%; branch 6 in 50%; branch 8 in 50%
+  low ratio of D: 17 h, 3.5; new families hold 48% of the failures and 93% of the weights, 0% of this part from single outages; branch 37 in 43%; branch 98 in 33%; branch 97 in 33%
+  low ratio of D: 21 h, 7.9; new families hold 14% of the failures and 87% of the weights, 0% of this part from single outages; branch 37 in 60%; branch 6 in 60%; branch 8 in 36%
+  low ratio of D:  9 h, 8.0; new families hold 47% of the failures and 96% of the weights, 0% of this part from single outages; branch 92 in 53%; branch 93 in 39%; branch 80 in 30%
+  low ratio of P: 20 h, 2.3; new families hold 65% of the failures and 99% of the weights, 0% of this part from single outages; branch 93 in 37%; branch 69 in 25%; branch 37 in 23%
+  low ratio of P: 18 h, 2.9; new families hold 63% of the failures and 99% of the weights, 0% of this part from single outages; branch 98 in 29%; branch 97 in 29%; branch 50 in 25%
+  low ratio of P:  1 h, 2.9; new families hold 45% of the failures and 99% of the weights, 0% of this part from single outages; branch 95 in 100%; branch 6 in 50%; branch 8 in 50%
+  low ratio of P: 17 h, 3.2; new families hold 64% of the failures and 99% of the weights, 0% of this part from single outages; branch 37 in 33%; branch 98 in 31%; branch 97 in 31%
+  hours at which the rule replaces W: none
+  hours at which the rule replaces D: 1 h, 3 h
+  hours at which the rule replaces P: 1 h, 8 h, 9 h, 10 h, 14 h, 15 h, 16 h, 17 h
+  direct failures whose family had failed at the hour before 0.67, with a branch that had failed there 0.96; with another failure of the same family at the same hour 0.90, of the same branch 1.00; rank correlation of the number of changed units with the first share -0.51, with the ratio of P -0.44, with the ratio of W -0.68
+  estimates of the 4 chains W against direct sampling: chi-square 23.8 over 23 hours (p = 0.41), largest |z| 2.34, sum of the risks over the direct one 1.043 (standard error 0.022)
+  AC runs that the chains predict over the calculated ones 0.89 (single chains 0.91, 0.91, 0.84, 0.92); variance between the chains over the calculated one 0.91 (standard error for normal errors 0.20)
+  processor time: direct 6.44 core-hours (1.03 ms a run), W 1.01 (9.11 ms a run), library 1.04; direct over W 6.4 [5.7, 7.0], with the library 3.1 [3.0, 3.3]
+elapsed 3284 s
+  day 6, 0 h, 4 chains, 30 s
+  day 6, 1 h, 6 chains, 77 s
+  day 6, 2 h, 6 chains, 127 s
+  day 6, 3 h, 6 chains, 185 s
+  day 6, 4 h, 6 chains, 258 s
+  day 6, 5 h, 6 chains, 331 s
+  day 6, 6 h, 6 chains, 409 s
+  day 6, 7 h, 6 chains, 469 s
+  day 6, 8 h, 6 chains, 514 s
+  day 6, 9 h, 6 chains, 571 s
+  day 6, 11 h, 6 chains, 659 s
+  day 6, 12 h, 6 chains, 751 s
+  day 6, 13 h, 6 chains, 852 s
+  day 6, 15 h, 6 chains, 977 s
+  day 6, 16 h, 6 chains, 1070 s
+  day 6, 17 h, 6 chains, 1396 s
+  day 6, 18 h, 6 chains, 1527 s
+  day 6, 19 h, 6 chains, 1704 s
+  day 6, 20 h, 6 chains, 1910 s
+  day 6, 21 h, 6 chains, 2069 s
+  day 6, 22 h, 6 chains, 2190 s
+  day 6, 23 h, 6 chains, 2273 s
+==============================================================================================================================================================================================
+Day 6, test day: 22 hours, 2482 direct failures from 362 families, 0 of them without an outage and 209 from single outages; hours left out 10 h (38 failures above 4000 MWh), 14 h (45 failures above 4000 MWh)
+  h: hour, l: threshold (MWh), units: units on (changed since the hour before), failed: direct failures, then the shares of them whose family or branch had failed at the hour before, the shares from new families, the
+  ratios of direct sampling to each estimator (*: hour at which the rule replaces the chain), runs that the chains predict over the calculated ones, share of new families by the rule, chains replaced, and the risks in 1e-4
+   h     l   units   failed | family branch | new W     D     P |     W  lowest highest      L       D        P        A | predicted   rule  replaced | risk W    (se)  direct      z
+   0  1250  15 ( 0)    108  |   nan    nan  |  0.02  1.00  1.00 |  17.4    17.4    17.4   17.4     0.9      0.9    109.2 |    0.97     0.29    1 of 4  |   1.12  (0.09)   1.08   0.28
+   1  1000  13 ( 2)     81  |  0.43   0.86  |  0.02  0.15  0.15 |  50.9    48.2    59.2   33.7    15.2     15.2    128.0 |    0.68     0.12    0 of 4  |   0.95  (0.04)   0.81   1.42
+   2   750  13 ( 0)    216  |  0.44   1.00  |  0.11  0.19  0.25 |  42.4    40.4    44.6   27.3    41.5     33.0     87.9 |    1.18     0.04    0 of 4  |   2.05  (0.08)   2.16  -0.64
+   3  1000  12 ( 1)     65  |  0.68   1.00  |  0.00  0.06  0.34 |  87.1    84.5    94.2   47.4    45.7     12.1    127.7 |    1.09     0.03    0 of 4  |   0.58  (0.03)   0.65  -0.76
+   4  1000  12 ( 0)     66  |  1.00   1.00  |  0.00  0.00  0.27 | 119.6   113.0   125.4   52.9   139.1     11.4    146.9 |    1.04     0.05    0 of 4  |   0.62  (0.03)   0.66  -0.42
+   5  1000  11 ( 1)     74  |  0.99   1.00  |  0.00  0.01  0.28 | 118.3   104.1   146.2   58.1   115.6     14.9    153.6 |    0.78     0.04    0 of 4  |   0.86  (0.03)   0.74   1.29
+   6  1000  11 ( 0)     77  |  0.97   1.00  |  0.00  0.00  0.29 | 217.2   209.9   222.6   67.2   266.7     13.5    151.6 |    0.98     0.04    0 of 4  |   0.80  (0.02)   0.77   0.37
+   7   750  13 ( 2)    154  |  0.30   1.00  |  0.02  0.01  0.13 |  91.5    89.2    94.1   28.3   102.3     77.4*    96.7 |    0.97     0.11    0 of 4  |   1.53  (0.04)   1.54  -0.06
+   8  1250  15 ( 2)     60  |  0.65   1.00  |  0.00  0.13  0.17 |  58.8    56.3    60.5   27.1    17.1     10.2     84.4 |    0.85     0.04    0 of 4  |   0.53  (0.03)   0.60  -0.79
+   9  1500  15 ( 0)     98  |  0.53   1.00  |  0.03  0.62  0.60 |  30.7    29.2    32.0   27.8     1.5*     1.6*    67.1 |    0.73     0.11    0 of 4  |   1.04  (0.06)   0.98   0.55
+  11  1750  15 ( 2)     93  |  0.28   0.99  |  0.15  0.54  0.68 |  18.9    18.8    18.9   14.7     2.4*     2.5*    38.7 |    1.01     0.19    2 of 4  |   0.94  (0.08)   0.93   0.10
+  12  1750  14 ( 1)     96  |  0.56   0.99  |  0.05  0.36  0.50 |  39.6    38.1    42.6   24.6     2.6*     2.4*    44.8 |    1.17     0.14    0 of 4  |   0.86  (0.05)   0.96  -0.89
+  13  1750  14 ( 0)     89  |  0.67   1.00  |  0.08  0.29  0.45 |  40.9    37.3    46.5   22.9     2.0*     1.8*    30.5 |    0.99     0.20    0 of 4  |   0.86  (0.05)   0.89  -0.25
+  15  3750  16 ( 4)    403  |  0.49   1.00  |  0.19  0.80  0.60 |  46.7    46.3    47.2   37.4     0.9      1.7*    56.9 |    1.08     0.20    0 of 4  |   4.02  (0.11)   4.03  -0.04
+  16  2000  16 ( 0)     90  |  0.86   1.00  |  0.00  0.11  0.11 |  71.2    69.0    73.6   51.7    47.6     16.8*   171.9 |    0.85     0.02    0 of 4  |   0.86  (0.04)   0.90  -0.44
+  17  1750  21 ( 7)    100  |  0.46   0.91  |  0.09  0.41  0.56 |  26.1    24.9    28.0   21.4    10.2*     3.6*    49.8 |    0.97     0.08    0 of 4  |   1.00  (0.07)   1.00  -0.01
+  18  1500  24 ( 3)    118  |  0.39   0.78  |  0.08  0.47  0.61 |  27.2    25.2    30.9   25.9     3.3      2.9     47.2 |    0.94     0.05    0 of 4  |   1.15  (0.07)   1.18  -0.27
+  19  1500  24 ( 2)    115  |  0.91   1.00  |  0.02  0.26  0.53 |  52.2    44.5    56.4   37.5     5.5      3.2     17.5 |    1.21     0.07    0 of 4  |   1.09  (0.05)   1.15  -0.52
+  20  1750  26 ( 2)     83  |  0.47   1.00  |  0.06  0.30  0.60 |  39.2    36.0    46.8   38.1     8.6      3.2     39.5 |    0.98     0.06    0 of 4  |   0.84  (0.05)   0.83   0.06
+  21  1750  23 ( 5)     94  |  0.45   1.00  |  0.01  0.26  0.72 |  32.7    31.6    33.5   30.2     4.4      2.1     77.4 |    1.04     0.01    0 of 4  |   0.84  (0.05)   0.94  -0.93
+  22  1500  20 ( 3)    113  |  0.52   0.98  |  0.00  0.04  0.61 |  46.6    46.0    47.4   41.5    17.7      2.7     55.7 |    1.28     0.00    0 of 4  |   0.95  (0.05)   1.13  -1.50
+  23  1500  18 ( 4)     89  |  0.44   0.75  |  0.00  0.00  0.42 |  52.7    49.0    54.9   42.0    45.9      6.3    141.4 |    1.22     0.01    0 of 4  |   0.76  (0.04)   0.89  -1.26
+  AC runs for a 10% coefficient of variation, summed over the hours: direct 2.326e+07 [2.242e+07, 2.475e+07], W 5.261e+05 [4.926e+05, 5.774e+05], L 7.420e+05 [6.998e+05, 8.082e+05], D 4.602e+06 [4.118e+06, 5.243e+06], P 6.270e+06 [5.744e+06, 7.018e+06], A 3.592e+05 [3.250e+05, 4.066e+05], W+ 5.153e+05 [4.859e+05, 5.618e+05], D+ 2.652e+06 [2.509e+06, 2.898e+06], P+ 3.947e+06 [3.723e+06, 4.297e+06]; library 20935
+  direct over W 44.2 [41.4, 47.2], with the library 42.5 [39.9, 45.3], with the library and at least 20000 runs at each hour 37.2 [35.1, 39.6]; with the library, against direct sampling that omits the inputs without an outage 21.3 [20.0, 22.7]
+  direct over W+ 45.1 [42.5, 48.0], with the library 43.4 [40.9, 46.0], with the library and at least 20000 runs at each hour 37.9 [35.8, 40.2]; with the library, against direct sampling that omits the inputs without an outage 21.7 [20.5, 23.0]
+  direct over L 31.3 [29.7, 33.1], with the library 30.5 [28.9, 32.2]; direct over A 64.7 [58.4, 71.9], with its training runs (the library) 61.2 [55.5, 67.6]
+  direct over D 5.1 [4.5, 5.7], without the first hour 6.2 [5.4, 7.3]; direct over P 3.7 [3.4, 4.1], without the first hour 4.2 [3.8, 4.7]; direct over D+ 8.7 [8.1, 9.4], without the first hour 13.4 [12.1, 14.8]; direct over P+ 5.9 [5.5, 6.3], without the first hour 7.5 [7.0, 8.2] (D+ and P+ with the training runs of A)
+  with the library where it is used: L over W 1.39 [1.35, 1.45], D over W 8.41 [7.46, 9.45], P over D 1.36 [1.29, 1.44], W over W+ 1.02 [0.99, 1.05], D over D+ 1.72 [1.54, 1.94], P over P+ 1.58 [1.45, 1.74], A over W 0.69 [0.62, 0.78], A over W+ 0.71 [0.64, 0.79]
+  hours with more AC runs than direct sampling: W 0, L 0, D 2 (0 h, 15 h), P 1 (0 h), A 0, W+ 0, D+ 2 (0 h, 15 h), P+ 1 (0 h); hours at which W needs fewer runs than A: 3
+  new families after the first hour: W 6.9% of the failures, 16% of the AC runs, D 31.7% of the failures, 94% of the AC runs, P 44.4% of the failures, 98% of the AC runs
+  low ratio of W:  0 h, 17.4; new families hold 2% of the failures and 5% of the weights, 0% of this part from single outages; branch 162 in 100%; branch 6 in 77%; branch 93 in 23%
+  low ratio of W: 11 h, 18.9; new families hold 15% of the failures and 34% of the weights, 0% of this part from single outages; branch 140 in 36%; branch 154 in 36%; branch 93 in 29%
+  low ratio of W: 17 h, 26.1; new families hold 9% of the failures and 31% of the weights, 0% of this part from single outages; branch 92 in 46%; branch 77 in 46%; branch 35 in 46%
+  low ratio of W: 18 h, 27.2; new families hold 8% of the failures and 22% of the weights, 0% of this part from single outages; branch 35 in 73%; branch 33 in 55%; branch 50 in 27%
+  low ratio of D: 15 h, 0.9; new families hold 80% of the failures and 100% of the weights, 87% of this part from single outages; branch 93 in 50%; branch 92 in 50%; branch 87 in 1%
+  low ratio of D:  9 h, 1.5; new families hold 62% of the failures and 99% of the weights, 79% of this part from single outages; branch 93 in 57%; branch 92 in 41%; branch 69 in 6%
+  low ratio of D: 13 h, 2.0; new families hold 29% of the failures and 99% of the weights, 97% of this part from single outages; branch 92 in 53%; branch 93 in 47%; branch 3 in 0%
+  low ratio of D: 11 h, 2.4; new families hold 54% of the failures and 99% of the weights, 79% of this part from single outages; branch 93 in 60%; branch 92 in 32%; branch 98 in 5%
+  low ratio of P:  9 h, 1.6; new families hold 60% of the failures and 100% of the weights, 80% of this part from single outages; branch 93 in 51%; branch 92 in 41%; branch 122 in 4%
+  low ratio of P: 15 h, 1.7; new families hold 60% of the failures and 100% of the weights, 89% of this part from single outages; branch 92 in 99%; branch 103 in 1%; branch 106 in 1%
+  low ratio of P: 13 h, 1.8; new families hold 45% of the failures and 100% of the weights, 95% of this part from single outages; branch 92 in 48%; branch 93 in 42%; branch 96 in 8%
+  low ratio of P: 21 h, 2.1; new families hold 72% of the failures and 98% of the weights, 0% of this part from single outages; branch 93 in 32%; branch 6 in 30%; branch 92 in 27%
+  hours at which the rule replaces W: 0 h in 1 of 4, 11 h in 2 of 4
+  hours at which the rule replaces D: 9 h, 11 h, 12 h, 13 h, 17 h
+  hours at which the rule replaces P: 7 h, 9 h, 11 h, 12 h, 13 h, 15 h, 16 h, 17 h
+  direct failures whose family had failed at the hour before 0.55, with a branch that had failed there 0.97; with another failure of the same family at the same hour 0.85, of the same branch 1.00; rank correlation of the number of changed units with the first share -0.54, with the ratio of P -0.28, with the ratio of W -0.39
+  estimates of the 4 chains W against direct sampling: chi-square 12.1 over 22 hours (p = 0.96), largest |z| 1.50, sum of the risks over the direct one 0.977 (standard error 0.023)
+  AC runs that the chains predict over the calculated ones 0.99 (single chains 1.04, 0.98, 0.94, 0.98); variance between the chains over the calculated one 0.72 (standard error for normal errors 0.20)
+  processor time: direct 6.51 core-hours (1.01 ms a run), W 1.23 (8.42 ms a run), library 1.04; direct over W 5.3 [4.9, 5.7], with the library 2.9 [2.8, 3.0]
+elapsed 5635 s
+==============================================================================================================================================================================================
+Days 4, 5, 6 together, library counted once
+  direct over W 51.5 [49.5, 53.5], with the library 50.7 [48.7, 52.7], with the library and at least 20000 runs at each hour 40.5 [39.2, 41.9]; with the library, against direct sampling that omits the inputs without an outage 25.4 [24.4, 26.3]
+  direct over W+ 50.5 [48.6, 52.3], with the library 49.7 [47.9, 51.5], with the library and at least 20000 runs at each hour 40.1 [38.9, 41.5]; with the library, against direct sampling that omits the inputs without an outage 24.8 [24.0, 25.8]
+  direct over L 34.6 [33.5, 35.6], with the library 34.2 [33.2, 35.3]; direct over A 60.4 [55.8, 65.5], with its training runs (the library) 59.3 [54.9, 64.3]
+  direct over D 6.3 [5.9, 6.7], without the first hour 8.5 [7.9, 9.3]; direct over P 3.7 [3.6, 3.9], without the first hour 4.3 [4.1, 4.6]; direct over D+ 8.8 [8.3, 9.3], without the first hour 14.7 [13.7, 15.7]; direct over P+ 6.9 [6.5, 7.2], without the first hour 9.8 [9.3, 10.3] (D+ and P+ with the training runs of A)
+  with the library where it is used: L over W 1.48 [1.45, 1.52], D over W 8.10 [7.58, 8.70], P over D 1.68 [1.60, 1.76], W over W+ 0.98 [0.97, 0.99], D over D+ 1.41 [1.34, 1.49], P over P+ 1.84 [1.75, 1.93], A over W 0.86 [0.79, 0.93], A over W+ 0.84 [0.77, 0.91]
+  chains W: chi-square 65.5 over 69 hours (p = 0.60), AC runs that the chains predict over the calculated ones 0.99, variance between the chains over the calculated one 0.83 (standard error for normal errors 0.11)
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+OUTCOME BY THE PRESET RULES, with the library where it is used
+  1. W needs fewer AC runs than direct sampling: yes; by more than a factor of 10: yes
+  2. hours at which W needs more AC runs than direct sampling: 0 on day 4, 0 on day 5, 0 on day 6
+  3. W, with the earlier hours of the day, needs fewer AC runs than the library alone (L): yes
+  4. W, with the library, needs fewer AC runs than the chain without it (D): yes
+  5. W+, with the rule for abrupt changes, needs fewer AC runs than W: no
+  6. D+, with this rule, needs fewer AC runs than D: yes
+  7. W needs fewer AC runs than A: no
+  8. A needs fewer AC runs than W: in part (1 of 3 days)
+  9. W+ needs fewer AC runs than A: no
+  10. A needs fewer AC runs than W+: in part (1 of 3 days)
+elapsed 5635 s

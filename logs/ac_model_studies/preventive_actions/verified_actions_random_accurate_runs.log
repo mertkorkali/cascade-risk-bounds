@@ -1,0 +1,94 @@
+====================================================================================================
+Verification from the inputs with a high score, stage all, started 2026-12-12 14:58
+1. Levels that 2% of the inputs exceed, from 1000000 fast runs at each hour (0.15 core-hours), 63 s
+    by hour, level and share of inputs above it 0 h 7.94e-07 2.05%, 1 h 7.59e-07 1.81%, 2 h 1.58e-06 1.99%, 3 h 4.57e-06 2.00%, 4 h 1.20e-06 1.99%, 5 h 1.51e-06 2.01%, 6 h 7.94e-07 2.05%, 7 h 2.75e-06 2.00%, 8 h 2.29e-06 2.00%, 9 h 3.31e-06 2.00%, 10 h 9.55e-06 2.00%, 11 h 1.82e-05 2.00%, 12 h 1.66e-05 1.98%, 13 h 1.82e-05 2.02%, 14 h 1.66e-05 2.01%, 15 h 3.31e-06 2.00%, 16 h 7.59e-06 1.99%, 17 h 6.61e-06 2.00%, 18 h 8.71e-06 1.99%, 19 h 6.61e-06 2.01%, 20 h 7.24e-06 2.01%, 21 h 7.94e-06 2.00%, 22 h 4.79e-06 1.99%, 23 h 1.82e-06 2.01%
+----------------------------------------------------------------------------------------------------
+2. Direct failures (loss above 500 MWh) below the level
+1017872 direct runs repeated, all failures equal the stored ones, 220 s
+share of missed failures, with the verified actions, 0 of 2333, 0.00% [0.00, 0.16], one-sided 95% upper limit 0.13%
+    by hour 0 h 0/92, 1 h 0/78, 2 h 0/99, 3 h 0/122, 4 h 0/73, 5 h 0/103, 6 h 0/118, 7 h 0/122, 8 h 0/52, 9 h 0/63, 10 h 0/108, 11 h 0/97, 12 h 0/80, 13 h 0/77, 14 h 0/150, 15 h 0/55, 16 h 0/107, 17 h 0/89, 18 h 0/102, 19 h 0/116, 20 h 0/100, 21 h 0/104, 22 h 0/113, 23 h 0/113
+    largest share of one hour 0.0% [0.0, 3.9] at 0 h; hours without a missed failure 24 of 24; hours with an estimate above 10% 0; hours whose one-sided 95% upper limit is above 10% 0
+  block 1, 24 hours sampled, accepted so far 0 of 24, 97 s
+  block 2, 24 hours sampled, accepted so far 0 of 24, 195 s
+  block 3, 24 hours sampled, accepted so far 5 of 24, 292 s
+  block 4, 19 hours sampled, accepted so far 10 of 24, 370 s
+  block 5, 14 hours sampled, accepted so far 17 of 24, 430 s
+  block 6, 7 hours sampled, accepted so far 19 of 24, 461 s
+  block 7, 5 hours sampled, accepted so far 20 of 24, 483 s
+  block 8, 4 hours sampled, accepted so far 21 of 24, 502 s
+  block 9, 3 hours sampled, accepted so far 23 of 24, 516 s
+  block 10, 1 hours sampled, accepted so far 23 of 24, 524 s
+  block 11, 1 hours sampled, accepted so far 23 of 24, 531 s
+  block 12, 1 hours sampled, accepted so far 23 of 24, 538 s
+  block 13, 1 hours sampled, accepted so far 23 of 24, 545 s
+  block 14, 1 hours sampled, accepted so far 23 of 24, 552 s
+  block 15, 1 hours sampled, accepted so far 23 of 24, 559 s
+  block 16, 1 hours sampled, accepted so far 23 of 24, 566 s
+  block 17, 1 hours sampled, accepted so far 23 of 24, 573 s
+  block 18, 1 hours sampled, accepted so far 24 of 24, 580 s
+without action, thresholds of random_accurate_runs.py, 37204 direct runs repeated, all failures equal the stored ones; hours left out (hour, threshold, failures) [(7, 1250.0, 41)]; share of inputs above the levels 1.98% to 2.01%
+share of missed failures, day 3 without action, 22 of 2938, 0.75% [0.47, 1.13], one-sided 95% upper limit 1.07%
+    by hour 0 h 0/80, 1 h 0/123, 2 h 0/93, 3 h 0/97, 4 h 0/102, 5 h 0/83, 6 h 0/74, 8 h 1/133, 9 h 1/547, 10 h 0/112, 11 h 5/106, 12 h 5/96, 13 h 2/113, 14 h 0/89, 15 h 0/263, 16 h 0/105, 17 h 4/102, 18 h 0/89, 19 h 2/90, 20 h 1/89, 21 h 1/89, 22 h 0/109, 23 h 0/154
+    largest share of one hour 5.2% [1.7, 11.7] at 12 h; hours without a missed failure 14 of 23; hours with an estimate above 10% 0; hours whose one-sided 95% upper limit is above 10% 1
+----------------------------------------------------------------------------------------------------
+3. Test on new samples; stake needed 960, declared share of missed failures 10%, blocks of 500000 inputs, at most 30000000
+   0 h  setting (0.3, 0.8), level 7.94e-07; 2500000 inputs (2.02% above the level), 5711 AC runs, 89 failures, largest weight 10.0; accepted, stake 3.12e+03, b 0.090 to 0.090; Pr(failure in B) 4.51e-05 (standard error 6.2e-06), 0.98 times the direct estimate 4.60e-05 of Pr(failure); core-seconds 135 fast, 19 AC
+   1 h  setting (0.25, 0.85), level 7.59e-07; 1500000 inputs (1.80% above the level), 3204 AC runs, 51 failures, largest weight 2.6; accepted, stake 990, b 0.090 to 0.090; Pr(failure in B) 3.69e-05 (standard error 5.3e-06), 0.95 times the direct estimate 3.90e-05 of Pr(failure); core-seconds 82 fast, 15 AC
+   2 h  setting (0.2, 0.9), level 1.58e-06; 3000000 inputs (1.96% above the level), 6977 AC runs, 126 failures, largest weight 10.0; accepted, stake 3.1e+03, b 0.090 to 0.090; Pr(failure in B) 5.18e-05 (standard error 5.7e-06), 1.05 times the direct estimate 4.95e-05 of Pr(failure); core-seconds 150 fast, 44 AC
+   3 h  setting (0.15, 0.9), level 4.57e-06; 3000000 inputs (2.01% above the level), 7057 AC runs, 145 failures, largest weight 10.0; accepted, stake 1.46e+03, b 0.090 to 0.090; Pr(failure in B) 5.47e-05 (standard error 5.6e-06), 0.90 times the direct estimate 6.10e-05 of Pr(failure); core-seconds 165 fast, 46 AC
+   4 h  setting (0.1, 0.85), level 1.20e-06; 2000000 inputs (2.01% above the level), 4705 AC runs, 80 failures, largest weight 2.9; accepted, stake 3.47e+03, b 0.090 to 0.090; Pr(failure in B) 4.23e-05 (standard error 4.9e-06), 1.16 times the direct estimate 3.65e-05 of Pr(failure); core-seconds 101 fast, 21 AC
+   5 h  setting (0.2, 0.9), level 1.51e-06; 2500000 inputs (2.03% above the level), 6016 AC runs, 89 failures, largest weight 10.0; accepted, stake 2.96e+03, b 0.090 to 0.090; Pr(failure in B) 4.55e-05 (standard error 6.1e-06), 0.88 times the direct estimate 5.15e-05 of Pr(failure); core-seconds 124 fast, 36 AC
+   6 h  setting (0.25, 0.8), level 7.94e-07; 4000000 inputs (2.06% above the level), 9465 AC runs, 220 failures, largest weight 10.0; accepted, stake 2.33e+03, b 0.090 to 0.090; Pr(failure in B) 6.12e-05 (standard error 4.8e-06), 1.04 times the direct estimate 5.90e-05 of Pr(failure); core-seconds 198 fast, 35 AC
+   7 h  setting (0.3, 0.85), level 2.75e-06; 2500000 inputs (1.98% above the level), 6248 AC runs, 133 failures, largest weight 1.9; accepted, stake 1.6e+03, b 0.090 to 0.090; Pr(failure in B) 5.45e-05 (standard error 4.8e-06), 0.89 times the direct estimate 6.10e-05 of Pr(failure); core-seconds 123 fast, 31 AC
+   8 h  setting (0.25, 0.75), level 2.29e-06; 2000000 inputs (1.99% above the level), 4704 AC runs, 44 failures, largest weight 7.7; accepted, stake 8.48e+03, b 0.090 to 0.090; Pr(failure in B) 3.29e-05 (standard error 6.8e-06), 1.26 times the direct estimate 2.60e-05 of Pr(failure); core-seconds 95 fast, 17 AC
+   9 h  setting (0.25, 0.75), level 3.31e-06; 1500000 inputs (2.00% above the level), 3590 AC runs, 46 failures, largest weight 2.6; accepted, stake 1.14e+03, b 0.090 to 0.090; Pr(failure in B) 3.56e-05 (standard error 5.5e-06), 1.13 times the direct estimate 3.15e-05 of Pr(failure); core-seconds 74 fast, 14 AC
+  10 h  setting (0.25, 0.75), level 9.55e-06; 2500000 inputs (1.99% above the level), 5983 AC runs, 93 failures, largest weight 6.8; accepted, stake 5.1e+03, b 0.090 to 0.090; Pr(failure in B) 4.62e-05 (standard error 6.1e-06), 0.85 times the direct estimate 5.40e-05 of Pr(failure); core-seconds 124 fast, 27 AC
+  11 h  setting (0.15, 0.75), level 1.82e-05; 1500000 inputs (2.04% above the level), 3677 AC runs, 41 failures, largest weight 6.0; accepted, stake 1.35e+03, b 0.090 to 0.090; Pr(failure in B) 3.32e-05 (standard error 6.3e-06), 0.68 times the direct estimate 4.85e-05 of Pr(failure); core-seconds 79 fast, 18 AC
+  12 h  setting (0.1, 0.75), level 1.66e-05; 2000000 inputs (1.98% above the level), 4628 AC runs, 58 failures, largest weight 9.2; accepted, stake 2.03e+03, b 0.090 to 0.090; Pr(failure in B) 3.99e-05 (standard error 6.8e-06), 1.00 times the direct estimate 4.00e-05 of Pr(failure); core-seconds 104 fast, 25 AC
+  13 h  setting (0.1, 0.75), level 1.82e-05; 1500000 inputs (2.00% above the level), 3526 AC runs, 41 failures, largest weight 2.9; accepted, stake 2.01e+03, b 0.090 to 0.090; Pr(failure in B) 3.16e-05 (standard error 5.2e-06), 0.82 times the direct estimate 3.85e-05 of Pr(failure); core-seconds 79 fast, 20 AC
+  14 h  setting (0.1, 0.75), level 1.66e-05; 9000000 inputs (1.97% above the level), 21552 AC runs, 457 failures, largest weight 10.0; accepted, stake 5.28e+03, b 0.090 to 0.090; Pr(failure in B) 6.45e-05 (standard error 4.1e-06), 0.86 times the direct estimate 7.50e-05 of Pr(failure); core-seconds 479 fast, 98 AC
+  15 h  setting (0.25, 0.75), level 3.31e-06; 1500000 inputs (2.00% above the level), 3507 AC runs, 42 failures, largest weight 2.5; accepted, stake 2.56e+03, b 0.090 to 0.090; Pr(failure in B) 3.02e-05 (standard error 4.8e-06), 1.10 times the direct estimate 2.75e-05 of Pr(failure); core-seconds 74 fast, 15 AC
+  16 h  setting (0.1, 0.75), level 7.59e-06; 2000000 inputs (2.00% above the level), 5166 AC runs, 65 failures, largest weight 3.7; accepted, stake 6.04e+03, b 0.090 to 0.090; Pr(failure in B) 3.89e-05 (standard error 5.2e-06), 0.73 times the direct estimate 5.35e-05 of Pr(failure); core-seconds 97 fast, 20 AC
+  17 h  setting (0.2, 0.75), level 6.61e-06; 2500000 inputs (1.99% above the level), 6382 AC runs, 94 failures, largest weight 6.0; accepted, stake 1.31e+03, b 0.090 to 0.090; Pr(failure in B) 5.25e-05 (standard error 6.3e-06), 1.18 times the direct estimate 4.45e-05 of Pr(failure); core-seconds 122 fast, 24 AC
+  18 h  setting (0.2, 0.8), level 8.71e-06; 2500000 inputs (1.98% above the level), 6542 AC runs, 104 failures, largest weight 5.3; accepted, stake 3.94e+03, b 0.090 to 0.090; Pr(failure in B) 4.93e-05 (standard error 5.4e-06), 0.97 times the direct estimate 5.10e-05 of Pr(failure); core-seconds 121 fast, 29 AC
+  19 h  setting (0.25, 0.8), level 6.61e-06; 2500000 inputs (2.02% above the level), 6778 AC runs, 116 failures, largest weight 3.4; accepted, stake 2.15e+03, b 0.090 to 0.090; Pr(failure in B) 5.27e-05 (standard error 5.1e-06), 0.91 times the direct estimate 5.80e-05 of Pr(failure); core-seconds 122 fast, 30 AC
+  20 h  setting (0.3, 0.85), level 7.24e-06; 4500000 inputs (2.00% above the level), 12396 AC runs, 289 failures, largest weight 6.3; accepted, stake 1.44e+03, b 0.090 to 0.090; Pr(failure in B) 6.80e-05 (standard error 4.2e-06), 1.36 times the direct estimate 5.00e-05 of Pr(failure); core-seconds 219 fast, 75 AC
+  21 h  setting (0.2, 0.8), level 7.94e-06; 2000000 inputs (2.02% above the level), 5472 AC runs, 72 failures, largest weight 1.7; accepted, stake 5.42e+03, b 0.090 to 0.090; Pr(failure in B) 4.00e-05 (standard error 4.8e-06), 0.77 times the direct estimate 5.20e-05 of Pr(failure); core-seconds 97 fast, 22 AC
+  22 h  setting (0.3, 0.8), level 4.79e-06; 3500000 inputs (2.01% above the level), 10017 AC runs, 166 failures, largest weight 10.0; accepted, stake 1.51e+03, b 0.090 to 0.090; Pr(failure in B) 5.85e-05 (standard error 5.4e-06), 1.04 times the direct estimate 5.65e-05 of Pr(failure); core-seconds 168 fast, 43 AC
+  23 h  setting (0.3, 0.85), level 1.82e-06; 4500000 inputs (2.03% above the level), 11404 AC runs, 241 failures, largest weight 10.0; accepted, stake 2.02e+03, b 0.090 to 0.090; Pr(failure in B) 6.11e-05 (standard error 4.9e-06), 1.08 times the direct estimate 5.65e-05 of Pr(failure); core-seconds 228 fast, 51 AC
+accepted 24 of 24 hours; no decision at none; inputs 6.6500e+07, AC runs 164707 (0.248% of the inputs), by hour 3204 to 21552; core-hours 0.93 for the fast runs and their scores and 0.22 for the AC runs (0.051 ms and 4.7 ms for one run)
+sum over the hours of the estimates of Pr(failure in B), relative to the direct estimate of Pr(failure), 0.966 (standard error 0.031)
+sum over the hours of the estimates of Pr(failure in B), relative to the direct estimate of Pr(failure in B), 0.966 (standard error 0.031)
+----------------------------------------------------------------------------------------------------
+4. Comparison with direct sampling over the accepted hours
+    expected direct runs at the level of this script / direct runs made at the levels of verified_actions.py / AC runs of part 3, by hour 0 h 4.27e+05 / 227000 / 5711, 1 h 3.16e+05 / 468000 / 3204, 2 h 4.93e+05 / 630000 / 6977, 3 h 9.38e+05 / 489000 / 7057, 4 h 2.89e+05 / 265000 / 4705, 5 h 5.48e+05 / 407000 / 6016, 6 h 8.37e+05 / 781000 / 9465, 7 h 9.25e+05 / 468000 / 6248, 8 h 1.92e+05 / 256000 / 4704, 9 h 2.42e+05 / 615000 / 3590, 10 h 6.35e+05 / 543000 / 5983, 11 h 4.81e+05 / 662000 / 3677, 12 h 3.25e+05 / 466000 / 4628, 13 h 3.07e+05 / 391000 / 3526, 14 h 2.62e+06 / 298000 / 21552, 15 h 2.01e+05 / 331000 / 3507, 16 h 6.29e+05 / 456000 / 5166, 17 h 4.01e+05 / 658000 / 6382, 18 h 5.35e+05 / 630000 / 6542, 19 h 7.79e+05 / 644000 / 6778, 20 h 5.2e+05 / 691000 / 12396, 21 h 5.8e+05 / 94000 / 5472, 22 h 7.26e+05 / 585000 / 10017, 23 h 7.21e+05 / 571000 / 11404
+    synthetic sequences without an acceptance after 10000000 runs, counted with this number, 0 of 48000
+  (ii) expected direct runs at the same level, 1.4663e+07, divided by the AC runs without the training runs, 1.6471e+05, ratio 89.0 (hours resampled [74.8, 102.6])
+  (ii) expected direct runs at the same level, 1.4663e+07, divided by the AC runs with the 163822 training AC runs counted once, 3.2853e+05, ratio 44.6 (hours resampled [35.7, 54.4])
+    by hour without the training runs 40.9 to 148.1
+  (i) direct runs made by the accepted verifications, 1.1626e+07, divided by the AC runs without the training runs, 1.6471e+05, ratio 70.6 (hours resampled [53.8, 89.5])
+  (i) direct runs made by the accepted verifications, 1.1626e+07, divided by the AC runs with the 163822 training AC runs counted once, 3.2853e+05, ratio 35.4 (hours resampled [29.3, 41.1])
+    by hour without the training runs 13.8 to 180.0
+  processor time, expected direct runs 10.22 core-hours (2.42 ms for one run with the schedule without action, timed for random_accurate_runs.py), this test 1.15 core-hours, ratio 8.90
+  processor time, expected direct runs 5.55 core-hours (1.36 ms for one run with the actions, timed in the stage truth), this test 1.15 core-hours, ratio 4.83
+elapsed 881 s
+====================================================================================================
+Verification from the inputs with a high score, stage repeat, started 2026-12-12 15:16
+estimates of part 3 against the direct estimates by hour, chi-square 28.8 with 24 degrees of freedom, p = 0.23; largest deviation +2.8 standard errors at 20 h
+expected over repetitions, 2000 synthetic tests an hour; by hour, AC runs made / expected AC runs / expected direct runs / share of the tests that accept within 30000000 inputs
+    0 h 5711 / 5865 / 4.29e+05 / 1.000, 1 h 3204 / 4212 / 3.21e+05 / 1.000, 2 h 6977 / 5657 / 5e+05 / 1.000, 3 h 7057 / 12209 / 9.42e+05 / 1.000, 4 h 4705 / 4169 / 2.9e+05 / 1.000, 5 h 6016 / 6446 / 5.57e+05 / 1.000, 6 h 9465 / 7389 / 8.37e+05 / 1.000, 7 h 6248 / 8169 / 9.52e+05 / 1.000, 8 h 4704 / 3757 / 1.9e+05 / 1.000, 9 h 3590 / 4032 / 2.38e+05 / 1.000, 10 h 5983 / 8956 / 6.29e+05 / 1.000, 11 h 3677 / 7877 / 4.87e+05 / 1.000, 12 h 4628 / 5102 / 3.3e+05 / 1.000, 13 h 3526 / 4995 / 3.13e+05 / 1.000, 14 h 21552 / 48930 / 2.58e+06 / 0.598, 15 h 3507 / 3597 / 2.05e+05 / 1.000, 16 h 5166 / 7069 / 6.03e+05 / 1.000, 17 h 6382 / 6372 / 3.98e+05 / 1.000, 18 h 6542 / 7207 / 5.5e+05 / 1.000, 19 h 6778 / 9313 / 7.78e+05 / 1.000, 20 h 12396 / 6708 / 5.28e+05 / 1.000, 21 h 5472 / 7308 / 5.78e+05 / 1.000, 22 h 10017 / 9440 / 7.27e+05 / 1.000, 23 h 11404 / 8460 / 7.27e+05 / 1.000
+AC runs of a day, made 164707, expected 203238 (5% to 95% of the repetitions 158998 to 240614), fewer than made in 9% of the repetitions; all 24 hours accepted in 60% of them; tests without acceptance count with 30000000 inputs
+  ratio of the expected numbers of AC runs, direct 1.4689e+07 and here 2.0324e+05, 24 hours, without the training runs, 72.3 (failures resampled [67.3, 92.2])
+  ratio of the expected numbers of AC runs, direct 1.4689e+07 and here 3.6706e+05, 24 hours, with the training runs counted once, 40.0 (failures resampled [37.7, 55.2])
+  ratio of the expected numbers of AC runs, direct 1.2107e+07 and here 1.5431e+05, without 14 h, without the training runs, 78.5 (failures resampled [70.9, 83.5])
+  ratio of the expected numbers of AC runs, direct 1.2107e+07 and here 3.1813e+05, without 14 h, with the training runs counted once, 38.1 (failures resampled [35.6, 42.4])
+processor time with the 24000000 fast runs for the levels, made 1.30 core-hours (83% of it for the fast model); expected 1.59, against 5.55 for the expected direct runs at the times of the stage truth, ratio of the expected times 3.5
+elapsed 47 s
+====================================================================================================
+Verification from the inputs with a high score, stage day4, started 2026-12-12 15:38
+day 4 without action; thresholds [750.0, 1000.0, 1250.0, 1500.0, 1750.0, 2000.0, 2500.0, 3750.0, 4000.0] MWh, hours left out (hour, threshold, failures) none; levels 1.82e-06 to 4.79e-05, share of inputs above them 1.98% to 2.02%
+32987 direct runs repeated, all failures equal the stored ones
+share of missed failures, day 4 without action, 22 of 2728, 0.81% [0.51, 1.22], one-sided 95% upper limit 1.15%
+    by hour 0 h 0/74, 1 h 0/97, 2 h 0/117, 3 h 0/89, 4 h 1/123, 5 h 1/57, 6 h 0/68, 7 h 1/136, 8 h 0/106, 9 h 0/115, 10 h 0/100, 11 h 2/88, 12 h 0/253, 13 h 2/122, 14 h 1/295, 15 h 0/91, 16 h 0/142, 17 h 0/101, 18 h 5/79, 19 h 2/76, 20 h 5/110, 21 h 0/86, 22 h 2/121, 23 h 0/82
+    largest share of one hour 6.3% [2.1, 14.2] at 18 h; hours without a missed failure 14 of 24; hours with an estimate above 10% 0; hours whose one-sided 95% upper limit is above 10% 1
+elapsed 73 s

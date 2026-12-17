@@ -1,0 +1,11 @@
+Cascades without an initiating outage; started 2026-12-14 13:17:00 CST
+runs of S: 6.430e+07, from 1100000 to 3000000 at an hour; runs of the AC N-1 secure dispatch: 4.800e+07
+day 3 stored, 1800 s
+day 4 stored, 3652 s
+S: 0 failures in 6.430e+07 runs (uniform rule 0, local rule 0), 10.3 core-hours; hours with a failure: none
+n1: 2 failures in 4.800e+07 runs (uniform rule 2, local rule 0), 7.8 core-hours; hours with a failure: 11 h of day 3: 2 of 1000000
+BPA, S: verified below one event in ten years at 47 of 48 hours for cascades that start with an outage and at 47 for all cascades (jointly with a confidence of at least 95%); not at ['18 h of day 4']
+BPA, n1: above one event in ten years at 14 hours for cascades that start with an outage and at 14 for all cascades; mean risk 9.88e-06 and 9.92e-06
+NYISO, S: verified below one event in ten years at 48 of 48 hours for cascades that start with an outage and at 47 for all cascades (jointly with a confidence of at least 95%); not at ['18 h of day 4']
+NYISO, n1: above one event in ten years at 2 hours for cascades that start with an outage and at 2 for all cascades; mean risk 4.32e-06 and 4.36e-06
+elapsed 3652 s

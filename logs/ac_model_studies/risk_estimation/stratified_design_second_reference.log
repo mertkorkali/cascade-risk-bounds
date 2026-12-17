@@ -1,0 +1,8 @@
+families of 2e+07 direct draws against mu, classes at 12 h: 21 groups, chi-square 34.0, p-value 0.026
+families of 2e+07 direct draws against mu, no outage, one outage, and two halves of the pairs: 4 groups, chi-square 2.0, p-value 0.574
+families of 2e+07 direct draws against mu, all families: 17392 groups, chi-square 17415.5, p-value 0.446
+all families: sum of the 24 risks: design 2.8650e-03 (standard error 2.5e-05), first reference 2.7540e-03 (2754 failures), second reference 2.9400e-03 (2352 failures); design / second 0.974 (-1.15 standard errors), first / second 0.937 (-2.32), design / both references 1.010 (+0.61); by hour, design against second: within 1.96 standard errors at 24 of 24 hours, sum of squares 9.1 (p-value 1.00)
+one outage: sum of the 24 risks: design 2.4830e-04 (standard error 1.2e-05), first reference 2.6000e-04 (260 failures), second reference 2.5375e-04 (203 failures); design / second 0.979 (-0.25 standard errors), first / second 1.025 (+0.26), design / both references 0.965 (-0.52); by hour, design against second: within 1.96 standard errors at 10 of 11 hours, sum of squares 16.3 (p-value 0.13)
+two outages: sum of the 24 risks: design 2.6167e-03 (standard error 2.1e-05), first reference 2.4940e-03 (2494 failures), second reference 2.6863e-03 (2149 failures); design / second 0.974 (-1.13 standard errors), first / second 0.928 (-2.51), design / both references 1.014 (+0.86); by hour, design against second: within 1.96 standard errors at 24 of 24 hours, sum of squares 8.8 (p-value 1.00)
+second reference: direct runs for a 10% coefficient of variation 2.250e+07, implied runs of the design 3.608e+05, ratio 62.4; failures from families without any sign 0 of 2352, without a trip in any DC screen 43
+elapsed 1 s

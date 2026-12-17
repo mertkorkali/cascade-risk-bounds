@@ -1,0 +1,146 @@
+====================================================================================================
+Error level of the anytime-valid bound with a floor on the routing probability above the level, days 3 and 4, started 2026-12-12 18:01
+inflation factor 1.8781, pilots of 20 repetitions, up to 400 repetitions, 240000 inputs in one repetition
+Test of the code passed. The functions reproduce e_g4_pilot.dat, e_g4_pilot_guard.dat, and e_estimated_variance.dat byte for byte. On this benchmark (v = 0.0953, 2000 sequences) the share of errors is 0.35% [0.14, 0.72], 0.90% of the sets have been empty, the median final half-width is 7.6%, and the nonsequential bound has 29.95% errors
+----------------------------------------------------------------------------------------------------
+day 3, 23 hours, direct sampling 2.1886e+07 runs
+    floor 0.00, AC runs for 1,000 inputs (mean over the hours) 1.454, AC runs for a 10% coefficient of variation 1.0213e+05, 1.00 times those without a floor; direct over routed 214.3, with the training runs 82.3
+    floor 0.05, AC runs for 1,000 inputs (mean over the hours) 1.786, AC runs for a 10% coefficient of variation 1.0188e+05, 1.00 times those without a floor; direct over routed 214.8, with the training runs 82.4
+    floor 0.10, AC runs for 1,000 inputs (mean over the hours) 2.562, AC runs for a 10% coefficient of variation 1.2508e+05, 1.22 times those without a floor; direct over routed 175.0, with the training runs 75.8
+----------------------------------------------------------------------------------------------------
+day 4, 24 hours, direct sampling 2.4127e+07 runs
+    floor 0.00, AC runs for 1,000 inputs (mean over the hours) 1.376, AC runs for a 10% coefficient of variation 1.1126e+05, 1.00 times those without a floor; direct over routed 216.9, with the training runs 87.7
+    floor 0.05, AC runs for 1,000 inputs (mean over the hours) 1.794, AC runs for a 10% coefficient of variation 1.1141e+05, 1.00 times those without a floor; direct over routed 216.6, with the training runs 87.7
+    floor 0.10, AC runs for 1,000 inputs (mean over the hours) 2.607, AC runs for a 10% coefficient of variation 1.3730e+05, 1.23 times those without a floor; direct over routed 175.7, with the training runs 80.1
+----------------------------------------------------------------------------------------------------
+both days, 47 hours, direct sampling 4.6014e+07 runs
+    floor 0.00, AC runs for 1,000 inputs (mean over the hours) 1.414, AC runs for a 10% coefficient of variation 2.1339e+05, 1.00 times those without a floor; direct over routed 215.6, with the training runs 122.0
+    floor 0.05, AC runs for 1,000 inputs (mean over the hours) 1.790, AC runs for a 10% coefficient of variation 2.1328e+05, 1.00 times those without a floor; direct over routed 215.7, with the training runs 122.0
+    floor 0.10, AC runs for 1,000 inputs (mean over the hours) 2.585, AC runs for a 10% coefficient of variation 2.6238e+05, 1.23 times those without a floor; direct over routed 175.4, with the training runs 108.0
+----------------------------------------------------------------------------------------------------
+Floor 0.05, failures with r below the floor 128 of 5622 above the level, at 36 hours
+B, inputs above the level, floor 0.05, failures of the direct runs, 47 populations, 470000 sequences
+    errors 0.26% [0.24, 0.27] (1210 sequences, nominal level 1.25%), interval over resampled hours [0.24, 0.28]; by hour median 0.25%, largest 0.48%
+    hours significantly above the nominal level 0 of 47; hours with a share above it 0
+    OUTCOME BY THE PRESET RULE, the bound keeps its level
+    without a bound at the end 0.88% (set empty after some repetition 0.88%, no upper end within the candidates 0.00%), largest share 2.0% at day 3 16 h; final half-width, median over the hours of their medians 7.3%, from 3.7% to 12.9%
+    nonsequential bound, errors 33.58% [33.44, 33.71], by hour 27.3% to 42.5%
+scipy/stats/_discrete_distns.py:77: RuntimeWarning: divide by zero encountered in _binom_pdf
+  return _boost._binom_pdf(x, n, p)
+    as information, errors without the safeguard 0.27%, errors before the set was first empty 0.26%; at the stop with a 20% half-width, errors 0.00% [0.00, 0.01] of all sequences, of which 100.0% stop
+    largest contribution with 0% to 25% of the second moment, 47 hours, errors 0.26% [0.24, 0.27], hours significantly above the nominal level 0
+    rank correlation over the hours of the error share with the share of the second moment of the largest contribution 0.40, its share of p 0.13, the relative variance v -0.08
+    pilots, 7.59% declare less than v, errors 2.25% among the 35663 sequences with such a pilot and errors 0.09% among the 434337 sequences with another one
+    pilots, 74.22% do not meet the largest contribution, errors 0.30% among the 348848 sequences with such a pilot and errors 0.12% among the 121152 sequences with another one
+    first repetition with an error, median 97, 5th to 95th percentile 35 to 247
+    simulated repetitions, mean of Z/p within 2.6 standard errors of 1 at every hour, sample variance 0.999 to 1.002 times v
+  day 3  0 h  p 8.00e-05, v 0.089, 80 failures, largest contribution 1.2% of p and 7.8% of the second moment; errors 0.18% [0.11, 0.28]; without a bound 0.65%; half-width 7.3%; nonsequential 30.6%; pilots below v 5.5%
+  day 3  1 h  p 1.23e-04, v 0.049, 123 failures, largest contribution 0.8% of p and 5.1% of the second moment; errors 0.22% [0.14, 0.33]; without a bound 0.73%; half-width 5.4%; nonsequential 28.6%; pilots below v 5.0%
+  day 3  2 h  p 9.30e-05, v 0.086, 93 failures, largest contribution 1.1% of p and 11.2% of the second moment; errors 0.23% [0.15, 0.34]; without a bound 1.11%; half-width 7.1%; nonsequential 34.8%; pilots below v 9.6%
+  day 3  3 h  p 9.70e-05, v 0.047, 97 failures, largest contribution 1.0% of p and 3.9% of the second moment; errors 0.22% [0.14, 0.33]; without a bound 0.87%; half-width 5.3%; nonsequential 27.3%; pilots below v 5.2%
+  day 3  4 h  p 1.02e-04, v 0.048, 102 failures, largest contribution 1.0% of p and 4.0% of the second moment; errors 0.19% [0.11, 0.30]; without a bound 0.75%; half-width 5.3%; nonsequential 27.5%; pilots below v 5.6%
+  day 3  5 h  p 8.30e-05, v 0.080, 83 failures, largest contribution 1.2% of p and 15.2% of the second moment; errors 0.19% [0.11, 0.30]; without a bound 0.95%; half-width 6.7%; nonsequential 31.9%; pilots below v 8.5%
+  day 3  6 h  p 7.40e-05, v 0.102, 74 failures, largest contribution 1.4% of p and 10.7% of the second moment; errors 0.28% [0.19, 0.40]; without a bound 0.93%; half-width 7.8%; nonsequential 31.5%; pilots below v 7.5%
+  day 3  8 h  p 1.32e-04, v 0.075, 132 failures, largest contribution 0.8% of p and 6.4% of the second moment; errors 0.32% [0.22, 0.45]; without a bound 0.83%; half-width 6.6%; nonsequential 33.5%; pilots below v 8.3%
+  day 3  9 h  p 5.46e-04, v 0.025, 546 failures, largest contribution 0.2% of p and 1.1% of the second moment; errors 0.28% [0.19, 0.40]; without a bound 0.92%; half-width 3.7%; nonsequential 28.0%; pilots below v 5.4%
+  day 3 10 h  p 1.12e-04, v 0.125, 112 failures, largest contribution 0.9% of p and 5.3% of the second moment; errors 0.14% [0.08, 0.23]; without a bound 0.77%; half-width 8.7%; nonsequential 36.4%; pilots below v 7.0%
+  day 3 11 h  p 1.01e-04, v 0.174, 101 failures, largest contribution 1.0% of p and 4.7% of the second moment; errors 0.17% [0.10, 0.27]; without a bound 0.45%; half-width 10.4%; nonsequential 34.9%; pilots below v 5.8%
+  day 3 12 h  p 9.10e-05, v 0.265, 91 failures, largest contribution 1.1% of p and 3.8% of the second moment; errors 0.10% [0.05, 0.18]; without a bound 0.24%; half-width 12.9%; nonsequential 35.5%; pilots below v 5.4%
+  day 3 13 h  p 1.11e-04, v 0.120, 111 failures, largest contribution 0.9% of p and 5.7% of the second moment; errors 0.15% [0.08, 0.25]; without a bound 0.72%; half-width 8.5%; nonsequential 33.4%; pilots below v 6.1%
+  day 3 14 h  p 8.90e-05, v 0.196, 89 failures, largest contribution 1.1% of p and 5.4% of the second moment; errors 0.22% [0.14, 0.33]; without a bound 0.55%; half-width 10.9%; nonsequential 39.2%; pilots below v 7.4%
+  day 3 15 h  p 2.63e-04, v 0.059, 263 failures, largest contribution 0.4% of p and 2.1% of the second moment; errors 0.18% [0.11, 0.28]; without a bound 0.72%; half-width 5.9%; nonsequential 28.0%; pilots below v 5.6%
+  day 3 16 h  p 1.05e-04, v 0.094, 105 failures, largest contribution 1.0% of p and 8.1% of the second moment; errors 0.48% [0.35, 0.64]; without a bound 2.03%; half-width 7.4%; nonsequential 37.9%; pilots below v 13.0%
+  day 3 17 h  p 9.80e-05, v 0.096, 98 failures, largest contribution 1.0% of p and 9.0% of the second moment; errors 0.32% [0.22, 0.45]; without a bound 1.32%; half-width 7.5%; nonsequential 37.3%; pilots below v 11.3%
+  day 3 18 h  p 8.90e-05, v 0.165, 89 failures, largest contribution 1.1% of p and 6.4% of the second moment; errors 0.23% [0.15, 0.34]; without a bound 0.98%; half-width 9.9%; nonsequential 40.0%; pilots below v 9.9%
+  day 3 19 h  p 8.80e-05, v 0.122, 88 failures, largest contribution 1.1% of p and 8.8% of the second moment; errors 0.29% [0.19, 0.42]; without a bound 1.27%; half-width 8.4%; nonsequential 36.0%; pilots below v 9.7%
+  day 3 20 h  p 8.80e-05, v 0.109, 88 failures, largest contribution 1.1% of p and 9.9% of the second moment; errors 0.31% [0.21, 0.44]; without a bound 1.11%; half-width 8.0%; nonsequential 37.3%; pilots below v 10.7%
+  day 3 21 h  p 8.80e-05, v 0.180, 88 failures, largest contribution 1.1% of p and 6.0% of the second moment; errors 0.26% [0.17, 0.38]; without a bound 0.79%; half-width 10.4%; nonsequential 39.6%; pilots below v 8.2%
+  day 3 22 h  p 1.09e-04, v 0.099, 109 failures, largest contribution 0.9% of p and 7.1% of the second moment; errors 0.24% [0.15, 0.36]; without a bound 0.84%; half-width 7.6%; nonsequential 33.6%; pilots below v 7.7%
+  day 3 23 h  p 1.54e-04, v 0.036, 154 failures, largest contribution 0.6% of p and 6.7% of the second moment; errors 0.29% [0.19, 0.42]; without a bound 0.69%; half-width 4.6%; nonsequential 29.5%; pilots below v 5.3%
+  day 4  0 h  p 7.40e-05, v 0.080, 74 failures, largest contribution 1.4% of p and 6.8% of the second moment; errors 0.20% [0.12, 0.31]; without a bound 0.54%; half-width 6.9%; nonsequential 29.4%; pilots below v 5.0%
+  day 4  1 h  p 9.70e-05, v 0.070, 97 failures, largest contribution 1.0% of p and 11.8% of the second moment; errors 0.24% [0.15, 0.36]; without a bound 0.90%; half-width 6.3%; nonsequential 30.6%; pilots below v 7.2%
+  day 4  2 h  p 1.17e-04, v 0.067, 117 failures, largest contribution 0.9% of p and 9.1% of the second moment; errors 0.29% [0.19, 0.42]; without a bound 0.93%; half-width 6.2%; nonsequential 31.9%; pilots below v 8.2%
+  day 4  3 h  p 8.90e-05, v 0.063, 89 failures, largest contribution 1.1% of p and 5.8% of the second moment; errors 0.31% [0.21, 0.44]; without a bound 0.75%; half-width 6.2%; nonsequential 29.1%; pilots below v 5.5%
+  day 4  4 h  p 1.22e-04, v 0.082, 122 failures, largest contribution 0.8% of p and 6.8% of the second moment; errors 0.27% [0.18, 0.39]; without a bound 1.07%; half-width 6.9%; nonsequential 35.3%; pilots below v 8.4%
+  day 4  5 h  p 5.60e-05, v 0.160, 56 failures, largest contribution 1.8% of p and 16.6% of the second moment; errors 0.43% [0.31, 0.58]; without a bound 1.45%; half-width 9.4%; nonsequential 36.5%; pilots below v 14.8%
+  day 4  6 h  p 6.80e-05, v 0.125, 68 failures, largest contribution 1.5% of p and 8.1% of the second moment; errors 0.37% [0.26, 0.51]; without a bound 0.56%; half-width 8.7%; nonsequential 30.8%; pilots below v 5.2%
+  day 4  7 h  p 1.35e-04, v 0.074, 135 failures, largest contribution 0.7% of p and 6.2% of the second moment; errors 0.29% [0.19, 0.42]; without a bound 0.85%; half-width 6.6%; nonsequential 32.4%; pilots below v 7.2%
+  day 4  8 h  p 1.06e-04, v 0.121, 106 failures, largest contribution 0.9% of p and 6.1% of the second moment; errors 0.25% [0.16, 0.37]; without a bound 0.65%; half-width 8.5%; nonsequential 34.1%; pilots below v 6.9%
+  day 4  9 h  p 1.15e-04, v 0.070, 115 failures, largest contribution 0.9% of p and 9.1% of the second moment; errors 0.23% [0.15, 0.34]; without a bound 0.71%; half-width 6.4%; nonsequential 29.9%; pilots below v 6.1%
+  day 4 10 h  p 1.00e-04, v 0.073, 100 failures, largest contribution 1.0% of p and 11.4% of the second moment; errors 0.23% [0.15, 0.34]; without a bound 0.90%; half-width 6.6%; nonsequential 31.2%; pilots below v 6.9%
+  day 4 11 h  p 8.60e-05, v 0.146, 86 failures, largest contribution 1.2% of p and 7.7% of the second moment; errors 0.28% [0.19, 0.40]; without a bound 1.29%; half-width 9.2%; nonsequential 37.9%; pilots below v 10.6%
+  day 4 12 h  p 2.53e-04, v 0.039, 253 failures, largest contribution 0.4% of p and 3.4% of the second moment; errors 0.27% [0.18, 0.39]; without a bound 0.78%; half-width 4.7%; nonsequential 28.4%; pilots below v 5.2%
+  day 4 13 h  p 1.20e-04, v 0.132, 120 failures, largest contribution 0.8% of p and 4.4% of the second moment; errors 0.20% [0.12, 0.31]; without a bound 0.76%; half-width 8.9%; nonsequential 33.1%; pilots below v 6.5%
+  day 4 14 h  p 2.94e-04, v 0.035, 294 failures, largest contribution 0.3% of p and 2.8% of the second moment; errors 0.25% [0.16, 0.37]; without a bound 0.87%; half-width 4.4%; nonsequential 29.3%; pilots below v 5.6%
+  day 4 15 h  p 9.10e-05, v 0.066, 91 failures, largest contribution 1.1% of p and 15.3% of the second moment; errors 0.31% [0.21, 0.44]; without a bound 1.34%; half-width 6.1%; nonsequential 31.8%; pilots below v 10.0%
+  day 4 16 h  p 1.42e-04, v 0.081, 142 failures, largest contribution 0.7% of p and 5.1% of the second moment; errors 0.33% [0.23, 0.46]; without a bound 1.10%; half-width 6.9%; nonsequential 35.7%; pilots below v 8.2%
+  day 4 17 h  p 1.01e-04, v 0.093, 101 failures, largest contribution 1.0% of p and 8.8% of the second moment; errors 0.16% [0.09, 0.26]; without a bound 0.65%; half-width 7.4%; nonsequential 32.2%; pilots below v 6.3%
+  day 4 18 h  p 7.40e-05, v 0.262, 74 failures, largest contribution 1.4% of p and 5.8% of the second moment; errors 0.19% [0.11, 0.30]; without a bound 0.51%; half-width 12.7%; nonsequential 40.7%; pilots below v 7.3%
+  day 4 19 h  p 7.40e-05, v 0.241, 74 failures, largest contribution 1.4% of p and 6.3% of the second moment; errors 0.38% [0.27, 0.52]; without a bound 0.99%; half-width 12.0%; nonsequential 42.5%; pilots below v 9.2%
+  day 4 20 h  p 1.05e-04, v 0.198, 105 failures, largest contribution 1.0% of p and 3.8% of the second moment; errors 0.21% [0.13, 0.32]; without a bound 0.38%; half-width 11.0%; nonsequential 37.8%; pilots below v 5.9%
+  day 4 21 h  p 8.60e-05, v 0.116, 86 failures, largest contribution 1.2% of p and 9.7% of the second moment; errors 0.37% [0.26, 0.51]; without a bound 0.78%; half-width 8.3%; nonsequential 33.1%; pilots below v 7.2%
+  day 4 22 h  p 1.19e-04, v 0.091, 119 failures, largest contribution 0.8% of p and 6.5% of the second moment; errors 0.23% [0.15, 0.34]; without a bound 1.15%; half-width 7.3%; nonsequential 36.5%; pilots below v 9.3%
+  day 4 23 h  p 8.20e-05, v 0.092, 82 failures, largest contribution 1.2% of p and 13.4% of the second moment; errors 0.32% [0.22, 0.45]; without a bound 1.30%; half-width 7.3%; nonsequential 35.2%; pilots below v 10.5%
+----------------------------------------------------------------------------------------------------
+Floor 0.10, failures with r below the floor 256 of 5622 above the level, at 42 hours
+B, inputs above the level, floor 0.10, failures of the direct runs, 47 populations, 470000 sequences
+    errors 0.21% [0.20, 0.23] (1003 sequences, nominal level 1.25%), interval over resampled hours [0.20, 0.23]; by hour median 0.21%, largest 0.32%
+    hours significantly above the nominal level 0 of 47; hours with a share above it 0
+    by the same rule, the bound keeps its level
+    without a bound at the end 0.64% (set empty after some repetition 0.64%, no upper end within the candidates 0.00%), largest share 0.9% at day 4 14 h; final half-width, median over the hours of their medians 6.9%, from 3.7% to 11.7%
+    nonsequential bound, errors 30.88% [30.75, 31.02], by hour 27.1% to 35.5%
+    as information, errors without the safeguard 0.22%, errors before the set was first empty 0.21%; at the stop with a 20% half-width, errors 0.00% [0.00, 0.00] of all sequences, of which 100.0% stop
+    largest contribution with 0% to 25% of the second moment, 47 hours, errors 0.21% [0.20, 0.23], hours significantly above the nominal level 0
+    rank correlation over the hours of the error share with the share of the second moment of the largest contribution -0.05, its share of p -0.15, the relative variance v -0.34
+    pilots, 5.34% declare less than v, errors 2.32% among the 25089 sequences with such a pilot and errors 0.09% among the 444911 sequences with another one
+    pilots, 60.26% do not meet the largest contribution, errors 0.23% among the 283224 sequences with such a pilot and errors 0.18% among the 186776 sequences with another one
+    first repetition with an error, median 93, 5th to 95th percentile 32 to 246
+    simulated repetitions, mean of Z/p within 2.4 standard errors of 1 at every hour, sample variance 0.998 to 1.001 times v
+  day 3  0 h  p 8.00e-05, v 0.089, 80 failures, largest contribution 1.2% of p and 7.3% of the second moment; errors 0.27% [0.18, 0.39]; without a bound 0.70%; half-width 7.3%; nonsequential 29.9%; pilots below v 5.1%
+  day 3  1 h  p 1.23e-04, v 0.049, 123 failures, largest contribution 0.8% of p and 5.1% of the second moment; errors 0.21% [0.13, 0.32]; without a bound 0.90%; half-width 5.4%; nonsequential 28.9%; pilots below v 5.5%
+  day 3  2 h  p 9.30e-05, v 0.076, 93 failures, largest contribution 1.1% of p and 6.4% of the second moment; errors 0.19% [0.11, 0.30]; without a bound 0.86%; half-width 6.7%; nonsequential 31.3%; pilots below v 6.0%
+  day 3  3 h  p 9.70e-05, v 0.047, 97 failures, largest contribution 1.0% of p and 3.9% of the second moment; errors 0.32% [0.22, 0.45]; without a bound 0.67%; half-width 5.3%; nonsequential 27.7%; pilots below v 5.1%
+  day 3  4 h  p 1.02e-04, v 0.048, 102 failures, largest contribution 1.0% of p and 4.0% of the second moment; errors 0.27% [0.18, 0.39]; without a bound 0.80%; half-width 5.3%; nonsequential 28.7%; pilots below v 5.1%
+  day 3  5 h  p 8.30e-05, v 0.074, 83 failures, largest contribution 1.2% of p and 8.2% of the second moment; errors 0.26% [0.17, 0.38]; without a bound 0.86%; half-width 6.6%; nonsequential 30.8%; pilots below v 5.5%
+  day 3  6 h  p 7.40e-05, v 0.096, 74 failures, largest contribution 1.4% of p and 7.9% of the second moment; errors 0.21% [0.13, 0.32]; without a bound 0.52%; half-width 7.6%; nonsequential 31.2%; pilots below v 5.5%
+  day 3  8 h  p 1.32e-04, v 0.063, 132 failures, largest contribution 0.8% of p and 3.8% of the second moment; errors 0.17% [0.10, 0.27]; without a bound 0.53%; half-width 6.1%; nonsequential 30.7%; pilots below v 5.4%
+  day 3  9 h  p 5.46e-04, v 0.024, 546 failures, largest contribution 0.2% of p and 0.6% of the second moment; errors 0.24% [0.15, 0.36]; without a bound 0.69%; half-width 3.7%; nonsequential 27.3%; pilots below v 4.6%
+  day 3 10 h  p 1.12e-04, v 0.102, 112 failures, largest contribution 0.9% of p and 3.3% of the second moment; errors 0.16% [0.09, 0.26]; without a bound 0.46%; half-width 7.9%; nonsequential 30.6%; pilots below v 5.5%
+  day 3 11 h  p 1.01e-04, v 0.150, 101 failures, largest contribution 1.0% of p and 2.7% of the second moment; errors 0.18% [0.11, 0.28]; without a bound 0.52%; half-width 9.6%; nonsequential 31.6%; pilots below v 5.1%
+  day 3 12 h  p 9.10e-05, v 0.217, 91 failures, largest contribution 1.1% of p and 2.3% of the second moment; errors 0.22% [0.14, 0.33]; without a bound 0.36%; half-width 11.7%; nonsequential 32.7%; pilots below v 4.7%
+  day 3 13 h  p 1.11e-04, v 0.106, 111 failures, largest contribution 0.9% of p and 3.2% of the second moment; errors 0.18% [0.11, 0.28]; without a bound 0.61%; half-width 8.0%; nonsequential 31.1%; pilots below v 4.9%
+  day 3 14 h  p 8.90e-05, v 0.149, 89 failures, largest contribution 1.1% of p and 3.5% of the second moment; errors 0.26% [0.17, 0.38]; without a bound 0.47%; half-width 9.6%; nonsequential 32.8%; pilots below v 5.0%
+  day 3 15 h  p 2.63e-04, v 0.057, 263 failures, largest contribution 0.4% of p and 1.1% of the second moment; errors 0.23% [0.15, 0.34]; without a bound 0.88%; half-width 5.9%; nonsequential 27.8%; pilots below v 5.1%
+  day 3 16 h  p 1.05e-04, v 0.071, 105 failures, largest contribution 1.0% of p and 5.3% of the second moment; errors 0.20% [0.12, 0.31]; without a bound 0.59%; half-width 6.5%; nonsequential 31.5%; pilots below v 6.0%
+  day 3 17 h  p 9.80e-05, v 0.078, 98 failures, largest contribution 1.0% of p and 5.5% of the second moment; errors 0.27% [0.18, 0.39]; without a bound 0.67%; half-width 6.8%; nonsequential 32.7%; pilots below v 5.7%
+  day 3 18 h  p 8.90e-05, v 0.126, 89 failures, largest contribution 1.1% of p and 4.2% of the second moment; errors 0.21% [0.13, 0.32]; without a bound 0.48%; half-width 8.8%; nonsequential 33.7%; pilots below v 5.3%
+  day 3 19 h  p 8.80e-05, v 0.103, 88 failures, largest contribution 1.1% of p and 5.2% of the second moment; errors 0.23% [0.15, 0.34]; without a bound 0.48%; half-width 7.9%; nonsequential 32.3%; pilots below v 5.5%
+  day 3 20 h  p 8.80e-05, v 0.091, 88 failures, largest contribution 1.1% of p and 5.9% of the second moment; errors 0.18% [0.11, 0.28]; without a bound 0.51%; half-width 7.4%; nonsequential 31.6%; pilots below v 5.5%
+  day 3 21 h  p 8.80e-05, v 0.141, 88 failures, largest contribution 1.1% of p and 3.8% of the second moment; errors 0.12% [0.06, 0.21]; without a bound 0.41%; half-width 9.3%; nonsequential 34.4%; pilots below v 4.9%
+  day 3 22 h  p 1.09e-04, v 0.086, 109 failures, largest contribution 0.9% of p and 4.1% of the second moment; errors 0.17% [0.10, 0.27]; without a bound 0.65%; half-width 7.2%; nonsequential 31.6%; pilots below v 5.0%
+  day 3 23 h  p 1.54e-04, v 0.035, 154 failures, largest contribution 0.6% of p and 5.0% of the second moment; errors 0.32% [0.22, 0.45]; without a bound 0.63%; half-width 4.5%; nonsequential 28.4%; pilots below v 5.1%
+  day 4  0 h  p 7.40e-05, v 0.080, 74 failures, largest contribution 1.4% of p and 6.8% of the second moment; errors 0.17% [0.10, 0.27]; without a bound 0.70%; half-width 6.9%; nonsequential 28.8%; pilots below v 5.8%
+  day 4  1 h  p 9.70e-05, v 0.065, 97 failures, largest contribution 1.0% of p and 6.8% of the second moment; errors 0.24% [0.15, 0.36]; without a bound 0.91%; half-width 6.3%; nonsequential 29.9%; pilots below v 6.1%
+  day 4  2 h  p 1.17e-04, v 0.059, 117 failures, largest contribution 0.9% of p and 5.1% of the second moment; errors 0.21% [0.13, 0.32]; without a bound 0.73%; half-width 5.9%; nonsequential 29.8%; pilots below v 5.8%
+  day 4  3 h  p 8.90e-05, v 0.063, 89 failures, largest contribution 1.1% of p and 5.8% of the second moment; errors 0.20% [0.12, 0.31]; without a bound 0.62%; half-width 6.2%; nonsequential 28.9%; pilots below v 5.1%
+  day 4  4 h  p 1.22e-04, v 0.068, 122 failures, largest contribution 0.8% of p and 4.1% of the second moment; errors 0.21% [0.13, 0.32]; without a bound 0.70%; half-width 6.4%; nonsequential 30.9%; pilots below v 5.5%
+  day 4  5 h  p 5.60e-05, v 0.134, 56 failures, largest contribution 1.8% of p and 9.9% of the second moment; errors 0.23% [0.15, 0.34]; without a bound 0.63%; half-width 9.0%; nonsequential 32.9%; pilots below v 6.7%
+  day 4  6 h  p 6.80e-05, v 0.124, 68 failures, largest contribution 1.5% of p and 7.3% of the second moment; errors 0.16% [0.09, 0.26]; without a bound 0.61%; half-width 8.7%; nonsequential 30.6%; pilots below v 4.8%
+  day 4  7 h  p 1.35e-04, v 0.066, 135 failures, largest contribution 0.7% of p and 3.5% of the second moment; errors 0.20% [0.12, 0.31]; without a bound 0.80%; half-width 6.2%; nonsequential 29.6%; pilots below v 5.2%
+  day 4  8 h  p 1.06e-04, v 0.107, 106 failures, largest contribution 0.9% of p and 3.5% of the second moment; errors 0.26% [0.17, 0.38]; without a bound 0.57%; half-width 8.0%; nonsequential 32.1%; pilots below v 5.3%
+  day 4  9 h  p 1.15e-04, v 0.066, 115 failures, largest contribution 0.9% of p and 4.8% of the second moment; errors 0.21% [0.13, 0.32]; without a bound 0.72%; half-width 6.3%; nonsequential 28.9%; pilots below v 5.3%
+  day 4 10 h  p 1.00e-04, v 0.069, 100 failures, largest contribution 1.0% of p and 6.1% of the second moment; errors 0.17% [0.10, 0.27]; without a bound 0.83%; half-width 6.4%; nonsequential 29.9%; pilots below v 5.2%
+  day 4 11 h  p 8.60e-05, v 0.116, 86 failures, largest contribution 1.2% of p and 4.8% of the second moment; errors 0.26% [0.17, 0.38]; without a bound 0.69%; half-width 8.4%; nonsequential 33.0%; pilots below v 5.8%
+  day 4 12 h  p 2.53e-04, v 0.038, 253 failures, largest contribution 0.4% of p and 1.7% of the second moment; errors 0.28% [0.19, 0.40]; without a bound 0.65%; half-width 4.7%; nonsequential 27.6%; pilots below v 4.7%
+  day 4 13 h  p 1.20e-04, v 0.111, 120 failures, largest contribution 0.8% of p and 2.6% of the second moment; errors 0.19% [0.11, 0.30]; without a bound 0.61%; half-width 8.3%; nonsequential 30.4%; pilots below v 5.1%
+  day 4 14 h  p 2.94e-04, v 0.031, 294 failures, largest contribution 0.3% of p and 1.6% of the second moment; errors 0.31% [0.21, 0.44]; without a bound 0.94%; half-width 4.2%; nonsequential 27.1%; pilots below v 5.3%
+  day 4 15 h  p 9.10e-05, v 0.059, 91 failures, largest contribution 1.1% of p and 8.6% of the second moment; errors 0.17% [0.10, 0.27]; without a bound 0.79%; half-width 5.9%; nonsequential 29.3%; pilots below v 6.1%
+  day 4 16 h  p 1.42e-04, v 0.063, 142 failures, largest contribution 0.7% of p and 3.3% of the second moment; errors 0.18% [0.11, 0.28]; without a bound 0.75%; half-width 6.1%; nonsequential 31.8%; pilots below v 5.3%
+  day 4 17 h  p 1.01e-04, v 0.088, 101 failures, largest contribution 1.0% of p and 4.6% of the second moment; errors 0.22% [0.14, 0.33]; without a bound 0.50%; half-width 7.3%; nonsequential 30.4%; pilots below v 5.1%
+  day 4 18 h  p 7.40e-05, v 0.201, 74 failures, largest contribution 1.4% of p and 3.8% of the second moment; errors 0.13% [0.07, 0.22]; without a bound 0.40%; half-width 11.1%; nonsequential 35.5%; pilots below v 5.0%
+  day 4 19 h  p 7.40e-05, v 0.173, 74 failures, largest contribution 1.4% of p and 4.4% of the second moment; errors 0.22% [0.14, 0.33]; without a bound 0.42%; half-width 10.3%; nonsequential 35.3%; pilots below v 5.4%
+  day 4 20 h  p 1.05e-04, v 0.151, 105 failures, largest contribution 1.0% of p and 2.5% of the second moment; errors 0.18% [0.11, 0.28]; without a bound 0.38%; half-width 9.6%; nonsequential 33.1%; pilots below v 4.7%
+  day 4 21 h  p 8.60e-05, v 0.108, 86 failures, largest contribution 1.2% of p and 5.2% of the second moment; errors 0.10% [0.05, 0.18]; without a bound 0.56%; half-width 8.1%; nonsequential 33.0%; pilots below v 5.4%
+  day 4 22 h  p 1.19e-04, v 0.073, 119 failures, largest contribution 0.8% of p and 4.0% of the second moment; errors 0.22% [0.14, 0.33]; without a bound 0.69%; half-width 6.6%; nonsequential 31.6%; pilots below v 5.3%
+  day 4 23 h  p 8.20e-05, v 0.080, 82 failures, largest contribution 1.2% of p and 7.7% of the second moment; errors 0.24% [0.15, 0.36]; without a bound 0.61%; half-width 6.9%; nonsequential 32.0%; pilots below v 6.2%
+elapsed 1899 s

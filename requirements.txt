@@ -1,0 +1,4 @@
+# Tested with numpy 1.24.2, scipy 1.10.1, and matplotlib 3.7.1 (see docs/REPRODUCE.md)
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7

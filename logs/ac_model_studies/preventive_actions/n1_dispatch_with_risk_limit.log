@@ -1,0 +1,175 @@
+====================================================================================================
+AC N-1 security and a limit on the cascade risk in one dispatch, day 3; stage all; limit Pr(ENS > 500 MWh) <= 0.0001; started 2026-12-12 15:13:33 CST
+schedules stored, 66 s
+   0 h (0.3, 0.8): rounds 6, chosen 6; failed cases: one case 0, others []; energy cost +4.01% against schedule without action, +2.96% against verified actions, +0.41% against AC N-1 secure; units 23; excess 0.0 MW; losses covered to 0.05 MW; 1 s
+   0 h (0.3, 0.75): rounds 10, chosen 10; failed cases: one case 0, others []; energy cost +3.98% against schedule without action, +2.94% against verified actions, +0.39% against AC N-1 secure; units 25; excess 0.0 MW; losses covered to 0.04 MW; 3 s
+   0 h (0.3, 0.7): rounds 5, chosen 5; failed cases: one case 0, others []; energy cost +4.14% against schedule without action, +3.09% against verified actions, +0.54% against AC N-1 secure; units 28; excess 0.0 MW; losses covered to 0.30 MW; 1 s
+   1 h (0.25, 0.85): rounds 6, chosen 6; failed cases: one case 0, others []; energy cost +3.67% against schedule without action, +3.05% against verified actions, +0.21% against AC N-1 secure; units 17; excess 0.0 MW; losses covered to 0.10 MW; 1 s
+   1 h (0.25, 0.8): rounds 6, chosen 6; failed cases: one case 0, others []; energy cost +3.61% against schedule without action, +2.99% against verified actions, +0.14% against AC N-1 secure; units 19; excess 0.0 MW; losses covered to 0.21 MW; 1 s
+   1 h (0.3, 0.75): rounds 6, chosen 6; failed cases: one case 0, others []; energy cost +3.85% against schedule without action, +3.22% against verified actions, +0.38% against AC N-1 secure; units 22; excess 0.0 MW; losses covered to 0.04 MW; 1 s
+   2 h (0.2, 0.9): rounds 7, chosen 7; failed cases: one case 0, others []; energy cost +3.14% against schedule without action, +2.79% against verified actions, +0.46% against AC N-1 secure; units 14; excess 0.0 MW; losses covered to 0.40 MW; 2 s
+   2 h (0.2, 0.85): rounds 7, chosen 7; failed cases: one case 0, others []; energy cost +3.12% against schedule without action, +2.77% against verified actions, +0.44% against AC N-1 secure; units 15; excess 0.0 MW; losses covered to 0.07 MW; 2 s
+   2 h (0.25, 0.8): rounds 5, chosen 5; failed cases: one case 0, others []; energy cost +3.38% against schedule without action, +3.02% against verified actions, +0.69% against AC N-1 secure; units 17; excess 0.0 MW; losses covered to 0.70 MW; 1 s
+   3 h (0.15, 0.9): rounds 8, chosen 8; failed cases: one case 0, others []; energy cost +2.81% against schedule without action, +2.60% against verified actions, +0.10% against AC N-1 secure; units 12; excess 0.0 MW; losses covered to 0.37 MW; 2 s
+   3 h (0.15, 0.85): rounds 7, chosen 7; failed cases: one case 0, others []; energy cost +2.80% against schedule without action, +2.58% against verified actions, +0.09% against AC N-1 secure; units 14; excess 0.0 MW; losses covered to 0.02 MW; 2 s
+   3 h (0.2, 0.8): rounds 7, chosen 7; failed cases: one case 0, others []; energy cost +2.93% against schedule without action, +2.71% against verified actions, +0.21% against AC N-1 secure; units 15; excess 0.0 MW; losses covered to 0.38 MW; 2 s
+   4 h (0.1, 0.85): rounds 8, chosen 8; failed cases: one case 0, others []; energy cost +2.61% against schedule without action, +2.29% against verified actions, -0.09% against AC N-1 secure; units 13; excess 0.0 MW; losses covered to 0.14 MW; 2 s
+   4 h (0.1, 0.8): rounds 7, chosen 7; failed cases: one case 0, others []; energy cost +2.58% against schedule without action, +2.26% against verified actions, -0.12% against AC N-1 secure; units 14; excess 0.0 MW; losses covered to 0.12 MW; 2 s
+   4 h (0.15, 0.75): rounds 6, chosen 6; failed cases: one case 0, others []; energy cost +2.78% against schedule without action, +2.45% against verified actions, +0.07% against AC N-1 secure; units 16; excess 0.0 MW; losses covered to 0.18 MW; 1 s
+   5 h (0.2, 0.9): rounds 7, chosen 7; failed cases: one case 0, others []; energy cost +3.14% against schedule without action, +2.79% against verified actions, +0.46% against AC N-1 secure; units 14; excess 0.0 MW; losses covered to 0.40 MW; 1 s
+   5 h (0.2, 0.85): rounds 7, chosen 7; failed cases: one case 0, others []; energy cost +3.12% against schedule without action, +2.77% against verified actions, +0.44% against AC N-1 secure; units 15; excess 0.0 MW; losses covered to 0.07 MW; 2 s
+   5 h (0.25, 0.8): rounds 5, chosen 5; failed cases: one case 0, others []; energy cost +3.38% against schedule without action, +3.02% against verified actions, +0.69% against AC N-1 secure; units 17; excess 0.0 MW; losses covered to 0.70 MW; 1 s
+   6 h (0.25, 0.8): rounds 6, chosen 6; failed cases: one case 0, others []; energy cost +3.77% against schedule without action, +2.87% against verified actions, +0.32% against AC N-1 secure; units 23; excess 0.0 MW; losses covered to 0.07 MW; 1 s
+   6 h (0.25, 0.75): rounds 7, chosen 7; failed cases: one case 0, others []; energy cost +3.80% against schedule without action, +2.90% against verified actions, +0.35% against AC N-1 secure; units 23; excess 0.0 MW; losses covered to 0.01 MW; 2 s
+   6 h (0.3, 0.7): rounds 5, chosen 5; failed cases: one case 0, others []; energy cost +4.23% against schedule without action, +3.32% against verified actions, +0.77% against AC N-1 secure; units 27; excess 0.0 MW; losses covered to 0.32 MW; 1 s
+   7 h (0.3, 0.85): rounds 8, chosen 8; failed cases: one case 0, others []; energy cost +4.65% against schedule without action, +3.58% against verified actions, +0.89% against AC N-1 secure; units 28; excess 0.0 MW; losses covered to 0.39 MW; 2 s
+   7 h (0.3, 0.8): rounds 7, chosen 7; failed cases: one case 0, others []; energy cost +4.62% against schedule without action, +3.55% against verified actions, +0.86% against AC N-1 secure; units 28; excess 0.0 MW; losses covered to 0.13 MW; 2 s
+   7 h (0.3, 0.75): rounds 7, chosen 7; failed cases: one case 0, others []; energy cost +4.79% against schedule without action, +3.71% against verified actions, +1.02% against AC N-1 secure; units 29; excess 5.0 MW; losses covered to 0.25 MW; 2 s
+   8 h (0.25, 0.75): rounds 8, chosen 8; failed cases: one case 0, others []; energy cost +5.47% against schedule without action, +3.59% against verified actions, +1.14% against AC N-1 secure; units 33; excess 17.2 MW; losses covered to 0.98 MW; 3 s
+   8 h (0.25, 0.7): rounds 20, chosen 20; failed cases: one case 0, others []; energy cost +5.78% against schedule without action, +3.89% against verified actions, +1.43% against AC N-1 secure; units 35; excess 22.4 MW; losses covered to 0.03 MW; 7 s
+   8 h (0.3, 0.65): rounds 8, chosen 8; failed cases: one case 0, others []; energy cost +6.45% against schedule without action, +4.55% against verified actions, +2.07% against AC N-1 secure; units 37; excess 27.5 MW; losses covered to 0.07 MW; 3 s
+   9 h (0.25, 0.75): rounds 25, chosen 8; failed cases: one case 1, others []; energy cost +5.78% against schedule without action, +3.71% against verified actions, +1.27% against AC N-1 secure; units 33; excess 47.6 MW; losses covered to 0.05 MW; 8 s
+   9 h (0.25, 0.7): rounds 25, chosen 10; failed cases: one case 1, others []; energy cost +6.15% against schedule without action, +4.07% against verified actions, +1.62% against AC N-1 secure; units 36; excess 56.0 MW; losses covered to 0.04 MW; 9 s
+   9 h (0.3, 0.65): rounds 25, chosen 25; failed cases: one case 1, others []; energy cost +7.07% against schedule without action, +4.98% against verified actions, +2.50% against AC N-1 secure; units 37; excess 82.1 MW; losses covered to 0.02 MW; 8 s
+  10 h (0.25, 0.75): rounds 25, chosen 8; failed cases: one case 1, others []; energy cost +5.82% against schedule without action, +3.59% against verified actions, +1.09% against AC N-1 secure; units 32; excess 67.6 MW; losses covered to 0.05 MW; 9 s
+  10 h (0.25, 0.7): rounds 25, chosen 25; failed cases: one case 1, others []; energy cost +6.38% against schedule without action, +4.14% against verified actions, +1.62% against AC N-1 secure; units 34; excess 88.9 MW; losses covered to 0.00 MW; 9 s
+  10 h (0.3, 0.65): rounds 25, chosen 8; failed cases: one case 1, others []; energy cost +7.58% against schedule without action, +5.31% against verified actions, +2.77% against AC N-1 secure; units 36; excess 72.9 MW; losses covered to 0.08 MW; 9 s
+  11 h (0.15, 0.75): rounds 25, chosen 8; failed cases: one case 1, others []; energy cost +5.38% against schedule without action, +3.41% against verified actions, +1.06% against AC N-1 secure; units 28; excess 71.8 MW; losses covered to 0.03 MW; 8 s
+  11 h (0.15, 0.7): rounds 25, chosen 9; failed cases: one case 1, others []; energy cost +5.90% against schedule without action, +3.91% against verified actions, +1.55% against AC N-1 secure; units 29; excess 77.9 MW; losses covered to 0.01 MW; 8 s
+  11 h (0.2, 0.65): rounds 25, chosen 25; failed cases: one case 1, others []; energy cost +6.78% against schedule without action, +4.78% against verified actions, +2.40% against AC N-1 secure; units 33; excess 89.8 MW; losses covered to 0.00 MW; 9 s
+  12 h (0.1, 0.75): rounds 25, chosen 9; failed cases: one case 1, others []; energy cost +4.95% against schedule without action, +3.16% against verified actions, +0.77% against AC N-1 secure; units 25; excess 71.2 MW; losses covered to 0.18 MW; 10 s
+  12 h (0.1, 0.7): rounds 25, chosen 7; failed cases: one case 1, others []; energy cost +5.40% against schedule without action, +3.60% against verified actions, +1.20% against AC N-1 secure; units 27; excess 66.5 MW; losses covered to 0.03 MW; 9 s
+  12 h (0.15, 0.65): rounds 25, chosen 25; failed cases: one case 1, others []; energy cost +6.22% against schedule without action, +4.40% against verified actions, +1.98% against AC N-1 secure; units 32; excess 88.8 MW; losses covered to 0.00 MW; 9 s
+  13 h (0.1, 0.75): rounds 25, chosen 7; failed cases: one case 1, others []; energy cost +5.39% against schedule without action, +3.48% against verified actions, +1.06% against AC N-1 secure; units 26; excess 67.7 MW; losses covered to 0.31 MW; 9 s
+  13 h (0.1, 0.7): rounds 25, chosen 8; failed cases: one case 1, others []; energy cost +5.68% against schedule without action, +3.77% against verified actions, +1.34% against AC N-1 secure; units 27; excess 74.3 MW; losses covered to 0.17 MW; 9 s
+  13 h (0.15, 0.65): rounds 25, chosen 14; failed cases: one case 1, others []; energy cost +6.53% against schedule without action, +4.60% against verified actions, +2.15% against AC N-1 secure; units 33; excess 89.9 MW; losses covered to 0.03 MW; 11 s
+  14 h (0.1, 0.75): rounds 25, chosen 8; failed cases: one case 1, others []; energy cost +5.56% against schedule without action, +3.54% against verified actions, +0.64% against AC N-1 secure; units 28; excess 71.9 MW; losses covered to 0.07 MW; 8 s
+  14 h (0.1, 0.7): rounds 25, chosen 8; failed cases: one case 1, others []; energy cost +5.96% against schedule without action, +3.93% against verified actions, +1.02% against AC N-1 secure; units 30; excess 74.4 MW; losses covered to 0.16 MW; 10 s
+  14 h (0.15, 0.65): rounds 25, chosen 10; failed cases: one case 1, others []; energy cost +6.76% against schedule without action, +4.71% against verified actions, +1.78% against AC N-1 secure; units 36; excess 83.1 MW; losses covered to 0.00 MW; 10 s
+  15 h (0.25, 0.75): rounds 25, chosen 25; failed cases: one case 1, others []; energy cost +6.01% against schedule without action, +3.69% against verified actions, +1.27% against AC N-1 secure; units 34; excess 86.9 MW; losses covered to 0.00 MW; 10 s
+  15 h (0.25, 0.7): rounds 25, chosen 12; failed cases: one case 1, others []; energy cost +6.48% against schedule without action, +4.14% against verified actions, +1.72% against AC N-1 secure; units 36; excess 72.5 MW; losses covered to 0.01 MW; 10 s
+  15 h (0.3, 0.65): rounds 25, chosen 5; failed cases: one case 1, others []; energy cost +7.41% against schedule without action, +5.06% against verified actions, +2.61% against AC N-1 secure; units 37; excess 54.8 MW; losses covered to 0.49 MW; 12 s
+  16 h (0.1, 0.75): rounds 25, chosen 10; failed cases: one case 1, others []; energy cost +5.66% against schedule without action, +3.48% against verified actions, +1.06% against AC N-1 secure; units 36; excess 59.0 MW; losses covered to 0.12 MW; 10 s
+  16 h (0.1, 0.7): rounds 25, chosen 25; failed cases: one case 1, others []; energy cost +6.09% against schedule without action, +3.90% against verified actions, +1.47% against AC N-1 secure; units 36; excess 85.8 MW; losses covered to 0.00 MW; 10 s
+  16 h (0.15, 0.65): rounds 25, chosen 10; failed cases: one case 1, others []; energy cost +6.79% against schedule without action, +4.59% against verified actions, +2.14% against AC N-1 secure; units 38; excess 65.0 MW; losses covered to 0.02 MW; 10 s
+  17 h (0.2, 0.75): rounds 25, chosen 9; failed cases: one case 1, others []; energy cost +6.26% against schedule without action, +3.62% against verified actions, +1.62% against AC N-1 secure; units 40; excess 56.1 MW; losses covered to 0.06 MW; 10 s
+  17 h (0.2, 0.7): rounds 25, chosen 10; failed cases: one case 1, others []; energy cost +6.81% against schedule without action, +4.15% against verified actions, +2.15% against AC N-1 secure; units 39; excess 62.0 MW; losses covered to 0.01 MW; 11 s
+  17 h (0.25, 0.65): rounds 25, chosen 11; failed cases: one case 1, others []; energy cost +7.59% against schedule without action, +4.92% against verified actions, +2.90% against AC N-1 secure; units 40; excess 67.2 MW; losses covered to 0.18 MW; 9 s
+  18 h (0.2, 0.8): rounds 25, chosen 25; failed cases: one case 1, others []; energy cost +5.76% against schedule without action, +3.73% against verified actions, +1.19% against AC N-1 secure; units 38; excess 53.7 MW; losses covered to 0.00 MW; 10 s
+  18 h (0.2, 0.75): rounds 25, chosen 25; failed cases: one case 1, others []; energy cost +6.20% against schedule without action, +4.17% against verified actions, +1.62% against AC N-1 secure; units 38; excess 56.7 MW; losses covered to 0.00 MW; 9 s
+  18 h (0.25, 0.7): rounds 25, chosen 25; failed cases: one case 1, others []; energy cost +6.89% against schedule without action, +4.85% against verified actions, +2.28% against AC N-1 secure; units 40; excess 59.7 MW; losses covered to 0.00 MW; 9 s
+  19 h (0.25, 0.8): rounds 25, chosen 10; failed cases: one case 1, others []; energy cost +5.95% against schedule without action, +3.75% against verified actions, +1.43% against AC N-1 secure; units 38; excess 25.0 MW; losses covered to 0.01 MW; 11 s
+  19 h (0.25, 0.75): rounds 25, chosen 10; failed cases: one case 1, others []; energy cost +6.35% against schedule without action, +4.14% against verified actions, +1.80% against AC N-1 secure; units 40; excess 29.7 MW; losses covered to 0.00 MW; 10 s
+  19 h (0.3, 0.7): rounds 25, chosen 12; failed cases: one case 1, others []; energy cost +7.13% against schedule without action, +4.90% against verified actions, +2.56% against AC N-1 secure; units 40; excess 35.8 MW; losses covered to 0.02 MW; 10 s
+  20 h (0.3, 0.85): rounds 25, chosen 8; failed cases: one case 1, others []; energy cost +6.14% against schedule without action, +4.24% against verified actions, +1.61% against AC N-1 secure; units 38; excess 18.5 MW; losses covered to 1.34 MW; 10 s
+  20 h (0.3, 0.8): rounds 25, chosen 9; failed cases: one case 1, others []; energy cost +6.32% against schedule without action, +4.41% against verified actions, +1.78% against AC N-1 secure; units 38; excess 24.1 MW; losses covered to 0.01 MW; 9 s
+  20 h (0.3, 0.75): rounds 25, chosen 10; failed cases: one case 1, others []; energy cost +6.72% against schedule without action, +4.80% against verified actions, +2.16% against AC N-1 secure; units 40; excess 29.6 MW; losses covered to 0.00 MW; 10 s
+  21 h (0.2, 0.8): rounds 25, chosen 25; failed cases: one case 1, others []; energy cost +5.80% against schedule without action, +3.75% against verified actions, +1.21% against AC N-1 secure; units 40; excess 53.7 MW; losses covered to 0.00 MW; 10 s
+  21 h (0.2, 0.75): rounds 25, chosen 22; failed cases: one case 1, others []; energy cost +6.19% against schedule without action, +4.14% against verified actions, +1.59% against AC N-1 secure; units 38; excess 53.5 MW; losses covered to 0.06 MW; 10 s
+  21 h (0.25, 0.7): rounds 25, chosen 25; failed cases: one case 1, others []; energy cost +6.91% against schedule without action, +4.84% against verified actions, +2.28% against AC N-1 secure; units 40; excess 59.7 MW; losses covered to 0.00 MW; 9 s
+  22 h (0.3, 0.8): rounds 9, chosen 9; failed cases: one case 0, others []; energy cost +5.80% against schedule without action, +3.67% against verified actions, +1.50% against AC N-1 secure; units 38; excess 11.8 MW; losses covered to 0.03 MW; 3 s
+  22 h (0.3, 0.75): rounds 9, chosen 9; failed cases: one case 0, others []; energy cost +6.17% against schedule without action, +4.04% against verified actions, +1.86% against AC N-1 secure; units 38; excess 17.0 MW; losses covered to 0.18 MW; 4 s
+  22 h (0.3, 0.7): rounds 11, chosen 11; failed cases: one case 0, others []; energy cost +6.59% against schedule without action, +4.44% against verified actions, +2.26% against AC N-1 secure; units 40; excess 22.2 MW; losses covered to 0.41 MW; 5 s
+  23 h (0.3, 0.85): rounds 7, chosen 7; failed cases: one case 0, others []; energy cost +4.58% against schedule without action, +3.43% against verified actions, +1.13% against AC N-1 secure; units 28; excess 0.0 MW; losses covered to 0.48 MW; 2 s
+  23 h (0.3, 0.8): rounds 7, chosen 7; failed cases: one case 0, others []; energy cost +4.55% against schedule without action, +3.40% against verified actions, +1.10% against AC N-1 secure; units 29; excess 0.0 MW; losses covered to 0.10 MW; 3 s
+  23 h (0.3, 0.75): rounds 8, chosen 8; failed cases: one case 0, others []; energy cost +4.81% against schedule without action, +3.67% against verified actions, +1.36% against AC N-1 secure; units 29; excess 0.6 MW; losses covered to 0.52 MW; 3 s
+   0 h, attempt 1 (0.3, 0.8): accepted after 94000 runs with 0 failures
+   4 h, attempt 1 (0.1, 0.85): accepted after 94000 runs with 0 failures
+  17 h, attempt 1 (0.2, 0.75): accepted after 94000 runs with 0 failures
+  21 h, attempt 1 (0.2, 0.8): accepted after 94000 runs with 0 failures
+  23 h, attempt 1 (0.3, 0.85): accepted after 94000 runs with 0 failures
+  hour 0: 0 settings searched, 1 verified, 353 s
+  hour 4: 0 settings searched, 1 verified, 408 s
+   7 h, attempt 1 (0.3, 0.85): accepted after 122000 runs with 1 failures
+   9 h, attempt 1 (0.25, 0.75): accepted after 147000 runs with 2 failures
+  hour 17: 0 settings searched, 1 verified, 530 s
+  18 h, attempt 1 (0.2, 0.8): accepted after 122000 runs with 1 failures
+  hour 21: 0 settings searched, 1 verified, 593 s
+  22 h, attempt 1 (0.3, 0.8): accepted after 122000 runs with 1 failures
+  hour 23: 0 settings searched, 1 verified, 642 s
+   2 h, attempt 1 (0.2, 0.9): accepted after 168000 runs with 3 failures
+  hour 7: 0 settings searched, 1 verified, 702 s
+  hour 9: 0 settings searched, 1 verified, 755 s
+  15 h, attempt 1 (0.25, 0.75): accepted after 189000 runs with 4 failures
+  hour 18: 0 settings searched, 1 verified, 838 s
+  20 h, attempt 1 (0.3, 0.85): accepted after 189000 runs with 4 failures
+  hour 22: 0 settings searched, 1 verified, 894 s
+  hour 2: 0 settings searched, 1 verified, 933 s
+   3 h, attempt 1 (0.15, 0.9): accepted after 228000 runs with 6 failures
+  hour 15: 0 settings searched, 1 verified, 1030 s
+  hour 20: 0 settings searched, 1 verified, 1076 s
+  hour 3: 0 settings searched, 1 verified, 1110 s
+   6 h, attempt 1 (0.25, 0.8): accepted after 264000 runs with 8 failures
+  16 h, attempt 1 (0.1, 0.75): accepted after 264000 runs with 8 failures
+   1 h, attempt 1 (0.25, 0.85): accepted after 281000 runs with 9 failures
+   5 h, attempt 1 (0.2, 0.9): accepted after 298000 runs with 10 failures
+  hour 6: 0 settings searched, 1 verified, 1195 s
+   8 h, attempt 1 (0.25, 0.75): accepted after 315000 runs with 11 failures
+  10 h, attempt 1 (0.25, 0.75): accepted after 315000 runs with 11 failures
+  hour 16: 0 settings searched, 1 verified, 1258 s
+  hour 1: 0 settings searched, 1 verified, 1284 s
+  hour 5: 0 settings searched, 1 verified, 1307 s
+  hour 8: 0 settings searched, 1 verified, 1333 s
+  hour 10: 0 settings searched, 1 verified, 1362 s
+  19 h, attempt 1 (0.25, 0.8): accepted after 334000 runs with 12 failures
+  11 h, attempt 1 (0.15, 0.75): accepted after 395000 runs with 16 failures
+  hour 19: 0 settings searched, 1 verified, 1424 s
+  hour 11: 0 settings searched, 1 verified, 1435 s
+  14 h, attempt 1 (0.1, 0.75): accepted after 473000 runs with 21 failures
+  hour 14: 0 settings searched, 1 verified, 1480 s
+  13 h, attempt 1 (0.1, 0.75): accepted after 502000 runs with 23 failures
+  hour 13: 0 settings searched, 1 verified, 1480 s
+  12 h, attempt 1 (0.1, 0.75): no decision after 1000000 runs with 70 failures
+  12 h, attempt 2 (0.1, 0.7): above after 721000 runs with 115 failures
+  12 h, attempt 3 (0.15, 0.65): no decision after 1000000 runs with 98 failures
+  hour 12: 0 settings searched, 3 verified, 2122 s
+verification stored, 2194 s
+====================================================================================================
+Schedule of the last attempt at each hour: setting (r, m); attempts; Pr(ENS > 500 MWh), larger loss [95% interval] (uniform rule, local rule); cost
+   0 h  (0.3, 0.8); accepted 94000 runs 0 failures; risk 1.00e-05 [3.2e-06, 2.3e-05] (1.0e-05, 0.0e+00) from 500000 runs; energy cost +4.01% against no action, +0.41% against N-1; units 12, 15, 23; failed cases: one case 0, others 0; round 6 of 6; excess 0.0 MW
+   1 h  (0.25, 0.85); accepted 281000 runs 9 failures; risk 2.60e-05 [1.4e-05, 4.4e-05] (2.6e-05, 0.0e+00) from 500000 runs; energy cost +3.67% against no action, +0.21% against N-1; units 11, 14, 17; failed cases: one case 0, others 0; round 6 of 6; excess 0.0 MW
+   2 h  (0.2, 0.9); accepted 168000 runs 3 failures; risk 1.60e-05 [6.9e-06, 3.2e-05] (1.6e-05, 0.0e+00) from 500000 runs; energy cost +3.14% against no action, +0.46% against N-1; units 10, 12, 14; failed cases: one case 0, others 0; round 7 of 7; excess 0.0 MW
+   3 h  (0.15, 0.9); accepted 228000 runs 6 failures; risk 2.20e-05 [1.1e-05, 3.9e-05] (2.2e-05, 0.0e+00) from 500000 runs; energy cost +2.81% against no action, +0.10% against N-1; units 10, 12, 12; failed cases: one case 0, others 0; round 8 of 8; excess 0.0 MW
+   4 h  (0.1, 0.85); accepted 94000 runs 0 failures; risk 6.00e-06 [1.2e-06, 1.8e-05] (6.0e-06, 0.0e+00) from 500000 runs; energy cost +2.61% against no action, -0.09% against N-1; units 10, 12, 13; failed cases: one case 0, others 0; round 8 of 8; excess 0.0 MW
+   5 h  (0.2, 0.9); accepted 298000 runs 10 failures; risk 2.80e-05 [1.5e-05, 4.7e-05] (2.8e-05, 0.0e+00) from 500000 runs; energy cost +3.14% against no action, +0.46% against N-1; units 10, 12, 14; failed cases: one case 0, others 0; round 7 of 7; excess 0.0 MW
+   6 h  (0.25, 0.8); accepted 264000 runs 8 failures; risk 3.40e-05 [2.0e-05, 5.4e-05] (3.4e-05, 0.0e+00) from 500000 runs; energy cost +3.77% against no action, +0.32% against N-1; units 12, 14, 23; failed cases: one case 0, others 0; round 6 of 6; excess 0.0 MW
+   7 h  (0.3, 0.85); accepted 122000 runs 1 failures; risk 8.00e-06 [2.2e-06, 2.0e-05] (8.0e-06, 0.0e+00) from 500000 runs; energy cost +4.65% against no action, +0.89% against N-1; units 15, 21, 28; failed cases: one case 0, others 0; round 8 of 8; excess 0.0 MW
+   8 h  (0.25, 0.75); accepted 315000 runs 11 failures; risk 4.00e-05 [2.4e-05, 6.2e-05] (4.0e-05, 0.0e+00) from 500000 runs; energy cost +5.47% against no action, +1.14% against N-1; units 16, 23, 33; failed cases: one case 0, others 0; round 8 of 8; excess 17.2 MW
+   9 h  (0.25, 0.75); accepted 147000 runs 2 failures; risk 3.40e-05 [2.0e-05, 5.4e-05] (3.4e-05, 0.0e+00) from 500000 runs; energy cost +5.78% against no action, +1.27% against N-1; units 17, 24, 33; failed cases: one case 1, others 0; round 8 of 25; excess 47.6 MW
+  10 h  (0.25, 0.75); accepted 315000 runs 11 failures; risk 3.40e-05 [2.0e-05, 5.4e-05] (3.4e-05, 0.0e+00) from 500000 runs; energy cost +5.82% against no action, +1.09% against N-1; units 18, 22, 32; failed cases: one case 1, others 0; round 8 of 25; excess 67.6 MW
+  11 h  (0.15, 0.75); accepted 395000 runs 16 failures; risk 4.20e-05 [2.6e-05, 6.4e-05] (4.2e-05, 0.0e+00) from 500000 runs; energy cost +5.38% against no action, +1.06% against N-1; units 18, 21, 28; failed cases: one case 1, others 0; round 8 of 25; excess 71.8 MW
+  12 h  (0.15, 0.65); no decision 1000000 runs 70 failures; above 721000 runs 115 failures; no decision 1000000 runs 98 failures; risk 9.80e-05 [8.0e-05, 1.2e-04] (9.8e-05, 0.0e+00) from 1000000 runs; energy cost +6.22% against no action, +1.98% against N-1; units 16, 20, 32; failed cases: one case 1, others 0; round 25 of 25; excess 88.8 MW
+  13 h  (0.1, 0.75); accepted 502000 runs 23 failures; risk 4.62e-05 [3.0e-05, 6.9e-05] (4.6e-05, 0.0e+00) from 520000 runs; energy cost +5.39% against no action, +1.06% against N-1; units 18, 21, 26; failed cases: one case 1, others 0; round 7 of 25; excess 67.7 MW
+  14 h  (0.1, 0.75); accepted 473000 runs 21 failures; risk 4.60e-05 [2.9e-05, 6.9e-05] (4.6e-05, 0.0e+00) from 500000 runs; energy cost +5.56% against no action, +0.64% against N-1; units 18, 23, 28; failed cases: one case 1, others 0; round 8 of 25; excess 71.9 MW
+  15 h  (0.25, 0.75); accepted 189000 runs 4 failures; risk 2.20e-05 [1.1e-05, 3.9e-05] (2.2e-05, 0.0e+00) from 500000 runs; energy cost +6.01% against no action, +1.27% against N-1; units 18, 25, 34; failed cases: one case 1, others 0; round 25 of 25; excess 86.9 MW
+  16 h  (0.1, 0.75); accepted 264000 runs 8 failures; risk 3.40e-05 [2.0e-05, 5.4e-05] (3.4e-05, 0.0e+00) from 500000 runs; energy cost +5.66% against no action, +1.06% against N-1; units 21, 28, 36; failed cases: one case 1, others 0; round 10 of 25; excess 59.0 MW
+  17 h  (0.2, 0.75); accepted 94000 runs 0 failures; risk 2.00e-06 [5.1e-08, 1.1e-05] (2.0e-06, 0.0e+00) from 500000 runs; energy cost +6.26% against no action, +1.62% against N-1; units 22, 32, 40; failed cases: one case 1, others 0; round 9 of 25; excess 56.1 MW
+  18 h  (0.2, 0.8); accepted 122000 runs 1 failures; risk 8.00e-06 [2.2e-06, 2.0e-05] (8.0e-06, 0.0e+00) from 500000 runs; energy cost +5.76% against no action, +1.19% against N-1; units 23, 33, 38; failed cases: one case 1, others 0; round 25 of 25; excess 53.7 MW
+  19 h  (0.25, 0.8); accepted 334000 runs 12 failures; risk 3.80e-05 [2.3e-05, 5.9e-05] (3.8e-05, 0.0e+00) from 500000 runs; energy cost +5.95% against no action, +1.43% against N-1; units 23, 33, 38; failed cases: one case 1, others 0; round 10 of 25; excess 25.0 MW
+  20 h  (0.3, 0.85); accepted 189000 runs 4 failures; risk 2.20e-05 [1.1e-05, 3.9e-05] (2.2e-05, 0.0e+00) from 500000 runs; energy cost +6.14% against no action, +1.61% against N-1; units 23, 33, 38; failed cases: one case 1, others 0; round 8 of 25; excess 18.5 MW
+  21 h  (0.2, 0.8); accepted 94000 runs 0 failures; risk 1.20e-05 [4.4e-06, 2.6e-05] (1.2e-05, 0.0e+00) from 500000 runs; energy cost +5.80% against no action, +1.21% against N-1; units 23, 33, 40; failed cases: one case 1, others 0; round 25 of 25; excess 53.7 MW
+  22 h  (0.3, 0.8); accepted 122000 runs 1 failures; risk 1.40e-05 [5.6e-06, 2.9e-05] (1.4e-05, 0.0e+00) from 500000 runs; energy cost +5.80% against no action, +1.50% against N-1; units 20, 31, 38; failed cases: one case 0, others 0; round 9 of 9; excess 11.8 MW
+  23 h  (0.3, 0.85); accepted 94000 runs 0 failures; risk 4.00e-06 [4.8e-07, 1.4e-05] (4.0e-06, 0.0e+00) from 500000 runs; energy cost +4.58% against no action, +1.13% against N-1; units 14, 21, 28; failed cases: one case 0, others 0; round 7 of 7; excess 0.0 MW
+----------------------------------------------------------------------------------------------------
+verified at 23 of 24 hours, by attempt [23, 0, 0]; hours without a verified schedule [12]; 26 attempts, 7919000 runs up to their decisions; all runs 14280000, 4.62 core-hours
+AC N-1 criterion: met in full at 11 hours [0, 1, 2, 3, 4, 5, 6, 7, 8, 22, 23], met except for the one case at 13 hours [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21], other failed cases at 0 hours
+  the one case: loading of branch 77-78 by hour 9:1.036 10:1.083 11:1.094 12:1.083 13:1.094 14:1.094 15:1.059 16:1.047 17:1.047 18:1.012 19:1.000 20:1.000 21:1.012
+both requirements: verified and criterion met in full at 11 hours, verified and met in full or except for the one case at 23 hours
+risk of the schedules of the last attempts (500000 to 1000000 runs an hour)
+  larger loss: estimate above 0.0001 at 0 hours, whole 95% interval above it at 0, whole interval below it at 23; largest 9.80e-05 [7.96e-05, 1.19e-04] at 12 h, smallest 2.00e-06 [5.06e-08, 1.11e-05] at 17 h; mean 2.69e-05; upper ends at most 1.19e-04
+  uniform rule: estimate above 0.0001 at 0 hours, whole 95% interval above it at 0, whole interval below it at 23; largest 9.80e-05 [7.96e-05, 1.19e-04] at 12 h, smallest 2.00e-06 [5.06e-08, 1.11e-05] at 17 h; mean 2.69e-05; upper ends at most 1.19e-04
+  local rule: estimate above 0.0001 at 0 hours, whole 95% interval above it at 0, whole interval below it at 24; largest 0.00e+00 [0.00e+00, 7.38e-06] at 0 h, smallest 0.00e+00 [0.00e+00, 7.38e-06] at 0 h; mean 0.00e+00; upper ends at most 7.38e-06
+  failures by initiating outages: 2: 339 of 373 (90.9% [87.5, 93.6]), 1: 28 of 373 (7.5% [5.0, 10.7]), 0: 6 of 373 (1.6% [0.6, 3.5])
+----------------------------------------------------------------------------------------------------
+Cost over the day; hours without a verified schedule enter with their last attempt
+against schedule without action (2,602,463 $, 398 unit-hours, 17 start-ups within the day)
+  verified actions: energy cost 2,644,394 $, +1.611% (at one hour +0.21% at 3 h to +2.55% at 17 h); unit-hours 566, added 168; start-ups 37, added 20; added cost with 250 $ for each added unit-hour +3.225%, with 1,000 $ for each added start-up +2.380%, with both +3.994%
+  AC N-1 secure: energy cost 2,708,561 $, +4.077% (at one hour +2.67% at 2 h to +4.89% at 14 h); unit-hours 535, added 137; start-ups 27, added 10; added cost with 250 $ for each added unit-hour +5.393%, with 1,000 $ for each added start-up +4.461%, with both +5.777%
+  both requirements: energy cost 2,736,523 $, +5.151% (at one hour +2.61% at 4 h to +6.26% at 17 h); unit-hours 686, added 288; start-ups 57, added 40; added cost with 250 $ for each added unit-hour +7.918%, with 1,000 $ for each added start-up +6.688%, with both +9.455%
+against AC N-1 secure (2,708,561 $, 535 unit-hours, 27 start-ups within the day)
+  schedule without action: energy cost 2,602,463 $, -3.917% (at one hour -4.66% at 14 h to -2.60% at 2 h); unit-hours 398, added -137; start-ups 17, added -10; added cost with 250 $ for each added unit-hour -5.182%, with 1,000 $ for each added start-up -4.286%, with both -5.551%
+  verified actions: energy cost 2,644,394 $, -2.369% (at one hour -2.80% at 14 h to -1.93% at 17 h); unit-hours 566, added 31; start-ups 37, added 10; added cost with 250 $ for each added unit-hour -2.083%, with 1,000 $ for each added start-up -2.000%, with both -1.714%
+  both requirements: energy cost 2,736,523 $, +1.032% (at one hour -0.09% at 4 h to +1.98% at 12 h); unit-hours 686, added 151; start-ups 57, added 30; added cost with 250 $ for each added unit-hour +2.426%, with 1,000 $ for each added start-up +2.140%, with both +3.534%
+Energy cost over the 23 hours with a verified schedule: schedule without action 2,504,053 $, verified actions 2,544,272 $, AC N-1 secure 2,606,062 $, both requirements 2,631,993 $
+elapsed 2195 s
+(Note added after the run: in the lines that start with "hour", the number before the word "verified" counts the attempts, whether accepted or not. At 12 h, no attempt was accepted.)

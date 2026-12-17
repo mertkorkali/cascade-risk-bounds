@@ -1,0 +1,381 @@
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage screen
+day 3: load 2376 to 4242 MW; largest base-case loading 0.541; 12 screened hours [1, 4, 5, 6, 9, 12, 13, 14, 16, 18, 22, 23]; used by hours 0 to 23: [6, 1, 5, 4, 4, 5, 6, 23, 9, 9, 14, 13, 12, 13, 14, 9, 16, 18, 18, 18, 18, 18, 22, 23]; largest base-case flow difference 0.139 of a rating
+day 3: screens stored (26 s)
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage ref
+day 3: load 2376 to 4242 MW; largest base-case loading 0.541; 12 screened hours [1, 4, 5, 6, 9, 12, 13, 14, 16, 18, 22, 23]; used by hours 0 to 23: [6, 1, 5, 4, 4, 5, 6, 23, 9, 9, 14, 13, 12, 13, 14, 9, 16, 18, 18, 18, 18, 18, 22, 23]; largest base-case flow difference 0.139 of a rating
+  reference: day 3, hour 0 stored, 87 s
+  reference: day 3, hour 1 stored, 176 s
+  reference: day 3, hour 2 stored, 246 s
+  reference: day 3, hour 3 stored, 371 s
+  reference: day 3, hour 4 stored, 483 s
+  reference: day 3, hour 5 stored, 617 s
+  reference: day 3, hour 6 stored, 805 s
+  reference: day 3, hour 7 stored, 942 s
+  reference: day 3, hour 8 stored, 1022 s
+  reference: day 3, hour 9 stored, 1143 s
+  reference: day 3, hour 10 stored, 1281 s
+  reference: day 3, hour 11 stored, 1407 s
+  reference: day 3, hour 12 stored, 1531 s
+  reference: day 3, hour 13 stored, 1645 s
+  reference: day 3, hour 14 stored, 1762 s
+  reference: day 3, hour 15 stored, 1882 s
+  reference: day 3, hour 16 stored, 1996 s
+  reference: day 3, hour 17 stored, 2110 s
+  reference: day 3, hour 18 stored, 2296 s
+  reference: day 3, hour 19 stored, 2402 s
+  reference: day 3, hour 20 stored, 2499 s
+  reference: day 3, hour 21 stored, 2608 s
+  reference: day 3, hour 22 stored, 2699 s
+  reference: day 3, hour 23 stored, 2777 s
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage time
+day 3: load 2376 to 4242 MW; largest base-case loading 0.541; 12 screened hours [1, 4, 5, 6, 9, 12, 13, 14, 16, 18, 22, 23]; used by hours 0 to 23: [6, 1, 5, 4, 4, 5, 6, 23, 9, 9, 14, 13, 12, 13, 14, 9, 16, 18, 18, 18, 18, 18, 22, 23]; largest base-case flow difference 0.139 of a rating
+  day 3: run times stored, 344 s; load average 22.3
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage reps
+day 3: load 2376 to 4242 MW; largest base-case loading 0.541; 12 screened hours [1, 4, 5, 6, 9, 12, 13, 14, 16, 18, 22, 23]; used by hours 0 to 23: [6, 1, 5, 4, 4, 5, 6, 23, 9, 9, 14, 13, 12, 13, 14, 9, 16, 18, 18, 18, 18, 18, 22, 23]; largest base-case flow difference 0.139 of a rating
+  day 3: 2400 repetitions, 325 s
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage joint
+day 3: load 2376 to 4242 MW; largest base-case loading 0.541; 12 screened hours [1, 4, 5, 6, 9, 12, 13, 14, 16, 18, 22, 23]; used by hours 0 to 23: [6, 1, 5, 4, 4, 5, 6, 23, 9, 9, 14, 13, 12, 13, 14, 9, 16, 18, 18, 18, 18, 18, 22, 23]; largest base-case flow difference 0.139 of a rating
+  joint test, day 3, declared: 87 s
+  joint test, day 3, v halved: 73 s
+  joint test, day 3, chi ten times smaller: 91 s
+  joint test, day 3, half the pilot's v, no inflation, no chi term: 19 s
+  joint test, day 3, one fifth of the pilot's v, no inflation, no chi term: 8 s
+  joint test, day 3, rest holds 1% of the risk, chi declared 0.0001: 65 s
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage screen
+day 1: load 2545 to 4242 MW; largest base-case loading 0.400; 14 screened hours [0, 4, 5, 6, 8, 9, 12, 13, 14, 16, 18, 21, 22, 23]; used by hours 0 to 23: [0, 5, 4, 4, 4, 5, 6, 8, 8, 9, 14, 13, 12, 13, 14, 8, 16, 21, 18, 18, 18, 21, 22, 23]; largest base-case flow difference 0.118 of a rating
+day 1: screens stored (26 s)
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage ref
+day 1: load 2545 to 4242 MW; largest base-case loading 0.400; 14 screened hours [0, 4, 5, 6, 8, 9, 12, 13, 14, 16, 18, 21, 22, 23]; used by hours 0 to 23: [0, 5, 4, 4, 4, 5, 6, 8, 8, 9, 14, 13, 12, 13, 14, 8, 16, 21, 18, 18, 18, 21, 22, 23]; largest base-case flow difference 0.118 of a rating
+  reference: day 1, hour 0 stored, 49 s
+  reference: day 1, hour 1 stored, 113 s
+  reference: day 1, hour 2 stored, 185 s
+  reference: day 1, hour 3 stored, 257 s
+  reference: day 1, hour 4 stored, 327 s
+  reference: day 1, hour 5 stored, 334 s
+  reference: day 1, hour 6 stored, 413 s
+  reference: day 1, hour 7 stored, 498 s
+  reference: day 1, hour 8 stored, 583 s
+  reference: day 1, hour 9 stored, 670 s
+  reference: day 1, hour 10 stored, 751 s
+  reference: day 1, hour 11 stored, 775 s
+  reference: day 1, hour 12 stored, 850 s
+  reference: day 1, hour 13 stored, 938 s
+  reference: day 1, hour 14 stored, 1021 s
+  reference: day 1, hour 15 stored, 1106 s
+  reference: day 1, hour 16 stored, 1197 s
+  reference: day 1, hour 17 stored, 1263 s
+  reference: day 1, hour 18 stored, 1389 s
+  reference: day 1, hour 19 stored, 1508 s
+  reference: day 1, hour 20 stored, 1595 s
+  reference: day 1, hour 21 stored, 1673 s
+  reference: day 1, hour 22 stored, 1731 s
+  reference: day 1, hour 23 stored, 1759 s
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage reps
+day 1: load 2545 to 4242 MW; largest base-case loading 0.400; 14 screened hours [0, 4, 5, 6, 8, 9, 12, 13, 14, 16, 18, 21, 22, 23]; used by hours 0 to 23: [0, 5, 4, 4, 4, 5, 6, 8, 8, 9, 14, 13, 12, 13, 14, 8, 16, 21, 18, 18, 18, 21, 22, 23]; largest base-case flow difference 0.118 of a rating
+  day 1: 2400 repetitions, 450 s
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage joint
+day 1: load 2545 to 4242 MW; largest base-case loading 0.400; 14 screened hours [0, 4, 5, 6, 8, 9, 12, 13, 14, 16, 18, 21, 22, 23]; used by hours 0 to 23: [0, 5, 4, 4, 4, 5, 6, 8, 8, 9, 14, 13, 12, 13, 14, 8, 16, 21, 18, 18, 18, 21, 22, 23]; largest base-case flow difference 0.118 of a rating
+  joint test, day 1, declared: 58 s
+  joint test, day 1, v halved: 46 s
+  joint test, day 1, chi ten times smaller: 48 s
+  joint test, day 1, half the pilot's v, no inflation, no chi term: 13 s
+  joint test, day 1, one fifth of the pilot's v, no inflation, no chi term: 6 s
+  joint test, day 1, rest holds 1% of the risk, chi declared 0.0001: 50 s
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage screen
+day 2: load 2503 to 4242 MW; largest base-case loading 0.461; 12 screened hours [0, 4, 5, 9, 11, 15, 18, 19, 20, 21, 22, 23]; used by hours 0 to 23: [0, 23, 5, 4, 4, 5, 22, 21, 20, 9, 15, 11, 11, 11, 11, 15, 19, 18, 18, 19, 20, 21, 22, 23]; largest base-case flow difference 0.125 of a rating
+day 2: screens stored (42 s)
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage ref
+day 2: load 2503 to 4242 MW; largest base-case loading 0.461; 12 screened hours [0, 4, 5, 9, 11, 15, 18, 19, 20, 21, 22, 23]; used by hours 0 to 23: [0, 23, 5, 4, 4, 5, 22, 21, 20, 9, 15, 11, 11, 11, 11, 15, 19, 18, 18, 19, 20, 21, 22, 23]; largest base-case flow difference 0.125 of a rating
+  reference: day 2, hour 0 stored, 72 s
+  reference: day 2, hour 1 stored, 135 s
+  reference: day 2, hour 2 stored, 201 s
+  reference: day 2, hour 3 stored, 293 s
+  reference: day 2, hour 4 stored, 364 s
+  reference: day 2, hour 5 stored, 374 s
+  reference: day 2, hour 6 stored, 469 s
+  reference: day 2, hour 7 stored, 595 s
+  reference: day 2, hour 8 stored, 742 s
+  reference: day 2, hour 9 stored, 878 s
+  reference: day 2, hour 10 stored, 1001 s
+  reference: day 2, hour 11 stored, 1035 s
+  reference: day 2, hour 12 stored, 1111 s
+  reference: day 2, hour 13 stored, 1190 s
+  reference: day 2, hour 14 stored, 1277 s
+  reference: day 2, hour 15 stored, 1363 s
+  reference: day 2, hour 16 stored, 1457 s
+  reference: day 2, hour 17 stored, 1505 s
+  reference: day 2, hour 18 stored, 1598 s
+  reference: day 2, hour 19 stored, 1685 s
+  reference: day 2, hour 20 stored, 1772 s
+  reference: day 2, hour 21 stored, 1846 s
+  reference: day 2, hour 22 stored, 1914 s
+  reference: day 2, hour 23 stored, 1926 s
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage reps
+day 2: load 2503 to 4242 MW; largest base-case loading 0.461; 12 screened hours [0, 4, 5, 9, 11, 15, 18, 19, 20, 21, 22, 23]; used by hours 0 to 23: [0, 23, 5, 4, 4, 5, 22, 21, 20, 9, 15, 11, 11, 11, 11, 15, 19, 18, 18, 19, 20, 21, 22, 23]; largest base-case flow difference 0.125 of a rating
+  day 2: 2400 repetitions, 376 s
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage joint
+day 2: load 2503 to 4242 MW; largest base-case loading 0.461; 12 screened hours [0, 4, 5, 9, 11, 15, 18, 19, 20, 21, 22, 23]; used by hours 0 to 23: [0, 23, 5, 4, 4, 5, 22, 21, 20, 9, 15, 11, 11, 11, 11, 15, 19, 18, 18, 19, 20, 21, 22, 23]; largest base-case flow difference 0.125 of a rating
+  joint test, day 2, declared: 97 s
+  joint test, day 2, v halved: 64 s
+  joint test, day 2, chi ten times smaller: 72 s
+  joint test, day 2, half the pilot's v, no inflation, no chi term: 17 s
+  joint test, day 2, one fifth of the pilot's v, no inflation, no chi term: 6 s
+  joint test, day 2, rest holds 1% of the risk, chi declared 0.0001: 72 s
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage time
+day 3: load 2376 to 4242 MW; largest base-case loading 0.541; 12 screened hours [1, 4, 5, 6, 9, 12, 13, 14, 16, 18, 22, 23]; used by hours 0 to 23: [6, 1, 5, 4, 4, 5, 6, 23, 9, 9, 14, 13, 12, 13, 14, 9, 16, 18, 18, 18, 18, 18, 22, 23]; largest base-case flow difference 0.139 of a rating
+  day 3: run times stored, 589 s; load average 4.4
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage time
+day 2: load 2503 to 4242 MW; largest base-case loading 0.461; 12 screened hours [0, 4, 5, 9, 11, 15, 18, 19, 20, 21, 22, 23]; used by hours 0 to 23: [0, 23, 5, 4, 4, 5, 22, 21, 20, 9, 15, 11, 11, 11, 11, 15, 19, 18, 18, 19, 20, 21, 22, 23]; largest base-case flow difference 0.125 of a rating
+day 1: load 2545 to 4242 MW; largest base-case loading 0.400; 14 screened hours [0, 4, 5, 6, 8, 9, 12, 13, 14, 16, 18, 21, 22, 23]; used by hours 0 to 23: [0, 5, 4, 4, 4, 5, 6, 8, 8, 9, 14, 13, 12, 13, 14, 8, 16, 21, 18, 18, 18, 21, 22, 23]; largest base-case flow difference 0.118 of a rating
+multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+====================================================================================================
+Stratified estimation over full days, design set in advance; stage tables
+day 3: load 2376 to 4242 MW; largest base-case loading 0.541; 12 screened hours [1, 4, 5, 6, 9, 12, 13, 14, 16, 18, 22, 23]; used by hours 0 to 23: [6, 1, 5, 4, 4, 5, 6, 23, 9, 9, 14, 13, 12, 13, 14, 9, 16, 18, 18, 18, 18, 18, 22, 23]; largest base-case flow difference 0.139 of a rating
+day 2: load 2503 to 4242 MW; largest base-case loading 0.461; 12 screened hours [0, 4, 5, 9, 11, 15, 18, 19, 20, 21, 22, 23]; used by hours 0 to 23: [0, 23, 5, 4, 4, 5, 22, 21, 20, 9, 15, 11, 11, 11, 11, 15, 19, 18, 18, 19, 20, 21, 22, 23]; largest base-case flow difference 0.125 of a rating
+day 1: load 2545 to 4242 MW; largest base-case loading 0.400; 14 screened hours [0, 4, 5, 6, 8, 9, 12, 13, 14, 16, 18, 21, 22, 23]; used by hours 0 to 23: [0, 5, 4, 4, 4, 5, 6, 8, 8, 9, 14, 13, 12, 13, 14, 8, 16, 21, 18, 18, 18, 21, 22, 23]; largest base-case flow difference 0.118 of a rating
+====================================================================================================
+DAY 3 (not used in the design; the test day)
+1. Direct reference: 2e+07 runs at each hour; 18.4 core-hours on a busy machine; capped runs 0
+   time of one run in ms, processor time of one process, mean over the hours (largest ratio of wall-clock to processor time): direct 0.0380 (1.01); pilot and main 0.6244 (1.00); candidates 1.7593 (1.00); screens 0.6088 (1.01)
+   hour, risk at 500, 750, ..., 2,500 MWh, threshold nearest to a risk of 1e-4, solutions for each run
+    0  1.38e-03 1.00e-04 1.76e-05 2.50e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  750  1.051
+    1  1.75e-04 4.93e-05 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  500  1.054
+    2  1.18e-02 8.01e-03 4.18e-04 8.59e-05 1.15e-06 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1250  1.076
+    3  9.79e-03 6.96e-03 1.52e-04 1.76e-05 7.50e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.070
+    4  9.80e-03 6.97e-03 1.57e-04 1.76e-05 5.50e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.070
+    5  1.18e-02 8.03e-03 4.11e-04 8.56e-05 9.00e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1250  1.076
+    6  9.48e-04 9.23e-05 1.01e-05 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  750  1.050
+    7  4.05e-03 1.78e-04 5.42e-05 1.09e-05 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  750  1.077
+    8  4.60e-03 1.90e-03 1.06e-04 7.00e-06 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.101
+    9  5.57e-03 1.48e-03 2.07e-04 1.94e-05 4.50e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.099
+   10  1.33e-02 3.23e-03 3.78e-04 7.07e-05 3.34e-05 1.50e-06 0.00e+00 0.00e+00 0.00e+00  1250  1.127
+   11  1.14e-02 1.84e-03 2.62e-04 7.38e-05 2.57e-05 2.05e-06 0.00e+00 0.00e+00 0.00e+00  1250  1.122
+   12  9.25e-03 3.08e-03 3.03e-04 8.69e-05 1.52e-05 6.00e-07 5.00e-08 0.00e+00 0.00e+00  1250  1.106
+   13  1.15e-02 1.84e-03 2.70e-04 7.96e-05 2.74e-05 2.30e-06 0.00e+00 0.00e+00 0.00e+00  1250  1.122
+   14  1.40e-02 4.16e-03 4.99e-04 8.48e-05 4.21e-05 4.40e-06 5.00e-08 0.00e+00 0.00e+00  1250  1.140
+   15  6.43e-03 1.30e-03 2.20e-04 2.53e-05 2.50e-07 5.00e-08 0.00e+00 0.00e+00 0.00e+00  1000  1.120
+   16  4.89e-03 2.70e-03 1.66e-04 2.17e-05 5.00e-08 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.121
+   17  5.06e-03 2.24e-03 2.72e-04 7.13e-05 1.45e-05 2.50e-06 0.00e+00 0.00e+00 0.00e+00  1250  1.145
+   18  5.22e-03 3.27e-03 2.66e-04 6.08e-05 1.17e-05 8.50e-07 0.00e+00 0.00e+00 0.00e+00  1250  1.144
+   19  5.03e-03 3.45e-03 2.53e-04 5.60e-05 7.35e-06 2.00e-07 0.00e+00 0.00e+00 0.00e+00  1250  1.143
+   20  5.04e-03 3.45e-03 2.41e-04 5.47e-05 7.20e-06 4.00e-07 0.00e+00 0.00e+00 0.00e+00  1250  1.143
+   21  5.47e-03 3.21e-03 2.71e-04 6.15e-05 1.47e-05 1.90e-06 0.00e+00 0.00e+00 0.00e+00  1250  1.146
+   22  6.22e-03 2.46e-03 1.31e-04 1.26e-05 2.00e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.136
+   23  3.50e-03 1.60e-04 3.98e-05 2.75e-06 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  750  1.073
+2. Repetitions: 2400 in all; costs for a 10% CoV
+   hour  0,   750 MWh: risk 1.002e-04; estimates differ by -0.7% +/- 4.6%; runs 1566 + 400 + 2149 (implied 2748) against 9.974e+05; gain in runs 77.9 (implied 74.4), in solutions 43.7, in time 3.6; watch 0.0000 (2043 families); missed 0 of 2005 (at most 0.00149) <- rule
+   hour  1,   500 MWh: risk 1.752e-04; estimates differ by +0.8% +/- 3.6%; runs 799 + 400 + 2228 (implied 1642) against 5.708e+05; gain in runs 47.1 (implied 49.5), in solutions 28.5, in time 2.3; watch 0.0006 (1365 families); missed 0 of 3503 (at most 0.00085) <- rule
+   hour  2,  1250 MWh: risk 8.590e-05; estimates differ by -2.3% +/- 5.2%; runs 1910 + 400 + 4674 (implied 4274) against 1.164e+06; gain in runs 74.2 (implied 76.2), in solutions 36.6, in time 3.3; watch 0.0000 (1740 families); missed 0 of 1718 (at most 0.00174) <- rule
+   hour  3,  1000 MWh: risk 1.520e-04; estimates differ by +0.2% +/- 4.0%; runs 1966 + 400 + 3114 (implied 3294) against 6.580e+05; gain in runs 46.4 (implied 45.8), in solutions 23.7, in time 2.0; watch 0.0000 (2151 families); missed 0 of 3039 (at most 0.00099) <- rule
+   hour  4,  1000 MWh: risk 1.574e-04; estimates differ by -2.8% +/- 3.9%; runs 983 + 400 + 3185 (implied 3267) against 6.354e+05; gain in runs 47.9 (implied 47.6), in solutions 26.0, in time 2.3; watch 0.0000 (2151 families); missed 0 of 3147 (at most 0.00095) <- rule
+   hour  5,  1250 MWh: risk 8.555e-05; estimates differ by -0.2% +/- 5.2%; runs 955 + 400 + 4464 (implied 4273) against 1.169e+06; gain in runs 80.5 (implied 81.6), in solutions 41.9, in time 4.0; watch 0.0000 (1740 families); missed 0 of 1711 (at most 0.00175) <- rule
+   hour  6,   750 MWh: risk 9.230e-05; estimates differ by +1.5% +/- 5.0%; runs 783 + 400 + 3795 (implied 3659) against 1.083e+06; gain in runs 79.2 (implied 80.0), in solutions 45.5, in time 3.9; watch 0.0000 (2043 families); missed 0 of 1846 (at most 0.00162) <- rule
+   hour  7,   750 MWh: risk 1.779e-04; estimates differ by -0.4% +/- 4.0%; runs 2686 + 400 + 5649 (implied 5885) against 5.620e+05; gain in runs 32.2 (implied 31.8), in solutions 16.2, in time 1.5; watch 0.0034 (2528 families); missed 0 of 3558 (at most 0.00084) <- rule
+   hour  8,  1000 MWh: risk 1.059e-04; estimates differ by -2.2% +/- 7.6%; runs 1742 + 400 + 43375 (implied 43938) against 9.442e+05; gain in runs 17.4 (implied 17.2), in solutions 7.4, in time 1.0; watch 0.1327 (4140 families); missed 0 of 2118 (at most 0.00141) <- rule
+   hour  9,  1000 MWh: risk 2.065e-04; estimates differ by +0.2% +/- 4.4%; runs 883 + 400 + 10460 (implied 11554) against 4.842e+05; gain in runs 23.7 (implied 22.5), in solutions 12.5, in time 1.4; watch 0.0419 (3935 families); missed 0 of 4130 (at most 0.00073) <- rule
+   hour 10,  1250 MWh: risk 7.070e-05; estimates differ by -1.0% +/- 7.1%; runs 4058 + 400 + 24561 (implied 30363) against 1.414e+06; gain in runs 37.5 (implied 32.5), in solutions 18.4, in time 2.2; watch 0.0000 (2513 families); missed 0 of 1414 (at most 0.00212) <- rule
+   hour 11,  1250 MWh: risk 7.380e-05; estimates differ by +4.6% +/- 7.2%; runs 2990 + 400 + 24414 (implied 27587) against 1.355e+06; gain in runs 37.1 (implied 34.2), in solutions 17.1, in time 2.1; watch 0.0034 (2534 families); missed 0 of 1476 (at most 0.00203) <- rule
+   hour 12,  1250 MWh: risk 8.690e-05; estimates differ by +3.8% +/- 5.8%; runs 1504 + 400 + 11125 (implied 11418) against 1.151e+06; gain in runs 53.0 (implied 52.3), in solutions 27.5, in time 3.1; watch 0.0012 (2479 families); missed 0 of 1738 (at most 0.00172) <- rule
+   hour 13,  1250 MWh: risk 7.965e-05; estimates differ by -1.5% +/- 6.9%; runs 1495 + 400 + 25287 (implied 27120) against 1.255e+06; gain in runs 35.0 (implied 33.3), in solutions 16.5, in time 2.1; watch 0.0050 (2534 families); missed 0 of 1593 (at most 0.00188) <- rule
+   hour 14,  1250 MWh: risk 8.480e-05; estimates differ by -4.6% +/- 6.3%; runs 2030 + 400 + 20023 (implied 25564) against 1.179e+06; gain in runs 37.9 (implied 32.1), in solutions 18.8, in time 2.4; watch 0.0029 (2506 families); missed 0 of 1696 (at most 0.00176) <- rule
+   hour 15,  1000 MWh: risk 2.202e-04; estimates differ by -0.7% +/- 5.1%; runs 1772 + 400 + 18542 (implied 19243) against 4.540e+05; gain in runs 15.4 (implied 15.1), in solutions 6.9, in time 0.9; watch 0.1256 (3953 families); missed 0 of 4404 (at most 0.00068) <- rule
+   hour 16,  1000 MWh: risk 1.661e-04; estimates differ by +3.6% +/- 3.9%; runs 878 + 400 + 3586 (implied 4380) against 6.019e+05; gain in runs 44.4 (implied 41.9), in solutions 24.2, in time 2.3; watch 0.0003 (4339 families); missed 0 of 3322 (at most 0.00090) <- rule
+   hour 17,  1250 MWh: risk 7.130e-05; estimates differ by +1.0% +/- 6.6%; runs 2638 + 400 + 17592 (implied 13902) against 1.402e+06; gain in runs 47.8 (implied 54.7), in solutions 22.4, in time 2.5; watch 0.0007 (3885 families); missed 0 of 1426 (at most 0.00210) <- rule
+   hour 18,  1250 MWh: risk 6.080e-05; estimates differ by -3.5% +/- 6.8%; runs 1312 + 400 + 15638 (implied 15107) against 1.645e+06; gain in runs 63.1 (implied 64.5), in solutions 30.7, in time 3.5; watch 0.0000 (3883 families); missed 0 of 1216 (at most 0.00246) <- rule
+   hour 19,  1250 MWh: risk 5.600e-05; estimates differ by -0.3% +/- 7.0%; runs 2622 + 400 + 15129 (implied 11592) against 1.786e+06; gain in runs 66.5 (implied 76.6), in solutions 29.5, in time 3.4; watch 0.0063 (4082 families); missed 0 of 1120 (at most 0.00267) <- rule
+   hour 20,  1250 MWh: risk 5.470e-05; estimates differ by +3.2% +/- 6.6%; runs 2622 + 400 + 8053 (implied 12984) against 1.828e+06; gain in runs 92.5 (implied 74.0), in solutions 43.9, in time 4.5; watch 0.0091 (4082 families); missed 0 of 1094 (at most 0.00273) <- rule
+   hour 21,  1250 MWh: risk 6.145e-05; estimates differ by +4.6% +/- 6.4%; runs 2624 + 400 + 9831 (implied 14468) against 1.627e+06; gain in runs 75.5 (implied 62.1), in solutions 36.7, in time 3.9; watch 0.0000 (3883 families); missed 0 of 1229 (at most 0.00243) <- rule
+   hour 22,  1000 MWh: risk 1.307e-04; estimates differ by +1.4% +/- 4.8%; runs 1536 + 400 + 8589 (implied 9727) against 7.653e+05; gain in runs 39.8 (implied 37.6), in solutions 20.6, in time 2.1; watch 0.0000 (3022 families); missed 0 of 2613 (at most 0.00115) <- rule
+   hour 23,   750 MWh: risk 1.602e-04; estimates differ by -3.7% +/- 4.3%; runs 1340 + 400 + 7517 (implied 7331) against 6.239e+05; gain in runs 34.8 (implied 35.1), in solutions 19.0, in time 1.8; watch 0.0019 (2037 families); missed 0 of 3205 (at most 0.00093) <- rule
+   agreement with the reference over 24 cells: mean standardized difference +0.01, sum of squares 19.9 (p = 0.705)
+3. The day as a whole
+   threshold nearest to a risk of 1e-4 at each hour (summary rule): 24 hours, risks 5.47e-05 to 2.20e-04; direct 2.536e+07 runs; implied 5.773e+05, gain 43.9 (own screens 34.8), by hour 15.1 to 81.6; missed 0 of 54321 (share at most 0.000055)
+      measured over the repetitions: stratified 5.550e+05 runs (shared screens 208704, other screens 43694, pilots 9600, main 292980); gain in runs 45.7 [44.0, 47.9], 44.6 with the miss share at its upper limit, by hour 15.4 to 92.5 (median 46.8); in power-flow solutions 22.2, by hour 6.9 to 45.5; in processor time 2.5; against direct sampling that skips runs without an outage 22.8 in runs and 12.2 in solutions; solutions for each main run 2.77
+      implied costs in power-flow solutions: direct 2.820e+07, stratified 1.328e+06 (measured 1.269e+06), gain 21.2; implied gains against direct sampling that skips runs without an outage 22.0 in runs and 11.7 in solutions
+   1000 MWh, hours with a risk of at least 1e-5: 23 hours, risks 1.01e-05 to 4.99e-04; direct 2.836e+07 runs; implied 4.997e+05, gain 56.8 (own screens 44.1), by hour 11.9 to 192.3; missed 0 of 102117 (share at most 0.000029)
+   1250 MWh, hours with a risk of at least 1e-5: 19 hours, risks 1.09e-05 to 8.69e-05; direct 5.921e+07 runs; implied 1.144e+06, gain 51.8 (own screens 47.8), by hour 14.9 to 276.9; missed 0 of 19930 (share at most 0.000150)
+   1500 MWh, hours with a risk of at least 1e-5: 8 hours, risks 1.17e-05 to 4.21e-05; direct 4.177e+07 runs; implied 6.722e+05, gain 62.1 (own screens 69.5), by hour 58.8 to 94.2; missed 0 of 3692 (share at most 0.000811)
+4. Joint test of 24 hourly bounds (each at level 0.025/24; thresholds of the summary rule)
+   declared: days with at least one risk above its bound 0 of 2000 (0.00%, 95% [0.00, 0.18]%; nominal 2.5%); days with all 24 bounds stated and correct 100.00%; single hours 0.0000% (nominal 0.104%), largest at one hour 0.00%
+      sets emptied 0.000%, days with an emptied set 0.00%; no stop by 12000 repetitions 0.00%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 3.127e+06, 5th to 95th percentile 2.709e+06 to 3.707e+06; mean ratio of bound to risk 1.239; direct sampling with exact bounds of the same mean ratio at every hour: 4.998e+07 runs (16.0 times as many), 2.499e+07 if runs without an outage are skipped (8.0 times)
+   v halved: days with at least one risk above its bound 5 of 2000 (0.25%, 95% [0.08, 0.58]%; nominal 2.5%); days with all 24 bounds stated and correct 99.75%; single hours 0.0104% (nominal 0.104%), largest at one hour 0.15%
+      sets emptied 0.000%, days with an emptied set 0.00%; no stop by 12000 repetitions 0.00%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 2.244e+06, 5th to 95th percentile 2.033e+06 to 2.537e+06; mean ratio of bound to risk 1.233; direct sampling with exact bounds of the same mean ratio at every hour: 5.250e+07 runs (23.4 times as many), 2.625e+07 if runs without an outage are skipped (11.7 times)
+   chi ten times smaller: days with at least one risk above its bound 18 of 2000 (0.90%, 95% [0.53, 1.42]%; nominal 2.5%); days with all 24 bounds stated and correct 99.10%; single hours 0.0375% (nominal 0.104%), largest at one hour 0.55%
+      sets emptied 0.000%, days with an emptied set 0.00%; no stop by 12000 repetitions 0.00%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 2.252e+06, 5th to 95th percentile 1.826e+06 to 2.794e+06; mean ratio of bound to risk 1.244; direct sampling with exact bounds of the same mean ratio at every hour: 4.849e+07 runs (21.5 times as many), 2.424e+07 if runs without an outage are skipped (10.8 times)
+   half the pilot's v, no inflation, no chi term: days with at least one risk above its bound 526 of 2000 (26.30%, 95% [24.38, 28.29]%; nominal 2.5%); days with all 24 bounds stated and correct 73.00%; single hours 1.2583% (nominal 0.104%), largest at one hour 10.65%
+      sets emptied 0.035%, days with an emptied set 0.85%; no stop by 12000 repetitions 0.00%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 7.776e+05, 5th to 95th percentile 6.587e+05 to 9.377e+05; mean ratio of bound to risk 1.247; direct sampling with exact bounds of the same mean ratio at every hour: 4.862e+07 runs (62.5 times as many), 2.431e+07 if runs without an outage are skipped (31.3 times)
+   one fifth of the pilot's v, no inflation, no chi term: days with at least one risk above its bound 1543 of 2000 (77.15%, 95% [75.25, 78.97]%; nominal 2.5%); days with all 24 bounds stated and correct 18.70%; single hours 5.8979% (nominal 0.104%), largest at one hour 23.50%
+      sets emptied 0.706%, days with an emptied set 15.80%; no stop by 12000 repetitions 0.00%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 5.128e+05, 5th to 95th percentile 4.703e+05 to 5.773e+05; mean ratio of bound to risk 1.227; direct sampling with exact bounds of the same mean ratio at every hour: 5.876e+07 runs (114.6 times as many), 2.938e+07 if runs without an outage are skipped (57.3 times)
+   rest holds 1% of the risk, chi declared 0.0001: days with at least one risk above its bound 33 of 2000 (1.65%, 95% [1.14, 2.31]%; nominal 2.5%); days with all 24 bounds stated and correct 98.25%; single hours 0.0687% (nominal 0.104%), largest at one hour 1.20%
+      sets emptied 0.004%, days with an emptied set 0.10%; no stop by 12000 repetitions 0.01%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 2.258e+06, 5th to 95th percentile 1.839e+06 to 2.846e+06; mean ratio of bound to risk 1.233; direct sampling with exact bounds of the same mean ratio at every hour: 5.238e+07 runs (23.2 times as many), 2.619e+07 if runs without an outage are skipped (11.6 times)
+====================================================================================================
+DAY 2 (used in the design; new random numbers)
+1. Direct reference: 1e+07 runs at each hour; 12.7 core-hours on a busy machine; capped runs 0
+   hour, risk at 500, 750, ..., 2,500 MWh, threshold nearest to a risk of 1e-4, solutions for each run
+    0  4.91e-03 1.61e-04 6.64e-05 1.70e-06 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.069
+    1  5.85e-04 8.36e-05 5.20e-06 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  750  1.048
+    2  1.87e-04 5.28e-05 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  500  1.054
+    3  1.21e-02 8.11e-03 1.13e-03 1.09e-04 1.90e-06 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1250  1.079
+    4  1.21e-02 8.09e-03 1.12e-03 1.17e-04 1.10e-06 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1250  1.079
+    5  1.77e-04 4.49e-05 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  500  1.054
+    6  4.37e-03 3.10e-04 4.96e-05 1.20e-05 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.078
+    7  4.77e-03 6.25e-04 6.72e-05 2.50e-06 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.127
+    8  4.75e-03 2.53e-03 2.39e-04 5.79e-05 3.70e-06 4.00e-07 0.00e+00 0.00e+00 0.00e+00  1250  1.140
+    9  5.53e-03 3.04e-03 2.48e-04 3.38e-05 3.00e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.136
+   10  4.90e-03 2.12e-03 1.58e-04 1.75e-05 2.00e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.121
+   11  6.13e-03 2.84e-03 2.76e-04 4.31e-05 2.70e-06 4.00e-07 0.00e+00 0.00e+00 0.00e+00  1250  1.121
+   12  5.96e-03 2.56e-03 2.39e-04 3.06e-05 1.00e-06 2.00e-07 0.00e+00 0.00e+00 0.00e+00  1000  1.125
+   13  6.10e-03 2.83e-03 2.73e-04 3.80e-05 2.00e-06 2.00e-07 0.00e+00 0.00e+00 0.00e+00  1250  1.121
+   14  5.55e-03 3.65e-03 2.66e-04 3.59e-05 3.10e-06 2.00e-07 0.00e+00 0.00e+00 0.00e+00  1000  1.118
+   15  5.04e-03 3.65e-03 1.94e-04 2.38e-05 1.00e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.125
+   16  7.43e-03 1.84e-03 3.04e-04 1.26e-04 6.46e-05 2.23e-05 0.00e+00 0.00e+00 0.00e+00  1250  1.155
+   17  1.35e-02 2.92e-03 4.73e-04 2.11e-04 1.36e-04 6.20e-05 1.00e-07 0.00e+00 0.00e+00  1500  1.176
+   18  1.46e-02 3.72e-03 5.92e-04 2.35e-04 1.48e-04 7.25e-05 1.00e-06 0.00e+00 0.00e+00  1750  1.186
+   19  8.71e-03 1.77e-03 3.15e-04 1.21e-04 7.02e-05 2.04e-05 0.00e+00 0.00e+00 0.00e+00  1250  1.158
+   20  4.73e-03 3.36e-03 2.08e-04 4.36e-05 2.30e-06 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.139
+   21  4.57e-03 2.89e-04 3.62e-05 1.00e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.128
+   22  4.16e-03 2.08e-04 4.77e-05 8.70e-06 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  750  1.074
+   23  6.28e-04 8.74e-05 6.10e-06 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  750  1.048
+2. Repetitions: 2400 in all; costs for a 10% CoV
+   hour  0,  1000 MWh: risk 6.640e-05; estimates differ by -1.2% +/- 8.2%; runs 1313 + 400 + 9537 (implied 8745) against 1.506e+06; gain in runs 75.5 (implied 78.6), in solutions 41.2, in time nan; watch 0.0000 (1997 families); missed 0 of 664 (at most 0.00450) <- rule
+   hour  1,   750 MWh: risk 8.360e-05; estimates differ by +2.5% +/- 6.9%; runs 1496 + 400 + 2174 (implied 2647) against 1.196e+06; gain in runs 93.7 (implied 90.3), in solutions 51.6, in time nan; watch 0.0000 (1867 families); missed 0 of 836 (at most 0.00358) <- rule
+   hour  2,   500 MWh: risk 1.868e-04; estimates differ by -4.7% +/- 4.7%; runs 1598 + 400 + 1684 (implied 1695) against 5.352e+05; gain in runs 43.2 (implied 43.2), in solutions 25.1, in time nan; watch 0.0021 (1365 families); missed 0 of 1868 (at most 0.00160) <- rule
+   hour  3,  1250 MWh: risk 1.088e-04; estimates differ by +5.3% +/- 6.2%; runs 2244 + 400 + 3265 (implied 3339) against 9.190e+05; gain in runs 62.9 (implied 62.6), in solutions 31.6, in time nan; watch 0.0000 (1577 families); missed 0 of 1088 (at most 0.00275) <- rule
+   hour  4,  1250 MWh: risk 1.171e-04; estimates differ by -3.1% +/- 6.0%; runs 1122 + 400 + 3503 (implied 3319) against 8.539e+05; gain in runs 62.2 (implied 63.1), in solutions 33.2, in time nan; watch 0.0000 (1577 families); missed 0 of 1171 (at most 0.00255) <- rule
+   hour  5,   500 MWh: risk 1.773e-04; estimates differ by -0.2% +/- 4.8%; runs 799 + 400 + 1822 (implied 1735) against 5.639e+05; gain in runs 48.1 (implied 48.5), in solutions 29.3, in time nan; watch 0.0028 (1365 families); missed 0 of 1773 (at most 0.00169) <- rule
+   hour  6,  1000 MWh: risk 4.960e-05; estimates differ by -5.0% +/- 9.8%; runs 2670 + 400 + 22176 (implied 23744) against 2.016e+06; gain in runs 59.4 (implied 56.8), in solutions 29.6, in time nan; watch 0.0101 (2535 families); missed 0 of 496 (at most 0.00602) <- rule
+   hour  7,  1000 MWh: risk 6.720e-05; estimates differ by +7.3% +/- 8.0%; runs 2042 + 400 + 6311 (implied 5991) against 1.488e+06; gain in runs 85.3 (implied 86.9), in solutions 40.5, in time nan; watch 0.0000 (3671 families); missed 0 of 672 (at most 0.00445) <- rule
+   hour  8,  1250 MWh: risk 5.790e-05; estimates differ by +2.0% +/- 9.0%; runs 2546 + 400 + 15352 (implied 16189) against 1.727e+06; gain in runs 64.0 (implied 62.1), in solutions 27.9, in time nan; watch 0.0121 (4116 families); missed 0 of 579 (at most 0.00516) <- rule
+   hour  9,  1000 MWh: risk 2.482e-04; estimates differ by -1.1% +/- 4.4%; runs 1389 + 400 + 4474 (implied 5011) against 4.028e+05; gain in runs 26.9 (implied 26.0), in solutions 14.5, in time nan; watch 0.0000 (3578 families); missed 0 of 2482 (at most 0.00121) <- rule
+   hour 10,  1000 MWh: risk 1.581e-04; estimates differ by -1.4% +/- 5.3%; runs 1780 + 400 + 3910 (implied 5392) against 6.324e+05; gain in runs 42.8 (implied 38.9), in solutions 21.7, in time nan; watch 0.0025 (4220 families); missed 0 of 1581 (at most 0.00189) <- rule
+   hour 11,  1250 MWh: risk 4.310e-05; estimates differ by -4.0% +/- 10.8%; runs 1251 + 400 + 30854 (implied 41831) against 2.320e+06; gain in runs 56.3 (implied 44.5), in solutions 29.7, in time nan; watch 0.0139 (4175 families); missed 0 of 431 (at most 0.00693) <- rule
+   hour 12,  1000 MWh: risk 2.393e-04; estimates differ by +6.2% +/- 4.7%; runs 2878 + 400 + 5721 (implied 7569) against 4.178e+05; gain in runs 23.6 (implied 21.4), in solutions 12.9, in time nan; watch 0.0067 (4001 families); missed 1 of 2393 (at most 0.00198) <- rule
+   hour 13,  1250 MWh: risk 3.800e-05; estimates differ by +13.0% +/- 12.1%; runs 2502 + 400 + 37480 (implied 44648) against 2.631e+06; gain in runs 53.6 (implied 46.8), in solutions 27.7, in time nan; watch 0.0105 (4175 families); missed 0 of 380 (at most 0.00785) <- rule
+   hour 14,  1000 MWh: risk 2.660e-04; estimates differ by -1.2% +/- 4.4%; runs 2876 + 400 + 5239 (implied 6093) against 3.758e+05; gain in runs 21.8 (implied 20.8), in solutions 12.1, in time nan; watch 0.0117 (4018 families); missed 0 of 2660 (at most 0.00113) <- rule
+   hour 15,  1000 MWh: risk 1.942e-04; estimates differ by +0.5% +/- 5.0%; runs 884 + 400 + 5714 (implied 4540) against 5.148e+05; gain in runs 32.8 (implied 35.5), in solutions 16.4, in time nan; watch 0.0000 (4201 families); missed 0 of 1942 (at most 0.00154) <- rule
+   hour 16,  1250 MWh: risk 1.256e-04; estimates differ by -1.2% +/- 6.1%; runs 3104 + 400 + 6453 (implied 6479) against 7.961e+05; gain in runs 42.7 (implied 42.6), in solutions 21.2, in time nan; watch 0.0008 (4061 families); missed 0 of 1256 (at most 0.00238) <- rule
+   hour 17,  1500 MWh: risk 1.357e-04; estimates differ by -2.8% +/- 5.9%; runs 3110 + 400 + 7106 (implied 6144) against 7.368e+05; gain in runs 38.2 (implied 40.2), in solutions 17.4, in time nan; watch 0.0000 (4402 families); missed 0 of 1357 (at most 0.00221) <- rule
+   hour 18,  1750 MWh: risk 7.250e-05; estimates differ by +0.1% +/- 8.1%; runs 1371 + 400 + 13941 (implied 10567) against 1.379e+06; gain in runs 56.5 (implied 65.6), in solutions 24.7, in time nan; watch 0.0000 (4406 families); missed 0 of 725 (at most 0.00412) <- rule
+   hour 19,  1250 MWh: risk 1.215e-04; estimates differ by +1.3% +/- 6.3%; runs 1545 + 400 + 7575 (implied 6705) against 8.229e+05; gain in runs 45.2 (implied 47.4), in solutions 23.1, in time nan; watch 0.0000 (4045 families); missed 0 of 1215 (at most 0.00246) <- rule
+   hour 20,  1000 MWh: risk 2.075e-04; estimates differ by -0.3% +/- 4.8%; runs 1300 + 400 + 4354 (implied 5595) against 4.818e+05; gain in runs 32.7 (implied 30.1), in solutions 18.0, in time nan; watch 0.0005 (3840 families); missed 0 of 2075 (at most 0.00144) <- rule
+   hour 21,  1000 MWh: risk 3.620e-05; estimates differ by -4.2% +/- 11.0%; runs 1016 + 400 + 16631 (implied 15657) against 2.762e+06; gain in runs 103.3 (implied 107.2), in solutions 47.0, in time nan; watch 0.0000 (3500 families); missed 0 of 362 (at most 0.00824) <- rule
+   hour 22,   750 MWh: risk 2.084e-04; estimates differ by +0.5% +/- 4.8%; runs 1360 + 400 + 4669 (implied 5755) against 4.797e+05; gain in runs 31.7 (implied 29.6), in solutions 17.8, in time nan; watch 0.0005 (2507 families); missed 0 of 2084 (at most 0.00144) <- rule
+   hour 23,   750 MWh: risk 8.740e-05; estimates differ by -1.9% +/- 6.8%; runs 748 + 400 + 3048 (implied 2919) against 1.144e+06; gain in runs 88.7 (implied 89.6), in solutions 51.4, in time nan; watch 0.0000 (1781 families); missed 0 of 874 (at most 0.00342) <- rule
+   agreement with the reference over 24 cells: mean standardized difference +0.03, sum of squares 27.0 (p = 0.304)
+3. The day as a whole
+   threshold nearest to a risk of 1e-4 at each hour (summary rule): 24 hours, risks 3.62e-05 to 2.66e-04; direct 2.670e+07 runs; implied 5.036e+05, gain 53.0 (own screens 38.7), by hour 20.8 to 107.2; missed 1 of 30964 (share at most 0.000153)
+      measured over the repetitions: stratified 4.842e+05 runs (shared screens 208704, other screens 42944, pilots 9600, main 222995); gain in runs 55.1 [52.9, 57.9], 50.8 with the miss share at its upper limit, by hour 21.8 to 103.3 (median 50.9); in power-flow solutions 27.9, by hour 12.1 to 51.6; in processor time nan; against direct sampling that skips runs without an outage 27.6 in runs and 15.3 in solutions; solutions for each main run 2.79
+      implied costs in power-flow solutions: direct 2.970e+07, stratified 1.107e+06 (measured 1.065e+06), gain 26.8; implied gains against direct sampling that skips runs without an outage 26.5 in runs and 14.8 in solutions
+   1000 MWh, hours with a risk of at least 1e-5: 20 hours, risks 3.62e-05 to 1.13e-03; direct 1.505e+07 runs; implied 3.940e+05, gain 38.2 (own screens 29.1), by hour 6.9 to 107.2; missed 2 of 62962 (share at most 0.000100)
+   1250 MWh, hours with a risk of at least 1e-5: 16 hours, risks 1.20e-05 to 2.35e-04; direct 4.052e+07 runs; implied 6.681e+05, gain 60.7 (own screens 56.1), by hour 28.0 to 241.0; missed 0 of 12547 (share at most 0.000239)
+   1500 MWh, hours with a risk of at least 1e-5: 4 hours, risks 6.46e-05 to 1.48e-04; direct 4.387e+06 runs; implied 2.484e+05, gain 17.7 (own screens 41.3), by hour 40.2 to 73.8; missed 0 of 4180 (share at most 0.000716)
+   1750 MWh, hours with a risk of at least 1e-5: 4 hours, risks 2.04e-05 to 7.25e-05; direct 1.238e+07 runs; implied 3.182e+05, gain 38.9 (own screens 70.3), by hour 58.6 to 99.6; missed 0 of 1772 (share at most 0.001689)
+4. Joint test of 24 hourly bounds (each at level 0.025/24; thresholds of the summary rule)
+   declared: days with at least one risk above its bound 0 of 2000 (0.00%, 95% [0.00, 0.18]%; nominal 2.5%); days with all 24 bounds stated and correct 100.00%; single hours 0.0000% (nominal 0.104%), largest at one hour 0.00%
+      sets emptied 0.000%, days with an emptied set 0.00%; no stop by 12000 repetitions 0.01%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 2.883e+06, 5th to 95th percentile 2.558e+06 to 3.322e+06; mean ratio of bound to risk 1.242; direct sampling with exact bounds of the same mean ratio at every hour: 5.159e+07 runs (17.9 times as many), 2.579e+07 if runs without an outage are skipped (8.9 times)
+   v halved: days with at least one risk above its bound 0 of 2000 (0.00%, 95% [0.00, 0.18]%; nominal 2.5%); days with all 24 bounds stated and correct 100.00%; single hours 0.0000% (nominal 0.104%), largest at one hour 0.00%
+      sets emptied 0.000%, days with an emptied set 0.00%; no stop by 12000 repetitions 0.00%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 2.141e+06, 5th to 95th percentile 1.973e+06 to 2.381e+06; mean ratio of bound to risk 1.237; direct sampling with exact bounds of the same mean ratio at every hour: 5.371e+07 runs (25.1 times as many), 2.685e+07 if runs without an outage are skipped (12.5 times)
+   chi ten times smaller: days with at least one risk above its bound 1 of 2000 (0.05%, 95% [0.00, 0.28]%; nominal 2.5%); days with all 24 bounds stated and correct 99.95%; single hours 0.0021% (nominal 0.104%), largest at one hour 0.05%
+      sets emptied 0.000%, days with an emptied set 0.00%; no stop by 12000 repetitions 0.01%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 1.957e+06, 5th to 95th percentile 1.634e+06 to 2.427e+06; mean ratio of bound to risk 1.248; direct sampling with exact bounds of the same mean ratio at every hour: 4.916e+07 runs (25.1 times as many), 2.458e+07 if runs without an outage are skipped (12.6 times)
+   half the pilot's v, no inflation, no chi term: days with at least one risk above its bound 209 of 2000 (10.45%, 95% [9.14, 11.87]%; nominal 2.5%); days with all 24 bounds stated and correct 89.35%; single hours 0.4458% (nominal 0.104%), largest at one hour 1.70%
+      sets emptied 0.008%, days with an emptied set 0.20%; no stop by 12000 repetitions 0.00%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 7.033e+05, 5th to 95th percentile 6.067e+05 to 8.555e+05; mean ratio of bound to risk 1.253; direct sampling with exact bounds of the same mean ratio at every hour: 4.417e+07 runs (62.8 times as many), 2.208e+07 if runs without an outage are skipped (31.4 times)
+   one fifth of the pilot's v, no inflation, no chi term: days with at least one risk above its bound 1144 of 2000 (57.20%, 95% [55.00, 59.38]%; nominal 2.5%); days with all 24 bounds stated and correct 37.75%; single hours 3.4458% (nominal 0.104%), largest at one hour 9.55%
+      sets emptied 0.465%, days with an emptied set 10.65%; no stop by 12000 repetitions 0.00%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 4.791e+05, 5th to 95th percentile 4.490e+05 to 5.199e+05; mean ratio of bound to risk 1.237; direct sampling with exact bounds of the same mean ratio at every hour: 4.941e+07 runs (103.1 times as many), 2.470e+07 if runs without an outage are skipped (51.6 times)
+   rest holds 1% of the risk, chi declared 0.0001: days with at least one risk above its bound 0 of 2000 (0.00%, 95% [0.00, 0.18]%; nominal 2.5%); days with all 24 bounds stated and correct 100.00%; single hours 0.0000% (nominal 0.104%), largest at one hour 0.00%
+      sets emptied 0.000%, days with an emptied set 0.00%; no stop by 12000 repetitions 0.03%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 1.964e+06, 5th to 95th percentile 1.642e+06 to 2.442e+06; mean ratio of bound to risk 1.237; direct sampling with exact bounds of the same mean ratio at every hour: 5.298e+07 runs (27.0 times as many), 2.649e+07 if runs without an outage are skipped (13.5 times)
+====================================================================================================
+DAY 1 (used in the design; new random numbers)
+1. Direct reference: 1e+07 runs at each hour; 11.6 core-hours on a busy machine; capped runs 0
+   hour, risk at 500, 750, ..., 2,500 MWh, threshold nearest to a risk of 1e-4, solutions for each run
+    0  5.96e-03 2.67e-04 9.40e-05 4.80e-06 1.00e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.082
+    1  1.38e-03 9.78e-05 1.60e-05 1.00e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  750  1.051
+    2  2.08e-04 6.23e-05 2.00e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  750  1.048
+    3  1.77e-04 4.97e-05 1.00e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  500  1.054
+    4  1.82e-04 5.48e-05 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  500  1.053
+    5  5.90e-04 8.35e-05 5.80e-06 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  750  1.048
+    6  1.25e-03 1.46e-04 2.36e-05 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  750  1.082
+    7  4.32e-03 8.87e-04 8.30e-05 3.23e-05 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.114
+    8  3.99e-03 1.39e-03 9.27e-05 1.40e-05 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.099
+    9  6.19e-03 2.16e-03 1.83e-04 4.40e-05 1.60e-06 1.00e-07 0.00e+00 0.00e+00 0.00e+00  1000  1.114
+   10  7.05e-03 7.51e-04 8.87e-05 2.69e-05 1.30e-06 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.094
+   11  5.68e-03 4.91e-04 8.15e-05 2.12e-05 2.00e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.100
+   12  7.73e-03 2.13e-03 1.61e-04 5.22e-05 3.20e-06 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.088
+   13  5.67e-03 4.80e-04 7.66e-05 2.09e-05 1.00e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.100
+   14  8.02e-03 1.19e-03 1.16e-04 3.86e-05 2.70e-06 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.096
+   15  4.94e-03 2.80e-03 1.34e-04 1.23e-05 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.104
+   16  4.88e-03 3.03e-03 1.59e-04 1.83e-05 1.00e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.123
+   17  5.52e-03 2.13e-03 2.89e-04 8.13e-05 2.58e-05 5.40e-06 0.00e+00 0.00e+00 0.00e+00  1250  1.147
+   18  1.36e-02 3.03e-03 4.68e-04 2.01e-04 1.34e-04 5.89e-05 4.00e-07 0.00e+00 0.00e+00  1500  1.177
+   19  1.47e-02 3.93e-03 6.11e-04 2.39e-04 1.53e-04 7.62e-05 1.90e-06 0.00e+00 0.00e+00  1750  1.187
+   20  1.05e-02 2.11e-03 3.62e-04 1.53e-04 9.21e-05 2.81e-05 0.00e+00 0.00e+00 0.00e+00  1500  1.166
+   21  5.05e-03 3.47e-03 2.48e-04 5.54e-05 7.30e-06 3.00e-07 0.00e+00 0.00e+00 0.00e+00  1250  1.143
+   22  4.86e-03 5.05e-04 5.42e-05 3.00e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.127
+   23  4.61e-03 5.07e-04 7.26e-05 1.84e-05 1.00e-07 0.00e+00 0.00e+00 0.00e+00 0.00e+00  1000  1.104
+2. Repetitions: 2400 in all; costs for a 10% CoV
+   hour  0,  1000 MWh: risk 9.400e-05; estimates differ by -6.1% +/- 6.8%; runs 1317 + 400 + 6345 (implied 6065) against 1.064e+06; gain in runs 58.4 (implied 59.3), in solutions 32.6, in time nan; watch 0.0000 (2164 families); missed 0 of 940 (at most 0.00318) <- rule
+   hour  1,   750 MWh: risk 9.780e-05; estimates differ by +2.0% +/- 6.5%; runs 1324 + 400 + 2427 (implied 2274) against 1.022e+06; gain in runs 71.5 (implied 72.3), in solutions 40.3, in time nan; watch 0.0000 (1858 families); missed 0 of 978 (at most 0.00306) <- rule
+   hour  2,   750 MWh: risk 6.230e-05; estimates differ by +3.8% +/- 8.1%; runs 1220 + 400 + 3647 (implied 3367) against 1.605e+06; gain in runs 104.1 (implied 106.1), in solutions 56.3, in time nan; watch 0.0000 (1554 families); missed 0 of 623 (at most 0.00480) <- rule
+   hour  3,   500 MWh: risk 1.773e-04; estimates differ by +0.5% +/- 4.8%; runs 1598 + 400 + 1714 (implied 1724) against 5.639e+05; gain in runs 40.7 (implied 40.7), in solutions 24.7, in time nan; watch 0.0017 (1365 families); missed 0 of 1773 (at most 0.00169) <- rule
+   hour  4,   500 MWh: risk 1.821e-04; estimates differ by -2.5% +/- 4.7%; runs 799 + 400 + 1397 (implied 1667) against 5.490e+05; gain in runs 43.1 (implied 42.2), in solutions 27.9, in time nan; watch 0.0016 (1365 families); missed 0 of 1821 (at most 0.00164) <- rule
+   hour  5,   750 MWh: risk 8.350e-05; estimates differ by +2.8% +/- 7.0%; runs 662 + 400 + 2358 (implied 2635) against 1.198e+06; gain in runs 88.3 (implied 86.5), in solutions 52.9, in time nan; watch 0.0000 (1858 families); missed 0 of 835 (at most 0.00358) <- rule
+   hour  6,   750 MWh: risk 1.461e-04; estimates differ by +3.5% +/- 5.3%; runs 821 + 400 + 1993 (implied 2270) against 6.844e+05; gain in runs 51.2 (implied 50.2), in solutions 30.3, in time nan; watch 0.0000 (2522 families); missed 0 of 1461 (at most 0.00205) <- rule
+   hour  7,  1000 MWh: risk 8.300e-05; estimates differ by +1.3% +/- 7.6%; runs 1396 + 400 + 12169 (implied 8471) against 1.205e+06; gain in runs 50.0 (implied 59.0), in solutions 24.1, in time nan; watch 0.0133 (4278 families); missed 0 of 830 (at most 0.00360) <- rule
+   hour  8,  1000 MWh: risk 9.270e-05; estimates differ by -1.7% +/- 7.0%; runs 706 + 400 + 8407 (implied 8057) against 1.079e+06; gain in runs 54.9 (implied 55.9), in solutions 29.3, in time nan; watch 0.0076 (4239 families); missed 0 of 927 (at most 0.00323) <- rule
+   hour  9,  1000 MWh: risk 1.826e-04; estimates differ by -1.2% +/- 5.6%; runs 1699 + 400 + 11234 (implied 12300) against 5.475e+05; gain in runs 23.3 (implied 22.3), in solutions 12.3, in time nan; watch 0.0005 (2631 families); missed 0 of 1826 (at most 0.00164) <- rule
+   hour 10,  1000 MWh: risk 8.870e-05; estimates differ by -2.0% +/- 7.7%; runs 1784 + 400 + 17928 (implied 15149) against 1.127e+06; gain in runs 37.3 (implied 41.0), in solutions 17.0, in time nan; watch 0.0248 (3137 families); missed 0 of 887 (at most 0.00337) <- rule
+   hour 11,  1000 MWh: risk 8.150e-05; estimates differ by -8.0% +/- 7.9%; runs 2248 + 400 + 17835 (implied 14007) against 1.227e+06; gain in runs 40.1 (implied 45.8), in solutions 19.3, in time nan; watch 0.0012 (2558 families); missed 0 of 815 (at most 0.00367) <- rule
+   hour 12,  1000 MWh: risk 1.611e-04; estimates differ by -0.3% +/- 5.3%; runs 1339 + 400 + 4434 (implied 5183) against 6.206e+05; gain in runs 38.0 (implied 36.4), in solutions 22.3, in time nan; watch 0.0000 (2470 families); missed 0 of 1611 (at most 0.00186) <- rule
+   hour 13,  1000 MWh: risk 7.660e-05; estimates differ by +0.7% +/- 8.1%; runs 1124 + 400 + 15699 (implied 13906) against 1.305e+06; gain in runs 47.7 (implied 51.0), in solutions 23.9, in time nan; watch 0.0000 (2558 families); missed 0 of 766 (at most 0.00390) <- rule
+   hour 14,  1000 MWh: risk 1.158e-04; estimates differ by -2.1% +/- 7.1%; runs 893 + 400 + 18799 (implied 17496) against 8.635e+05; gain in runs 28.6 (implied 29.8), in solutions 13.1, in time nan; watch 0.0475 (3120 families); missed 0 of 1158 (at most 0.00258) <- rule
+   hour 15,  1000 MWh: risk 1.338e-04; estimates differ by -3.4% +/- 6.6%; runs 1440 + 400 + 17037 (implied 12217) against 7.473e+05; gain in runs 25.7 (implied 30.9), in solutions 12.2, in time nan; watch 0.0277 (4240 families); missed 0 of 1338 (at most 0.00224) <- rule
+   hour 16,  1000 MWh: risk 1.591e-04; estimates differ by -4.0% +/- 5.3%; runs 867 + 400 + 4668 (implied 4387) against 6.284e+05; gain in runs 39.1 (implied 39.8), in solutions 21.2, in time nan; watch 0.0000 (3991 families); missed 0 of 1591 (at most 0.00188) <- rule
+   hour 17,  1250 MWh: risk 8.130e-05; estimates differ by -1.2% +/- 8.6%; runs 2216 + 400 + 28233 (implied 27679) against 1.230e+06; gain in runs 30.0 (implied 30.4), in solutions 12.8, in time nan; watch 0.0529 (4052 families); missed 0 of 813 (at most 0.00368) <- rule
+   hour 18,  1500 MWh: risk 1.345e-04; estimates differ by -0.3% +/- 5.8%; runs 1532 + 400 + 5679 (implied 7207) against 7.434e+05; gain in runs 41.9 (implied 38.5), in solutions 22.1, in time nan; watch 0.0000 (4118 families); missed 0 of 1345 (at most 0.00222) <- rule
+   hour 19,  1750 MWh: risk 7.620e-05; estimates differ by +1.2% +/- 8.0%; runs 2708 + 400 + 13810 (implied 11010) against 1.312e+06; gain in runs 48.5 (implied 54.1), in solutions 21.0, in time nan; watch 0.0000 (4297 families); missed 0 of 762 (at most 0.00392) <- rule
+   hour 20,  1500 MWh: risk 9.210e-05; estimates differ by +0.8% +/- 7.4%; runs 3052 + 400 + 14088 (implied 15071) against 1.086e+06; gain in runs 39.2 (implied 37.9), in solutions 17.9, in time nan; watch 0.0000 (4140 families); missed 0 of 921 (at most 0.00325) <- rule
+   hour 21,  1250 MWh: risk 5.540e-05; estimates differ by -1.8% +/- 9.6%; runs 1100 + 400 + 25036 (implied 19515) against 1.805e+06; gain in runs 49.2 (implied 57.9), in solutions 21.5, in time nan; watch 0.0217 (4054 families); missed 0 of 554 (at most 0.00539) <- rule
+   hour 22,  1000 MWh: risk 5.420e-05; estimates differ by -1.1% +/- 8.9%; runs 1019 + 400 + 9105 (implied 9934) against 1.845e+06; gain in runs 89.3 (implied 85.8), in solutions 45.4, in time nan; watch 0.0000 (3655 families); missed 0 of 542 (at most 0.00551) <- rule
+   hour 23,  1000 MWh: risk 7.260e-05; estimates differ by -0.2% +/- 8.1%; runs 1689 + 400 + 13209 (implied 15422) against 1.377e+06; gain in runs 54.1 (implied 49.8), in solutions 30.0, in time nan; watch 0.0000 (2345 families); missed 0 of 726 (at most 0.00412) <- rule
+   agreement with the reference over 24 cells: mean standardized difference -0.23, sum of squares 16.5 (p = 0.870)
+3. The day as a whole
+   threshold nearest to a risk of 1e-4 at each hour (summary rule): 24 hours, risks 5.42e-05 to 1.83e-04; direct 2.543e+07 runs; implied 5.247e+05, gain 48.5 (own screens 38.5), by hour 22.3 to 106.1; missed 0 of 25843 (share at most 0.000116)
+      measured over the repetitions: stratified 5.449e+05 runs (shared screens 243488, other screens 34553, pilots 9600, main 257251); gain in runs 46.7 [44.4, 49.8], 44.3 with the miss share at its upper limit, by hour 23.3 to 104.1 (median 45.4); in power-flow solutions 23.0, by hour 12.2 to 56.3; in processor time nan; against direct sampling that skips runs without an outage 23.3 in runs and 12.6 in solutions; solutions for each main run 2.84
+      implied costs in power-flow solutions: direct 2.816e+07, stratified 1.164e+06 (measured 1.224e+06), gain 24.2; implied gains against direct sampling that skips runs without an outage 24.2 in runs and 13.3 in solutions
+   1000 MWh, hours with a risk of at least 1e-5: 20 hours, risks 1.60e-05 to 6.11e-04; direct 2.553e+07 runs; implied 4.850e+05, gain 52.6 (own screens 44.9), by hour 9.5 to 182.6; missed 0 of 34129 (share at most 0.000088)
+   1250 MWh, hours with a risk of at least 1e-5: 16 hours, risks 1.23e-05 to 2.39e-04; direct 5.387e+07 runs; implied 1.012e+06, gain 53.2 (own screens 52.9), by hour 24.0 to 188.5; missed 0 of 10296 (share at most 0.000291)
+   1500 MWh, hours with a risk of at least 1e-5: 4 hours, risks 2.58e-05 to 1.53e-04; direct 6.358e+06 runs; implied 5.104e+05, gain 12.5 (own screens 46.7), by hour 16.0 to 38.5; missed 0 of 4054 (share at most 0.000739)
+   1750 MWh, hours with a risk of at least 1e-5: 3 hours, risks 2.81e-05 to 7.62e-05; direct 6.569e+06 runs; implied 3.833e+05, gain 17.1 (own screens 34.7), by hour 30.7 to 56.1; missed 0 of 1632 (share at most 0.001834)
+4. Joint test of 24 hourly bounds (each at level 0.025/24; thresholds of the summary rule)
+   declared: days with at least one risk above its bound 0 of 2000 (0.00%, 95% [0.00, 0.18]%; nominal 2.5%); days with all 24 bounds stated and correct 100.00%; single hours 0.0000% (nominal 0.104%), largest at one hour 0.00%
+      sets emptied 0.000%, days with an emptied set 0.00%; no stop by 12000 repetitions 0.00%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 2.670e+06, 5th to 95th percentile 2.394e+06 to 3.154e+06; mean ratio of bound to risk 1.239; direct sampling with exact bounds of the same mean ratio at every hour: 5.060e+07 runs (19.0 times as many), 2.530e+07 if runs without an outage are skipped (9.5 times)
+   v halved: days with at least one risk above its bound 0 of 2000 (0.00%, 95% [0.00, 0.18]%; nominal 2.5%); days with all 24 bounds stated and correct 100.00%; single hours 0.0000% (nominal 0.104%), largest at one hour 0.00%
+      sets emptied 0.000%, days with an emptied set 0.00%; no stop by 12000 repetitions 0.00%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 2.017e+06, 5th to 95th percentile 1.870e+06 to 2.262e+06; mean ratio of bound to risk 1.234; direct sampling with exact bounds of the same mean ratio at every hour: 5.258e+07 runs (26.1 times as many), 2.629e+07 if runs without an outage are skipped (13.0 times)
+   chi ten times smaller: days with at least one risk above its bound 2 of 2000 (0.10%, 95% [0.01, 0.36]%; nominal 2.5%); days with all 24 bounds stated and correct 99.90%; single hours 0.0042% (nominal 0.104%), largest at one hour 0.05%
+      sets emptied 0.000%, days with an emptied set 0.00%; no stop by 12000 repetitions 0.00%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 1.780e+06, 5th to 95th percentile 1.499e+06 to 2.321e+06; mean ratio of bound to risk 1.245; direct sampling with exact bounds of the same mean ratio at every hour: 4.855e+07 runs (27.3 times as many), 2.427e+07 if runs without an outage are skipped (13.6 times)
+   half the pilot's v, no inflation, no chi term: days with at least one risk above its bound 317 of 2000 (15.85%, 95% [14.28, 17.53]%; nominal 2.5%); days with all 24 bounds stated and correct 83.80%; single hours 0.7042% (nominal 0.104%), largest at one hour 2.00%
+      sets emptied 0.021%, days with an emptied set 0.50%; no stop by 12000 repetitions 0.00%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 7.056e+05, 5th to 95th percentile 6.239e+05 to 8.409e+05; mean ratio of bound to risk 1.240; direct sampling with exact bounds of the same mean ratio at every hour: 5.031e+07 runs (71.3 times as many), 2.515e+07 if runs without an outage are skipped (35.6 times)
+   one fifth of the pilot's v, no inflation, no chi term: days with at least one risk above its bound 1323 of 2000 (66.15%, 95% [64.03, 68.22]%; nominal 2.5%); days with all 24 bounds stated and correct 29.75%; single hours 4.3646% (nominal 0.104%), largest at one hour 9.75%
+      sets emptied 0.519%, days with an emptied set 11.40%; no stop by 12000 repetitions 0.00%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 5.054e+05, 5th to 95th percentile 4.743e+05 to 5.593e+05; mean ratio of bound to risk 1.220; direct sampling with exact bounds of the same mean ratio at every hour: 6.020e+07 runs (119.1 times as many), 3.009e+07 if runs without an outage are skipped (59.6 times)
+   rest holds 1% of the risk, chi declared 0.0001: days with at least one risk above its bound 1 of 2000 (0.05%, 95% [0.00, 0.28]%; nominal 2.5%); days with all 24 bounds stated and correct 99.95%; single hours 0.0021% (nominal 0.104%), largest at one hour 0.05%
+      sets emptied 0.000%, days with an emptied set 0.00%; no stop by 12000 repetitions 0.03%; pilots without an exceedance 0; runs for each day, with screens and pilots: mean 1.798e+06, 5th to 95th percentile 1.502e+06 to 2.307e+06; mean ratio of bound to risk 1.233; direct sampling with exact bounds of the same mean ratio at every hour: 5.268e+07 runs (29.3 times as many), 2.634e+07 if runs without an outage are skipped (14.6 times)
+====================================================================================================
+Summary, day 3: gain in runs 45.7 [44.0, 47.9], implied 43.9, with the miss share at its upper limit 44.6, by hour 15.4 to 92.5; in power-flow solutions 22.2; in processor time 2.5; against direct sampling that skips runs without an outage 22.8 in runs and 12.2 in solutions; missed 0 of 54321 exceedances
+Summary, day 2: gain in runs 55.1 [52.9, 57.9], implied 53.0, with the miss share at its upper limit 50.8, by hour 21.8 to 103.3; in power-flow solutions 27.9; in processor time nan; against direct sampling that skips runs without an outage 27.6 in runs and 15.3 in solutions; missed 1 of 30964 exceedances
+Summary, day 1: gain in runs 46.7 [44.4, 49.8], implied 48.5, with the miss share at its upper limit 44.3, by hour 23.3 to 104.1; in power-flow solutions 23.0; in processor time nan; against direct sampling that skips runs without an outage 23.3 in runs and 12.6 in solutions; missed 0 of 25843 exceedances
+elapsed 9 s

@@ -1,0 +1,55 @@
+====================================================================================================
+Day 4 (TEST DAY); 2000 pilot runs and 100000 main runs at each hour
+stage schedules_4 stored, 1 s
+schedules: units by hour [11, 11, 11, 10, 10, 12, 14, 18, 21, 19, 18, 18, 16, 16, 15, 16, 16, 20, 24, 25, 24, 21, 18, 13]; largest base-case loading 0.86; shed load in a base case 0.0 MW; largest excess over a post-outage limit 5.7 MW; losses covered to 0.00 MW; hours that share their pilots, by hour [13, 11, 6, 6, 6, 13, 14, 11, 11, 9, 9, 8, 6, 8, 9, 12, 11, 12, 11, 11, 11, 12, 11, 15]
+stage screens_4 stored, 61 s
+stage direct stored, 4821 s
+stage pilot_4 stored, 54 s
+stage main_4 stored, 2364 s
+stage time_4 stored, 2116 s
+stage old_4 stored, 280 s
+direct reference: 1000000 runs at each hour; hours left out since their direct risk is below 5e-05: []; failures without an initiating outage 0 of 2754
+hour, threshold (MWh), failures, direct risk [95% interval]; estimate of the design [95% interval], its failures, difference in standard errors; runs for a 10% coefficient of variation: direct, main stage of the design from its own runs, and implied by the direct failures
+   0 h  1000    93  9.30e-05 [7.51e-05, 1.14e-04]; 7.777e-05 [7.554e-05, 8.000e-05],  4831, -1.57; 1.08e+06, 2.14e+03, 1.76e+03; gain of the hour 259
+   1 h  1000    80  8.00e-05 [6.34e-05, 9.96e-05]; 8.430e-05 [8.218e-05, 8.642e-05],  6104, +0.48; 1.25e+06, 1.65e+03, 6.08e+03; gain of the hour 343
+   2 h   750   128  1.28e-04 [1.07e-04, 1.52e-04]; 1.277e-04 [1.247e-04, 1.307e-04],  7919, -0.03; 7.81e+05, 1.46e+03, 1.80e+03; gain of the hour 226
+   3 h   750    86  8.60e-05 [6.88e-05, 1.06e-04]; 8.910e-05 [8.545e-05, 9.274e-05],  5407, +0.33; 1.16e+06, 4.36e+03, 4.52e+03; gain of the hour 183
+   4 h   750   106  1.06e-04 [8.68e-05, 1.28e-04]; 1.225e-04 [1.176e-04, 1.273e-04],  5724, +1.55; 9.43e+05, 4.14e+03, 6.30e+03; gain of the hour 154
+   5 h  1000    57  5.70e-05 [4.32e-05, 7.38e-05]; 5.443e-05 [5.172e-05, 5.715e-05],  2930, -0.33; 1.75e+06, 6.46e+03, 7.39e+03; gain of the hour 207
+   6 h  1000   127  1.27e-04 [1.06e-04, 1.51e-04]; 1.330e-04 [1.245e-04, 1.415e-04],  3038, +0.50; 7.87e+05, 1.07e+04, 1.82e+04; gain of the hour 62
+   7 h  1500   132  1.32e-04 [1.10e-04, 1.57e-04]; 1.223e-04 [1.182e-04, 1.264e-04],  3938, -0.83; 7.57e+05, 2.96e+03, 3.06e+03; gain of the hour 153
+   8 h  1750    78  7.80e-05 [6.17e-05, 9.73e-05]; 1.045e-04 [9.725e-05, 1.118e-04],  1685, +2.77; 1.28e+06, 1.26e+04, 1.83e+04; gain of the hour 88
+   9 h  4000   120  1.20e-04 [9.95e-05, 1.43e-04]; 1.185e-04 [1.110e-04, 1.261e-04],  1476, -0.13; 8.33e+05, 1.06e+04, 1.17e+04; gain of the hour 66
+  10 h  2000    93  9.30e-05 [7.51e-05, 1.14e-04]; 1.133e-04 [9.788e-05, 1.288e-04],  1490, +1.63; 1.08e+06, 4.84e+04, 4.28e+04; gain of the hour 21
+  11 h  2000   102  1.02e-04 [8.32e-05, 1.24e-04]; 9.818e-05 [8.204e-05, 1.143e-04],  1154, -0.29; 9.80e+05, 7.03e+04, 5.31e+04; gain of the hour 14
+  12 h  4000   220  2.20e-04 [1.92e-04, 2.51e-04]; 2.404e-04 [2.172e-04, 2.637e-04],   712, +1.08; 4.54e+05, 2.43e+04, 2.64e+04; gain of the hour 17
+  13 h  4000   122  1.22e-04 [1.01e-04, 1.46e-04]; 1.291e-04 [1.125e-04, 1.456e-04],   394, +0.51; 8.20e+05, 4.27e+04, 4.24e+04; gain of the hour 18
+  14 h  3750   340  3.40e-04 [3.05e-04, 3.78e-04]; 3.465e-04 [3.310e-04, 3.620e-04],  3036, +0.32; 2.94e+05, 5.23e+03, 5.24e+03; gain of the hour 41
+  15 h  1750    88  8.80e-05 [7.06e-05, 1.08e-04]; 8.608e-05 [8.026e-05, 9.190e-05],  1846, -0.20; 1.14e+06, 1.19e+04, 1.21e+04; gain of the hour 82
+  16 h  1750   110  1.10e-04 [9.04e-05, 1.33e-04]; 1.290e-04 [1.238e-04, 1.341e-04],  3413, +1.75; 9.09e+05, 4.12e+03, 6.77e+03; gain of the hour 149
+  17 h  1500   113  1.13e-04 [9.31e-05, 1.36e-04]; 1.263e-04 [1.185e-04, 1.340e-04],  2179, +1.17; 8.85e+05, 9.78e+03, 1.13e+04; gain of the hour 75
+  18 h  1500   109  1.09e-04 [8.95e-05, 1.31e-04]; 1.083e-04 [9.655e-05, 1.200e-04],  2173, -0.06; 9.17e+05, 3.05e+04, 4.43e+04; gain of the hour 28
+  19 h  1750    80  8.00e-05 [6.34e-05, 9.96e-05]; 8.179e-05 [7.425e-05, 8.933e-05],  1608, +0.18; 1.25e+06, 2.21e+04, 1.03e+04; gain of the hour 52
+  20 h  1500   118  1.18e-04 [9.77e-05, 1.41e-04]; 1.061e-04 [9.501e-05, 1.171e-04],  1979, -0.98; 8.47e+05, 2.83e+04, 3.19e+04; gain of the hour 28
+  21 h  1500    91  9.10e-05 [7.33e-05, 1.12e-04]; 1.009e-04 [9.498e-05, 1.069e-04],  2027, +0.99; 1.10e+06, 9.09e+03, 1.34e+04; gain of the hour 99
+  22 h  1500    82  8.20e-05 [6.52e-05, 1.02e-04]; 8.020e-05 [7.695e-05, 8.344e-05],  3100, -0.20; 1.22e+06, 4.26e+03, 4.11e+03; gain of the hour 195
+  23 h  1000    79  7.90e-05 [6.25e-05, 9.85e-05]; 8.485e-05 [8.032e-05, 8.938e-05],  2169, +0.64; 1.27e+06, 7.42e+03, 1.02e+04; gain of the hour 134
+differences between the two estimates: within 1.96 standard errors at 23 of 24 hours, sum of squares 25.1 (p-value 0.40); sum of the risks 2.8650e-03 and 2.7540e-03, ratio 1.040, difference +1.92 standard errors; largest weight of a failure 0.35 (bound 10), coefficient of variation of the estimates 1.2% to 8.4%
+----------------------------------------------------------------------------------------------------
+MAIN RESULT: AC runs for a 10% coefficient of variation at each of 24 hours: direct 2.378e+07; design 4.234e+05 (pilots of all 24 hours 48000, main stage 3.754e+05 [3.302e+05, 4.268e+05]); ratio 56.2 [49.6, 63.5]
+by hour, with the pilot of the hour: ratio 14 to 343, median 85
+implied by the direct failures: main stage 3.935e+05, ratio 53.9 [48.8, 59.4] (bootstrap of the direct failures), by hour 16 to 286; without any pilot (prior table alone) ratio 32.5
+AC runs of the design days behind the table (not counted above), as made: 2.880e+07; ratio if they were charged to this one day 0.81; the design with its table needs fewer runs than direct sampling after 1.23 such days
+AC runs of the design days behind the table (not counted above), with the omitted runs without an outage, the footing of direct sampling: 3.360e+07; ratio if they were charged to this one day 0.70; the design with its table needs fewer runs than direct sampling after 1.44 such days
+classes with the largest shares of the implied main stage (share of the runs, share of the direct failures): 2: 28.7%, 1.7%, 29: 16.1%, 46.5%, 104: 13.0%, 8.6%, 28: 8.2%, 16.6%, 6: 6.9%, 0.9%, 25: 6.0%, 12.4%
+against direct sampling that omits the runs without an initiating outage: 1.189e+07 runs, ratio 28.1
+families without any sign (largest DC loading below 0.9 at all points): 1083 to 15042 of 17392 by hour
+  largest DC loading below 0.9: 0 of 2754 direct failures, 0.000%, one-sided 95% upper limit 0.109%; in the main stage 0 of 70332 failures, share of the risk 0.000%
+  no trip in any DC screen: 71 of 2754 direct failures, 2.578%, one-sided 95% upper limit 3.132%; in the main stage 70 of 70332 failures, share of the risk 2.519%
+  ratio if this share were at its upper limit at every hour and all these failures had the largest weight: 34.9
+processor time, runs that end above the threshold: a direct run 0.93 ms (0.53 without and 1.34 with an outage), a main run of the design 8.63 ms; core-hours for the day: direct 6.10, without the runs without an outage 4.37; design 1.10 (DC screens 0.13, pilots 0.11, main stage 0.86); ratios 5.5 and 4.0
+processor time, complete runs with both collapse rules: a direct run 0.95 ms (0.53 without and 1.38 with an outage), a main run of the design 10.34 ms; core-hours for the day: direct 6.21, without the runs without an outage 4.48; design 1.22 (DC screens 0.13, pilots 0.11, main stage 0.98); ratios 5.1 and 3.7
+the main stage as run: 5.71 core-hours, 8.57 ms a run
+design of verified_actions.py with DC screens, implied by the direct failures: 1.791e+06 AC runs, ratio 13.3; failures from its group rest 1 of 2754; 13.66 core-hours with complete runs
+design of verified_actions.py with AC screens, implied by the direct failures: 1.860e+06 AC runs, ratio 12.8; failures from its group rest 0 of 2754; 12.45 core-hours with complete runs
+elapsed 9700 s

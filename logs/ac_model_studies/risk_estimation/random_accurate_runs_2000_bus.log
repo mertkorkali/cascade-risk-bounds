@@ -1,0 +1,109 @@
+2026-12-14 07:34, stage test, 28 processes, program 930ecaa3e50a2317c36578c2c1acaeed82901868c6f43b5c26e09ba429030314
+base case: largest loading 0.618 of the trip limit, voltages 0.977 to 1.040 p.u., 164 of 392 regulated buses at a reactive limit
+  repetition 1: 2000000 inputs, by class [1917727, 51224, 25572, 5477]; fast model 329 microseconds for an input; 36 s
+  repetition 2: 2000000 inputs, by class [1918006, 50740, 25597, 5657]; fast model 344 microseconds for an input; 64 s
+  repetition 3: 2000000 inputs, by class [1917338, 51124, 25930, 5608]; fast model 352 microseconds for an input; 93 s
+  repetition 4: 2000000 inputs, by class [1917641, 51377, 25556, 5426]; fast model 350 microseconds for an input; 124 s
+  repetition 5: 2000000 inputs, by class [1917795, 51148, 25563, 5494]; fast model 344 microseconds for an input; 155 s
+  repetition 6: 2000000 inputs, by class [1918206, 50617, 25627, 5550]; fast model 348 microseconds for an input; 184 s
+  repetition 7: 2000000 inputs, by class [1917776, 51312, 25299, 5613]; fast model 349 microseconds for an input; 218 s
+  repetition 8: 2000000 inputs, by class [1917694, 51141, 25595, 5570]; fast model 356 microseconds for an input; 248 s
+  repetition 1, round 1: 4112 AC runs, 333 failures; 343 s
+  repetition 2, round 1: 4097 AC runs, 341 failures; 343 s
+  repetition 3, round 1: 4124 AC runs, 343 failures; 343 s
+  repetition 4, round 1: 4019 AC runs, 334 failures; 343 s
+  repetition 5, round 1: 4155 AC runs, 346 failures; 343 s
+  repetition 6, round 1: 4151 AC runs, 356 failures; 343 s
+  repetition 7, round 1: 4163 AC runs, 372 failures; 343 s
+  repetition 8, round 1: 4007 AC runs, 342 failures; 343 s
+  repetition 1, round 2: 3451 AC runs, 1304 failures; 514 s
+  repetition 2, round 2: 3551 AC runs, 1341 failures; 514 s
+  repetition 3, round 2: 3554 AC runs, 1260 failures; 514 s
+  repetition 4, round 2: 3433 AC runs, 1297 failures; 514 s
+  repetition 5, round 2: 3443 AC runs, 1344 failures; 514 s
+  repetition 6, round 2: 3455 AC runs, 1303 failures; 514 s
+  repetition 7, round 2: 3542 AC runs, 1355 failures; 514 s
+  repetition 8, round 2: 3429 AC runs, 1346 failures; 514 s
+  direct runs: block 1 of 60 stored, 53 s since the start of this stage
+  direct runs: block 2 of 60 stored, 104 s since the start of this stage
+  direct runs: block 3 of 60 stored, 149 s since the start of this stage
+  direct runs: block 4 of 60 stored, 194 s since the start of this stage
+  direct runs: block 5 of 60 stored, 240 s since the start of this stage
+  direct runs: block 6 of 60 stored, 286 s since the start of this stage
+  direct runs: block 7 of 60 stored, 332 s since the start of this stage
+  direct runs: block 8 of 60 stored, 382 s since the start of this stage
+  direct runs: block 9 of 60 stored, 432 s since the start of this stage
+  direct runs: block 10 of 60 stored, 481 s since the start of this stage
+  direct runs: block 11 of 60 stored, 530 s since the start of this stage
+  direct runs: block 12 of 60 stored, 578 s since the start of this stage
+  direct runs: block 13 of 60 stored, 623 s since the start of this stage
+  direct runs: block 14 of 60 stored, 671 s since the start of this stage
+  direct runs: block 15 of 60 stored, 719 s since the start of this stage
+  direct runs: block 16 of 60 stored, 770 s since the start of this stage
+  direct runs: block 17 of 60 stored, 815 s since the start of this stage
+  direct runs: block 18 of 60 stored, 864 s since the start of this stage
+  direct runs: block 19 of 60 stored, 909 s since the start of this stage
+  direct runs: block 20 of 60 stored, 955 s since the start of this stage
+  direct runs: block 21 of 60 stored, 1003 s since the start of this stage
+  direct runs: block 22 of 60 stored, 1050 s since the start of this stage
+  direct runs: block 23 of 60 stored, 1097 s since the start of this stage
+  direct runs: block 24 of 60 stored, 1145 s since the start of this stage
+  direct runs: block 25 of 60 stored, 1192 s since the start of this stage
+  direct runs: block 26 of 60 stored, 1239 s since the start of this stage
+  direct runs: block 27 of 60 stored, 1291 s since the start of this stage
+  direct runs: block 28 of 60 stored, 1342 s since the start of this stage
+  direct runs: block 29 of 60 stored, 1395 s since the start of this stage
+  direct runs: block 30 of 60 stored, 1448 s since the start of this stage
+  direct runs: block 31 of 60 stored, 1501 s since the start of this stage
+  direct runs: block 32 of 60 stored, 1554 s since the start of this stage
+  direct runs: block 33 of 60 stored, 1609 s since the start of this stage
+  direct runs: block 34 of 60 stored, 1666 s since the start of this stage
+  direct runs: block 35 of 60 stored, 1723 s since the start of this stage
+  direct runs: block 36 of 60 stored, 1777 s since the start of this stage
+  direct runs: block 37 of 60 stored, 1831 s since the start of this stage
+  direct runs: block 38 of 60 stored, 1887 s since the start of this stage
+  direct runs: block 39 of 60 stored, 1945 s since the start of this stage
+  direct runs: block 40 of 60 stored, 2001 s since the start of this stage
+  direct runs: block 41 of 60 stored, 2058 s since the start of this stage
+  direct runs: block 42 of 60 stored, 2116 s since the start of this stage
+  direct runs: block 43 of 60 stored, 2170 s since the start of this stage
+  direct runs: block 44 of 60 stored, 2230 s since the start of this stage
+  direct runs: block 45 of 60 stored, 2287 s since the start of this stage
+  direct runs: block 46 of 60 stored, 2350 s since the start of this stage
+  direct runs: block 47 of 60 stored, 2408 s since the start of this stage
+  direct runs: block 48 of 60 stored, 2463 s since the start of this stage
+  direct runs: block 49 of 60 stored, 2514 s since the start of this stage
+  direct runs: block 50 of 60 stored, 2570 s since the start of this stage
+  direct runs: block 51 of 60 stored, 2626 s since the start of this stage
+  direct runs: block 52 of 60 stored, 2686 s since the start of this stage
+  direct runs: block 53 of 60 stored, 2744 s since the start of this stage
+  direct runs: block 54 of 60 stored, 2799 s since the start of this stage
+  direct runs: block 55 of 60 stored, 2855 s since the start of this stage
+  direct runs: block 56 of 60 stored, 2913 s since the start of this stage
+  direct runs: block 57 of 60 stored, 2973 s since the start of this stage
+  direct runs: block 58 of 60 stored, 3032 s since the start of this stage
+  direct runs: block 59 of 60 stored, 3090 s since the start of this stage
+  direct runs: block 60 of 60 stored, 3148 s since the start of this stage
+1. Direct sampling: 3000000 AC runs, 2614 failures, risk 8.713e-04 (standard error 1.7e-05); 25.6 ms of processor time for one run, 228 ms for a failure
+   branches out: 2.57 on average, only the center line in 0.261 of the inputs; failures by number of branches out (1, 2, ...): [1, 761, 764, 525, 322, 132, 63, 29, 12, 3, 2]
+   failures found by a collapse 2614, by the loss of separated parts and load shedding 0, by a numerical error 0; by number of topologies solved before the last one (0, 1, ...): [2055, 476, 64, 13, 2, 1, 0, 0, 3]
+   runs without a failure: trips in 2930, loss above 500 MWh in 4; center lines with a failure: 513
+2. Method: 8 repetitions with 2000000 inputs; estimates 8.457e-04 8.607e-04 8.173e-04 8.349e-04 8.771e-04 8.594e-04 8.866e-04 8.663e-04
+   inputs by class (0 to 3) [1917773, 51085, 25592, 5549]; AC runs by class in round 1 [1932, 512, 526, 1133] and round 2 [0, 0, 1240, 2243]; failures [0.0, 0.0, 0.1, 345.8] and [0.0, 0.0, 0.2, 1318.5]
+   AC runs of a repetition: 7587 (7437 to 7706), 3793 for a million inputs
+   coefficient of variation from the direct failures: 2.71% 2.69% 2.68% 2.69% 2.72% 2.70% 2.69% 2.71%; own value of the repetitions: 2.51% 2.47% 2.51% 2.50% 2.71% 2.72% 2.44% 2.46%
+3. AC runs of direct sampling with the same mean squared error: 1573595. Ratio to the AC runs of the method: 207.4, 95% interval 183.2 to 229.6
+   mean weight of a failure: 1.271; part of the classes 0 to 3: 0.000 0.077 0.143 1.052
+4. Processor time of a repetition: 1391 s (setup 5.3, draw 4.5, fast 693.2, ac 687.9, fit 0.4, choice 0.1); fast model 347 microseconds for an input
+   one direct run 26.1 ms from 24000 timed runs during the repetitions. Ratio of the processor times: 29.5, 95% interval 26.1 to 32.6
+5. Mean of the repetitions 8.560e-04 (standard error 8.3e-06), difference from direct sampling -1.8%, z = -0.81, p = 0.418
+   variance between the repetitions over the calculated one: 0.92 (p = 0.973)
+6. Direct failures by class (0 to 3): [0, 2, 19, 2593]; share with the smallest probability 0.0000, 95% upper limit 0.0011
+   with a further kind of failure in class 0 that holds the share 0.00115 of the risk: ratio of AC runs 109.1, of processor times 15.5
+7. 1 direct failures have the center line alone, so these inputs cannot be omitted
+Outcome by the rules of the docstring
+   AC runs, above a hundredfold: yes
+   processor time, falls by a larger factor than on the 118-bus system (4.4): yes
+   processor time, above a tenfold: yes
+   difference from direct sampling at the 1% level: no
+results in build/random_accurate_runs_2000_bus/test, 3664 s

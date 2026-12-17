@@ -1,0 +1,133 @@
+====================================================================================================
+Rule with two dispatches and a threshold on the net load against the best single dispatch, day 4; stage all; started 2026-12-12 18:56
+hours with stored runs 12 of 12
+the families of all sampled inputs are the stored ones, and 100.0% of 720 repeated scores of the fast model agree with the stored ones
+   0 h  units in operation 25; added cost in % at the settings with runs 0.000 0.084 0.198 0.307 0.428 0.620 0.892 1.175 1.478 1.879; largest fall of the cost at a step of 0.01 0.00 $/h
+   2 h  units in operation 23; added cost in % at the settings with runs 0.000 0.059 0.147 0.264 0.380 0.532 0.752 1.015 1.320 1.681; largest fall of the cost at a step of 0.01 0.00 $/h
+   4 h  units in operation 22; added cost in % at the settings with runs 0.000 0.069 0.144 0.259 0.375 0.516 0.720 0.975 1.286 1.636; largest fall of the cost at a step of 0.01 0.00 $/h
+   6 h  units in operation 29; added cost in % at the settings with runs 0.000 0.107 0.231 0.370 0.579 0.865 1.151 1.533 1.956 2.605; largest fall of the cost at a step of 0.01 0.00 $/h
+   8 h  units in operation 34; added cost in % at the settings with runs 0.000 0.163 0.333 0.609 1.021 1.485 1.978 2.537 3.142 3.868; largest fall of the cost at a step of 0.01 0.00 $/h
+  10 h  units in operation 35; added cost in % at the settings with runs 0.000 0.142 0.312 0.528 0.866 1.343 1.926 2.624 3.438 4.411; largest fall of the cost at a step of 0.01 0.00 $/h
+  12 h  units in operation 28; added cost in % at the settings with runs 0.000 0.106 0.232 0.395 0.594 0.862 1.157 1.703 2.451 3.320; largest fall of the cost at a step of 0.01 0.00 $/h
+  14 h  units in operation 30; added cost in % at the settings with runs 0.000 0.110 0.215 0.358 0.549 0.794 1.085 1.623 2.301 3.078; largest fall of the cost at a step of 0.01 0.00 $/h
+  16 h  units in operation 32; added cost in % at the settings with runs 0.000 0.165 0.362 0.563 0.787 1.244 1.751 2.309 2.910 3.533; largest fall of the cost at a step of 0.01 0.00 $/h
+  18 h  units in operation 39; added cost in % at the settings with runs 0.000 0.204 0.560 0.949 1.361 1.802 2.312 2.892 3.533 5.021; largest fall of the cost at a step of 0.01 0.00 $/h
+  20 h  units in operation 39; added cost in % at the settings with runs 0.000 0.204 0.568 0.958 1.370 1.812 2.325 2.905 3.554 5.026; largest fall of the cost at a step of 0.01 0.00 $/h
+  22 h  units in operation 31; added cost in % at the settings with runs 0.000 0.135 0.328 0.552 0.823 1.126 1.546 2.087 2.679 3.347; largest fall of the cost at a step of 0.01 0.00 $/h
+----------------------------------------------------------------------------------------------------
+Results by hour. Costs are energy costs above m = 1.00 with the same units, in $/h. Risks are estimates of Pr(ENS > 500 MWh) on half 2
+   0 h  forecast net load 2672 MW, standard deviation 2.07%; cost at m = 1.00 90467; inputs with a sampled failure at any setting 564
+        single dispatch m = 0.75, cost 868.9 (0.960%), risk 3.80e-05; nearest setting with runs m = 0.72, risk 1.30e-05 (standard error 3.6e-06, 13 failures), stake 2.38e+03
+        rule A = 0.80, B = 0.72 above the 80% quantile of the net load (1.0173 of the forecast), share of time with B 0.200, cost 661.2, 0.761 of the single dispatch; risk 4.07e-05 (standard error 6.4e-06, 40 failures), stake 174; single dispatch with the same risk costs 856.5, and one with the same cost has the risk 5.16e-05
+   2 h  forecast net load 2545 MW, standard deviation 2.07%; cost at m = 1.00 85950; inputs with a sampled failure at any setting 440
+        single dispatch m = 0.86, cost 276.4 (0.322%), risk 4.52e-05; nearest setting with runs m = 0.84, risk 3.26e-05 (standard error 6.0e-06, 31 failures), stake 368
+        rule A = 0.92, B = 0.84 above the 50% quantile of the net load (0.9997 of the forecast), share of time with B 0.501, cost 226.7, 0.820 of the single dispatch; risk 4.04e-05 (standard error 6.5e-06, 39 failures), stake 178; single dispatch with the same risk costs 293.8, and one with the same cost has the risk 6.27e-05
+   4 h  forecast net load 2503 MW, standard deviation 2.07%; cost at m = 1.00 84437; inputs with a sampled failure at any setting 318
+        single dispatch m = 0.96, cost 58.5 (0.069%), risk 4.89e-05; nearest setting with runs m = 0.96, risk 4.68e-05 (standard error 7.0e-06, 45 failures), stake 96.9
+        rule A = 1.00, B = 0.96 above the 30% quantile of the net load (0.9890 of the forecast), share of time with B 0.701, cost 41.0, 0.701 of the single dispatch; risk 4.51e-05 (standard error 7.0e-06, 43 failures), stake 113; single dispatch with the same risk costs 154.6, and one with the same cost has the risk 5.83e-05
+   6 h  forecast net load 3040 MW, standard deviation 1.94%; cost at m = 1.00 103804; inputs with a sampled failure at any setting 849
+        single dispatch m = 0.78, cost 1041.5 (1.003%), risk 5.96e-05; nearest setting with runs m = 0.76, risk 4.90e-05 (standard error 7.0e-06, 49 failures), stake 79.7
+        rule A = 0.84, B = 0.76 above the 50% quantile of the net load (0.9998 of the forecast), share of time with B 0.499, cost 897.2, 0.861 of the single dispatch; risk 7.92e-05 (standard error 8.9e-06, 79 failures), stake 4.6; single dispatch with the same risk costs 769.8, and one with the same cost has the risk 7.26e-05
+   8 h  forecast net load 3722 MW, standard deviation 1.60%; cost at m = 1.00 129192; inputs with a sampled failure at any setting 7523
+        single dispatch m = 0.76, cost 2555.7 (1.978%), risk 5.24e-05; nearest setting with runs m = 0.76, risk 5.11e-05 (standard error 7.3e-06, 49 failures), stake 64.9
+        rule A = 0.80, B = 0.76 above the 20% quantile of the net load (0.9865 of the forecast), share of time with B 0.799, cost 2427.7, 0.950 of the single dispatch; risk 5.51e-05 (standard error 7.6e-06, 53 failures), stake 44.5; single dispatch with the same risk costs 2522.8, and one with the same cost has the risk 6.09e-05
+  10 h  forecast net load 3494 MW, standard deviation 1.97%; cost at m = 1.00 120862; inputs with a sampled failure at any setting 2117
+        single dispatch m = 0.76, cost 2328.0 (1.926%), risk 8.96e-05; nearest setting with runs m = 0.76, risk 8.96e-05 (standard error 1.6e-05, 68 failures), stake 4.2
+        rule A = 0.84, B = 0.76 above the 10% quantile of the net load (0.9749 of the forecast), share of time with B 0.899, cost 2199.0, 0.945 of the single dispatch; risk 9.89e-05 (standard error 1.6e-05, 76 failures), stake 3.16; single dispatch with the same risk costs 2095.5, and one with the same cost has the risk 9.43e-05
+  12 h  forecast net load 2991 MW, standard deviation 2.58%; cost at m = 1.00 102682; inputs with a sampled failure at any setting 2943
+        single dispatch m = 0.82, cost 735.2 (0.716%), risk 8.64e-05; nearest setting with runs m = 0.80, risk 6.13e-05 (standard error 1.5e-05, 39 failures), stake 6.02
+        rule A = 0.84, B = 0.80 above the 80% quantile of the net load (1.0218 of the forecast), share of time with B 0.200, cost 664.7, 0.904 of the single dispatch; risk 1.09e-04 (standard error 1.9e-05, 72 failures), stake 2.31; single dispatch with the same risk costs 645.3, and one with the same cost has the risk 1.03e-04
+  14 h  forecast net load 3069 MW, standard deviation 2.07%; cost at m = 1.00 105357; inputs with a sampled failure at any setting 1682
+        single dispatch m = 0.78, cost 987.5 (0.937%), risk 6.31e-05; nearest setting with runs m = 0.76, risk 4.92e-05 (standard error 1.1e-05, 39 failures), stake 34.2
+        rule A = 0.84, B = 0.76 above the 40% quantile of the net load (0.9947 of the forecast), share of time with B 0.600, cost 916.9, 0.928 of the single dispatch; risk 6.44e-05 (standard error 1.2e-05, 53 failures), stake 6.89; single dispatch with the same risk costs 979.9, and one with the same cost has the risk 7.09e-05
+  16 h  forecast net load 3510 MW, standard deviation 1.67%; cost at m = 1.00 121190; inputs with a sampled failure at any setting 3630
+        single dispatch m = 0.78, cost 1809.5 (1.493%), risk 5.81e-05; nearest setting with runs m = 0.76, risk 2.89e-05 (standard error 5.8e-06, 26 failures), stake 519
+        rule A = 0.88, B = 0.76 above the 30% quantile of the net load (0.9911 of the forecast), share of time with B 0.701, cost 1691.4, 0.935 of the single dispatch; risk 5.83e-05 (standard error 7.9e-06, 56 failures), stake 32.5; single dispatch with the same risk costs 1809.5, and one with the same cost has the risk 7.62e-05
+  18 h  forecast net load 4058 MW, standard deviation 2.37%; cost at m = 1.00 141924; inputs with a sampled failure at any setting 6849
+        single dispatch m = 0.80, cost 2557.7 (1.802%), risk 5.38e-05; nearest setting with runs m = 0.80, risk 4.16e-05 (standard error 6.8e-06, 39 failures), stake 157
+        rule A = 0.80 at all times, cost 2557.7, 1.000 of the single dispatch; risk 4.16e-05 (standard error 6.8e-06, 39 failures), stake 157; single dispatch with the same risk costs 5124.8, and one with the same cost has the risk 5.38e-05
+  20 h  forecast net load 4072 MW, standard deviation 2.52%; cost at m = 1.00 142455; inputs with a sampled failure at any setting 6885
+        single dispatch m = 0.71, cost 4354.0 (3.056%), risk 2.14e-05; nearest setting with runs m = 0.68, risk 7.00e-06 (standard error 2.6e-06, 7 failures), stake 4.19e+03
+        rule A = 0.80, B = 0.68 above the 80% quantile of the net load (1.0211 of the forecast), share of time with B 0.199, cost 3076.0, 0.706 of the single dispatch; risk 4.97e-05 (standard error 1.2e-05, 40 failures), stake 19; single dispatch with the same risk costs 3578.1, and one with the same cost has the risk 6.10e-05
+  22 h  forecast net load 3394 MW, standard deviation 2.29%; cost at m = 1.00 116785; inputs with a sampled failure at any setting 2593
+        single dispatch m = 0.84, cost 961.3 (0.823%), risk 6.35e-05; nearest setting with runs m = 0.84, risk 6.35e-05 (standard error 1.2e-05, 53 failures), stake 5.18
+        rule A = 0.88, B = 0.84 above the 30% quantile of the net load (0.9878 of the forecast), share of time with B 0.700, cost 866.3, 0.901 of the single dispatch; risk 7.21e-05 (standard error 1.3e-05, 59 failures), stake 2.16; single dispatch with the same risk costs 876.0, and one with the same cost has the risk 7.22e-05
+----------------------------------------------------------------------------------------------------
+Hours with a needed action and both choices 12 (0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22); the sums are taken over them
+1. Main quantity. Preventive cost 16226 $/h with the rule and 18534 $/h with the best single dispatch, ratio 0.875 [0.781, 0.948] (95% of 1000 resamples), median 0.879; share of time with B 0.500 on average; ratio by hour 0 h 0.76, 2 h 0.82, 4 h 0.70, 6 h 0.86, 8 h 0.95, 10 h 0.94, 12 h 0.90, 14 h 0.93, 16 h 0.93, 18 h 1.00, 20 h 0.71, 22 h 0.90
+   Limit verified on half 2 (level 0.025/24) for the rule at 0 hours [] and for the single dispatch, at the nearest setting with runs, at 2 hours [0, 20]; at the level 0.025 of a single hour, 5 [0, 2, 4, 8, 18] and 8 [0, 2, 4, 6, 8, 16, 18, 20]
+   Mean risk on half 2 6.29e-05 with the rule and 5.67e-05 with the single dispatch; hours with an estimate above the limit 1 and 0
+   OUTCOME BY THE PRESET RULE, not lower (reduction 12.5%)
+2. Comparison at the same risk on half 2. Ratio of the preventive costs 0.823 [0.754, 1.035]; risk of the rule relative to the single dispatch of the same cost 0.901 [0.882, 1.056]
+   mean over 200 divisions, the rule, ratio of the costs 0.896 [0.836, 0.925], at the same risk 0.881 [0.845, 0.962], risk relative to the same cost 0.942 [0.909, 1.003]; mean risk of the rule and of the single dispatch 6.18e-05 and 5.64e-05; share of time with B 0.513; ratio of the costs of single divisions [0.801, 0.962]
+   mean over 200 divisions, a state without information, ratio of the costs 0.909, at the same risk 0.890, risk relative to the same cost 0.980; mean risk of the rule and of the single dispatch 6.18e-05 and 5.64e-05; share of time with B 0.509; ratio of the costs of single divisions [0.830, 0.978]
+   mean over 200 divisions, an observation with an error, ratio of the costs 0.897, at the same risk 0.886, risk relative to the same cost 0.944; mean risk of the rule and of the single dispatch 6.22e-05 and 5.64e-05; share of time with B 0.532; ratio of the costs of single divisions [0.800, 0.959]
+   mean over 200 divisions, two state variables, ratio of the costs 0.857 [0.785, 0.880], at the same risk 0.877 [0.838, 0.972], risk relative to the same cost 0.946 [0.922, 1.008]; mean risk of the rule and of the single dispatch 6.61e-05 and 5.64e-05; share of time with B 0.445; ratio of the costs of single divisions [0.762, 0.924]
+   OUTCOME AT THE SAME RISK (mean over the divisions), lower cost (reduction 11.9%)
+3. Further rules in the main division, ratio of the costs, ratio at the same risk, and mean risk of the rule
+   observation with an error of 1% of the load 0.891, 0.843, 6.48e-05
+   two state variables 0.846, 0.835, 6.88e-05
+4. Share of the risk (sum over the hours, all inputs) in the half and in the tenth of the time with the largest net load, no action 59.4% and 12.2%; single dispatch 55.7% and 14.0%
+   by hour for the single dispatch 0 h 61% 9%, 2 h 66% 13%, 4 h 49% 9%, 6 h 52% 12%, 8 h 57% 15%, 10 h 51% 15%, 12 h 55% 17%, 14 h 49% 13%, 16 h 57% 12%, 18 h 61% 20%, 20 h 69% 21%, 22 h 59% 13%
+processor time 126 s
+ended 18:57, elapsed 28 s
+====================================================================================================
+Rule with two dispatches and a threshold on the net load against the best single dispatch, day 4; stage new; started 2026-12-12 18:57
+hours with stored runs 12 of 12
+  round 1 of 2000000 inputs at each of 12 hours, 295 s
+  round 2 of 2000000 inputs at each of 12 hours, 688 s
+  round 3 of 2000000 inputs at each of 12 hours, 969 s
+----------------------------------------------------------------------------------------------------
+Stage new. Tests of both choices on 6000000 new inputs an hour, the same for both, level 0.025/24
+   0 h  single accepted after 1650000 inputs, risk 5.22e-05 (standard error 3.0e-06, 311 failures), largest stake 4.03e+10; rule accepted after 1500000 inputs, risk 4.80e-05 (standard error 3.1e-06, 271 failures), largest stake 2.99e+11
+   2 h  single accepted after 2550000 inputs, risk 5.97e-05 (standard error 4.0e-06, 307 failures), largest stake 5.3e+08; rule accepted after 2600000 inputs, risk 5.87e-05 (standard error 3.7e-06, 316 failures), largest stake 3.49e+08
+   4 h  single accepted after 2700000 inputs, risk 5.73e-05 (standard error 3.7e-06, 308 failures), largest stake 6.12e+08; rule accepted after 3350000 inputs, risk 6.59e-05 (standard error 4.6e-06, 323 failures), largest stake 4.28e+05
+   6 h  single accepted after 3650000 inputs, risk 6.78e-05 (standard error 3.8e-06, 385 failures), largest stake 1.3e+06; rule accepted after 3450000 inputs, risk 6.88e-05 (standard error 4.0e-06, 387 failures), largest stake 6.23e+05
+   8 h  single accepted after 1750000 inputs, risk 4.96e-05 (standard error 3.4e-06, 267 failures), largest stake 3.94e+10; rule accepted after 2150000 inputs, risk 6.01e-05 (standard error 3.8e-06, 323 failures), largest stake 8.55e+07
+  10 h  single accepted after 5850000 inputs, risk 7.77e-05 (standard error 4.4e-06, 411 failures), largest stake 2.41e+03; rule NO DECISION, risk 8.84e-05 (standard error 4.7e-06, 462 failures), largest stake 13.1
+  12 h  single accepted after 2000000 inputs, risk 6.27e-05 (standard error 4.4e-06, 304 failures), largest stake 7.38e+06; rule accepted after 2850000 inputs, risk 7.42e-05 (standard error 4.7e-06, 379 failures), largest stake 4.9e+03
+  14 h  single accepted after 2150000 inputs, risk 6.26e-05 (standard error 4.5e-06, 320 failures), largest stake 5.1e+06; rule accepted after 4200000 inputs, risk 7.52e-05 (standard error 5.3e-06, 367 failures), largest stake 1.65e+03
+  16 h  single accepted after 2050000 inputs, risk 6.01e-05 (standard error 4.1e-06, 297 failures), largest stake 7.05e+07; rule accepted after 1800000 inputs, risk 5.69e-05 (standard error 3.7e-06, 303 failures), largest stake 9.43e+08
+  18 h  single accepted after 1550000 inputs, risk 5.62e-05 (standard error 4.5e-06, 274 failures), largest stake 4.42e+07; rule accepted after 1550000 inputs, risk 5.62e-05 (standard error 4.5e-06, 274 failures), largest stake 4.42e+07
+  20 h  single accepted after 1900000 inputs, risk 3.51e-05 (standard error 4.9e-06, 109 failures), largest stake 2.95e+11; rule accepted after 1150000 inputs, risk 4.23e-05 (standard error 3.6e-06, 215 failures), largest stake 1.06e+12
+  22 h  single accepted after 2850000 inputs, risk 6.93e-05 (standard error 4.5e-06, 357 failures), largest stake 6.86e+05; rule accepted after 3500000 inputs, risk 7.36e-05 (standard error 4.5e-06, 385 failures), largest stake 5.72e+04
+  limit verified for the rule at 11 and for the single dispatch at 12 of 12 hours; mean risk 6.40e-05 and 5.92e-05, ratio 1.082 (standard error 0.018); hours with an estimate above the limit 0 and 0; AC runs 185765 and 191830; core-hours 1.88
+  OUTCOME OF THE PRESET RULE with these numbers of verified hours in place of those of half 2, not lower (reduction 12.5%)
+ended 19:13, elapsed 974 s
+====================================================================================================
+Rule with two dispatches and a threshold on the net load against the best single dispatch, day 4; stage value; started 2026-12-12 18:59
+hours with stored runs 12 of 12
+----------------------------------------------------------------------------------------------------
+Stage value (added after the results had been read). Effect of the observed state alone, mean over the divisions with the interval of the resamples
+  the rule, risk relative to the same two dispatches with the same shares of the time at random times (the same cost) 0.947 [0.911, 0.978]; ratio of the costs 0.896 [0.834, 0.924], at the same risk 0.881 [0.843, 0.971], and with the plain estimates of the settings as well 0.963 [0.935, 1.037]
+  a state without information, risk relative to the same two dispatches with the same shares of the time at random times (the same cost) 0.996 [0.982, 1.022]; ratio of the costs 0.908 [0.857, 0.941], at the same risk 0.888 [0.844, 0.986], and with the plain estimates of the settings as well 0.970 [0.950, 1.040]
+  the rule relative to the state without information, ratio of the costs, 0.987 [0.953, 1.018]
+  the rule relative to the state without information, ratio at the same risk, 0.993 [0.928, 1.047]
+  the rule relative to the state without information, ratio at the same risk with the plain estimates as well, 0.993 [0.920, 1.067]
+  risk of the rule relative to random times by hour 0 h 1.05, 2 h 0.95, 4 h 0.88, 6 h 0.94, 8 h 0.88, 10 h 0.98, 12 h 0.98, 14 h 1.01, 16 h 0.80, 18 h 0.98, 20 h 0.96, 22 h 1.00
+ended 19:00, elapsed 40 s
+====================================================================================================
+Rule with two dispatches and a threshold on the net load against the best single dispatch, day 4; stage cost; started 2026-12-12 19:18
+hours with stored runs 12 of 12
+  round 1 of 2000000 inputs at each of 12 hours, 504 s
+  round 2 of 2000000 inputs at each of 12 hours, 809 s
+  round 3 of 2000000 inputs at each of 12 hours, 1132 s
+----------------------------------------------------------------------------------------------------
+Stage cost (added after the results had been read). Risks on the 6000000 new inputs an hour of the stage new, the same for all. Same cost: the single dispatch with the cost of the rule. Random times: the two dispatches of the rule for the same shares of the time
+   0 h  single dispatch 5.22e-05, rule 4.80e-05, same cost 5.63e-05, random times 4.53e-05; same cost at m = 0.79 and, for a share of 0.65 of the time, 0.78
+   2 h  single dispatch 5.97e-05, rule 5.87e-05, same cost 7.67e-05, random times 5.85e-05; same cost at m = 0.89 and, for a share of 0.97 of the time, 0.88
+   4 h  single dispatch 5.73e-05, rule 6.59e-05, same cost 6.63e-05, random times 7.14e-05; same cost at m = 0.98 and, for a share of 0.53 of the time, 0.97
+   6 h  single dispatch 6.78e-05, rule 6.88e-05, same cost 7.41e-05, random times 7.24e-05; same cost at m = 0.81 and, for a share of 0.99 of the time, 0.80
+   8 h  single dispatch 4.96e-05, rule 6.01e-05, same cost 5.84e-05, random times 6.43e-05; same cost at m = 0.77 and, for a share of 0.22 of the time, 0.76
+  10 h  single dispatch 7.77e-05, rule 8.84e-05, same cost 7.95e-05, random times 9.07e-05; same cost at m = 0.77 and, for a share of 0.34 of the time, 0.76
+  12 h  single dispatch 6.27e-05, rule 7.42e-05, same cost 6.42e-05, random times 7.57e-05; same cost at m = 0.84 and, for a share of 0.93 of the time, 0.83
+  14 h  single dispatch 6.26e-05, rule 7.52e-05, same cost 6.39e-05, random times 7.41e-05; same cost at m = 0.79 and, for a share of 0.07 of the time, 0.78
+  16 h  single dispatch 6.01e-05, rule 5.69e-05, same cost 8.57e-05, random times 7.58e-05; same cost at m = 0.79 and, for a share of 0.22 of the time, 0.78
+  18 h  single dispatch 5.62e-05, rule 5.62e-05, same cost 5.62e-05, random times 5.62e-05; same cost at m = 0.80 and, for a share of 0.00 of the time, 0.79
+  20 h  single dispatch 3.51e-05, rule 4.23e-05, same cost 6.72e-05, random times 4.30e-05; same cost at m = 0.78 and, for a share of 0.81 of the time, 0.77
+  22 h  single dispatch 6.93e-05, rule 7.36e-05, same cost 7.55e-05, random times 8.27e-05; same cost at m = 0.86 and, for a share of 0.88 of the time, 0.85
+  risk of the rule relative to the best single dispatch 1.082 (standard error 0.018), mean risks 6.402e-05 and 5.920e-05
+  risk of the rule relative to the single dispatch of the same cost 0.932 (standard error 0.015), mean risks 6.402e-05 and 6.866e-05
+  risk of the rule relative to the same two dispatches at random times 0.948 (standard error 0.013), mean risks 6.402e-05 and 6.751e-05
+  cost of a single dispatch with the summed risk of the rule, linear between the two single dispatches above, 17356 $/h, ratio of the cost of the rule to it 0.935; AC runs 389644; core-hours 2.32
+ended 19:37, elapsed 1136 s

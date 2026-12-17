@@ -1,0 +1,120 @@
+========================================================================================================================
+Risk at the outage rates of two utilities; stage all; started 2026-12-13 02:18:32 CST
+schedules reproduce the earlier runs: 23 tasks of 5000 runs repeated, 704 losses above 100 MWh identical
+day 3: runs stored, 1315 s; settings of the actions 0 h (0.3, 0.8), 1 h (0.25, 0.85), 2 h (0.2, 0.9), 3 h (0.15, 0.9), 4 h (0.1, 0.85), 5 h (0.2, 0.9), 6 h (0.25, 0.8), 7 h (0.3, 0.85), 8 h (0.25, 0.75), 9 h (0.25, 0.75), 10 h (0.25, 0.75), 11 h (0.15, 0.75), 12 h (0.15, 0.65) (not verified before), 13 h (0.1, 0.75), 14 h (0.1, 0.75), 15 h (0.25, 0.75), 16 h (0.1, 0.75), 17 h (0.2, 0.75), 18 h (0.2, 0.8), 19 h (0.25, 0.8), 20 h (0.3, 0.85), 21 h (0.2, 0.8), 22 h (0.3, 0.8), 23 h (0.3, 0.85)
+schedules reproduce the earlier runs: 24 tasks of 5000 runs repeated, 708 losses above 100 MWh identical
+AC N-1 secure schedule: 24 tasks of 5000 runs repeated, 1013 losses above 100 MWh identical
+day 4: runs stored, 2964 s; settings of the actions 0 h (0.1, 0.75), 1 h (0.1, 0.75), 2 h (0.1, 0.75), 3 h (0.1, 0.75), 4 h (0.1, 0.75), 5 h (0.1, 0.75), 6 h (0.1, 0.75), 7 h (0.1, 0.75), 8 h (0.1, 0.75), 9 h (0.1, 0.75), 10 h (0.1, 0.75), 11 h (0.1, 0.75), 12 h (0.1, 0.75), 13 h (0.1, 0.75), 14 h (0.1, 0.75), 15 h (0.1, 0.75), 16 h (0.1, 0.75), 17 h (0.1, 0.75), 18 h (0.1, 0.75), 19 h (0.1, 0.75), 20 h (0.1, 0.75), 21 h (0.1, 0.75), 22 h (0.1, 0.75), 23 h (0.1, 0.75)
+comparison with the stored direct runs (larger loss of the two rules)
+  day 3, AC N-1 secure schedule: one branch out: 316 stored failures, 338.0 expected from the new runs, chi-square 12.8 over 16 hours (p = 0.69); two branches that share a bus: 196 stored failures, 194.7 expected from the new runs, chi-square 12.3 over 23 hours (p = 0.97)
+    stored runs without an outage: 1 failures in about 4.80e+06 runs
+  day 3, verified actions: one branch out: 2 stored failures, 0.6 expected from the new runs, chi-square 3.8 over 3 hours (p = 0.29); two branches that share a bus: 49 stored failures, 38.8 expected from the new runs, chi-square 15.7 over 19 hours (p = 0.68)
+    stored runs without an outage: 0 failures in about 5.76e+06 runs
+  day 4, AC N-1 secure schedule: one branch out: 647 stored failures, 599.5 expected from the new runs, chi-square 14.4 over 14 hours (p = 0.42); two branches that share a bus: 264 stored failures, 236.7 expected from the new runs, chi-square 23.2 over 24 hours (p = 0.51)
+    stored runs without an outage: 0 failures in about 4.80e+06 runs
+  day 4, verified actions: one branch out: 0 stored failures, 0.0 expected from the new runs, chi-square 0.0 over 0 hours (p = 1.00); two branches that share a bus: 71 stored failures, 67.0 expected from the new runs, chi-square 16.1 over 24 hours (p = 0.88)
+    stored runs without an outage: 0 failures in about 6.24e+06 runs
+========================================================================================================================
+Risk Pr(ENS > 500 MWh) of cascades that start with line outages, 48 hours; 2.688e+07 new runs, 7.2 core-hours; limit of one event in ten years 1.142e-05 an hour
+branch sets: 186 single branches, 585 pairs that share a bus (3.4% of all pairs), 2389 connected sets of three
+  BPA: patterns an hour with one, two, three lines 2.023e-02, 1.088e-03, 4.351e-04 (sum 0.0218)
+  NYISO: patterns an hour with one, two, three lines 9.786e-03, 6.313e-04, 1.052e-04 (sum 0.0105)
+------------------------------------------------------------------------------------------------------------------------
+AC N-1 secure schedule: failures with one, two, three branches out, larger loss 1875 of 9600000 (1.95e-04), 5075 of 1920000 (2.64e-03), 13490 of 1920000 (7.03e-03); uniform rule 1875, 5072, 13470; local rule 20, 44, 367
+  BPA, larger loss of the two rules: hours above one event in ten years 14 (whole 95% interval above at 12, below at 34) of 48, day 3: 8, day 4: 6; hours above 1e-4: 0 (whole 95% interval above at 0, below at 48); largest 6.66e-05 [6.21e-05, 7.14e-05] at 19 h of day 4; mean 9.88e-06 [9.68e-06, 1.01e-05], 0.087 events a year, one in 12 years; shares of one, two, three branches 40%, 29%, 31%
+  BPA, uniform rule alone: hours above one event in ten years 14 (whole 95% interval above at 12, below at 34) of 48, day 3: 8, day 4: 6; hours above 1e-4: 0 (whole 95% interval above at 0, below at 48); largest 6.66e-05 [6.21e-05, 7.14e-05] at 19 h of day 4; mean 9.88e-06 [9.68e-06, 1.01e-05], 0.087 events a year, one in 12 years; shares of one, two, three branches 40%, 29%, 31%
+  BPA, local rule alone: hours above one event in ten years 0 (whole 95% interval above at 0, below at 48) of 48, day 3: 0, day 4: 0; hours above 1e-4: 0 (whole 95% interval above at 0, below at 48); largest 1.75e-06 [1.08e-06, 2.71e-06] at 9 h of day 4; mean 1.50e-07 [1.29e-07, 1.75e-07], 0.001 events a year, one in 760 years; shares of one, two, three branches 28%, 17%, 55%
+  NYISO, larger loss of the two rules: hours above one event in ten years 2 (whole 95% interval above at 2, below at 46) of 48, day 3: 0, day 4: 2; hours above 1e-4: 0 (whole 95% interval above at 0, below at 48); largest 3.13e-05 [2.91e-05, 3.36e-05] at 19 h of day 4; mean 4.32e-06 [4.22e-06, 4.42e-06], 0.038 events a year, one in 26 years; shares of one, two, three branches 44%, 39%, 17%
+  NYISO, uniform rule alone: hours above one event in ten years 2 (whole 95% interval above at 2, below at 46) of 48, day 3: 0, day 4: 2; hours above 1e-4: 0 (whole 95% interval above at 0, below at 48); largest 3.13e-05 [2.91e-05, 3.36e-05] at 19 h of day 4; mean 4.32e-06 [4.22e-06, 4.42e-06], 0.038 events a year, one in 26 years; shares of one, two, three branches 44%, 39%, 17%
+  NYISO, local rule alone: hours above one event in ten years 0 (whole 95% interval above at 0, below at 48) of 48, day 3: 0, day 4: 0; hours above 1e-4: 0 (whole 95% interval above at 0, below at 48); largest 8.03e-07 [4.81e-07, 1.27e-06] at 9 h of day 4; mean 5.50e-08 [4.53e-08, 6.68e-08], 0.000 events a year, one in 2077 years; shares of one, two, three branches 37%, 26%, 37%
+------------------------------------------------------------------------------------------------------------------------
+verified actions: failures with one, two, three branches out, larger loss 17 of 9600000 (1.77e-06), 979 of 1920000 (5.10e-04), 4212 of 1920000 (2.19e-03); uniform rule 17, 979, 4212; local rule 0, 0, 3
+  BPA, larger loss of the two rules: hours above one event in ten years 0 (whole 95% interval above at 0, below at 48) of 48, day 3: 0, day 4: 0; hours above 1e-4: 0 (whole 95% interval above at 0, below at 48); largest 4.05e-06 [3.52e-06, 4.75e-06] at 1 h of day 4; mean 1.54e-06 [1.50e-06, 1.60e-06], 0.014 events a year, one in 74 years; shares of one, two, three branches 2%, 36%, 62%
+  BPA, uniform rule alone: hours above one event in ten years 0 (whole 95% interval above at 0, below at 48) of 48, day 3: 0, day 4: 0; hours above 1e-4: 0 (whole 95% interval above at 0, below at 48); largest 4.05e-06 [3.52e-06, 4.75e-06] at 1 h of day 4; mean 1.54e-06 [1.50e-06, 1.60e-06], 0.014 events a year, one in 74 years; shares of one, two, three branches 2%, 36%, 62%
+  BPA, local rule alone: hours above one event in ten years 0 (whole 95% interval above at 0, below at 48) of 48, day 3: 0, day 4: 0; hours above 1e-4: 0 (whole 95% interval above at 0, below at 48); largest 2.18e-08 [2.63e-09, 3.89e-07] at 1 h of day 3; mean 6.80e-10 [1.40e-10, 8.28e-09], 0.000 events a year, one in 167915 years; shares of one, two, three branches 0%, 0%, 100%
+  NYISO, larger loss of the two rules: hours above one event in ten years 0 (whole 95% interval above at 0, below at 48) of 48, day 3: 0, day 4: 0; hours above 1e-4: 0 (whole 95% interval above at 0, below at 48); largest 1.68e-06 [1.41e-06, 2.03e-06] at 1 h of day 4; mean 5.70e-07 [5.47e-07, 5.94e-07], 0.005 events a year, one in 200 years; shares of one, two, three branches 3%, 56%, 40%
+  NYISO, uniform rule alone: hours above one event in ten years 0 (whole 95% interval above at 0, below at 48) of 48, day 3: 0, day 4: 0; hours above 1e-4: 0 (whole 95% interval above at 0, below at 48); largest 1.68e-06 [1.41e-06, 2.03e-06] at 1 h of day 4; mean 5.70e-07 [5.47e-07, 5.94e-07], 0.005 events a year, one in 200 years; shares of one, two, three branches 3%, 56%, 40%
+  NYISO, local rule alone: hours above one event in ten years 0 (whole 95% interval above at 0, below at 48) of 48, day 3: 0, day 4: 0; hours above 1e-4: 0 (whole 95% interval above at 0, below at 48); largest 5.26e-09 [6.37e-10, 1.84e-07] at 1 h of day 3; mean 1.64e-10 [3.39e-11, 3.86e-09], 0.000 events a year, one in 694341 years; shares of one, two, three branches 0%, 0%, 100%
+------------------------------------------------------------------------------------------------------------------------
+BPA: actions verified below one event in ten years at 48 of 48 hours, jointly with a confidence of at least 97.5% (largest bound 6.49e-06); not at none; the same bound for the AC N-1 secure schedule lies below the limit at 26
+  mean risk of the AC N-1 secure schedule over that of the actions: 6.4
+NYISO: actions verified below one event in ten years at 48 of 48 hours, jointly with a confidence of at least 97.5% (largest bound 2.82e-06); not at none; the same bound for the AC N-1 secure schedule lies below the limit at 42
+  mean risk of the AC N-1 secure schedule over that of the actions: 7.6
+------------------------------------------------------------------------------------------------------------------------
+hour by hour, larger loss: estimate [95% interval] of the AC N-1 secure schedule and of the action, in 1e-6 an hour; bound of the action
+  day 3,  0 h: BPA: n1 3.91 [3.39, 4.59], action 1.94 [1.58, 2.48], bound 3.95; NYISO: n1 1.57 [1.32, 1.91], action 0.78 [0.61, 1.05], bound 1.72
+  day 3,  1 h: BPA: n1 2.10 [1.82, 2.58], action 3.50 [3.03, 4.15], bound 5.82; NYISO: n1 0.52 [0.44, 0.70], action 1.34 [1.12, 1.66], bound 2.41
+  day 3,  2 h: BPA: n1 2.51 [2.13, 3.06], action 1.32 [1.09, 1.74], bound 2.91; NYISO: n1 0.85 [0.69, 1.11], action 0.32 [0.26, 0.49], bound 1.00
+  day 3,  3 h: BPA: n1 1.73 [1.47, 2.18], action 1.66 [1.41, 2.11], bound 3.31; NYISO: n1 0.42 [0.36, 0.59], action 0.40 [0.34, 0.57], bound 1.09
+  day 3,  4 h: BPA: n1 1.68 [1.42, 2.13], action 1.31 [1.07, 1.75], bound 3.02; NYISO: n1 0.42 [0.35, 0.60], action 0.36 [0.28, 0.55], bound 1.12
+  day 3,  5 h: BPA: n1 2.32 [1.97, 2.86], action 1.29 [1.07, 1.72], bound 2.89; NYISO: n1 0.77 [0.62, 1.02], action 0.31 [0.26, 0.48], bound 0.99
+  day 3,  6 h: BPA: n1 2.25 [1.91, 2.77], action 1.84 [1.50, 2.36], bound 3.82; NYISO: n1 0.71 [0.57, 0.94], action 0.70 [0.54, 0.96], bound 1.62
+  day 3,  7 h: BPA: n1 3.70 [3.22, 4.35], action 0.64 [0.49, 1.02], bound 2.11; NYISO: n1 1.20 [1.00, 1.50], action 0.16 [0.12, 0.32], bound 0.80
+  day 3,  8 h: BPA: n1 6.75 [5.91, 7.77], action 0.94 [0.72, 1.37], bound 2.63; NYISO: n1 2.70 [2.29, 3.20], action 0.31 [0.22, 0.51], bound 1.08
+  day 3,  9 h: BPA: n1 10.22 [9.25, 11.36], action 1.08 [0.83, 1.54], bound 2.86; NYISO: n1 4.51 [4.01, 5.09], action 0.42 [0.30, 0.65], bound 1.25
+  day 3, 10 h: BPA: n1 7.08 [6.37, 7.97], action 1.24 [0.98, 1.70], bound 3.03; NYISO: n1 2.88 [2.52, 3.32], action 0.43 [0.31, 0.65], bound 1.25
+  day 3, 11 h: BPA: n1 11.52 [10.14, 13.11], action 1.91 [1.55, 2.45], bound 3.92; NYISO: n1 5.11 [4.43, 5.89], action 0.78 [0.61, 1.06], bound 1.73
+  day 3, 12 h: BPA: n1 7.93 [6.86, 9.18], action 2.75 [1.97, 3.78], bound 5.67; NYISO: n1 3.52 [3.00, 4.15], action 1.22 [0.85, 1.72], bound 2.60
+  day 3, 13 h: BPA: n1 9.56 [8.36, 10.97], action 2.06 [1.69, 2.61], bound 4.10; NYISO: n1 4.23 [3.63, 4.92], action 0.81 [0.63, 1.08], bound 1.76
+  day 3, 14 h: BPA: n1 5.55 [4.87, 6.41], action 1.62 [1.28, 2.16], bound 3.63; NYISO: n1 2.27 [1.93, 2.70], action 0.56 [0.41, 0.82], bound 1.48
+  day 3, 15 h: BPA: n1 5.29 [4.59, 6.16], action 0.91 [0.70, 1.33], bound 2.57; NYISO: n1 2.22 [1.88, 2.66], action 0.28 [0.20, 0.48], bound 1.04
+  day 3, 16 h: BPA: n1 11.87 [10.52, 13.40], action 1.19 [0.95, 1.63], bound 2.93; NYISO: n1 5.40 [4.74, 6.17], action 0.37 [0.27, 0.57], bound 1.15
+  day 3, 17 h: BPA: n1 16.19 [14.24, 18.37], action 0.38 [0.25, 0.75], bound 1.83; NYISO: n1 7.48 [6.53, 8.55], action 0.11 [0.06, 0.29], bound 0.78
+  day 3, 18 h: BPA: n1 15.41 [13.55, 17.51], action 1.53 [1.21, 2.05], bound 3.46; NYISO: n1 6.91 [6.01, 7.94], action 0.66 [0.49, 0.92], bound 1.57
+  day 3, 19 h: BPA: n1 19.22 [17.02, 21.66], action 1.29 [1.00, 1.80], bound 3.16; NYISO: n1 8.65 [7.58, 9.84], action 0.57 [0.42, 0.83], bound 1.46
+  day 3, 20 h: BPA: n1 18.42 [16.28, 20.79], action 0.24 [0.15, 0.61], bound 1.63; NYISO: n1 8.49 [7.45, 9.65], action 0.07 [0.04, 0.24], bound 0.71
+  day 3, 21 h: BPA: n1 14.99 [13.12, 17.10], action 0.97 [0.71, 1.44], bound 2.73; NYISO: n1 6.72 [5.81, 7.74], action 0.44 [0.30, 0.68], bound 1.28
+  day 3, 22 h: BPA: n1 15.06 [13.37, 16.96], action 1.00 [0.76, 1.45], bound 2.75; NYISO: n1 6.81 [5.98, 7.74], action 0.39 [0.27, 0.61], bound 1.21
+  day 3, 23 h: BPA: n1 4.44 [3.93, 5.11], action 0.59 [0.43, 0.97], bound 2.10; NYISO: n1 1.53 [1.31, 1.85], action 0.16 [0.11, 0.33], bound 0.84
+  day 4,  0 h: BPA: n1 1.74 [1.47, 2.20], action 1.73 [1.40, 2.25], bound 3.69; NYISO: n1 0.46 [0.37, 0.65], action 0.68 [0.52, 0.93], bound 1.58
+  day 4,  1 h: BPA: n1 2.05 [1.76, 2.53], action 4.05 [3.52, 4.75], bound 6.49; NYISO: n1 0.52 [0.44, 0.71], action 1.68 [1.41, 2.03], bound 2.82
+  day 4,  2 h: BPA: n1 1.72 [1.46, 2.18], action 0.71 [0.53, 1.11], bound 2.28; NYISO: n1 0.43 [0.36, 0.60], action 0.21 [0.14, 0.39], bound 0.92
+  day 4,  3 h: BPA: n1 2.40 [2.05, 2.94], action 3.86 [3.35, 4.55], bound 6.27; NYISO: n1 0.78 [0.63, 1.03], action 1.58 [1.32, 1.92], bound 2.70
+  day 4,  4 h: BPA: n1 2.55 [2.18, 3.09], action 3.79 [3.29, 4.46], bound 6.17; NYISO: n1 0.80 [0.65, 1.04], action 1.50 [1.26, 1.84], bound 2.60
+  day 4,  5 h: BPA: n1 2.17 [1.86, 2.67], action 1.00 [0.80, 1.41], bound 2.60; NYISO: n1 0.61 [0.50, 0.81], action 0.26 [0.20, 0.44], bound 0.96
+  day 4,  6 h: BPA: n1 4.13 [3.65, 4.78], action 3.54 [3.05, 4.20], bound 5.88; NYISO: n1 1.39 [1.18, 1.68], action 1.43 [1.18, 1.76], bound 2.51
+  day 4,  7 h: BPA: n1 9.23 [8.24, 10.40], action 1.99 [1.60, 2.56], bound 4.04; NYISO: n1 4.24 [3.73, 4.84], action 0.93 [0.72, 1.23], bound 1.92
+  day 4,  8 h: BPA: n1 7.78 [6.99, 8.73], action 1.14 [0.90, 1.59], bound 2.88; NYISO: n1 3.46 [3.05, 3.96], action 0.37 [0.27, 0.57], bound 1.16
+  day 4,  9 h: BPA: n1 19.87 [17.61, 22.37], action 1.13 [0.90, 1.55], bound 2.80; NYISO: n1 9.30 [8.19, 10.52], action 0.32 [0.24, 0.51], bound 1.06
+  day 4, 10 h: BPA: n1 6.29 [5.47, 7.29], action 0.82 [0.64, 1.22], bound 2.36; NYISO: n1 2.64 [2.24, 3.13], action 0.21 [0.16, 0.38], bound 0.89
+  day 4, 11 h: BPA: n1 5.69 [4.91, 6.66], action 1.38 [1.12, 1.83], bound 3.15; NYISO: n1 2.35 [1.96, 2.82], action 0.42 [0.32, 0.62], bound 1.21
+  day 4, 12 h: BPA: n1 7.59 [6.86, 8.49], action 1.21 [0.95, 1.67], bound 2.99; NYISO: n1 3.20 [2.82, 3.66], action 0.42 [0.31, 0.64], bound 1.24
+  day 4, 13 h: BPA: n1 8.11 [7.32, 9.06], action 0.92 [0.69, 1.37], bound 2.66; NYISO: n1 3.48 [3.07, 3.96], action 0.37 [0.25, 0.59], bound 1.18
+  day 4, 14 h: BPA: n1 8.90 [8.10, 9.87], action 1.09 [0.84, 1.55], bound 2.86; NYISO: n1 3.76 [3.35, 4.26], action 0.40 [0.29, 0.62], bound 1.22
+  day 4, 15 h: BPA: n1 8.11 [7.31, 9.08], action 1.03 [0.80, 1.46], bound 2.74; NYISO: n1 3.29 [2.89, 3.77], action 0.33 [0.24, 0.53], bound 1.11
+  day 4, 16 h: BPA: n1 9.74 [8.85, 10.80], action 1.77 [1.43, 2.31], bound 3.76; NYISO: n1 4.32 [3.86, 4.87], action 0.74 [0.57, 1.01], bound 1.67
+  day 4, 17 h: BPA: n1 15.28 [13.56, 17.22], action 0.87 [0.65, 1.30], bound 2.55; NYISO: n1 6.95 [6.11, 7.91], action 0.30 [0.21, 0.51], bound 1.08
+  day 4, 18 h: BPA: n1 15.90 [14.04, 17.99], action 1.08 [0.86, 1.51], bound 2.78; NYISO: n1 7.04 [6.13, 8.06], action 0.33 [0.24, 0.52], bound 1.09
+  day 4, 19 h: BPA: n1 66.60 [62.07, 71.39], action 2.45 [2.07, 3.02], bound 4.55; NYISO: n1 31.28 [29.09, 33.61], action 0.90 [0.72, 1.17], bound 1.85
+  day 4, 20 h: BPA: n1 36.48 [33.22, 40.00], action 1.50 [1.21, 1.97], bound 3.34; NYISO: n1 17.05 [15.46, 18.76], action 0.50 [0.38, 0.72], bound 1.34
+  day 4, 21 h: BPA: n1 20.85 [18.59, 23.36], action 0.79 [0.58, 1.21], bound 2.44; NYISO: n1 9.53 [8.43, 10.75], action 0.27 [0.18, 0.47], bound 1.04
+  day 4, 22 h: BPA: n1 8.86 [8.01, 9.88], action 2.22 [1.82, 2.82], bound 4.34; NYISO: n1 3.75 [3.32, 4.26], action 1.03 [0.81, 1.34], bound 2.04
+  day 4, 23 h: BPA: n1 2.66 [2.30, 3.21], action 0.89 [0.70, 1.30], bound 2.47; NYISO: n1 0.81 [0.67, 1.05], action 0.23 [0.18, 0.41], bound 0.93
+------------------------------------------------------------------------------------------------------------------------
+AC N-1 secure schedule, 1 out: 12 of 186 sets failed at least once; most failures (50,) 926, (49,) 538, (35,) 160, (104,) 117, (162,) 49
+AC N-1 secure schedule, 2 out: 49 of 585 sets failed at least once; most failures (46, 49) 1169, (36, 37) 614, (30, 32) 539, (122, 126) 521, (20, 22) 519
+AC N-1 secure schedule, 3 out: 246 of 2389 sets failed at least once; most failures (122, 124, 126) 582, (122, 123, 126) 554, (35, 36, 38) 469, (70, 74, 75) 405, (35, 53, 95) 395
+verified actions, 1 out: 6 of 186 sets failed at least once; most failures (37,) 6, (124,) 3, (8,) 3, (6,) 3, (29,) 1
+verified actions, 2 out: 16 of 585 sets failed at least once; most failures (122, 126) 416, (30, 32) 211, (9, 10) 146, (46, 49) 92, (61, 67) 62
+verified actions, 3 out: 111 of 2389 sets failed at least once; most failures (70, 74, 75) 404, (122, 123, 126) 264, (122, 124, 126) 250, (29, 30, 32) 222, (9, 10, 11) 198
+elapsed 2964 s
+========================================================================================================================
+Risk at the outage rates of two utilities; stage added; started 2026-12-13 04:07:22 CST
+Added after the results above had been read. Runs of the actions without an initiating outage: 6.810e+07, from 1100000 to 2100000 at an hour and 5000000 at noon of day 3
+failures 45 in 6.810e+07 runs, 10.8 core-hours; hours with a failure: 12 h of day 3: 45 of 5000000 (uniform rule 45, local rule 0)
+noon of day 3, schedule of the last attempt: risk without an outage 9.00e-06 [6.56e-06, 1.20e-05]; together with the outages 1.16e-05 (BPA), 1.01e-05 (NYISO)
+BPA: risk of the actions with and without an initiating outage verified below one event in ten years at 47 of 48 hours, jointly with a confidence of at least 95% (largest bound at these hours 1.01e-05); not at ['12 h of day 3']
+NYISO: risk of the actions with and without an initiating outage verified below one event in ten years at 47 of 48 hours, jointly with a confidence of at least 95% (largest bound at these hours 7.71e-06); not at ['12 h of day 3']
+sensitivity of the number of hours above one event in ten years (estimates of the larger loss); 11 of 186 branches are transformers, 179 branches without parallel circuits
+  rates as above, BPA: AC N-1 secure schedule above at 14 hours, mean 9.88e-06, largest 6.66e-05; verified actions above at 0 hours, mean 1.54e-06, largest 4.05e-06
+  rates as above, NYISO: AC N-1 secure schedule above at 2 hours, mean 4.32e-06, largest 3.13e-05; verified actions above at 0 hours, mean 5.70e-07, largest 1.68e-06
+  transformers go out half as often as lines, BPA: AC N-1 secure schedule above at 7 hours, mean 7.65e-06, largest 5.99e-05; verified actions above at 0 hours, mean 1.17e-06, largest 2.59e-06
+  transformers go out half as often as lines, NYISO: AC N-1 secure schedule above at 2 hours, mean 3.39e-06, largest 2.82e-05; verified actions above at 0 hours, mean 4.42e-07, largest 1.17e-06
+  transformers go out a tenth as often as lines, BPA: AC N-1 secure schedule above at 3 hours, mean 5.85e-06, largest 5.46e-05; verified actions above at 0 hours, mean 8.65e-07, largest 2.59e-06
+  transformers go out a tenth as often as lines, NYISO: AC N-1 secure schedule above at 1 hours, mean 2.64e-06, largest 2.57e-05; verified actions above at 0 hours, mean 3.36e-07, largest 1.12e-06
+  no transformer goes out, BPA: AC N-1 secure schedule above at 3 hours, mean 5.40e-06, largest 5.33e-05; verified actions above at 0 hours, mean 7.87e-07, largest 2.60e-06
+  no transformer goes out, NYISO: AC N-1 secure schedule above at 1 hours, mean 2.45e-06, largest 2.51e-05; verified actions above at 0 hours, mean 3.09e-07, largest 1.11e-06
+  all rates halved, BPA: AC N-1 secure schedule above at 2 hours, mean 4.94e-06, largest 3.33e-05; verified actions above at 0 hours, mean 7.72e-07, largest 2.02e-06
+  all rates halved, NYISO: AC N-1 secure schedule above at 1 hours, mean 2.16e-06, largest 1.56e-05; verified actions above at 0 hours, mean 2.85e-07, largest 8.39e-07
+  parallel circuits counted once, BPA: AC N-1 secure schedule above at 18 hours, mean 1.24e-05, largest 8.33e-05; verified actions above at 0 hours, mean 1.93e-06, largest 5.06e-06
+elapsed 2100 s

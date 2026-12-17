@@ -1,0 +1,74 @@
+====================================================================================================
+Voltage-stability margin and the hourly risk of large losses, test data: 8 days, 192 hours
+margins computed, 187 s
+449882 load levels with 150432 without a solution; solutions found from a flat start only 61; 7.1 s of computing for an hour; outages without a solution at forecast load 0
+  winter weekday: smallest margin 58.75% to 109.25% of the load, mean of the five smallest 83.15% to 148.40%, intact network 126.00% to 195.50%; outage with the smallest margin 100-103 (13 h), 75-118 (5 h), 38-37 (5 h), 64-65 (1 h)
+  winter weekend: smallest margin 73.25% to 116.00% of the load, mean of the five smallest 96.95% to 156.05%, intact network 134.00% to 203.75%; outage with the smallest margin 100-103 (18 h), 75-118 (4 h), 64-65 (2 h)
+  spring weekday: smallest margin 58.25% to 137.50% of the load, mean of the five smallest 71.60% to 167.00%, intact network 118.50% to 217.25%; outage with the smallest margin 100-103 (19 h), 75-118 (5 h)
+  spring weekend: smallest margin 67.50% to 130.75% of the load, mean of the five smallest 91.90% to 159.50%, intact network 150.25% to 209.75%; outage with the smallest margin 100-103 (19 h), 75-118 (5 h)
+  summer weekday: smallest margin 64.50% to 122.75% of the load, mean of the five smallest 86.30% to 156.55%, intact network 107.50% to 196.75%; outage with the smallest margin 100-103 (18 h), 75-118 (5 h), 64-65 (1 h)
+  summer weekend: smallest margin 71.50% to 125.75% of the load, mean of the five smallest 95.20% to 157.90%, intact network 132.25% to 195.25%; outage with the smallest margin 100-103 (20 h), 75-118 (4 h)
+  fall weekday: smallest margin 38.25% to 102.75% of the load, mean of the five smallest 56.90% to 134.35%, intact network 80.25% to 171.75%; outage with the smallest margin 100-103 (18 h), 75-118 (3 h), 64-65 (3 h)
+  fall weekend: smallest margin 49.50% to 96.75% of the load, mean of the five smallest 74.75% to 127.45%, intact network 104.50% to 163.75%; outage with the smallest margin 100-103 (21 h), 75-118 (3 h)
+  correlation over the hours of the log margin with the log net load, smallest and mean of five: -0.51, -0.64
+----------------------------------------------------------------------------------------------------
+main comparison, AC model, two line outages, second threshold (900 MWh for winter, 1000 MWh for spring, 1000 MWh for summer, 900 MWh for fall)
+  direct risk 0.00e+00 to 1.56e-02, median 1.00e-03; hours without a failure 1; failures over all hours 19948, of which the two collapse rules give different losses in 19943; share of the variance of the log risk that sampling error makes up 0.034
+  net load and M_V             87 of 192 hours within a factor of 1.5 (expected from sampling error alone 179); median factor 1.576, largest inf (fall weekday 4 h); share of the variance of the log risk +0.78; whole 95% interval inside 47, outside 49
+  all variables and M_V        93 of 192 hours within a factor of 1.5 (expected from sampling error alone 179); median factor 1.510, largest inf (fall weekday 4 h); share of the variance of the log risk +0.79; whole 95% interval inside 40, outside 45
+  former full model            75 of 192 hours within a factor of 1.5 (expected from sampling error alone 183); median factor 1.708, largest inf (fall weekday 4 h); share of the variance of the log risk +0.71; whole 95% interval inside 35, outside 57
+  net load alone               68 of 192 hours within a factor of 1.5 (expected from sampling error alone 184); median factor 1.851, largest inf (fall weekday 4 h); share of the variance of the log risk +0.66; whole 95% interval inside 32, outside 69
+  clock time                   60 of 192 hours within a factor of 1.5 (expected from sampling error alone 178); median factor 1.881, largest inf (fall weekday 4 h); share of the variance of the log risk +0.52; whole 95% interval inside 26, outside 76
+  rule set in advance, against the better of the two former models (former full model, 75 hours, median factor 1.708): the model with M_V has +12 hours and the median factor 1.576, so M_V has no clear effect
+  as information, difference in hours with redrawn failures, 95% range +3 to +21
+  hours within the factor by season left out, net load and M_V: winter 25, spring 21, summer 22, fall 19
+  hours within the factor by season left out, former full model: winter 22, spring 16, summer 17, fall 20
+  hours within the factor by season left out, net load alone: winter 17, spring 18, summer 14, fall 19
+  correlation of log M_V with the log ratio of the direct risk to the prediction of the former full model: -0.60
+  coefficients without a season: winter log net load +5.75, log M_V -1.46 (net load alone +6.48); spring log net load +5.91, log M_V -1.83 (net load alone +6.42); summer log net load +6.03, log M_V -1.64 (net load alone +6.52); fall log net load +5.62, log M_V -1.13 (net load alone +6.26)
+----------------------------------------------------------------------------------------------------
+secondary, AC model, one line outage, second threshold (350 MWh for winter, 400 MWh for spring, 650 MWh for summer, 200 MWh for fall)
+  direct risk 0.00e+00 to 2.51e-02, median 1.03e-03; hours without a failure 37; failures over all hours 16340, of which the two collapse rules give different losses in 13048; share of the variance of the log risk that sampling error makes up 0.089
+  net load and M_V             51 of 192 hours within a factor of 1.5 (expected from sampling error alone 179); median factor 2.332, largest inf (winter weekday 1 h); share of the variance of the log risk +0.37; whole 95% interval inside 24, outside 110
+  all variables and M_V        50 of 192 hours within a factor of 1.5 (expected from sampling error alone 178); median factor 2.690, largest inf (winter weekday 1 h); share of the variance of the log risk +0.37; whole 95% interval inside 20, outside 110
+  former full model            42 of 192 hours within a factor of 1.5 (expected from sampling error alone 182); median factor 3.207, largest inf (winter weekday 1 h); share of the variance of the log risk +0.23; whole 95% interval inside 19, outside 118
+  net load alone               35 of 192 hours within a factor of 1.5 (expected from sampling error alone 183); median factor 2.621, largest inf (winter weekday 1 h); share of the variance of the log risk +0.22; whole 95% interval inside 14, outside 119
+  clock time                   43 of 192 hours within a factor of 1.5 (expected from sampling error alone 181); median factor 3.477, largest inf (winter weekday 1 h); share of the variance of the log risk -0.15; whole 95% interval inside 12, outside 128
+  rule set in advance, against the better of the two former models (former full model, 42 hours, median factor 3.207): the model with M_V has +9 hours and the median factor 2.332, so M_V has no clear effect
+  as information, difference in hours with redrawn failures, 95% range +1 to +15
+  hours within the factor by season left out, net load and M_V: winter 22, spring 8, summer 9, fall 12
+  hours within the factor by season left out, former full model: winter 9, spring 14, summer 11, fall 8
+  hours within the factor by season left out, net load alone: winter 10, spring 10, summer 7, fall 8
+  correlation of log M_V with the log ratio of the direct risk to the prediction of the former full model: -0.50
+  coefficients without a season: winter log net load +4.03, log M_V -1.71 (net load alone +5.04); spring log net load +4.29, log M_V -2.16 (net load alone +5.06); summer log net load +4.87, log M_V -1.47 (net load alone +5.47); fall log net load +5.79, log M_V -1.84 (net load alone +6.75)
+----------------------------------------------------------------------------------------------------
+secondary, AC model, two line outages, threshold 100 MWh
+  direct risk 4.68e-03 to 8.59e-02, median 2.48e-02; hours without a failure 0; failures over all hours 208303, of which the two collapse rules give different losses in 42820; share of the variance of the log risk that sampling error makes up 0.005
+  net load and M_V            184 of 192 hours within a factor of 1.5 (expected from sampling error alone 192); median factor 1.132, largest 2.30 (spring weekday 3 h); share of the variance of the log risk +0.85; whole 95% interval inside 178, outside 4
+  all variables and M_V       179 of 192 hours within a factor of 1.5 (expected from sampling error alone 192); median factor 1.148, largest 2.27 (spring weekday 3 h); share of the variance of the log risk +0.81; whole 95% interval inside 177, outside 7
+  former full model           170 of 192 hours within a factor of 1.5 (expected from sampling error alone 192); median factor 1.206, largest 3.08 (spring weekday 3 h); share of the variance of the log risk +0.70; whole 95% interval inside 160, outside 15
+  net load alone              173 of 192 hours within a factor of 1.5 (expected from sampling error alone 192); median factor 1.212, largest 3.01 (spring weekday 3 h); share of the variance of the log risk +0.70; whole 95% interval inside 160, outside 10
+  clock time                  133 of 192 hours within a factor of 1.5 (expected from sampling error alone 192); median factor 1.283, largest 2.82 (spring weekday 3 h); share of the variance of the log risk +0.43; whole 95% interval inside 121, outside 42
+  rule set in advance, against the better of the two former models (net load alone, 173 hours, median factor 1.212): the model with M_V has +11 hours and the median factor 1.132, so M_V has no clear effect
+  as information, difference in hours with redrawn failures, 95% range +6 to +14
+  hours within the factor by season left out, net load and M_V: winter 48, spring 46, summer 44, fall 46
+  hours within the factor by season left out, former full model: winter 45, spring 37, summer 44, fall 44
+  hours within the factor by season left out, net load alone: winter 48, spring 43, summer 38, fall 44
+  correlation of log M_V with the log ratio of the direct risk to the prediction of the former full model: -0.42
+  coefficients without a season: winter log net load +1.78, log M_V -0.84 (net load alone +2.43); spring log net load +1.82, log M_V -0.88 (net load alone +2.33); summer log net load +2.12, log M_V -0.74 (net load alone +2.61); fall log net load +1.93, log M_V -0.75 (net load alone +2.50)
+----------------------------------------------------------------------------------------------------
+secondary, AC model, one line outage, threshold 100 MWh
+  direct risk 1.28e-03 to 4.70e-02, median 9.89e-03; hours without a failure 0; failures over all hours 88167, of which the two collapse rules give different losses in 13664; share of the variance of the log risk that sampling error makes up 0.010
+  net load and M_V            177 of 192 hours within a factor of 1.5 (expected from sampling error alone 192); median factor 1.168, largest 3.18 (spring weekday 3 h); share of the variance of the log risk +0.82; whole 95% interval inside 162, outside 7
+  all variables and M_V       175 of 192 hours within a factor of 1.5 (expected from sampling error alone 192); median factor 1.180, largest 3.13 (spring weekday 3 h); share of the variance of the log risk +0.78; whole 95% interval inside 152, outside 8
+  former full model           160 of 192 hours within a factor of 1.5 (expected from sampling error alone 192); median factor 1.246, largest 4.71 (spring weekday 3 h); share of the variance of the log risk +0.63; whole 95% interval inside 127, outside 17
+  net load alone              155 of 192 hours within a factor of 1.5 (expected from sampling error alone 192); median factor 1.290, largest 4.53 (spring weekday 3 h); share of the variance of the log risk +0.61; whole 95% interval inside 111, outside 14
+  clock time                  125 of 192 hours within a factor of 1.5 (expected from sampling error alone 192); median factor 1.358, largest 4.07 (spring weekday 3 h); share of the variance of the log risk +0.38; whole 95% interval inside 94, outside 48
+  rule set in advance, against the better of the two former models (former full model, 160 hours, median factor 1.246): the model with M_V has +17 hours and the median factor 1.168, so M_V has no clear effect
+  as information, difference in hours with redrawn failures, 95% range +15 to +26
+  hours within the factor by season left out, net load and M_V: winter 48, spring 44, summer 40, fall 45
+  hours within the factor by season left out, former full model: winter 45, spring 36, summer 42, fall 37
+  hours within the factor by season left out, net load alone: winter 42, spring 41, summer 31, fall 41
+  correlation of log M_V with the log ratio of the direct risk to the prediction of the former full model: -0.45
+  coefficients without a season: winter log net load +1.70, log M_V -1.07 (net load alone +2.53); spring log net load +1.78, log M_V -1.13 (net load alone +2.42); summer log net load +2.12, log M_V -0.97 (net load alone +2.75); fall log net load +2.01, log M_V -0.90 (net load alone +2.69)
+elapsed 196 s

@@ -1,0 +1,340 @@
+Missed share of the failures, and risk and cost of the verified actions, from stored runs; parts [1, 2, 3, 4, 5]; numpy 1.24.2; seed 20261601
+
+==================================================================================================================================
+PART 1. Share of the failures below the level (declared value 10%)
+==================================================================================================================================
+Day 3, schedule without action, score with 163,822 training runs (the level of 2% was chosen on this day)
+  hours compared 23; failures of direct runs 2938 (74 to 547 an hour, median 102); below the level 22; share 0.75% [0.47, 1.13]; one-sided exact 95% upper limit 1.07%
+  mean of the hourly shares 0.91%; hours with at least one failure below the level 9; largest share 5 of 96 at 12 h of day 3, 5.2% [1.7, 11.7]
+  estimate below 10% at 23 of 23 hours; one-sided exact 95% upper limit of the hour alone below 10% at 22 (largest 10.6% at 12 h of day 3; not below 10% at 12 h of day 3 (5 of 96, 10.6%))
+  separate limits of the 23 hours that hold together (each at the level 0.05/23) below 10% at 19 (largest 15.2%)
+  test of equal shares at all hours, chi-square 80.7 with 22 degrees of freedom, Monte Carlo p = 1.7e-05; with the probability of the table p = 2.5e-06; with the largest share p = 6.4e-03 (400,000 tables, smallest possible p 2.5e-06)
+Day 4, schedule without action, score with 163,822 training runs
+  hours compared 24; failures of direct runs 2728 (57 to 295 an hour, median 100); below the level 22; share 0.81% [0.51, 1.22]; one-sided exact 95% upper limit 1.15%
+  mean of the hourly shares 0.95%; hours with at least one failure below the level 10; largest share 5 of 79 at 18 h of day 4, 6.3% [2.1, 14.2]
+  estimate below 10% at 24 of 24 hours; one-sided exact 95% upper limit of the hour alone below 10% at 23 (largest 12.8% at 18 h of day 4; not below 10% at 18 h of day 4 (5 of 79, 12.8%))
+  separate limits of the 24 hours that hold together (each at the level 0.05/24) below 10% at 19 (largest 18.3%)
+  test of equal shares at all hours, chi-square 70.8 with 23 degrees of freedom, Monte Carlo p = 7.2e-05; with the probability of the table p = 2.5e-05; with the largest share p = 2.2e-03 (400,000 tables, smallest possible p 2.5e-06)
+Day 5, schedule without action, score with 20,935 training runs
+  hours compared 23; failures of direct runs 2632 (53 to 198 an hour, median 104); below the level 15; share 0.57% [0.32, 0.94]; one-sided exact 95% upper limit 0.88%
+  mean of the hourly shares 0.68%; hours with at least one failure below the level 8; largest share 3 of 70 at 8 h of day 5, 4.3% [0.9, 12.0]
+  estimate below 10% at 23 of 23 hours; one-sided exact 95% upper limit of the hour alone below 10% at 22 (largest 10.7% at 8 h of day 5; not below 10% at 8 h of day 5 (3 of 70, 10.7%))
+  separate limits of the 23 hours that hold together (each at the level 0.05/23) below 10% at 20 (largest 16.2%)
+  test of equal shares at all hours, chi-square 47.4 with 22 degrees of freedom, Monte Carlo p = 4.3e-03; with the probability of the table p = 1.0e-03; with the largest share p = 2.0e-02 (400,000 tables, smallest possible p 2.5e-06)
+Day 6, schedule without action, score with 20,935 training runs
+  hours compared 22; failures of direct runs 2482 (60 to 403 an hour, median 94); below the level 11; share 0.44% [0.22, 0.79]; one-sided exact 95% upper limit 0.73%
+  mean of the hourly shares 0.46%; hours with at least one failure below the level 3; largest share 7 of 115 at 19 h of day 6, 6.1% [2.5, 12.1]
+  estimate below 10% at 22 of 22 hours; one-sided exact 95% upper limit of the hour alone below 10% at 21 (largest 11.1% at 19 h of day 6; not below 10% at 19 h of day 6 (7 of 115, 11.1%))
+  separate limits of the 22 hours that hold together (each at the level 0.05/22) below 10% at 20 (largest 15.2%)
+  test of equal shares at all hours, chi-square 104.1 with 21 degrees of freedom, Monte Carlo p = 5.0e-06; with the probability of the table p = 2.5e-06; with the largest share p = 2.5e-04 (400,000 tables, smallest possible p 2.5e-06)
+Days 3 to 6 together (two scores)
+  hours compared 92; failures of direct runs 10780 (53 to 547 an hour, median 100); below the level 70; share 0.65% [0.51, 0.82]; one-sided exact 95% upper limit 0.79%
+  mean of the hourly shares 0.76%; hours with at least one failure below the level 30; largest share 5 of 79 at 18 h of day 4, 6.3% [2.1, 14.2]
+  estimate below 10% at 92 of 92 hours; one-sided exact 95% upper limit of the hour alone below 10% at 88 (largest 12.8% at 18 h of day 4; not below 10% at 12 h of day 3 (5 of 96, 10.6%), 18 h of day 4 (5 of 79, 12.8%), 8 h of day 5 (3 of 70, 10.7%), 19 h of day 6 (7 of 115, 11.1%))
+  separate limits of the 92 hours that hold together (each at the level 0.05/92) below 10% at 66 (largest 20.3%)
+  test of equal shares at all hours, chi-square 297.1 with 91 degrees of freedom, Monte Carlo p = 2.5e-06; with the probability of the table p = 2.5e-06; with the largest share p = 3.4e-03 (400,000 tables, smallest possible p 2.5e-06)
+Days 4 to 6 together (days without part in the choice of the level)
+  hours compared 69; failures of direct runs 7842 (53 to 403 an hour, median 100); below the level 48; share 0.61% [0.45, 0.81]; one-sided exact 95% upper limit 0.78%
+  mean of the hourly shares 0.70%; hours with at least one failure below the level 21; largest share 5 of 79 at 18 h of day 4, 6.3% [2.1, 14.2]
+  estimate below 10% at 69 of 69 hours; one-sided exact 95% upper limit of the hour alone below 10% at 66 (largest 12.8% at 18 h of day 4; not below 10% at 18 h of day 4 (5 of 79, 12.8%), 8 h of day 5 (3 of 70, 10.7%), 19 h of day 6 (7 of 115, 11.1%))
+  separate limits of the 69 hours that hold together (each at the level 0.05/69) below 10% at 50 (largest 19.8%)
+  test of equal shares at all hours, chi-square 215.8 with 68 degrees of freedom, Monte Carlo p = 2.5e-06; with the probability of the table p = 2.5e-06; with the largest share p = 2.1e-03 (400,000 tables, smallest possible p 2.5e-06)
+Day 5, schedule without action, earlier score with 163,822 training runs
+  hours compared 23; failures of direct runs 2632 (53 to 198 an hour, median 104); below the level 15; share 0.57% [0.32, 0.94]; one-sided exact 95% upper limit 0.88%
+  mean of the hourly shares 0.66%; hours with at least one failure below the level 8; largest share 3 of 82 at 18 h of day 5, 3.7% [0.8, 10.3]
+  estimate below 10% at 23 of 23 hours; one-sided exact 95% upper limit of the hour alone below 10% at 23 (largest 9.2% at 18 h of day 5)
+  separate limits of the 23 hours that hold together (each at the level 0.05/23) below 10% at 19 (largest 13.9%)
+  test of equal shares at all hours, chi-square 49.1 with 22 degrees of freedom, Monte Carlo p = 3.1e-03; with the probability of the table p = 7.4e-04; with the largest share p = 9.2e-02 (400,000 tables, smallest possible p 2.5e-06)
+Day 6, schedule without action, earlier score with 163,822 training runs
+  hours compared 22; failures of direct runs 2482 (60 to 403 an hour, median 94); below the level 19; share 0.77% [0.46, 1.19]; one-sided exact 95% upper limit 1.12%
+  mean of the hourly shares 0.76%; hours with at least one failure below the level 7; largest share 3 of 83 at 20 h of day 6, 3.6% [0.8, 10.2]
+  estimate below 10% at 22 of 22 hours; one-sided exact 95% upper limit of the hour alone below 10% at 22 (largest 9.1% at 20 h of day 6)
+  separate limits of the 22 hours that hold together (each at the level 0.05/22) below 10% at 16 (largest 13.7%)
+  test of equal shares at all hours, chi-square 41.3 with 21 degrees of freedom, Monte Carlo p = 1.0e-02; with the probability of the table p = 1.4e-02; with the largest share p = 1.6e-01 (400,000 tables, smallest possible p 2.5e-06)
+Days 3 to 6 together, one and the same score (163,822 training runs)
+  hours compared 92; failures of direct runs 10780 (53 to 547 an hour, median 100); below the level 78; share 0.72% [0.57, 0.90]; one-sided exact 95% upper limit 0.87%
+  mean of the hourly shares 0.82%; hours with at least one failure below the level 34; largest share 5 of 79 at 18 h of day 4, 6.3% [2.1, 14.2]
+  estimate below 10% at 92 of 92 hours; one-sided exact 95% upper limit of the hour alone below 10% at 90 (largest 12.8% at 18 h of day 4; not below 10% at 12 h of day 3 (5 of 96, 10.6%), 18 h of day 4 (5 of 79, 12.8%))
+  separate limits of the 92 hours that hold together (each at the level 0.05/92) below 10% at 62 (largest 20.3%)
+  test of equal shares at all hours, chi-square 246.1 with 91 degrees of freedom, Monte Carlo p = 2.5e-06; with the probability of the table p = 2.5e-06; with the largest share p = 5.2e-03 (400,000 tables, smallest possible p 2.5e-06)
+Beta distribution fitted to the shares of the 92 hours (a description and no test), mean 0.74%, 2.0% of the hours above 5%, 0.15% above 10%; its log-likelihood lies 32.0 above that of one common share
+Shares of the four days (22 of 2938, 22 of 2728, 15 of 2632, 11 of 2482), test of equal daily shares, chi-square 3.39 with 3 degrees of freedom, p = 0.34
+The 24 verified actions of day 3 (limit 500 MWh, score of days 1 and 2 without action, 2,000,000 direct runs an hour)
+  hours compared 24; failures of direct runs 2333 (52 to 150 an hour, median 101); below the level 0; share 0.00% [0.00, 0.16]; one-sided exact 95% upper limit 0.13%
+  mean of the hourly shares 0.00%; hours with at least one failure below the level 0; largest share 0 of 52 at 8 h, 0.0% [0.0, 6.8] (share 0 at all hours; this is the hour with the fewest failures)
+  estimate below 10% at 24 of 24 hours; one-sided exact 95% upper limit of the hour alone below 10% at 24 (largest 5.6% at 8 h)
+  separate limits of the 24 hours that hold together (each at the level 0.05/24) below 10% at 22 (largest 11.2%)
+  test of equal shares not possible, since no failure lies below the level
+Shares from further, separate samples of direct runs (docs/RESULTS.md, sections on random_accurate_runs_day4.py and random_accurate_runs_small_set.py)
+  day 4, second sample of 24,000,000 runs, 15 of 2,753, 0.54% [0.31, 0.90] (interval calculated here); with the first sample 37 of 5481, 0.68% [0.48, 0.93]
+  days 5 and 6, 34.4 million new runs at the 45 hours, 0.99% [0.61, 1.53] and 0.69% [0.37, 1.18]; both samples together 0.75% and 0.55% (the text does not state the counts)
+  19 h of day 6, both samples, 12 of 218, 5.5% [2.9, 9.4] (interval calculated here); one-sided exact 95% upper limit 8.8%
+What a pooled limit leaves open at one hour
+  With 24 hours and equal numbers of failures, an hour that misses all of its failures adds 4.2 percentage points to the pooled share, so a pooled limit of 10% does not exclude such an hour.
+  The pooled one-sided upper limit of days 3 to 6, 0.79% of 10780 failures, is 85 failures, and a median hour has 100 failures in all.
+Summary (hours compared; failures; below the level; share; largest share at one hour; hours with estimate, one-sided 95% limit, and limit at the level 0.05 over the number of hours below 10%; p of equal shares)
+  day 3 | 23 | 2938 | 22 | 0.75% [0.47, 1.13] | 5 of 96, 5.2% [1.7, 11.7] | 23 | 22 | 19 | 1.7e-05
+  day 4 | 24 | 2728 | 22 | 0.81% [0.51, 1.22] | 5 of 79, 6.3% [2.1, 14.2] | 24 | 23 | 19 | 7.2e-05
+  day 5 | 23 | 2632 | 15 | 0.57% [0.32, 0.94] | 3 of 70, 4.3% [0.9, 12.0] | 23 | 22 | 20 | 4.3e-03
+  day 6 | 22 | 2482 | 11 | 0.44% [0.22, 0.79] | 7 of 115, 6.1% [2.5, 12.1] | 22 | 21 | 20 | 5.0e-06
+  days 3 to 6 | 92 | 10780 | 70 | 0.65% [0.51, 0.82] | 5 of 79, 6.3% [2.1, 14.2] | 92 | 88 | 66 | 2.5e-06
+  days 4 to 6 | 69 | 7842 | 48 | 0.61% [0.45, 0.81] | 5 of 79, 6.3% [2.1, 14.2] | 69 | 66 | 50 | 2.5e-06
+  day 5, earlier score | 23 | 2632 | 15 | 0.57% [0.32, 0.94] | 3 of 82, 3.7% [0.8, 10.3] | 23 | 23 | 19 | 3.1e-03
+  day 6, earlier score | 22 | 2482 | 19 | 0.77% [0.46, 1.19] | 3 of 83, 3.6% [0.8, 10.2] | 22 | 22 | 16 | 1.0e-02
+  days 3 to 6, earlier score | 92 | 10780 | 78 | 0.72% [0.57, 0.90] | 5 of 79, 6.3% [2.1, 14.2] | 92 | 90 | 62 | 2.5e-06
+  24 actions of day 3 | 24 | 2333 | 0 | 0.00% [0.00, 0.16] | 0 of 52, 0.0% [0.0, 6.8] | 24 | 24 | 22 | none
+
+==================================================================================================================================
+PART 2. Number of hourly risks after which the estimator needs fewer runs in total (one AC run is one input under both collapse rules)
+==================================================================================================================================
+  days 3 and 4, 163,822 training runs (runs_B of day_ac_routing_level.dat): 47 hourly risks, mean direct runs 979,015, mean runs with one level 3,840 (384 to 16,602), runs saved for each hourly risk 975,175, ratio of the sums 255
+  the same days, runs_B from the failures of the direct runs (day_ac_routing_gains.dat): 47 hourly risks, mean direct runs 979,015, mean runs with one level 4,540 (461 to 12,872), runs saved for each hourly risk 974,474, ratio of the sums 216
+  days 5 and 6, 20,935 training runs (runs_B of day56_ac_routing_small.dat): 45 hourly risks, mean direct runs 1,017,756, mean runs with one level 5,925 (1,188 to 13,474), runs saved for each hourly risk 1,011,831, ratio of the sums 172
+  direct runs for a coefficient of variation of 10%, 999,900 at a risk of 1e-4 and 1,999,900 at 5e-5
+(a) Number H of hourly risks from which on the total (runs for chi, training runs, and runs of the estimator) lies below direct sampling
+  n_chi = 48,000,000, days 3 and 4, 163,822 training runs (runs_B of day_ac_routing_level.dat): H = 50 (49.39); without the runs for chi H = 1 (0.168)
+    against direct sampling of the inputs with an initiating outage only, which needs half as many runs, H = 100 (99.17); if the runs for chi also omitted the inputs without an outage (24,000,000 runs), H = 50 (49.75)
+  n_chi = 48,000,000, the same days, runs_B from the failures of the direct runs (day_ac_routing_gains.dat): H = 50 (49.43); without the runs for chi H = 1 (0.168)
+  n_chi = 48,000,000, days 5 and 6, 20,935 training runs (runs_B of day56_ac_routing_small.dat): H = 48 (47.46); without the runs for chi H = 1 (0.021)
+    against direct sampling of the inputs with an initiating outage only, which needs half as many runs, H = 96 (95.48); if the runs for chi also omitted the inputs without an outage (24,000,000 runs), H = 48 (47.76)
+  processor time, day 3 (ratio 6.88 of direct sampling to one level without the training runs, docs/RESULTS.md, section on random_accurate_runs_level.py): 48,000,000 direct runs take the time of 50.4 direct estimates, each estimate saves 85% of the time of one, so H is about 59
+  processor time, day 4 (ratio 4.02 of direct sampling to one level without the training runs, docs/RESULTS.md, section on random_accurate_runs_level.py): 48,000,000 direct runs take the time of 47.7 direct estimates, each estimate saves 75% of the time of one, so H is about 64
+(b) Number of days with 24 verifications each from which on the total lies below direct verification
+  expected direct runs for the 24 actions 14,662,930, with the score 203,238 (docs/RESULTS.md, section on verified_actions_random_accurate_runs.py, 164,707 runs made), saved on each day 14,459,692
+  n_chi = 48,000,000, n_train = 163,822: 3.33 days, that is, on day 4
+  n_chi = 48,000,000, n_train = 20,935: 3.32 days, that is, on day 4 (the verification was made with the large training set only)
+  against direct runs that start with two outages only, about 6.1 million for the 24 actions (same section): 8.2 days
+  processor time (ratio 3.5 at the expected numbers without the training runs, same section): 4.6 days
+(c) Direct failures that are needed to show a missed share of at most 10% (exact one-sided limits)
+  true share 0.65% (pooled share of days 3 to 6); one pooled share, confidence 95%: 46 failures, at most 1 of them below the level, probability of success 96.4%; every number from 46 on suffices
+  true share 0.65% (pooled share of days 3 to 6); 24 hours separately, jointly 95%, success at each hour with 90%: 81 failures an hour, at most 1 of them below the level, probability of success 90.2% at one hour and 8.5% at all 24; 1,944 failures for 24 hours; every number from 100 on suffices
+  true share 0.65% (pooled share of days 3 to 6); 24 hours separately, jointly 95%, success at all 24 hours together with 90%: 134 failures an hour, at most 4 of them below the level, probability of success 99.8% at one hour and 95.5% at all 24; 3,216 failures for 24 hours; every number from 134 on suffices
+  true share 2%; one pooled share, confidence 95%: 76 failures, at most 3 of them below the level, probability of success 93.4%; every number from 89 on suffices
+  true share 2%; 24 hours separately, jointly 95%, success at each hour with 90%: 149 failures an hour, at most 5 of them below the level, probability of success 92.0% at one hour and 13.6% at all 24; 3,576 failures for 24 hours; every number from 165 on suffices
+  true share 2%; 24 hours separately, jointly 95%, success at all 24 hours together with 90%: 237 failures an hour, at most 11 of them below the level, probability of success 99.7% at one hour and 92.5% at all 24; 5,688 failures for 24 hours; every number from 251 on suffices
+  true share 5.5% (19 h of day 6); one pooled share, confidence 95%: 310 failures, at most 22 of them below the level, probability of success 90.8%; every number from 333 on suffices
+  true share 5.5% (19 h of day 6); 24 hours separately, jointly 95%, success at each hour with 90%: 619 failures an hour, at most 41 of them below the level, probability of success 90.2% at one hour and 8.4% at all 24; 14,856 failures for 24 hours; every number from 655 on suffices
+  true share 5.5% (19 h of day 6); 24 hours separately, jointly 95%, success at all 24 hours together with 90%: 1054 failures an hour, at most 78 of them below the level, probability of success 99.6% at one hour and 90.8% at all 24; 25,296 failures for 24 hours; every number from 1078 on suffices
+  smallest numbers with which the limit can be shown at all (no failure below the level), 29 for the pooled share and 59 an hour for separate limits of 24 hours
+  the 48,000,000 direct runs of day 3 met 2333 failures (52 to 150 an hour), 51 times the pooled need, and show 10% with separate limits at the level 0.05/24 at 22 of 24 hours (at all 24 in one claim, see part 5)
+  Direct runs until these numbers of failures are met (expected number, failures / p), and the numbers of (a) and (b) with them
+    one pooled share, confidence 95%; true share 0.65% (pooled share of days 3 to 6); p = 1e-04: 46 failures, 460,000 direct runs (0.46 times a direct estimate of one hourly risk); (a) H = 1 (0.63) with 163,822 and 1 (0.48) with 20,935 training runs; (b) 0.04 and 0.03 days
+    one pooled share, confidence 95%; true share 0.65% (pooled share of days 3 to 6); p = 5e-05: 46 failures, 920,000 direct runs (0.46 times a direct estimate of one hourly risk); (a) H = 1 (0.54) with 163,822 and 1 (0.47) with 20,935 training runs; (b) 0.07 and 0.07 days
+    one pooled share, confidence 95%; true share 2%; p = 1e-04: 76 failures, 760,000 direct runs (0.76 times a direct estimate of one hourly risk); (a) H = 1 (0.93) with 163,822 and 1 (0.78) with 20,935 training runs; (b) 0.06 and 0.05 days
+    one pooled share, confidence 95%; true share 2%; p = 5e-05: 76 failures, 1,520,000 direct runs (0.76 times a direct estimate of one hourly risk); (a) H = 1 (0.85) with 163,822 and 1 (0.77) with 20,935 training runs; (b) 0.12 and 0.11 days
+    24 hours separately, jointly 95%, success at each hour with 90%; true share 0.65% (pooled share of days 3 to 6); p = 1e-04: 1,944 failures, 19,440,000 direct runs (0.81 times a direct estimate of one hourly risk, for each hour); (a) H = 20 (19.68) with 163,822 and 20 (19.54) with 20,935 training runs; (b) 1.36 and 1.35 days
+    24 hours separately, jointly 95%, success at each hour with 90%; true share 0.65% (pooled share of days 3 to 6); p = 5e-05: 1,944 failures, 38,880,000 direct runs (0.81 times a direct estimate of one hourly risk, for each hour); (a) H = 20 (19.60) with 163,822 and 20 (19.53) with 20,935 training runs; (b) 2.70 and 2.69 days
+    24 hours separately, jointly 95%, success at each hour with 90%; true share 2%; p = 1e-04: 3,576 failures, 35,760,000 direct runs (1.49 times a direct estimate of one hourly risk, for each hour); (a) H = 37 (36.07) with 163,822 and 36 (35.93) with 20,935 training runs; (b) 2.48 and 2.47 days
+    24 hours separately, jointly 95%, success at each hour with 90%; true share 2%; p = 5e-05: 3,576 failures, 71,520,000 direct runs (1.49 times a direct estimate of one hourly risk, for each hour); (a) H = 36 (35.98) with 163,822 and 36 (35.91) with 20,935 training runs; (b) 4.96 and 4.95 days
+    24 hours separately, jointly 95%, success at all 24 hours together with 90%; true share 0.65% (pooled share of days 3 to 6); p = 1e-04: 3,216 failures, 32,160,000 direct runs (1.34 times a direct estimate of one hourly risk, for each hour); (a) H = 33 (32.45) with 163,822 and 33 (32.31) with 20,935 training runs; (b) 2.24 and 2.23 days
+    24 hours separately, jointly 95%, success at all 24 hours together with 90%; true share 0.65% (pooled share of days 3 to 6); p = 5e-05: 3,216 failures, 64,320,000 direct runs (1.34 times a direct estimate of one hourly risk, for each hour); (a) H = 33 (32.37) with 163,822 and 33 (32.30) with 20,935 training runs; (b) 4.46 and 4.45 days
+    24 hours separately, jointly 95%, success at all 24 hours together with 90%; true share 2%; p = 1e-04: 5,688 failures, 56,880,000 direct runs (2.37 times a direct estimate of one hourly risk, for each hour); (a) H = 58 (57.27) with 163,822 and 58 (57.13) with 20,935 training runs; (b) 3.95 and 3.94 days
+    24 hours separately, jointly 95%, success at all 24 hours together with 90%; true share 2%; p = 5e-05: 5,688 failures, 113,760,000 direct runs (2.37 times a direct estimate of one hourly risk, for each hour); (a) H = 58 (57.19) with 163,822 and 58 (57.12) with 20,935 training runs; (b) 7.88 and 7.87 days
+    For (a), the ratio of direct runs to runs with one level (255 on days 3 and 4) is assumed at both risks. For (b), the mean risk of the 24 actions is 4.86e-05, so the values at p = 5e-05 apply.
+    For one action alone, one statement at 95% needs 46 failures at p = 5e-05, 920,000 direct runs (smallest possible number 29 failures, 580,000 runs), and a separate limit at the level 0.05/24 134 failures, 2,680,000 runs (smallest 59, 1,180,000). Its direct verification takes 610,955 expected runs (mean of the 24).
+
+==================================================================================================================================
+PART 3. Risk Pr(ENS > 500 MWh) under AC N-1 secure dispatch and under the verified actions with N-1 constraints
+==================================================================================================================================
+The risks of the actions in the tables come from all runs of the last attempt, those up to the decision of the sequential test and further ones up to at least 500,000 in all.
+  day 3, 23 hours with a verified action: up to the decision 151 failures in 5,198,000 runs, afterwards 124 in 6,322,000, together 275 in 11,520,000; separate runs used here 124 in 6,322,000 (18,000 to 406,000 an hour)
+  day 4, 24 hours with a verified action: up to the decision 289 failures in 7,598,000 runs, afterwards 132 in 4,882,000, together 421 in 12,480,000; separate runs used here 666 in 24,000,000 (1,000,000 to 1,000,000 an hour)
+Bias of the estimates (100,000 simulated verifications for each risk with the rule of the script, no run of a cascade model)
+  risk 1.0e-05: accepted 100.0%, mean number of runs to the decision 125,760; relative bias in the accepted cases -21.0% for the runs up to the decision, +0.0% for all runs, +0.2% for those after it
+  risk 2.0e-05: accepted 100.0%, mean number of runs to the decision 172,729; relative bias in the accepted cases -18.2% for the runs up to the decision, -0.1% for all runs, +0.0% for those after it
+  risk 3.0e-05: accepted 100.0%, mean number of runs to the decision 245,030; relative bias in the accepted cases -15.4% for the runs up to the decision, -0.2% for all runs, +0.1% for those after it
+  risk 4.0e-05: accepted  99.9%, mean number of runs to the decision 362,111; relative bias in the accepted cases -12.7% for the runs up to the decision, -1.5% for all runs, +0.1% for those after it
+  risk 5.0e-05: accepted  93.7%, mean number of runs to the decision 554,477; relative bias in the accepted cases -12.6% for the runs up to the decision, -5.8% for all runs, -0.6% for those after it; no decision in 6%, bias there +27.9%
+  risk 6.0e-05: accepted  57.6%, mean number of runs to the decision 797,344; relative bias in the accepted cases -18.6% for the runs up to the decision, -13.9% for all runs, +0.9% for those after it; no decision in 42%, bias there +11.5%
+  risk 7.0e-05: accepted  16.6%, mean number of runs to the decision 946,628; relative bias in the accepted cases -29.1% for the runs up to the decision, -23.8% for all runs, -0.5% for those after it; no decision in 83%, bias there +3.2%
+  risk 9.8e-05: accepted 0.04%; no decision in 100.0%, bias there +0.0%
+  The 47 stored decisions lie in the range of the numbers of runs that the simulated test gives for the same numbers of failures.
+The two samples of day 4. The runs of the table have 421 failures, against 377 expected from both samples together (+2.83 standard errors, two-sided p = 0.005). By hour, chi-square is 25.2 with 24 degrees of freedom (p = 0.40), so no single hour causes the difference. The means are 3.30e-05 (table) and 2.77e-05 (separate runs).
+Hour by hour, AC N-1 secure dispatch; action from the separate runs; action as in the tables; state of the last attempt
+  day 3,  0 h: 9.00 [6.30, 12.46]e-5 (36); 1.23 [0.40, 2.87]e-5 (5 in 406,000); 1.00 [0.32, 2.33]e-5 (5 in 500,000); accepted
+  day 3,  1 h: 8.25 [5.68, 11.59]e-5 (33); 1.83 [0.50, 4.68]e-5 (4 in 219,000); 2.60 [1.38, 4.45]e-5 (13 in 500,000); accepted
+  day 3,  2 h: 7.75 [5.27, 11.00]e-5 (31); 1.51 [0.49, 3.51]e-5 (5 in 332,000); 1.60 [0.69, 3.15]e-5 (8 in 500,000); accepted
+  day 3,  3 h: 3.25 [1.73, 5.56]e-5 (13); 1.84 [0.60, 4.29]e-5 (5 in 272,000); 2.20 [1.10, 3.94]e-5 (11 in 500,000); accepted
+  day 3,  4 h: 3.25 [1.73, 5.56]e-5 (13); 0.74 [0.15, 2.16]e-5 (3 in 406,000); 0.60 [0.12, 1.75]e-5 (3 in 500,000); accepted
+  day 3,  5 h: 5.75 [3.65, 8.63]e-5 (23); 1.98 [0.54, 5.07]e-5 (4 in 202,000); 2.80 [1.53, 4.70]e-5 (14 in 500,000); accepted
+  day 3,  6 h: 8.00 [5.47, 11.29]e-5 (32); 3.81 [1.74, 7.24]e-5 (9 in 236,000); 3.40 [1.98, 5.44]e-5 (17 in 500,000); accepted
+  day 3,  7 h: 7.00 [4.65, 10.12]e-5 (28); 0.79 [0.16, 2.32]e-5 (3 in 378,000); 0.80 [0.22, 2.05]e-5 (4 in 500,000); accepted
+  day 3,  8 h: 13.00 [9.71, 17.05]e-5 (52); 4.86 [2.22, 9.23]e-5 (9 in 185,000); 4.00 [2.44, 6.18]e-5 (20 in 500,000); accepted
+  day 3,  9 h: 18.75 [14.75, 23.50]e-5 (75); 4.25 [2.38, 7.01]e-5 (15 in 353,000); 3.40 [1.98, 5.44]e-5 (17 in 500,000); accepted
+  day 3, 10 h: 21.00 [16.75, 26.00]e-5 (84); 3.24 [1.19, 7.06]e-5 (6 in 185,000); 3.40 [1.98, 5.44]e-5 (17 in 500,000); accepted
+  day 3, 11 h: 30.75 [25.56, 36.69]e-5 (123); 4.76 [1.55, 11.11]e-5 (5 in 105,000); 4.20 [2.60, 6.42]e-5 (21 in 500,000); accepted
+  day 3, 12 h: 34.50 [28.98, 40.76]e-5 (138); no separate runs (0 in 0); 9.80 [7.96, 11.94]e-5 (98 in 1,000,000); no decision
+  day 3, 13 h: 27.25 [22.38, 32.87]e-5 (109); 5.56 [0.14, 30.95]e-5 (1 in 18,000); 4.62 [2.96, 6.87]e-5 (24 in 520,000); accepted
+  day 3, 14 h: 20.25 [16.08, 25.17]e-5 (81); 7.41 [0.90, 26.76]e-5 (2 in 27,000); 4.60 [2.92, 6.90]e-5 (23 in 500,000); accepted
+  day 3, 15 h: 21.75 [17.42, 26.83]e-5 (87); 2.25 [0.90, 4.64]e-5 (7 in 311,000); 2.20 [1.10, 3.94]e-5 (11 in 500,000); accepted
+  day 3, 16 h: 41.75 [35.66, 48.58]e-5 (167); 3.81 [1.74, 7.24]e-5 (9 in 236,000); 3.40 [1.98, 5.44]e-5 (17 in 500,000); accepted
+  day 3, 17 h: 70.25 [62.28, 78.96]e-5 (281); 0.25 [0.01, 1.37]e-5 (1 in 406,000); 0.20 [0.01, 1.11]e-5 (1 in 500,000); accepted
+  day 3, 18 h: 57.75 [50.54, 65.69]e-5 (231); 0.79 [0.16, 2.32]e-5 (3 in 378,000); 0.80 [0.22, 2.05]e-5 (4 in 500,000); accepted
+  day 3, 19 h: 75.25 [66.99, 84.25]e-5 (301); 4.22 [1.70, 8.69]e-5 (7 in 166,000); 3.80 [2.29, 5.93]e-5 (19 in 500,000); accepted
+  day 3, 20 h: 70.00 [62.04, 78.69]e-5 (280); 2.25 [0.90, 4.64]e-5 (7 in 311,000); 2.20 [1.10, 3.94]e-5 (11 in 500,000); accepted
+  day 3, 21 h: 63.25 [55.70, 71.54]e-5 (253); 1.48 [0.54, 3.22]e-5 (6 in 406,000); 1.20 [0.44, 2.61]e-5 (6 in 500,000); accepted
+  day 3, 22 h: 51.75 [44.94, 59.30]e-5 (207); 1.59 [0.58, 3.45]e-5 (6 in 378,000); 1.40 [0.56, 2.88]e-5 (7 in 500,000); accepted
+  day 3, 23 h: 20.75 [16.53, 25.72]e-5 (83); 0.49 [0.06, 1.78]e-5 (2 in 406,000); 0.40 [0.05, 1.44]e-5 (2 in 500,000); accepted
+  day 4,  0 h: 11.25 [8.21, 15.05]e-5 (45); 1.60 [0.91, 2.60]e-5 (16 in 1,000,000); 2.00 [0.96, 3.68]e-5 (10 in 500,000); accepted
+  day 4,  1 h: 11.25 [8.21, 15.05]e-5 (45); 3.60 [2.52, 4.98]e-5 (36 in 1,000,000); 3.20 [1.83, 5.20]e-5 (16 in 500,000); accepted
+  day 4,  2 h: 8.75 [6.09, 12.17]e-5 (35); 0.00 [0.00, 0.37]e-5 (0 in 1,000,000); 0.20 [0.01, 1.11]e-5 (1 in 500,000); accepted
+  day 4,  3 h: 7.25 [4.86, 10.41]e-5 (29); 2.70 [1.78, 3.93]e-5 (27 in 1,000,000); 3.40 [1.98, 5.44]e-5 (17 in 500,000); accepted
+  day 4,  4 h: 9.50 [6.72, 13.04]e-5 (38); 1.90 [1.14, 2.97]e-5 (19 in 1,000,000); 3.00 [1.68, 4.95]e-5 (15 in 500,000); accepted
+  day 4,  5 h: 14.00 [10.58, 18.18]e-5 (56); 2.40 [1.54, 3.57]e-5 (24 in 1,000,000); 2.80 [1.53, 4.70]e-5 (14 in 500,000); accepted
+  day 4,  6 h: 16.25 [12.54, 20.71]e-5 (65); 4.50 [3.28, 6.02]e-5 (45 in 1,000,000); 5.56 [3.97, 7.57]e-5 (40 in 720,000); accepted
+  day 4,  7 h: 23.25 [18.77, 28.48]e-5 (93); 3.80 [2.69, 5.22]e-5 (38 in 1,000,000); 4.20 [2.60, 6.42]e-5 (21 in 500,000); accepted
+  day 4,  8 h: 37.50 [31.74, 44.00]e-5 (150); 4.80 [3.54, 6.36]e-5 (48 in 1,000,000); 4.82 [3.18, 7.01]e-5 (27 in 560,000); accepted
+  day 4,  9 h: 86.25 [77.39, 95.84]e-5 (345); 3.80 [2.69, 5.22]e-5 (38 in 1,000,000); 4.82 [3.18, 7.01]e-5 (27 in 560,000); accepted
+  day 4, 10 h: 35.50 [29.90, 41.84]e-5 (142); 2.40 [1.54, 3.57]e-5 (24 in 1,000,000); 4.40 [2.76, 6.66]e-5 (22 in 500,000); accepted
+  day 4, 11 h: 24.00 [19.44, 29.31]e-5 (96); 2.80 [1.86, 4.05]e-5 (28 in 1,000,000); 4.82 [3.18, 7.01]e-5 (27 in 560,000); accepted
+  day 4, 12 h: 14.00 [10.58, 18.18]e-5 (56); 3.00 [2.02, 4.28]e-5 (30 in 1,000,000); 3.00 [1.68, 4.95]e-5 (15 in 500,000); accepted
+  day 4, 13 h: 12.50 [9.28, 16.48]e-5 (50); 2.90 [1.94, 4.16]e-5 (29 in 1,000,000); 2.80 [1.53, 4.70]e-5 (14 in 500,000); accepted
+  day 4, 14 h: 12.00 [8.85, 15.91]e-5 (48); 2.00 [1.22, 3.09]e-5 (20 in 1,000,000); 2.60 [1.38, 4.45]e-5 (13 in 500,000); accepted
+  day 4, 15 h: 15.75 [12.10, 20.15]e-5 (63); 2.90 [1.94, 4.16]e-5 (29 in 1,000,000); 2.40 [1.24, 4.19]e-5 (12 in 500,000); accepted
+  day 4, 16 h: 26.50 [21.70, 32.05]e-5 (106); 5.70 [4.32, 7.38]e-5 (57 in 1,000,000); 5.40 [3.56, 7.86]e-5 (27 in 500,000); accepted
+  day 4, 17 h: 76.00 [67.70, 85.04]e-5 (304); 2.70 [1.78, 3.93]e-5 (27 in 1,000,000); 4.20 [2.60, 6.42]e-5 (21 in 500,000); accepted
+  day 4, 18 h: 57.75 [50.54, 65.69]e-5 (231); 0.90 [0.41, 1.71]e-5 (9 in 1,000,000); 2.00 [0.96, 3.68]e-5 (10 in 500,000); accepted
+  day 4, 19 h: 208.00 [194.12, 222.61]e-5 (832); 1.90 [1.14, 2.97]e-5 (19 in 1,000,000); 2.60 [1.38, 4.45]e-5 (13 in 500,000); accepted
+  day 4, 20 h: 125.25 [114.53, 136.71]e-5 (501); 1.80 [1.07, 2.84]e-5 (18 in 1,000,000); 1.00 [0.32, 2.33]e-5 (5 in 500,000); accepted
+  day 4, 21 h: 78.50 [70.06, 87.68]e-5 (314); 3.70 [2.61, 5.10]e-5 (37 in 1,000,000); 4.46 [2.89, 6.59]e-5 (25 in 560,000); accepted
+  day 4, 22 h: 24.75 [20.12, 30.13]e-5 (99); 3.90 [2.77, 5.33]e-5 (39 in 1,000,000); 4.42 [2.80, 6.64]e-5 (23 in 520,000); accepted
+  day 4, 23 h: 11.75 [8.63, 15.62]e-5 (47); 0.90 [0.41, 1.71]e-5 (9 in 1,000,000); 1.20 [0.44, 2.61]e-5 (6 in 500,000); accepted
+Mean of the hourly risks, and the factor between the two schedules
+  day 3 without noon (23 hours): AC N-1 secure dispatch 28.51 [27.43, 29.62]e-5; actions, separate runs 2.65 [1.94, 3.86]e-5, factor 10.8 [7.4, 14.7]; actions, runs of the tables 2.38 [2.11, 2.68]e-5, factor 12.0 [10.6, 13.6]
+  day 4 (24 hours): AC N-1 secure dispatch 39.48 [38.23, 40.76]e-5; actions, separate runs 2.77 [2.57, 2.99]e-5, factor 14.2 [13.1, 15.5]; actions, runs of the tables 3.30 [2.99, 3.64]e-5, factor 11.9 [10.8, 13.2]
+    both samples of day 4 together 2.96 [2.79, 3.14]e-5, factor 13.3 [12.5, 14.3]
+  both days without noon of day 3 (47 hours): AC N-1 secure dispatch 34.11 [33.28, 34.96]e-5; actions, separate runs 2.71 [2.34, 3.30]e-5, factor 12.6 [10.3, 14.6]; actions, runs of the tables 2.85 [2.64, 3.07]e-5, factor 12.0 [11.1, 12.9]
+  day 3 with noon (24 hours), last attempt at noon (not verified, 98 failures in 1,000,000 runs): AC N-1 secure dispatch 28.76 [27.70, 29.85]e-5; actions, separate runs at the other hours 2.95 [2.26, 4.10]e-5, factor 9.8 [7.0, 12.8]; runs of the tables 2.69 [2.42, 2.99]e-5, factor 10.7 [9.6, 12.0]
+    AC N-1 secure dispatch kept at noon (34.50 [28.98, 40.76]e-5): mean 3.98e-5, factor 7.2 [5.6, 8.8]; with the runs of the tables mean 3.72e-5, factor 7.7 [7.0, 8.5]
+  both days with noon of day 3 (48 hours), last attempt at noon (not verified, 98 failures in 1,000,000 runs): AC N-1 secure dispatch 34.12 [33.30, 34.96]e-5; actions, separate runs at the other hours 2.86 [2.49, 3.44]e-5, factor 11.9 [9.9, 13.7]; runs of the tables 3.00 [2.79, 3.22]e-5, factor 11.4 [10.6, 12.3]
+    AC N-1 secure dispatch kept at noon (34.50 [28.98, 40.76]e-5): mean 3.38e-5, factor 10.1 [8.6, 11.4]; with the runs of the tables mean 3.51e-5, factor 9.7 [9.0, 10.4]
+Coverage of the 95% intervals of the factor (4,000 simulated pairs of samples, risks of the tables taken as the truth)
+  day 3 without noon: separate runs 99.1% (factor below the interval 0.2%, above 0.8%); runs of the tables 96.1% (2.4%, 1.5%); bias of the mean risk -0.9% for the runs of the tables and -14.9% for the runs up to the decision
+  day 4: separate runs 95.1% (factor below the interval 2.5%, above 2.4%); runs of the tables 95.1% (4.2%, 0.8%); bias of the mean risk -1.8% for the runs of the tables and -12.9% for the runs up to the decision
+  both days without noon of day 3: separate runs 98.9% (factor below the interval 0.2%, above 0.8%); runs of the tables 94.9% (4.5%, 0.6%); bias of the mean risk -1.5% for the runs of the tables and -13.8% for the runs up to the decision
+Largest hourly risk (each of the four limits of an interval at the level 0.0125, the lower limits of a maximum with this level divided by the number of hours, so that the interval has a confidence of at least 95%)
+  day 3 without noon, runs of the table: AC N-1 secure dispatch 75.25 [66.99, 84.25]e-5 at 19 h of day 3; actions 4.62 [2.96, 6.87]e-5 at 13 h of day 3 (24 in 520,000); factor 16.3 [8.5, 40.0]
+  day 4, separate runs: AC N-1 secure dispatch 208.00 [194.12, 222.61]e-5 at 19 h of day 4; actions 5.70 [4.32, 7.38]e-5 at 16 h of day 4 (57 in 1,000,000); factor 36.5 [24.2, 63.4]
+  day 4, runs of the table: AC N-1 secure dispatch 208.00 [194.12, 222.61]e-5 at 19 h of day 4; actions 5.56 [3.97, 7.57]e-5 at 6 h of day 4 (40 in 720,000); factor 37.4 [22.5, 72.1]
+  both days without noon of day 3, runs of the table on day 3, separate runs on day 4: AC N-1 secure dispatch 208.00 [194.12, 222.61]e-5 at 19 h of day 4; actions 5.70 [4.32, 7.38]e-5 at 16 h of day 4 (57 in 1,000,000); factor 36.5 [24.1, 65.3]
+  day 3 with the last attempt at noon, runs of the table: AC N-1 secure dispatch 75.25 [66.99, 84.25]e-5 at 19 h of day 3; actions 9.80 [7.96, 11.94]e-5 at 12 h of day 3 (98 in 1,000,000); factor 7.7 [5.0, 12.4]
+  day 3, 23 hours: one-sided lower 97.5% limit of the largest risk under AC N-1 secure dispatch 6.27e-04; all actions are verified below 1e-4 jointly with 97.5%, so the largest risk falls at least 6.2-fold with a confidence of at least 95%
+  day 4, 24 hours: one-sided lower 97.5% limit of the largest risk under AC N-1 secure dispatch 1.87e-03; all actions are verified below 1e-4 jointly with 97.5%, so the largest risk falls at least 18.6-fold with a confidence of at least 95%
+  AC N-1 secure dispatch kept at noon of day 3 (the largest risk is then 34.50 [28.98, 40.76]e-5 at noon): factor 2.2 [1.8, 2.7] on day 3 and 6.0 [5.0, 7.3] on both days
+  hours with an action whose estimated risk is not lower than under AC N-1 secure dispatch (separate runs): 0
+  hours with an action whose estimated risk is not lower than under AC N-1 secure dispatch (runs of the tables): 0
+
+==================================================================================================================================
+PART 4. The actions only where they are needed, cost, risk, and avoided energy not served
+==================================================================================================================================
+Comparison with docs/RESULTS.md, day 3, action at all 24 hours (last attempt at noon): energy cost of AC N-1 secure dispatch 2,708,561 $, added 1.032%, unit-hours +151, start-ups +30, with both assumed costs 3.534% (same values)
+Comparison with docs/RESULTS.md, day 4, action at all 24 hours: energy cost of AC N-1 secure dispatch 2,804,908 $, added 0.751%, unit-hours +142, start-ups +1, with both assumed costs 2.052% (same values)
+Limit of one event in ten years 1.142e-05 an hour; energy cost of both days under AC N-1 secure dispatch 5,513,470 $, 1094 unit-hours, 65 start-ups within the days
+Action at the hours above the limit, BPA, 14 hours (day 3, 11, 16, 17, 18, 19, 20, 21, 22 h; day 4, 9, 17, 18, 19, 20, 21 h)
+  added energy cost 26,153 $, 0.474%; unit-hours +80, start-ups +37; with the no-load costs 0.837%, with the start-up costs 1.145%, with both 83,153 $, 1.508%
+  BPA: mean risk over the 48 hours from 9.884e-06 to 4.023e-06, factor 2.46 [2.40, 2.51]; hours above the limit by the estimate from 14 to 0; hours with an upper bound below the limit (each group at 0.025/144, cascades that start with an outage) from 26 to 40; largest risk from 6.66e-05 to 1.02e-05 (9 h of day 3); added cost for each expected failure avoided 9.3e+07 $ (energy cost) and 2.96e+08 $ (with both)
+  NYISO: mean risk over the 48 hours from 4.319e-06 to 1.596e-06, factor 2.71 [2.63, 2.78]; hours above the limit by the estimate from 2 to 0; hours with an upper bound below the limit (each group at 0.025/144, cascades that start with an outage) from 42 to 48; largest risk from 3.13e-05 to 4.51e-06 (9 h of day 3); added cost for each expected failure avoided 2e+08 $ (energy cost) and 6.36e+08 $ (with both)
+  assumed rates: mean risk over the 48 hours from 3.412e-04 to 1.207e-04, factor 2.83 [2.73, 2.93]; hours with an estimate above 1e-4 from 37 to 23; added cost for each expected failure avoided 2.47e+06 $ (energy cost) and 7.86e+06 $ (with both)
+Action at the hours above the limit, NYISO, 2 hours (day 4, 19, 20 h)
+  added energy cost 4,501 $, 0.082%; unit-hours +6, start-ups +3; with the no-load costs 0.109%, with the start-up costs 0.136%, with both 9,001 $, 0.163%
+  BPA: mean risk over the 48 hours from 9.884e-06 to 7.818e-06, factor 1.26 [1.25, 1.28]; hours above the limit by the estimate from 14 to 12; hours with an upper bound below the limit (each group at 0.025/144, cascades that start with an outage) from 26 to 28; largest risk from 6.66e-05 to 2.09e-05 (21 h of day 4); added cost for each expected failure avoided 4.54e+07 $ (energy cost) and 9.08e+07 $ (with both)
+  NYISO: mean risk over the 48 hours from 4.319e-06 to 3.342e-06, factor 1.29 [1.27, 1.31]; hours above the limit by the estimate from 2 to 0; hours with an upper bound below the limit (each group at 0.025/144, cascades that start with an outage) from 42 to 44; largest risk from 3.13e-05 to 9.53e-06 (21 h of day 4); added cost for each expected failure avoided 9.59e+07 $ (energy cost) and 1.92e+08 $ (with both)
+  assumed rates: mean risk over the 48 hours from 3.412e-04 to 2.725e-04, factor 1.25 [1.24, 1.27]; hours with an estimate above 1e-4 from 37 to 35; added cost for each expected failure avoided 1.37e+06 $ (energy cost) and 2.73e+06 $ (with both)
+Action at all 47 hours with a verified action, 47 hours (day 3, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 h; day 4, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 h)
+  added energy cost 46,999 $, 0.852%; unit-hours +281, start-ups +36; with the no-load costs 2.127%, with the start-up costs 1.505%, with both 153,249 $, 2.780%
+  BPA: mean risk over the 48 hours from 9.884e-06 to 1.653e-06, factor 5.98 [5.76, 6.20]; hours above the limit by the estimate from 14 to 0; hours with an upper bound below the limit (each group at 0.025/144, cascades that start with an outage) from 26 to 47; largest risk from 6.66e-05 to 7.93e-06 (12 h of day 3); added cost for each expected failure avoided 1.19e+08 $ (energy cost) and 3.88e+08 $ (with both)
+  NYISO: mean risk over the 48 hours from 4.319e-06 to 6.180e-07, factor 6.99 [6.67, 7.30]; hours above the limit by the estimate from 2 to 0; hours with an upper bound below the limit (each group at 0.025/144, cascades that start with an outage) from 42 to 48; largest risk from 3.13e-05 to 3.52e-06 (12 h of day 3); added cost for each expected failure avoided 2.65e+08 $ (energy cost) and 8.63e+08 $ (with both)
+  assumed rates: mean risk over the 48 hours from 3.412e-04 to 3.376e-05, factor 10.11 [8.59, 11.42]; hours with an estimate above 1e-4 from 37 to 1; added cost for each expected failure avoided 3.18e+06 $ (energy cost) and 1.04e+07 $ (with both)
+Action at the hours above 1e-4 at the assumed rates (information), 36 hours (day 3, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 h; day 4, 0, 1, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 h)
+  added energy cost 44,661 $, 0.810%; unit-hours +233, start-ups +38; with the no-load costs 1.867%, with the start-up costs 1.499%, with both 140,911 $, 2.556%
+  BPA: mean risk over the 48 hours from 9.884e-06 to 1.757e-06, factor 5.62 [5.43, 5.82]; hours above the limit by the estimate from 14 to 0; hours with an upper bound below the limit (each group at 0.025/144, cascades that start with an outage) from 26 to 47; largest risk from 6.66e-05 to 7.93e-06 (12 h of day 3); added cost for each expected failure avoided 1.14e+08 $ (energy cost) and 3.61e+08 $ (with both)
+  NYISO: mean risk over the 48 hours from 4.319e-06 to 6.349e-07, factor 6.80 [6.51, 7.10]; hours above the limit by the estimate from 2 to 0; hours with an upper bound below the limit (each group at 0.025/144, cascades that start with an outage) from 42 to 48; largest risk from 3.13e-05 to 3.52e-06 (12 h of day 3); added cost for each expected failure avoided 2.53e+08 $ (energy cost) and 7.97e+08 $ (with both)
+  assumed rates: mean risk over the 48 hours from 3.412e-04 to 4.614e-05, factor 7.40 [6.52, 8.11]; hours with an estimate above 1e-4 from 37 to 1; added cost for each expected failure avoided 3.15e+06 $ (energy cost) and 9.95e+06 $ (with both)
+Action at the hours above the limit, BPA: 56% of the added energy cost and 54% of the cost with both assumed values of the action at all 47 hours, and 71% of its reduction of the mean risk at the rates of BPA
+Action at the hours above the limit, NYISO: 10% of the added energy cost and 6% of the cost with both assumed values of the action at all 47 hours, and 26% of its reduction of the mean risk at the rates of NYISO
+BPA: hours with a higher estimated risk under the action than under AC N-1 secure dispatch 4 (day 3, 1 h; day 4, 1, 3, 4 h)
+NYISO: hours with a higher estimated risk under the action than under AC N-1 secure dispatch 6 (day 3, 1 h; day 4, 0, 1, 3, 4, 6 h)
+Effect of choosing the hours from the same estimates, and coverage of the intervals of the factor (20,000 and 2,000 simulated repetitions, estimated risks taken as the truth)
+  BPA: hours chosen 13.3 on average (12 to 14 in 95% of the repetitions); the factor from the estimates lies on average +0.3% off the true factor of the same choice
+    hours outside the choice whose 95% interval reaches above the limit 0; chosen hours whose interval reaches below it 11 h of day 3 (11.52 [10.14, 13.11]e-6), 16 h of day 3 (11.87 [10.52, 13.40]e-6)
+    coverage of the interval of the factor, action at the hours above the limit, BPA: 95.7%
+    coverage of the interval of the factor, action at all 47 hours with a verified action: 95.7%
+  NYISO: hours chosen 2.0 on average (2 to 2 in 95% of the repetitions); the factor from the estimates lies on average +0.0% off the true factor of the same choice
+    hours outside the choice whose 95% interval reaches above the limit 0; chosen hours whose interval reaches below it none
+    coverage of the interval of the factor, action at the hours above the limit, NYISO: 95.0%
+    coverage of the interval of the factor, action at all 47 hours with a verified action: 95.1%
+Expected ENS from the stored losses above 100 MWh (smaller losses are not stored, and the outage and the loss last one hour in the model)
+  mean loss of the stored failures, AC N-1 secure dispatch, one branch, 17 to 22 h: 1607 MWh (799 failures)
+  mean loss of the stored failures, AC N-1 secure dispatch, one branch, other hours: 658 MWh (148 failures)
+  mean loss of the stored failures, AC N-1 secure dispatch, two branches that share a bus, 17 to 22 h: 1032 MWh (178 failures)
+  mean loss of the stored failures, AC N-1 secure dispatch, two branches that share a bus, other hours: 1016 MWh (275 failures)
+  mean loss of the stored failures, actions, one branch, 17 to 22 h: no failure
+  mean loss of the stored failures, actions, one branch, other hours: 4240 MWh (2 failures)
+  mean loss of the stored failures, actions, two branches that share a bus, 17 to 22 h: 733 MWh (37 failures)
+  mean loss of the stored failures, actions, two branches that share a bus, other hours: 794 MWh (142 failures)
+  assumed rates, sum over the 47 hours: AC N-1 secure dispatch 72.934 MWh (19.627 from failures above 500 MWh), actions 39.779 MWh (1.156)
+  BPA, sum over the 47 hours: AC N-1 secure dispatch 1.918 MWh (0.430 from failures above 500 MWh), actions 1.135 MWh (0.024)
+  NYISO, sum over the 47 hours: AC N-1 secure dispatch 0.970 MWh (0.224 from failures above 500 MWh), actions 0.563 MWh (0.014)
+Avoided ENS over both days and added cost for each MWh avoided (95% intervals for the sampling error of the losses; the costs have none). At the rates of the utilities, patterns of three or more branches are left out; the values in brackets at the end add their failures with the mean loss of failures that start with two branches that share a bus
+  action at the hours above the limit, BPA, assumed rates: avoided 20.208 MWh [19.659, 20.756], 27% of 74.856 MWh, of which 14.806 from failures above 500 MWh; added cost for each MWh avoided 1,294 $ [1,260, 1,330] (energy cost) and 4,115 $ [4,006, 4,230] (with both assumed costs)
+  action at the hours above the limit, BPA, BPA: avoided 0.482 MWh [0.458, 0.506], 24% of 1.982 MWh, of which 0.338 from failures above 500 MWh; added cost for each MWh avoided 54,260 $ [51,651, 57,146] (energy cost) and 172,518 $ [164,223, 181,695] (with both assumed costs) [0.533 MWh, 49,063 $, 155,995 $]; second estimate of the part above 500 MWh 0.331 MWh
+  action at the hours above the limit, BPA, NYISO: avoided 0.245 MWh [0.232, 0.257], 24% of 1.009 MWh, of which 0.170 from failures above 500 MWh; added cost for each MWh avoided 106,867 $ [101,670, 112,624] (energy cost) and 339,779 $ [323,255, 358,084] (with both assumed costs) [0.257 MWh, 101,735 $, 323,461 $]; second estimate of the part above 500 MWh 0.166 MWh
+  action at the hours above the limit, NYISO, assumed rates: avoided 5.390 MWh [5.109, 5.671], 7% of 74.856 MWh, of which 4.537 from failures above 500 MWh; added cost for each MWh avoided 835 $ [794, 881] (energy cost) and 1,670 $ [1,587, 1,762] (with both assumed costs)
+  action at the hours above the limit, NYISO, BPA: avoided 0.143 MWh [0.131, 0.156], 7% of 1.982 MWh, of which 0.121 from failures above 500 MWh; added cost for each MWh avoided 31,412 $ [28,841, 34,487] (energy cost) and 62,815 $ [57,673, 68,962] (with both assumed costs) [0.151 MWh, 29,720 $, 59,430 $]; second estimate of the part above 500 MWh 0.120 MWh
+  action at the hours above the limit, NYISO, NYISO: avoided 0.071 MWh [0.065, 0.077], 7% of 1.009 MWh, of which 0.060 from failures above 500 MWh; added cost for each MWh avoided 63,526 $ [58,312, 69,763] (energy cost) and 127,032 $ [116,606, 139,505] (with both assumed costs) [0.073 MWh, 61,804 $, 123,590 $]; second estimate of the part above 500 MWh 0.059 MWh
+  action at all 47 hours with a verified action, assumed rates: avoided 33.155 MWh [32.502, 33.807], 44% of 74.856 MWh, of which 18.471 from failures above 500 MWh; added cost for each MWh avoided 1,418 $ [1,390, 1,446] (energy cost) and 4,622 $ [4,533, 4,715] (with both assumed costs)
+  action at all 47 hours with a verified action, BPA: avoided 0.783 MWh [0.753, 0.813], 40% of 1.982 MWh, of which 0.407 from failures above 500 MWh; added cost for each MWh avoided 60,021 $ [57,783, 62,440] (energy cost) and 195,711 $ [188,413, 203,597] (with both assumed costs) [0.894 MWh, 52,566 $, 171,402 $]; second estimate of the part above 500 MWh 0.390 MWh
+  action at all 47 hours with a verified action, NYISO: avoided 0.407 MWh [0.391, 0.424], 40% of 1.009 MWh, of which 0.210 from failures above 500 MWh; added cost for each MWh avoided 115,393 $ [110,895, 120,271] (energy cost) and 376,260 $ [361,594, 392,166] (with both assumed costs) [0.434 MWh, 108,255 $, 352,984 $]; second estimate of the part above 500 MWh 0.200 MWh
+  action at the hours above 1e-4 at the assumed rates (information), assumed rates: avoided 30.812 MWh [30.175, 31.448], 41% of 74.856 MWh, of which 18.009 from failures above 500 MWh; added cost for each MWh avoided 1,449 $ [1,420, 1,480] (energy cost) and 4,573 $ [4,481, 4,670] (with both assumed costs)
+  action at the hours above 1e-4 at the assumed rates (information), BPA: avoided 0.745 MWh [0.715, 0.774], 38% of 1.982 MWh, of which 0.406 from failures above 500 MWh; added cost for each MWh avoided 59,978 $ [57,683, 62,462] (energy cost) and 189,238 $ [181,999, 197,077] (with both assumed costs) [0.846 MWh, 52,798 $, 166,585 $]; second estimate of the part above 500 MWh 0.390 MWh
+  action at the hours above 1e-4 at the assumed rates (information), NYISO: avoided 0.387 MWh [0.371, 0.403], 38% of 1.009 MWh, of which 0.210 from failures above 500 MWh; added cost for each MWh avoided 115,487 $ [110,859, 120,519] (energy cost) and 364,378 $ [349,773, 380,254] (with both assumed costs) [0.411 MWh, 108,610 $, 342,679 $]; second estimate of the part above 500 MWh 0.200 MWh
+  (second estimate: failure probabilities of the separate runs of utility_outage_rates.py times the mean stored loss of the failures of the same schedule and group)
+Cascades without an initiating outage, which the risks at the rates of the utilities leave out: AC N-1 secure dispatch 1 failure in about 9,600,000 stored runs without an outage, 1.0e-07 [2.6e-09, 5.8e-07]; actions at the 47 hours 0 in 63,100,000
+
+==================================================================================================================================
+PART 5. Further numbers, added after the second calculation
+==================================================================================================================================
+1. All hours in one claim. With 95% confidence, no share exceeds the largest of the undivided one-sided 95% limits. Hours at which 10% is shown together with Holm's method
+  day 3: largest share at most 10.639%; 10% shown together at 20 of 23 hours; largest p value of an hour 0.0731
+  day 4: largest share at most 12.848%; 10% shown together at 20 of 24 hours; largest p value of an hour 0.1862
+  day 5: largest share at most 10.706%; 10% shown together at 22 of 23 hours; largest p value of an hour 0.0712
+  day 6: largest share at most 11.129%; 10% shown together at 21 of 22 hours; largest p value of an hour 0.1014
+  days 3 to 6: largest share at most 12.848%; 10% shown together at 78 of 92 hours; largest p value of an hour 0.1862
+  days 4 to 6: largest share at most 12.848%; 10% shown together at 61 of 69 hours; largest p value of an hour 0.1862
+  days 3 to 6, earlier score: largest share at most 12.848%; 10% shown together at 73 of 92 hours; largest p value of an hour 0.1862
+  24 actions of day 3: largest share at most 5.598%; 10% shown together at 24 of 24 hours; largest p value of an hour 0.0042
+  18 h of day 4, largest share of the 92 hours, interval with allowance for its choice (each end at the level 0.025/92) 6.33% [0.72, 21.23]
+2. Pooled share of days 3 to 6 with other units
+  the 92 hours drawn again as units (200,000 resamples) 0.65% [0.41, 0.94]; t interval of the four daily shares 0.64% [0.38, 0.91]; the shares of the hours vary 3.3 times as much as binomial counts
+3. Direct failures that show 10% at all 24 hours in one claim (undivided limits at 95%, success at all 24 hours together with 90%), and expected direct runs
+  true share 0.65% at every hour: 76 failures an hour, at most 3 of them below the level, probability of success 96.3%, 1,824 in all, 18,240,000 runs at 1e-4 and 36,480,000 at 5e-5, 0.76 times direct sampling of the 24 risks to a coefficient of variation of 10% (23,997,600 runs at 1e-4)
+  true share 2% at every hour: 142 failures an hour, at most 8 of them below the level, probability of success 94.5%, 3,408 in all, 34,080,000 runs at 1e-4 and 68,160,000 at 5e-5, 1.42 times direct sampling of the 24 risks to a coefficient of variation of 10% (23,997,600 runs at 1e-4)
+  shares that differ like the beta distribution of the 92 hours: 693 failures an hour, at most 56 below the level, probability 90.1%, 16,632 in all, 166,320,000 runs at 1e-4 and 332,640,000 at 5e-5, 6.93 times direct sampling of the 24 risks to a coefficient of variation of 10% (23,997,600 runs at 1e-4)
+  the 134 failures an hour of part 2 (separate limits at the level 0.05/24) succeed at all 24 hours with 22.5% if the shares differ in this way; smallest number for one claim 29 an hour
+4. Single actions, two outages only, and processor time
+  46 failures (one statement at 95%) at each of the 24 actions take 24,232,354 direct runs, against 14,662,930 of direct verification; fewer than its direct verification at 3 h, 6 h, 7 h, 14 h (at 14 h 613,333 against 2,616,204); direct verification of one action, mean 610,955, median 527,505
+  if the runs for chi and the direct runs both start with two outages only (a quarter of the 48,000,000 runs, 6.1 million for the 24 actions), the estimator needs fewer runs after 2.1 days
+  processor time with the training runs, day 3: they take the time of 2.0 direct estimates, so H is about 61
+  processor time with the training runs, day 4: they take the time of 3.0 direct estimates, so H is about 67
+5. Ratio of all failures to all runs of the accepted tests (1,000,000 simulated tests for each risk), relative bias
+  risk 1e-05: runs up to the decision -0.1%, all runs +0.0%
+  risk 2e-05: runs up to the decision -0.0%, all runs -0.0%
+  risk 3e-05: runs up to the decision -0.0%, all runs -0.0%
+  risk 4e-05: runs up to the decision -0.2%, all runs -0.2%
+  risk 5e-05: runs up to the decision -3.6%, all runs -3.1%
+6. Risks at the rates of the two utilities
+  BPA: mean risk of AC N-1 secure dispatch 9.884e-06, 0.87 events in ten years if all hours were like these 48, against the limit of 1.142e-05
+    13 h of day 3: 9.565e-06 from cascades that start with an outage, 1.446e-05 with the 1 failure in about 200,000 stored runs without an outage (loss 547 MWh)
+    an hour without such a failure in 200,000 runs has a one-sided 95% upper limit of 1.47e-05 for this part alone
+  NYISO: mean risk of AC N-1 secure dispatch 4.319e-06, 0.38 events in ten years if all hours were like these 48, against the limit of 1.142e-05
+    13 h of day 3: 4.229e-06 from cascades that start with an outage, 9.176e-06 with the 1 failure in about 200,000 stored runs without an outage (loss 547 MWh)
+    an hour without such a failure in 200,000 runs has a one-sided 95% upper limit of 1.48e-05 for this part alone
+7. Other costs, start-ups, and the AC N-1 criterion
+  AC N-1 secure dispatch at all hours: 5,014,365 $ with the quadratic costs of the case file; 65 start-ups within the days, 7 of them of units that then run for one hour only
+  action at the 14 hours above the limit, BPA (14): -28,618 $, -0.57% with the quadratic costs; 102 start-ups, 30 of them for one hour only
+  action at the 2 hours above the limit, NYISO (2): +17 $, +0.00% with the quadratic costs; 68 start-ups, 6 of them for one hour only
+  action at all 47 hours with a verified action (47): -108,904 $, -2.17% with the quadratic costs; 101 start-ups, 16 of them for one hour only
+  AC N-1 secure dispatch: the AC N-1 criterion is met in full at the forecast at 25 of 48 hours and except for the outage of branch 79-80 at 23
+  actions: the AC N-1 criterion is met in full at the forecast at 25 of 47 hours and except for the outage of branch 79-80 at 22
+
+elapsed 127 s

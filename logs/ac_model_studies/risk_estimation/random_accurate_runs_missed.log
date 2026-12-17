@@ -1,0 +1,15 @@
+day 3: 37204 direct runs repeated; the 2938 failures of 23 hours and their families equal the stored ones; left out [(7, 1250.0, 41)]
+share of the direct failures at or below a routing probability r [95% interval], one-sided 95% upper limit
+  r <= 0.002      0 of 2938    0.00% [0.00, 0.13], 0.10%
+  r <= 0.005      2 of 2938    0.07% [0.01, 0.25], 0.21%
+  r <= 0.01       8 of 2938    0.27% [0.12, 0.54], 0.49%
+  r <= 0.02      32 of 2938    1.09% [0.75, 1.53], 1.46%
+  r <= 0.05      82 of 2938    2.79% [2.23, 3.45], 3.34%
+  r <= 0.1      153 of 2938    5.21% [4.43, 6.07], 5.93%
+  r <= 0.2      372 of 2938   12.66% [11.48, 13.92], 13.72%
+  r <= 0.5     1142 of 2938   38.87% [37.10, 40.66], 40.37%
+  r = 1       1216 of 2938   41.39%;  smallest r 0.0028
+failures below the score cut with as many AC runs as the preset rule: 122 of 2938, 4.15% [3.46, 4.94]; by hour up to 16.0% (at 11 h)
+AC runs for a 10% coefficient of variation at each hour from the direct failures: direct 2.189e+07, routed 3.346e+05; ratio 65.4 [57.8, 74.4], with the 163,822 training runs 43.9 [40.5, 48.1]
+  with a share of 0.10% of the failures of every hour at r = 0.002: ratio 58.0, with the training runs 40.5
+elapsed 136 s

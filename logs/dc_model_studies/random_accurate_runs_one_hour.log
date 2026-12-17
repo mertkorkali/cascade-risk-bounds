@@ -1,0 +1,280 @@
+====================================================================================================
+Multifidelity routing on the family-stratified estimator at 19 h (lam = 0.8), DC cascade model of the IEEE 118-bus system
+presets: K_FAST = 3, R_MIN = 0.05, margin floor 0.25, cap 0.75, conformal level 0.95; M_PILOT = 100, N_MAIN = 4000, C_DEF = 0.1; repetitions 1000; seeds 48001 (draws), 48002 (routing), 48003 (bootstrap), 48004 (timing draws), 48005 (Poisson redraws of the reference, added after the review)
+started 2026-12-11 22:24:11, load average (1.79443359375, 2.74609375, 5.3291015625)
+  load average before stage screen: (3.03, 2.55, 3.04)
+====================================================================================================
+screen: 34784 runs per model; fast 59.20 s, accurate 64.71 s in 3 timed pairs on one process (fresh grids, order alternating); rho_screen = median over the pairs 0.9340 (range 0.8723 to 0.9381; pooled 0.9148); 1-minute load average before 3.03, after each pair 3.92, 3.65, 3.43
+  WARNING: 1-minute load average 3.03 > 1.5 before the screen timing; rho_screen was measured on a busy machine
+  accurate screen rerun equals build/grid_strat/screen.pkl bit for bit: True
+  screen draws with ENS_fast > ENS_acc: 0 of 34784; largest score: fast 1774.1, accurate 1973.5 MWh
+  l = 500: families in T1, T2, T3 by the fast screen [253, 343, 673] (mu 5.006e-03, 7.643e-03, 1.377e-02), by the accurate screen [393, 364, 857]
+  l = 750: families in T1, T2, T3 by the fast screen [376, 381, 259] (mu 8.123e-03, 8.195e-03, 5.093e-03), by the accurate screen [395, 382, 444]
+  l = 1000: families in T1, T2, T3 by the fast screen [414, 220, 39] (mu 8.675e-03, 4.526e-03, 5.667e-04), by the accurate screen [413, 343, 101]
+  l = 1250: families in T1, T2, T3 by the fast screen [261, 45, 17] (mu 5.122e-03, 6.539e-04, 2.470e-04), by the accurate screen [280, 203, 37]
+  l = 1500: families in T1, T2, T3 by the fast screen [235, 20, 4] (mu 4.744e-03, 2.906e-04, 5.812e-05), by the accurate screen [394, 28, 22]
+  l = 1750: families in T1, T2, T3 by the fast screen [71, 7, 2] (mu 1.032e-03, 1.017e-04, 2.906e-05), by the accurate screen [246, 14, 14]
+  l = 2000: families in T1, T2, T3 by the fast screen [35, 4, 0] (mu 5.086e-04, 5.812e-05, 0.000e+00), by the accurate screen [79, 22, 0]
+  load average before stage timing: (1.44, 2.21, 2.73)
+timing: 12900 pilot and main draws of 3 repetition(s) of design (b) at 1000 MWh in 4 timed pairs (fresh grids, order alternating): accurate 9.26, 9.91, 9.03, 9.11 s, fast 6.23, 6.22, 6.14, 6.58 s; rho_main = median over the pairs 0.6760 (range 0.6275 to 0.7225; pooled 0.6745); 0.7232 ms per accurate run; 1-minute load average before 1.44, after each pair 1.65, 2.46, 2.38, 2.43
+  mf: 500/7000 repetitions, 103 s
+  mf: 1000/7000 repetitions, 194 s
+  mf: 1500/7000 repetitions, 287 s
+  mf: 2000/7000 repetitions, 371 s
+  mf: 2500/7000 repetitions, 463 s
+  mf: 3000/7000 repetitions, 557 s
+  mf: 3500/7000 repetitions, 634 s
+  mf: 4000/7000 repetitions, 711 s
+  mf: 4500/7000 repetitions, 783 s
+  mf: 5000/7000 repetitions, 852 s
+  mf: 5500/7000 repetitions, 910 s
+  mf: 6000/7000 repetitions, 967 s
+  mf: 6500/7000 repetitions, 1017 s
+  mf: 7000/7000 repetitions, 1066 s
+====================================================================================================
+verify: this script's sampler with the accurate screen and seed 20261216 reproduces stored design B at 1000 MWh, repetitions 0 to 2, bit for bit: True (6.2243293047e-04, 5.7105305000e-04, 6.8389909022e-04)
+mf: 7000 repetitions, 1066 s wall on 30 processes
+  simulation time in the workers: accurate 19196 s (0.6399 ms per run), fast 12697 s (0.4232 ms per run); in-pool ratio 0.6615; 4.56 core-seconds per repetition
+  design (c) with every draw routed equals design (b) bit for bit in every repetition: True
+  weights: mean over repetitions of the mean of mu/q over the main draws 0.99911 (E_q[mu/q] = 1; z = -1.58); largest |sum q - 1| 5.6e-16
+====================================================================================================
+reftail: 1464467 reference runs with ENS > 500 MWh rerun on both models (98 s wall; simulation time accurate 1683 s, fast 1082 s); largest |ENS_acc rerun - stored| 2.27e-13 MWh; classification mismatches with the stored values by threshold: {500: 0, 750: 0, 1000: 0, 1250: 0, 1500: 0, 1750: 0, 2000: 0}
+  ENS_fast > ENS_acc (rerun) in 0 runs (largest difference 0 MWh); ENS_fast > stored ENS_acc + 1e-9 MWh in 0; false positives (ENS_fast > l >= ENS_acc) by threshold: {500: 0, 750: 0, 1000: 0, 1250: 0, 1500: 0, 1750: 0, 2000: 0} (runs with ENS_acc <= 500 MWh are not rerun; ENS_fast is a partial sum of the same nonnegative sheds)
+====================================================================================================
+l = 500 MWh: reference p = 1.4645e-02 (k = 1464467 of 1e+08); direct runs for a 10% CoV 6.7284e+03; (a) read from build/grid_strat matches summary.json (mean and CoV): True; implied runs of (a) recomputed here / the stored runs - 1 = 0.0e+00; reference counts by family rebuilt from the stored runs: True
+  expected rare events over the repetitions (empirical CoV marked UNRELIABLE below 5): (a) rest-family exceedances 6.81; (b) rest-family exceedances 875.45 (observed 881); (c) routed misclassified rest draws outside the margin 1.06 (observed 2)
+  (a) accurate screen (stored design B): mean 1.4642e-02 (-0.01%); bias z = -0.15 (p = 0.880) with the implied variance, z = -0.15 (p = 0.880) with the empirical variance
+      empirical CoV 0.0178 [0.0132, 0.0219]; implied CoV 0.0177 [0.0174, 0.0179]
+      per repetition: accurate runs screen 34784, pilot 300, main 4000.0; fast runs screen 0, pilot 0, main 0
+      accurate runs for a 10% CoV: empirical 3.5211e+04 [3.5153e+04, 3.5276e+04] (gain over direct 0.191; fast runs 0.0000e+00); implied 3.5209e+04 [3.5205e+04, 3.5213e+04] (gain over direct 0.191 [0.191, 0.192]; fast runs 0.0000e+00)
+      (stored design B: implied runs 3.5209e+04 [3.5205e+04, 3.5213e+04], empirical 3.5211e+04)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, empirical: rho measured = 0.934 (screen), 0.676 (other) 3.5211e+04 (gain over direct 0.191); rho 0.01 (projection) 3.5211e+04 (gain over direct 0.191); rho 0.001 (projection) 3.5211e+04 (gain over direct 0.191)
+        implied: rho measured = 0.934 (screen), 0.676 (other) 3.5209e+04 (gain over direct 0.191 [0.191, 0.192]); rho 0.01 (projection) 3.5209e+04 (gain over direct 0.191 [0.191, 0.192]); rho 0.001 (projection) 3.5209e+04 (gain over direct 0.191 [0.191, 0.192])
+  (b) fast screen: mean 1.4653e-02 (+0.06%); bias z = +0.12 (p = 0.908) with the implied variance, z = +0.11 (p = 0.910) with the empirical variance
+      empirical CoV 0.1629 [0.1537, 0.1719]; implied CoV 0.1599 [0.1596, 0.1602]
+      per repetition: accurate runs screen 0, pilot 300, main 4000.0; fast runs screen 34784, pilot 0, main 0
+      accurate runs for a 10% CoV: empirical 1.0912e+04 [9.7516e+03, 1.2119e+04] (gain over direct 0.617; fast runs 3.4784e+04); implied 1.0525e+04 [1.0484e+04, 1.0567e+04] (gain over direct 0.639 [0.637, 0.642]; fast runs 3.4784e+04)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, empirical: rho measured = 0.934 (screen), 0.676 (other) 4.3401e+04 (gain over direct 0.155); rho 0.01 (projection) 1.1260e+04 (gain over direct 0.598); rho 0.001 (projection) 1.0947e+04 (gain over direct 0.615)
+        implied: rho measured = 0.934 (screen), 0.676 (other) 4.3014e+04 (gain over direct 0.156 [0.156, 0.157]); rho 0.01 (projection) 1.0873e+04 (gain over direct 0.619 [0.617, 0.621]); rho 0.001 (projection) 1.0560e+04 (gain over direct 0.637 [0.635, 0.640])
+  (c) fast screen + routing: mean 1.4692e-02 (+0.32%); bias z = +0.53 (p = 0.599) with the implied variance, z = +0.46 (p = 0.644) with the empirical variance (UNRELIABLE: 1.06 expected rare events)
+      implied CoV 0.1935 [0.1926, 0.1945] (routing term from the main draws only: 0.1990); empirical CoV 0.2200 [0.1578, 0.2856] (UNRELIABLE: 1.06 expected rare events)
+      per repetition: accurate runs screen 0, pilot 300, main 3271.8; fast runs screen 34784, pilot 300, main 4000
+      accurate runs for a 10% CoV: implied 1.2551e+04 [1.2439e+04, 1.2672e+04] (gain over direct 0.536 [0.531, 0.541]; fast runs 5.0062e+04); empirical 1.6142e+04 [8.4448e+03, 2.6985e+04] (gain over direct 0.417; fast runs 5.4452e+04) (UNRELIABLE: 1.06 expected rare events)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 5.5368e+04 (gain over direct 0.122 [0.121, 0.122]); rho 0.01 (projection) 1.3052e+04 (gain over direct 0.516 [0.511, 0.520]); rho 0.001 (projection) 1.2601e+04 (gain over direct 0.534 [0.529, 0.539])
+        empirical (UNRELIABLE: 1.06 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 6.1926e+04 (gain over direct 0.109); rho 0.01 (projection) 1.6686e+04 (gain over direct 0.403); rho 0.001 (projection) 1.6196e+04 (gain over direct 0.415)
+  factor (a)/(b), the FAST SCREEN:
+      empirical: accurate runs 3.227 [2.905, 3.611]; work rho measured = 0.934 (screen), 0.676 (other) 0.811 [0.789, 0.834]; rho 0.01 (projection) 3.127 [2.824, 3.487]; rho 0.001 (projection) 3.216 [2.897, 3.598]
+      implied: accurate runs 3.345 [3.332, 3.358]; work rho measured = 0.934 (screen), 0.676 (other) 0.819 [0.818, 0.819]; rho 0.01 (projection) 3.238 [3.226, 3.251]; rho 0.001 (projection) 3.334 [3.321, 3.347]
+  factor (b)/(c), ROUTING (the only part creditable to routing):
+      implied: accurate runs 0.839 [0.832, 0.845]; work rho measured = 0.934 (screen), 0.676 (other) 0.777 [0.774, 0.780]; rho 0.01 (projection) 0.833 [0.826, 0.840]; rho 0.001 (projection) 0.838 [0.831, 0.845]
+      empirical (UNRELIABLE): accurate runs 0.676 [0.396, 1.234]; work rho measured = 0.934 (screen), 0.676 (other) 0.701 [0.531, 0.895]; rho 0.01 (projection) 0.675 [0.399, 1.211]; rho 0.001 (projection) 0.676 [0.397, 1.232]
+  routing: margin gamma_hat mean 0.750 (min 0.750, max 0.750; at floor 0.000, at cap 1.000); disagreeing pilot draws per repetition 9.9; main draws inside the margin 0.8084, routed 0.8180 (routed from the rest 0.0063); routed draws with ENS_fast > l, which can never disagree (the cost of the symmetric margin), 0.7619 of the routed draws
+  fast-model misses: share of the reference's exceedances (true law) 0.2100 (307595 of 1464467); of the main draws' exceedances 0.0550 (weighted 0.2103; pilot 0.1060); fast exceedances the accurate model does not confirm 0.0000; disagreements outside the margin 0.5372 of all disagreements (weighted, as a share of p: 0.0294)
+  misclassified main draws outside the margin, T1, T2, T3, rest, summed over the repetitions: observed [48, 186, 81928, 25], expected from the reference [44.94, 186.32, 81828.97, 21.14]; of them routed: observed [1, 6, 4140, 2], expected [2.25, 9.32, 4091.45, 1.06]
+  ENS_fast > ENS_acc in 0 pilot and main draws (largest difference 0 MWh)
+  variance added by routing: term A (per draw, T1, T2, T3, rest) from the reference 1.0186e-02 (1.195e-06, 2.221e-05, 1.201e-04, 1.004e-02), from the main draws 1.2018e-02 (1.179e-06, 2.140e-05, 1.202e-04, 1.187e-02); variance of est_c - est_b over the repetitions / (A/N) = 1.856 with the reference's A, 1.573 with the main draws' A (the variance over the repetitions, like the main draws' A, holds the rare routed rest draws only when one occurs, so a ratio far below 1 with the reference's A is expected); mean difference z = +0.57; within-repetition CoV (b) 0.1603, (c) 0.2201
+====================================================================================================
+l = 750 MWh: reference p = 3.8989e-03 (k = 389886 of 1e+08); direct runs for a 10% CoV 2.5549e+04; (a) read from build/grid_strat matches summary.json (mean and CoV): True; implied runs of (a) recomputed here / the stored runs - 1 = 0.0e+00; reference counts by family rebuilt from the stored runs: True
+  expected rare events over the repetitions (empirical CoV marked UNRELIABLE below 5): (a) rest-family exceedances 2.23; (b) rest-family exceedances 138.15 (observed 150); (c) routed misclassified rest draws outside the margin 0.05 (observed 0)
+  (a) accurate screen (stored design B): mean 3.9080e-03 (+0.23%); bias z = +1.14 (p = 0.254) with the implied variance, z = +1.06 (p = 0.289) with the empirical variance (UNRELIABLE: 2.23 expected rare events)
+      implied CoV 0.0406 [0.0397, 0.0415]; empirical CoV 0.0481 [0.0323, 0.0632] (UNRELIABLE: 2.23 expected rare events)
+      per repetition: accurate runs screen 34784, pilot 300, main 4000.0; fast runs screen 0, pilot 0, main 0
+      accurate runs for a 10% CoV: implied 3.5745e+04 [3.5713e+04, 3.5774e+04] (gain over direct 0.715 [0.712, 0.717]; fast runs 0.0000e+00); empirical 3.6009e+04 [3.5501e+04, 3.6681e+04] (gain over direct 0.710; fast runs 0.0000e+00) (UNRELIABLE: 2.23 expected rare events)
+      (stored design B: implied runs 3.5745e+04 [3.5714e+04, 3.5776e+04], empirical 3.6009e+04)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 3.5745e+04 (gain over direct 0.715 [0.712, 0.717]); rho 0.01 (projection) 3.5745e+04 (gain over direct 0.715 [0.712, 0.717]); rho 0.001 (projection) 3.5745e+04 (gain over direct 0.715 [0.712, 0.717])
+        empirical (UNRELIABLE: 2.23 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 3.6009e+04 (gain over direct 0.710); rho 0.01 (projection) 3.6009e+04 (gain over direct 0.710); rho 0.001 (projection) 3.6009e+04 (gain over direct 0.710)
+  (b) fast screen: mean 3.9294e-03 (+0.78%); bias z = +1.01 (p = 0.311) with the implied variance, z = +0.97 (p = 0.331) with the empirical variance
+      empirical CoV 0.2481 [0.2293, 0.2657]; implied CoV 0.2392 [0.2379, 0.2404]
+      per repetition: accurate runs screen 0, pilot 300, main 4000.0; fast runs screen 34784, pilot 0, main 0
+      accurate runs for a 10% CoV: empirical 2.4921e+04 [2.1327e+04, 2.8532e+04] (gain over direct 1.025; fast runs 3.4784e+04); implied 2.3183e+04 [2.2938e+04, 2.3424e+04] (gain over direct 1.102 [1.091, 1.113]; fast runs 3.4784e+04)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, empirical: rho measured = 0.934 (screen), 0.676 (other) 5.7410e+04 (gain over direct 0.445); rho 0.01 (projection) 2.5269e+04 (gain over direct 1.011); rho 0.001 (projection) 2.4956e+04 (gain over direct 1.024)
+        implied: rho measured = 0.934 (screen), 0.676 (other) 5.5672e+04 (gain over direct 0.459 [0.457, 0.461]); rho 0.01 (projection) 2.3531e+04 (gain over direct 1.086 [1.075, 1.096]); rho 0.001 (projection) 2.3218e+04 (gain over direct 1.100 [1.089, 1.111])
+  (c) fast screen + routing: mean 3.9248e-03 (+0.66%); bias z = +0.80 (p = 0.421) with the implied variance, z = +0.83 (p = 0.409) with the empirical variance (UNRELIABLE: 0.05 expected rare events)
+      implied CoV 0.2563 [0.2541, 0.2585] (routing term from the main draws only: 0.2554); empirical CoV 0.2477 [0.2288, 0.2653] (UNRELIABLE: 0.05 expected rare events)
+      per repetition: accurate runs screen 0, pilot 300, main 3481.8; fast runs screen 34784, pilot 300, main 4000
+      accurate runs for a 10% CoV: implied 2.3173e+04 [2.2782e+04, 2.3573e+04] (gain over direct 1.103 [1.084, 1.120]; fast runs 6.1361e+04); empirical 2.1655e+04 [1.8530e+04, 2.4802e+04] (gain over direct 1.180; fast runs 5.9617e+04) (UNRELIABLE: 0.05 expected rare events)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 7.3628e+04 (gain over direct 0.347 [0.344, 0.350]); rho 0.01 (projection) 2.3786e+04 (gain over direct 1.074 [1.056, 1.091]); rho 0.001 (projection) 2.3234e+04 (gain over direct 1.100 [1.081, 1.117])
+        empirical (UNRELIABLE: 0.05 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 7.0931e+04 (gain over direct 0.360); rho 0.01 (projection) 2.2251e+04 (gain over direct 1.148); rho 0.001 (projection) 2.1715e+04 (gain over direct 1.177)
+  factor (a)/(b), the FAST SCREEN:
+      implied: accurate runs 1.542 [1.526, 1.558]; work rho measured = 0.934 (screen), 0.676 (other) 0.642 [0.639, 0.645]; rho 0.01 (projection) 1.519 [1.504, 1.535]; rho 0.001 (projection) 1.540 [1.524, 1.556]
+      empirical (UNRELIABLE): accurate runs 1.445 [1.262, 1.692]; work rho measured = 0.934 (screen), 0.676 (other) 0.627 [0.589, 0.671]; rho 0.01 (projection) 1.425 [1.246, 1.665]; rho 0.001 (projection) 1.443 [1.260, 1.690]
+  factor (b)/(c), ROUTING (the only part creditable to routing):
+      implied: accurate runs 1.000 [0.986, 1.014]; work rho measured = 0.934 (screen), 0.676 (other) 0.756 [0.750, 0.762]; rho 0.01 (projection) 0.989 [0.976, 1.002]; rho 0.001 (projection) 0.999 [0.985, 1.013]
+      empirical (UNRELIABLE): accurate runs 1.151 [1.142, 1.163]; work rho measured = 0.934 (screen), 0.676 (other) 0.809 [0.797, 0.824]; rho 0.01 (projection) 1.136 [1.127, 1.147]; rho 0.001 (projection) 1.149 [1.140, 1.161]
+  routing: margin gamma_hat mean 0.750 (min 0.614, max 0.750; at floor 0.000, at cap 0.999); disagreeing pilot draws per repetition 7.1; main draws inside the margin 0.8636, routed 0.8705 (routed from the rest 0.0057); routed draws with ENS_fast > l, which can never disagree (the cost of the symmetric margin), 0.3921 of the routed draws
+  fast-model misses: share of the reference's exceedances (true law) 0.2129 (83022 of 389886); of the main draws' exceedances 0.0752 (weighted 0.2190; pilot 0.1046); fast exceedances the accurate model does not confirm 0.0000; disagreements outside the margin 0.0562 of all disagreements (weighted, as a share of p: 0.0068)
+  misclassified main draws outside the margin, T1, T2, T3, rest, summed over the repetitions: observed [174, 1054, 5081, 1], expected from the reference [170.45, 1112.62, 4998.46, 1.06]; of them routed: observed [5, 50, 251, 0], expected [8.52, 55.63, 249.92, 0.05]
+  ENS_fast > ENS_acc in 0 pilot and main draws (largest difference 0 MWh)
+  variance added by routing: term A (per draw, T1, T2, T3, rest) from the reference 5.1635e-04 (5.133e-06, 7.678e-06, 1.867e-06, 5.017e-04), from the main draws 4.8940e-04 (5.506e-06, 7.001e-06, 1.896e-06, 4.750e-04); variance of est_c - est_b over the repetitions / (A/N) = 0.071 with the reference's A, 0.075 with the main draws' A (the variance over the repetitions, like the main draws' A, holds the rare routed rest draws only when one occurs, so a ratio far below 1 with the reference's A is expected); mean difference z = -1.53; within-repetition CoV (b) 0.2493, (c) 0.2488
+====================================================================================================
+l = 1000 MWh: reference p = 6.0893e-04 (k = 60893 of 1e+08); direct runs for a 10% CoV 1.6412e+05; (a) read from build/grid_strat matches summary.json (mean and CoV): True; implied runs of (a) recomputed here / the stored runs - 1 = -2.2e-16; reference counts by family rebuilt from the stored runs: True
+  expected rare events over the repetitions (empirical CoV marked UNRELIABLE below 5): (a) rest-family exceedances 0.24; (b) rest-family exceedances 1.77 (observed 0); (c) routed misclassified rest draws outside the margin 0.03 (observed 0)
+  (a) accurate screen (stored design B): mean 6.0851e-04 (-0.07%); bias z = -0.14 (p = 0.886) with the implied variance, z = -0.16 (p = 0.874) with the empirical variance (UNRELIABLE: 0.24 expected rare events)
+      implied CoV 0.0846 [0.0786, 0.0907]; empirical CoV 0.0555 [0.0531, 0.0580] (UNRELIABLE: 0.24 expected rare events)
+      per repetition: accurate runs screen 34784, pilot 300, main 4000.0; fast runs screen 0, pilot 0, main 0
+      accurate runs for a 10% CoV: implied 3.7946e+04 [3.7555e+04, 3.8372e+04] (gain over direct 4.325 [4.272, 4.390]; fast runs 0.0000e+00); empirical 3.6317e+04 [3.6210e+04, 3.6427e+04] (gain over direct 4.519; fast runs 0.0000e+00) (UNRELIABLE: 0.24 expected rare events)
+      (stored design B: implied runs 3.7946e+04 [3.7559e+04, 3.8385e+04], empirical 3.6317e+04)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 3.7946e+04 (gain over direct 4.325 [4.272, 4.390]); rho 0.01 (projection) 3.7946e+04 (gain over direct 4.325 [4.272, 4.390]); rho 0.001 (projection) 3.7946e+04 (gain over direct 4.325 [4.272, 4.390])
+        empirical (UNRELIABLE: 0.24 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 3.6317e+04 (gain over direct 4.519); rho 0.01 (projection) 3.6317e+04 (gain over direct 4.519); rho 0.001 (projection) 3.6317e+04 (gain over direct 4.519)
+  (b) fast screen: mean 6.0645e-04 (-0.41%); bias z = -0.58 (p = 0.562) with the implied variance, z = -0.92 (p = 0.359) with the empirical variance (UNRELIABLE: 1.77 expected rare events)
+      implied CoV 0.1822 [0.1747, 0.1900]; empirical CoV 0.0580 [0.0553, 0.0607] (UNRELIABLE: 1.77 expected rare events)
+      per repetition: accurate runs screen 0, pilot 300, main 4000.0; fast runs screen 34784, pilot 0, main 0
+      accurate runs for a 10% CoV: implied 1.3581e+04 [1.2511e+04, 1.4744e+04] (gain over direct 12.085 [11.149, 13.132]; fast runs 3.4784e+04); empirical 1.6453e+03 [1.5251e+03, 1.7716e+03] (gain over direct 99.755; fast runs 3.4784e+04) (UNRELIABLE: 1.77 expected rare events)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 4.6070e+04 (gain over direct 3.562 [3.476, 3.655]); rho 0.01 (projection) 1.3929e+04 (gain over direct 11.783 [10.892, 12.777]); rho 0.001 (projection) 1.3616e+04 (gain over direct 12.054 [11.123, 13.095])
+        empirical (UNRELIABLE: 1.77 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 3.4134e+04 (gain over direct 4.808); rho 0.01 (projection) 1.9931e+03 (gain over direct 82.345); rho 0.001 (projection) 1.6800e+03 (gain over direct 97.689)
+  (c) fast screen + routing: mean 6.0711e-04 (-0.30%); bias z = -0.18 (p = 0.856) with the implied variance, z = -0.66 (p = 0.512) with the empirical variance (UNRELIABLE: 0.03 expected rare events)
+      implied CoV 0.5056 [0.4719, 0.5387] (routing term from the main draws only: 0.1847); empirical CoV 0.0664 [0.0624, 0.0705] (UNRELIABLE: 0.03 expected rare events)
+      per repetition: accurate runs screen 0, pilot 300, main 3440.5; fast runs screen 34784, pilot 300, main 4000
+      accurate runs for a 10% CoV: implied 8.8235e+04 [7.6904e+04, 1.0013e+05] (gain over direct 1.860 [1.643, 2.136]; fast runs 1.3732e+05); empirical 1.8168e+03 [1.6397e+03, 2.0129e+03] (gain over direct 90.337; fast runs 3.6847e+04) (UNRELIABLE: 0.03 expected rare events)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 1.9003e+05 (gain over direct 0.864 [0.779, 0.968]); rho 0.01 (projection) 8.9608e+04 (gain over direct 1.832 [1.618, 2.103]); rho 0.001 (projection) 8.8372e+04 (gain over direct 1.857 [1.640, 2.133])
+        empirical (UNRELIABLE: 0.03 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 3.5701e+04 (gain over direct 4.597); rho 0.01 (projection) 2.1853e+03 (gain over direct 75.105); rho 0.001 (projection) 1.8536e+03 (gain over direct 88.541)
+  factor (a)/(b), the FAST SCREEN:
+      implied: accurate runs 2.794 [2.582, 3.023]; work rho measured = 0.934 (screen), 0.676 (other) 0.824 [0.805, 0.842]; rho 0.01 (projection) 2.724 [2.523, 2.942]; rho 0.001 (projection) 2.787 [2.576, 3.015]
+      empirical (UNRELIABLE): accurate runs 22.074 [20.497, 23.811]; work rho measured = 0.934 (screen), 0.676 (other) 1.064 [1.059, 1.069]; rho 0.01 (projection) 18.221 [17.131, 19.395]; rho 0.001 (projection) 21.617 [20.102, 23.280]
+  factor (b)/(c), ROUTING (the only part creditable to routing):
+      implied: accurate runs 0.154 [0.141, 0.170]; work rho measured = 0.934 (screen), 0.676 (other) 0.242 [0.222, 0.268]; rho 0.01 (projection) 0.155 [0.142, 0.172]; rho 0.001 (projection) 0.154 [0.141, 0.170]
+      empirical (UNRELIABLE): accurate runs 0.906 [0.827, 0.986]; work rho measured = 0.934 (screen), 0.676 (other) 0.956 [0.948, 0.963]; rho 0.01 (projection) 0.912 [0.845, 0.979]; rho 0.001 (projection) 0.906 [0.829, 0.985]
+  routing: margin gamma_hat mean 0.741 (min 0.492, max 0.750; at floor 0.000, at cap 0.939); disagreeing pilot draws per repetition 13.8; main draws inside the margin 0.8527, routed 0.8601 (routed from the rest 0.0060); routed draws with ENS_fast > l, which can never disagree (the cost of the symmetric margin), 0.0953 of the routed draws
+  fast-model misses: share of the reference's exceedances (true law) 0.5292 (32222 of 60893); of the main draws' exceedances 0.3042 (weighted 0.5272; pilot 0.2223); fast exceedances the accurate model does not confirm 0.0000; disagreements outside the margin 0.0245 of all disagreements (weighted, as a share of p: 0.0080)
+  misclassified main draws outside the margin, T1, T2, T3, rest, summed over the repetitions: observed [315, 3, 3215, 0], expected from the reference [291.65, 0.0, 3110.71, 0.69]; of them routed: observed [19, 0, 177, 0], expected [14.58, 0.0, 155.54, 0.03]
+  ENS_fast > ENS_acc in 0 pilot and main draws (largest difference 0 MWh)
+  variance added by routing: term A (per draw, T1, T2, T3, rest) from the reference 3.2893e-04 (1.038e-06, 0.000e+00, 1.735e-07, 3.277e-04), from the main draws 1.3349e-06 (1.156e-06, 1.588e-09, 1.778e-07, 0.000e+00); variance of est_c - est_b over the repetitions / (A/N) = 0.004 with the reference's A, 1.097 with the main draws' A (the variance over the repetitions, like the main draws' A, holds the rare routed rest draws only when one occurs, so a ratio far below 1 with the reference's A is expected); mean difference z = +1.09; within-repetition CoV (b) 0.0572, (c) 0.0653
+====================================================================================================
+l = 1250 MWh: reference p = 2.3488e-04 (k = 23488 of 1e+08); direct runs for a 10% CoV 4.2565e+05; (a) read from build/grid_strat matches summary.json (mean and CoV): True; implied runs of (a) recomputed here / the stored runs - 1 = 0.0e+00; reference counts by family rebuilt from the stored runs: True
+  expected rare events over the repetitions (empirical CoV marked UNRELIABLE below 5): (a) rest-family exceedances 0.51; (b) rest-family exceedances 1.41 (observed 1); (c) routed misclassified rest draws outside the margin 0.04 (observed 0)
+  (a) accurate screen (stored design B): mean 2.4049e-04 (+2.39%); bias z = +2.36 (p = 0.018) with the implied variance, z = +1.45 (p = 0.146) with the empirical variance (UNRELIABLE: 0.51 expected rare events)
+      implied CoV 0.2433 [0.2232, 0.2629]; empirical CoV 0.4659 [0.0474, 0.7117] (UNRELIABLE: 0.51 expected rare events)
+      per repetition: accurate runs screen 34784, pilot 300, main 4000.0; fast runs screen 0, pilot 0, main 0
+      accurate runs for a 10% CoV: implied 5.8761e+04 [5.5015e+04, 6.2728e+04] (gain over direct 7.244 [6.752, 7.702]; fast runs 0.0000e+00); empirical 1.2191e+05 [3.5983e+04, 2.3770e+05] (gain over direct 3.491; fast runs 0.0000e+00) (UNRELIABLE: 0.51 expected rare events)
+      (stored design B: implied runs 5.8761e+04 [5.4803e+04, 6.2890e+04], empirical 1.2191e+05)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 5.8761e+04 (gain over direct 7.244 [6.752, 7.702]); rho 0.01 (projection) 5.8761e+04 (gain over direct 7.244 [6.752, 7.702]); rho 0.001 (projection) 5.8761e+04 (gain over direct 7.244 [6.752, 7.702])
+        empirical (UNRELIABLE: 0.51 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 1.2191e+05 (gain over direct 3.491); rho 0.01 (projection) 1.2191e+05 (gain over direct 3.491); rho 0.001 (projection) 1.2191e+05 (gain over direct 3.491)
+  (b) fast screen: mean 2.3606e-04 (+0.50%); bias z = +0.35 (p = 0.724) with the implied variance, z = +0.40 (p = 0.688) with the empirical variance (UNRELIABLE: 1.41 expected rare events)
+      implied CoV 0.4003 [0.3792, 0.4210]; empirical CoV 0.3371 [0.0443, 0.5689] (UNRELIABLE: 1.41 expected rare events)
+      per repetition: accurate runs screen 0, pilot 300, main 4000.0; fast runs screen 34784, pilot 0, main 0
+      accurate runs for a 10% CoV: implied 6.4407e+04 [5.7810e+04, 7.1204e+04] (gain over direct 6.609 [5.951, 7.311]; fast runs 3.4784e+04); empirical 4.5745e+04 [1.0859e+03, 1.2975e+05] (gain over direct 9.305; fast runs 3.4784e+04) (UNRELIABLE: 1.41 expected rare events)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 9.6896e+04 (gain over direct 4.393 [4.086, 4.679]); rho 0.01 (projection) 6.4755e+04 (gain over direct 6.573 [5.922, 7.267]); rho 0.001 (projection) 6.4442e+04 (gain over direct 6.605 [5.948, 7.307])
+        empirical (UNRELIABLE: 1.41 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 7.8235e+04 (gain over direct 5.441); rho 0.01 (projection) 4.6093e+04 (gain over direct 9.235); rho 0.001 (projection) 4.5780e+04 (gain over direct 9.298)
+  (c) fast screen + routing: mean 2.3642e-04 (+0.66%); bias z = +0.15 (p = 0.883) with the implied variance, z = +0.51 (p = 0.610) with the empirical variance (UNRELIABLE: 0.04 expected rare events)
+      implied CoV 1.3896 [1.3010, 1.4690] (routing term from the main draws only: 0.4103); empirical CoV 0.3482 [0.0966, 0.5752] (UNRELIABLE: 0.04 expected rare events)
+      per repetition: accurate runs screen 0, pilot 300, main 1799.2; fast runs screen 34784, pilot 300, main 4000
+      accurate runs for a 10% CoV: implied 3.4775e+05 [3.0484e+05, 3.8857e+05] (gain over direct 1.224 [1.091, 1.391]; fast runs 8.0753e+05); empirical 2.2120e+04 [1.9781e+03, 6.0763e+04] (gain over direct 19.243; fast runs 8.3593e+04) (UNRELIABLE: 0.04 expected rare events)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 9.0260e+05 (gain over direct 0.472 [0.422, 0.533]); rho 0.01 (projection) 3.5583e+05 (gain over direct 1.196 [1.067, 1.359]); rho 0.001 (projection) 3.4856e+05 (gain over direct 1.221 [1.089, 1.387])
+        empirical (UNRELIABLE: 0.04 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 8.7603e+04 (gain over direct 4.859); rho 0.01 (projection) 2.2956e+04 (gain over direct 18.542); rho 0.001 (projection) 2.2203e+04 (gain over direct 19.171)
+  factor (a)/(b), the FAST SCREEN:
+      implied: accurate runs 0.912 [0.840, 0.994]; work rho measured = 0.934 (screen), 0.676 (other) 0.606 [0.570, 0.644]; rho 0.01 (projection) 0.907 [0.836, 0.989]; rho 0.001 (projection) 0.912 [0.840, 0.994]
+      empirical (UNRELIABLE): accurate runs 2.665 [0.408, 179.947]; work rho measured = 0.934 (screen), 0.676 (other) 1.558 [0.298, 5.976]; rho 0.01 (projection) 2.645 [0.406, 137.154]; rho 0.001 (projection) 2.663 [0.408, 174.502]
+  factor (b)/(c), ROUTING (the only part creditable to routing):
+      implied: accurate runs 0.185 [0.176, 0.197]; work rho measured = 0.934 (screen), 0.676 (other) 0.107 [0.101, 0.115]; rho 0.01 (projection) 0.182 [0.172, 0.194]; rho 0.001 (projection) 0.185 [0.175, 0.197]
+      empirical (UNRELIABLE): accurate runs 2.068 [0.468, 2.206]; work rho measured = 0.934 (screen), 0.676 (other) 0.893 [0.878, 0.905]; rho 0.01 (projection) 2.008 [0.525, 2.149]; rho 0.001 (projection) 2.062 [0.474, 2.200]
+  routing: margin gamma_hat mean 0.398 (min 0.250, max 0.750; at floor 0.042, at cap 0.222); disagreeing pilot draws per repetition 38.6; main draws inside the margin 0.4209, routed 0.4498 (routed from the rest 0.0053); routed draws with ENS_fast > l, which can never disagree (the cost of the symmetric margin), 0.1235 of the routed draws
+  fast-model misses: share of the reference's exceedances (true law) 0.6825 (16031 of 23488); of the main draws' exceedances 0.5813 (weighted 0.6789; pilot 0.5584); fast exceedances the accurate model does not confirm 0.0000; disagreements outside the margin 0.0408 of all disagreements (weighted, as a share of p: 0.0500)
+  misclassified main draws outside the margin, T1, T2, T3, rest, summed over the repetitions: observed [2454, 3355, 8139, 0], expected from the reference [2355.33, 3210.84, 8381.61, 0.83]; of them routed: observed [129, 195, 378, 0], expected [117.77, 160.54, 419.08, 0.04]
+  ENS_fast > ENS_acc in 0 pilot and main draws (largest difference 0 MWh)
+  variance added by routing: term A (per draw, T1, T2, T3, rest) from the reference 3.9442e-04 (1.579e-06, 9.911e-08, 5.807e-08, 3.927e-04), from the main draws 1.8078e-06 (1.649e-06, 1.021e-07, 5.648e-08, 0.000e+00); variance of est_c - est_b over the repetitions / (A/N) = 0.005 with the reference's A, 1.056 with the main draws' A (the variance over the repetitions, like the main draws' A, holds the rare routed rest draws only when one occurs, so a ratio far below 1 with the reference's A is expected); mean difference z = +0.52; within-repetition CoV (b) 0.3397, (c) 0.3518
+====================================================================================================
+l = 1500 MWh: reference p = 1.5140e-04 (k = 15140 of 1e+08); direct runs for a 10% CoV 6.6040e+05; (a) read from build/grid_strat matches summary.json (mean and CoV): True; implied runs of (a) recomputed here / the stored runs - 1 = 0.0e+00; reference counts by family rebuilt from the stored runs: True
+  expected rare events over the repetitions (empirical CoV marked UNRELIABLE below 5): (a) rest-family exceedances 0.36; (b) rest-family exceedances 0.41 (observed 0); (c) routed misclassified rest draws outside the margin 0.00 (observed 0)
+  (a) accurate screen (stored design B): mean 1.5176e-04 (+0.24%); bias z = +0.18 (p = 0.854) with the implied variance, z = +0.29 (p = 0.773) with the empirical variance (UNRELIABLE: 0.36 expected rare events)
+      implied CoV 0.3161 [0.2851, 0.3485]; empirical CoV 0.0437 [0.0419, 0.0454] (UNRELIABLE: 0.36 expected rare events)
+      per repetition: accurate runs screen 34784, pilot 300, main 4000.0; fast runs screen 0, pilot 0, main 0
+      accurate runs for a 10% CoV: implied 7.5041e+04 [6.7600e+04, 8.3653e+04] (gain over direct 8.801 [7.887, 9.787]; fast runs 0.0000e+00); empirical 3.5847e+04 [3.5785e+04, 3.5910e+04] (gain over direct 18.423; fast runs 0.0000e+00) (UNRELIABLE: 0.36 expected rare events)
+      (stored design B: implied runs 7.5041e+04 [6.7203e+04, 8.2935e+04], empirical 3.5847e+04)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 7.5041e+04 (gain over direct 8.801 [7.887, 9.787]); rho 0.01 (projection) 7.5041e+04 (gain over direct 8.801 [7.887, 9.787]); rho 0.001 (projection) 7.5041e+04 (gain over direct 8.801 [7.887, 9.787])
+        empirical (UNRELIABLE: 0.36 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 3.5847e+04 (gain over direct 18.423); rho 0.01 (projection) 3.5847e+04 (gain over direct 18.423); rho 0.001 (projection) 3.5847e+04 (gain over direct 18.423)
+  (b) fast screen: mean 1.5234e-04 (+0.62%); bias z = +0.46 (p = 0.644) with the implied variance, z = +0.74 (p = 0.460) with the empirical variance (UNRELIABLE: 0.41 expected rare events)
+      implied CoV 0.3378 [0.3059, 0.3687]; empirical CoV 0.0662 [0.0633, 0.0691] (UNRELIABLE: 0.41 expected rare events)
+      per repetition: accurate runs screen 0, pilot 300, main 4000.0; fast runs screen 34784, pilot 0, main 0
+      accurate runs for a 10% CoV: implied 4.5932e+04 [3.7734e+04, 5.4675e+04] (gain over direct 14.378 [12.043, 17.505]; fast runs 3.4784e+04); empirical 2.0545e+03 [1.9042e+03, 2.2073e+03] (gain over direct 321.439; fast runs 3.4784e+04) (UNRELIABLE: 0.41 expected rare events)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 7.8421e+04 (gain over direct 8.421 [7.556, 9.391]); rho 0.01 (projection) 4.6280e+04 (gain over direct 14.270 [11.967, 17.344]); rho 0.001 (projection) 4.5967e+04 (gain over direct 14.367 [12.036, 17.488])
+        empirical (UNRELIABLE: 0.41 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 3.4544e+04 (gain over direct 19.118); rho 0.01 (projection) 2.4024e+03 (gain over direct 274.897); rho 0.001 (projection) 2.0893e+03 (gain over direct 316.087)
+  (c) fast screen + routing: mean 1.5252e-04 (+0.74%); bias z = +0.35 (p = 0.725) with the implied variance, z = +0.81 (p = 0.419) with the empirical variance (UNRELIABLE: 0.00 expected rare events)
+      implied CoV 0.6120 [0.4942, 0.7145] (routing term from the main draws only: 0.3551); empirical CoV 0.1330 [0.1228, 0.1431] (UNRELIABLE: 0.00 expected rare events)
+      per repetition: accurate runs screen 0, pilot 300, main 1564.9; fast runs screen 34784, pilot 300, main 4000
+      accurate runs for a 10% CoV: implied 5.8908e+04 [3.8524e+04, 8.0182e+04] (gain over direct 11.211 [8.218, 17.080]; fast runs 1.8489e+05); empirical 3.0692e+03 [2.6660e+03, 3.5038e+03] (gain over direct 215.168; fast runs 4.2162e+04) (UNRELIABLE: 0.00 expected rare events)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 1.9286e+05 (gain over direct 3.424 [2.628, 4.788]); rho 0.01 (projection) 6.0756e+04 (gain over direct 10.870 [7.980, 16.511]); rho 0.001 (projection) 5.9092e+04 (gain over direct 11.176 [8.193, 17.021])
+        empirical (UNRELIABLE: 0.00 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 4.0546e+04 (gain over direct 16.288); rho 0.01 (projection) 3.4909e+03 (gain over direct 189.180); rho 0.001 (projection) 3.1114e+03 (gain over direct 212.252)
+  factor (a)/(b), the FAST SCREEN:
+      implied: accurate runs 1.634 [1.506, 1.810]; work rho measured = 0.934 (screen), 0.676 (other) 0.957 [0.920, 0.990]; rho 0.01 (projection) 1.621 [1.496, 1.794]; rho 0.001 (projection) 1.633 [1.505, 1.808]
+      empirical (UNRELIABLE): accurate runs 17.448 [16.240, 18.824]; work rho measured = 0.934 (screen), 0.676 (other) 1.038 [1.033, 1.043]; rho 0.01 (projection) 14.922 [14.031, 15.917]; rho 0.001 (projection) 17.157 [15.988, 18.486]
+  factor (b)/(c), ROUTING (the only part creditable to routing):
+      implied: accurate runs 0.780 [0.587, 1.107]; work rho measured = 0.934 (screen), 0.676 (other) 0.407 [0.319, 0.545]; rho 0.01 (projection) 0.762 [0.575, 1.079]; rho 0.001 (projection) 0.778 [0.586, 1.104]
+      empirical (UNRELIABLE): accurate runs 0.669 [0.576, 0.777]; work rho measured = 0.934 (screen), 0.676 (other) 0.852 [0.828, 0.875]; rho 0.01 (projection) 0.688 [0.602, 0.786]; rho 0.001 (projection) 0.671 [0.579, 0.778]
+  routing: margin gamma_hat mean 0.434 (min 0.284, max 0.750; at floor 0.000, at cap 0.257); disagreeing pilot draws per repetition 42.4; main draws inside the margin 0.3591, routed 0.3912 (routed from the rest 0.0053); routed draws with ENS_fast > l, which can never disagree (the cost of the symmetric margin), 0.0477 of the routed draws
+  fast-model misses: share of the reference's exceedances (true law) 0.8703 (13176 of 15140); of the main draws' exceedances 0.8119 (weighted 0.8668; pilot 0.5504); fast exceedances the accurate model does not confirm 0.0000; disagreements outside the margin 0.0489 of all disagreements (weighted, as a share of p: 0.0702)
+  misclassified main draws outside the margin, T1, T2, T3, rest, summed over the repetitions: observed [3522, 11472, 840, 0], expected from the reference [3513.33, 10710.44, 701.04, 0.05]; of them routed: observed [184, 565, 48, 0], expected [175.67, 535.52, 35.05, 0.0]
+  ENS_fast > ENS_acc in 0 pilot and main draws (largest difference 0 MWh)
+  variance added by routing: term A (per draw, T1, T2, T3, rest) from the reference 2.4028e-05 (9.995e-07, 8.794e-08, 3.791e-09, 2.294e-05), from the main draws 1.1062e-06 (1.007e-06, 9.458e-08, 4.603e-09, 0.000e+00); variance of est_c - est_b over the repetitions / (A/N) = 0.053 with the reference's A, 1.159 with the main draws' A (the variance over the repetitions, like the main draws' A, holds the rare routed rest draws only when one occurs, so a ratio far below 1 with the reference's A is expected); mean difference z = +0.32; within-repetition CoV (b) 0.0659, (c) 0.1295
+====================================================================================================
+l = 1750 MWh: reference p = 7.4260e-05 (k = 7426 of 1e+08); direct runs for a 10% CoV 1.3465e+06; (a) read from build/grid_strat matches summary.json (mean and CoV): True; implied runs of (a) recomputed here / the stored runs - 1 = 0.0e+00; reference counts by family rebuilt from the stored runs: True
+  expected rare events over the repetitions (empirical CoV marked UNRELIABLE below 5): (a) rest-family exceedances 0.34; (b) rest-family exceedances 0.34 (observed 1); (c) routed misclassified rest draws outside the margin 0.00 (observed 0)
+  (a) accurate screen (stored design B): mean 7.6663e-05 (+3.24%); bias z = +1.41 (p = 0.158) with the implied variance, z = +0.91 (p = 0.364) with the empirical variance (UNRELIABLE: 0.34 expected rare events)
+      implied CoV 0.6244 [0.5594, 0.6891]; empirical CoV 1.0332 [0.0590, 1.6801] (UNRELIABLE: 0.34 expected rare events)
+      per repetition: accurate runs screen 34784, pilot 300, main 4000.0; fast runs screen 0, pilot 0, main 0
+      accurate runs for a 10% CoV: implied 1.9102e+05 [1.6026e+05, 2.2502e+05] (gain over direct 7.049 [6.001, 8.407]; fast runs 0.0000e+00); empirical 4.6208e+05 [3.6475e+04, 1.1642e+06] (gain over direct 2.914; fast runs 0.0000e+00) (UNRELIABLE: 0.34 expected rare events)
+      (stored design B: implied runs 1.9102e+05 [1.5933e+05, 2.2547e+05], empirical 4.6208e+05)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 1.9102e+05 (gain over direct 7.049 [6.001, 8.407]); rho 0.01 (projection) 1.9102e+05 (gain over direct 7.049 [6.001, 8.407]); rho 0.001 (projection) 1.9102e+05 (gain over direct 7.049 [6.001, 8.407])
+        empirical (UNRELIABLE: 0.34 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 4.6208e+05 (gain over direct 2.914); rho 0.01 (projection) 4.6208e+05 (gain over direct 2.914); rho 0.001 (projection) 4.6208e+05 (gain over direct 2.914)
+  (b) fast screen: mean 7.6872e-05 (+3.52%); bias z = +1.54 (p = 0.124) with the implied variance, z = +0.99 (p = 0.323) with the empirical variance (UNRELIABLE: 0.34 expected rare events)
+      implied CoV 0.6243 [0.5594, 0.6890]; empirical CoV 1.0275 [0.0604, 1.6719] (UNRELIABLE: 0.34 expected rare events)
+      per repetition: accurate runs screen 0, pilot 300, main 4000.0; fast runs screen 34784, pilot 0, main 0
+      accurate runs for a 10% CoV: implied 1.5622e+05 [1.2547e+05, 1.9021e+05] (gain over direct 8.619 [7.089, 10.746]; fast runs 3.4784e+04); empirical 4.2262e+05 [1.7606e+03, 1.1184e+06] (gain over direct 3.186; fast runs 3.4784e+04) (UNRELIABLE: 0.34 expected rare events)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 1.8871e+05 (gain over direct 7.135 [6.065, 8.532]); rho 0.01 (projection) 1.5657e+05 (gain over direct 8.600 [7.077, 10.717]); rho 0.001 (projection) 1.5626e+05 (gain over direct 8.617 [7.088, 10.743])
+        empirical (UNRELIABLE: 0.34 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 4.5511e+05 (gain over direct 2.959); rho 0.01 (projection) 4.2297e+05 (gain over direct 3.183); rho 0.001 (projection) 4.2266e+05 (gain over direct 3.186)
+  (c) fast screen + routing: mean 7.6794e-05 (+3.41%); bias z = +1.10 (p = 0.270) with the implied variance, z = +0.96 (p = 0.338) with the empirical variance (UNRELIABLE: 0.00 expected rare events)
+      implied CoV 0.9068 [0.6710, 1.1283] (routing term from the main draws only: 0.6260); empirical CoV 1.0291 [0.0737, 1.6742] (UNRELIABLE: 0.00 expected rare events)
+      per repetition: accurate runs screen 0, pilot 300, main 974.1; fast runs screen 34784, pilot 300, main 4000
+      accurate runs for a 10% CoV: implied 8.0402e+04 [4.4160e+04, 1.2432e+05] (gain over direct 16.747 [10.904, 30.759]; fast runs 3.6400e+05); empirical 1.0347e+05 [8.2853e+02, 2.7383e+05] (gain over direct 13.014; fast runs 4.5870e+05) (UNRELIABLE: 0.00 expected rare events)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 3.3543e+05 (gain over direct 4.014 [2.704, 6.833]); rho 0.01 (projection) 8.4042e+04 (gain over direct 16.022 [10.446, 29.331]); rho 0.001 (projection) 8.0766e+04 (gain over direct 16.672 [10.857, 30.610])
+        empirical (UNRELIABLE: 0.00 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 4.2252e+05 (gain over direct 3.187); rho 0.01 (projection) 1.0805e+05 (gain over direct 12.462); rho 0.001 (projection) 1.0393e+05 (gain over direct 12.957)
+  factor (a)/(b), the FAST SCREEN:
+      implied: accurate runs 1.223 [1.183, 1.277]; work rho measured = 0.934 (screen), 0.676 (other) 1.012 [1.010, 1.015]; rho 0.01 (projection) 1.220 [1.181, 1.274]; rho 0.001 (projection) 1.222 [1.183, 1.277]
+      empirical (UNRELIABLE): accurate runs 1.093 [0.033, 590.521]; work rho measured = 0.934 (screen), 0.676 (other) 1.015 [0.032, 33.564]; rho 0.01 (projection) 1.092 [0.033, 501.643]; rho 0.001 (projection) 1.093 [0.033, 580.240]
+  factor (b)/(c), ROUTING (the only part creditable to routing):
+      implied: accurate runs 1.943 [1.300, 3.321]; work rho measured = 0.934 (screen), 0.676 (other) 0.563 [0.388, 0.902]; rho 0.01 (projection) 1.863 [1.248, 3.175]; rho 0.001 (projection) 1.935 [1.294, 3.305]
+      empirical (UNRELIABLE): accurate runs 4.085 [2.043, 4.127]; work rho measured = 0.934 (screen), 0.676 (other) 1.077 [0.974, 1.086]; rho 0.01 (projection) 3.914 [1.709, 3.957]; rho 0.001 (projection) 4.067 [1.998, 4.110]
+  routing: margin gamma_hat mean 0.352 (min 0.338, max 0.414; at floor 0.000, at cap 0.000); disagreeing pilot draws per repetition 44.2; main draws inside the margin 0.2037, routed 0.2435 (routed from the rest 0.0050); routed draws with ENS_fast > l, which can never disagree (the cost of the symmetric margin), 0.0082 of the routed draws
+  fast-model misses: share of the reference's exceedances (true law) 0.9836 (7304 of 7426); of the main draws' exceedances 0.9750 (weighted 0.9828; pilot 0.9068); fast exceedances the accurate model does not confirm 0.0000; disagreements outside the margin 0.0367 of all disagreements (weighted, as a share of p: 0.0305)
+  misclassified main draws outside the margin, T1, T2, T3, rest, summed over the repetitions: observed [2758, 7841, 779, 0], expected from the reference [2679.99, 7381.09, 982.36, 0.02]; of them routed: observed [128, 391, 38, 0], expected [134.0, 369.05, 49.12, 0.0]
+  ENS_fast > ENS_acc in 0 pilot and main draws (largest difference 0 MWh)
+  variance added by routing: term A (per draw, T1, T2, T3, rest) from the reference 9.5284e-06 (2.890e-08, 1.318e-08, 2.202e-09, 9.484e-06), from the main draws 4.5604e-08 (2.981e-08, 1.407e-08, 1.724e-09, 0.000e+00); variance of est_c - est_b over the repetitions / (A/N) = 0.005 with the reference's A, 0.959 with the main draws' A (the variance over the repetitions, like the main draws' A, holds the rare routed rest draws only when one occurs, so a ratio far below 1 with the reference's A is expected); mean difference z = -0.74; within-repetition CoV (b) 1.0663, (c) 1.0672
+====================================================================================================
+l = 2000 MWh: reference p = 1.2800e-06 (k = 128 of 1e+08); direct runs for a 10% CoV 7.8125e+07; (a) read from build/grid_strat matches summary.json (mean and CoV): True; implied runs of (a) recomputed here / the stored runs - 1 = -4.4e-16; reference counts by family rebuilt from the stored runs: True
+  expected rare events over the repetitions (empirical CoV marked UNRELIABLE below 5): (a) rest-family exceedances 0.01; (b) rest-family exceedances 0.01 (observed 0); (c) routed misclassified rest draws outside the margin 0.00 (observed 0)
+  (a) accurate screen (stored design B): mean 1.3053e-06 (+1.97%); bias z = +0.08 (p = 0.932) with the implied variance, z = +0.22 (p = 0.826) with the empirical variance (UNRELIABLE: 0.01 expected rare events)
+      implied CoV 6.8017 [0.5334, 10.3421]; empirical CoV 0.5066 [0.4815, 0.5332] (UNRELIABLE: 0.01 expected rare events)
+      per repetition: accurate runs screen 34784, pilot 200, main 4000.0; fast runs screen 0, pilot 0, main 0
+      accurate runs for a 10% CoV: implied 1.8540e+07 [1.4878e+05, 4.2819e+07] (gain over direct 4.214 [1.917, 530.511]; fast runs 0.0000e+00); empirical 1.3763e+05 [1.2771e+05, 1.4869e+05] (gain over direct 567.633; fast runs 0.0000e+00) (UNRELIABLE: 0.01 expected rare events)
+      (stored design B: implied runs 1.8540e+07 [1.4834e+05, 4.2363e+07], empirical 1.3763e+05)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 1.8540e+07 (gain over direct 4.214 [1.917, 530.511]); rho 0.01 (projection) 1.8540e+07 (gain over direct 4.214 [1.917, 530.511]); rho 0.001 (projection) 1.8540e+07 (gain over direct 4.214 [1.917, 530.511])
+        empirical (UNRELIABLE: 0.01 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 1.3763e+05 (gain over direct 567.633); rho 0.01 (projection) 1.3763e+05 (gain over direct 567.633); rho 0.001 (projection) 1.3763e+05 (gain over direct 567.633)
+  (b) fast screen: mean 1.3030e-06 (+1.80%); bias z = +0.08 (p = 0.938) with the implied variance, z = +0.20 (p = 0.840) with the empirical variance (UNRELIABLE: 0.01 expected rare events)
+      implied CoV 6.7903 [0.3513, 10.3335]; empirical CoV 0.3571 [0.3414, 0.3726] (UNRELIABLE: 0.01 expected rare events)
+      per repetition: accurate runs screen 0, pilot 200, main 4000.0; fast runs screen 34784, pilot 0, main 0
+      accurate runs for a 10% CoV: implied 1.8443e+07 [4.9566e+04, 4.2713e+07] (gain over direct 4.236 [1.922, 1591.798]; fast runs 3.4784e+04); empirical 5.1218e+04 [4.6820e+04, 5.5733e+04] (gain over direct 1525.341; fast runs 3.4784e+04) (UNRELIABLE: 0.01 expected rare events)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 1.8476e+07 (gain over direct 4.228 [1.920, 961.469]); rho 0.01 (projection) 1.8444e+07 (gain over direct 4.236 [1.922, 1581.147]); rho 0.001 (projection) 1.8443e+07 (gain over direct 4.236 [1.922, 1590.702])
+        empirical (UNRELIABLE: 0.01 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 8.3707e+04 (gain over direct 933.311); rho 0.01 (projection) 5.1566e+04 (gain over direct 1515.051); rho 0.001 (projection) 5.1253e+04 (gain over direct 1524.305)
+  (c) fast screen + routing: mean 1.3030e-06 (+1.80%); bias z = +0.08 (p = 0.938) with the implied variance, z = +0.20 (p = 0.840) with the empirical variance (UNRELIABLE: 0.00 expected rare events)
+      implied CoV 6.7903 [0.3513, 10.3335] (routing term from the main draws only: 6.7903); empirical CoV 0.3571 [0.3414, 0.3726] (UNRELIABLE: 0.00 expected rare events)
+      per repetition: accurate runs screen 0, pilot 200, main 3281.6; fast runs screen 34784, pilot 200, main 4000
+      accurate runs for a 10% CoV: implied 1.5131e+07 [4.0699e+04, 3.5041e+07] (gain over direct 5.163 [2.343, 1938.640]; fast runs 1.8478e+07); empirical 4.2055e+04 [3.8450e+04, 4.5755e+04] (gain over direct 1857.700; fast runs 8.6002e+04) (UNRELIABLE: 0.00 expected rare events)
+      work in accurate-run units (accurate + rho x fast) for a 10% CoV, implied: rho measured = 0.934 (screen), 0.676 (other) 2.7631e+07 (gain over direct 2.827 [1.284, 739.641]); rho 0.01 (projection) 1.5316e+07 (gain over direct 5.101 [2.315, 1899.716]); rho 0.001 (projection) 1.5149e+07 (gain over direct 5.157 [2.340, 1934.749])
+        empirical (UNRELIABLE: 0.00 expected rare events): rho measured = 0.934 (screen), 0.676 (other) 1.0917e+05 (gain over direct 715.650); rho 0.01 (projection) 4.2915e+04 (gain over direct 1820.471); rho 0.001 (projection) 4.2141e+04 (gain over direct 1853.909)
+  factor (a)/(b), the FAST SCREEN:
+      implied: accurate runs 1.005 [1.002, 3.001]; work rho measured = 0.934 (screen), 0.676 (other) 1.003 [1.002, 1.813]; rho 0.01 (projection) 1.005 [1.002, 2.980]; rho 0.001 (projection) 1.005 [1.002, 2.998]
+      empirical (UNRELIABLE): accurate runs 2.687 [2.397, 3.026]; work rho measured = 0.934 (screen), 0.676 (other) 1.644 [1.499, 1.806]; rho 0.01 (projection) 2.669 [2.382, 3.004]; rho 0.001 (projection) 2.685 [2.396, 3.024]
+  factor (b)/(c), ROUTING (the only part creditable to routing):
+      implied: accurate runs 1.219 [1.218, 1.219]; work rho measured = 0.934 (screen), 0.676 (other) 0.669 [0.668, 0.769]; rho 0.01 (projection) 1.204 [1.202, 1.204]; rho 0.001 (projection) 1.217 [1.216, 1.217]
+      empirical (UNRELIABLE): accurate runs 1.218 [1.217, 1.219]; work rho measured = 0.934 (screen), 0.676 (other) 0.767 [0.761, 0.773]; rho 0.01 (projection) 1.202 [1.201, 1.202]; rho 0.001 (projection) 1.216 [1.216, 1.217]
+  routing: margin gamma_hat mean 0.750 (min 0.750, max 0.750; at floor 0.000, at cap 1.000); disagreeing pilot draws per repetition 0.3; main draws inside the margin 0.8110, routed 0.8204 (routed from the rest 0.0060); routed draws with ENS_fast > l, which can never disagree (the cost of the symmetric margin), 0.0000 of the routed draws
+  fast-model misses: share of the reference's exceedances (true law) 0.9922 (127 of 128); of the main draws' exceedances 0.9868 (weighted 0.9853; pilot 0.9040); fast exceedances the accurate model does not confirm 0.0000; disagreements outside the margin 0.0000 of all disagreements (weighted, as a share of p: 0.0000)
+  misclassified main draws outside the margin, T1, T2, T3, rest, summed over the repetitions: observed [0, 0, 0, 0], expected from the reference [0.0, 0.0, 0.0, 0.0]; of them routed: observed [0, 0, 0, 0], expected [0.0, 0.0, 0.0, 0.0]
+  ENS_fast > ENS_acc in 0 pilot and main draws (largest difference 0 MWh)
+  variance added by routing: term A (per draw, T1, T2, T3, rest) from the reference 0.0000e+00 (0.000e+00, 0.000e+00, 0.000e+00, 0.000e+00), from the main draws 0.0000e+00 (0.000e+00, 0.000e+00, 0.000e+00, 0.000e+00); variance of est_c - est_b over the repetitions / (A/N) = nan with the reference's A, nan with the main draws' A (the variance over the repetitions, like the main draws' A, holds the rare routed rest draws only when one occurs, so a ratio far below 1 with the reference's A is expected); mean difference z = +0.00; within-repetition CoV (b) 0.3531, (c) 0.3531
+====================================================================================================
+bias tests with the implied variance, Holm-adjusted over 21 tests: smallest adjusted p 0.3824; rejected at 5%: none
+bias tests with the empirical variance, Holm-adjusted over 21 tests: smallest adjusted p 1.0000; rejected at 5%: none
+WARNING: 1-minute load average 3.03 > 1.5 before the screen timing; rho_screen was measured on a busy machine
+====================================================================================================
+written to build/grid_mf/: mf_grid_a.dat, mf_grid_b.dat, mf_grid_c.dat, mf_grid_factors.dat, summary.json, random_accurate_runs_one_hour.log
+TOTAL wall time 3574 s

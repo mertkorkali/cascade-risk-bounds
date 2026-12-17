@@ -1,0 +1,344 @@
+==========================================================================================================================================================================
+Propagation of outages in the AC cascade model; stage all; days 3 and 4; 28 processes; started 2026-12-14 07:28:51 CST
+inputs an hour and schedule by number of branches out (rows) and factor: ((3720, 1860, 1860, 372, 186), (1755, 1170, 1170, 585, 100), (1200, 600, 600, 300, 50))
+test of the counts: 2880 cascades have the same generations, branches lost, branches opened, and collapses as with ACGrid.run; largest difference of the energy not served 0.0e+00 MWh; 6 s
+  day 3: 27 of 216 parts stored, 14 s
+  day 3: 54 of 216 parts stored, 22 s
+  day 3: 81 of 216 parts stored, 33 s
+  day 3: 108 of 216 parts stored, 52 s
+  day 3: 135 of 216 parts stored, 73 s
+  day 3: 162 of 216 parts stored, 87 s
+  day 3: 189 of 216 parts stored, 107 s
+  day 3: 216 of 216 parts stored, 121 s
+  day 4: 27 of 216 parts stored, 133 s
+  day 4: 54 of 216 parts stored, 142 s
+  day 4: 81 of 216 parts stored, 156 s
+  day 4: 108 of 216 parts stored, 169 s
+  day 4: 135 of 216 parts stored, 185 s
+  day 4: 162 of 216 parts stored, 197 s
+  day 4: 189 of 216 parts stored, 215 s
+  day 4: 216 of 216 parts stored, 226 s
+elapsed 241 s
+==========================================================================================================================================================================
+Propagation of outages in the AC cascade model; stage tables; days 3 and 4; 3 processes; started 2026-12-14 14:27:23 CST
+inputs an hour and schedule by number of branches out (rows) and factor: ((3720, 1860, 1860, 372, 186), (1755, 1170, 1170, 585, 100), (1200, 600, 600, 300, 50))
+==========================================================================================================================================================================
+Propagation of outages in the AC cascade model, 48 hours of days 3 and 4
+Test: generation 1 from the stored loadings equals that of the cascades that were followed in 4472064 cases, apart from rounding
+Test: share of cascades with a loss above 500 MWh against the stored runs of utility_outage_rates.py
+  AC N-1 secure dispatch: 1 out 1.79e-04 against 1.95e-04 (-0.5 standard errors), 2 out 2.69e-03 against 2.64e-03 (+0.3 standard errors), 3 out 7.20e-03 against 7.03e-03 (+0.5 standard errors)
+  verified actions: 1 out 5.60e-06 against 1.77e-06 (+0.7 standard errors), 2 out 5.82e-04 against 5.10e-04 (+0.9 standard errors), 3 out 2.27e-03 against 2.19e-03 (+0.4 standard errors)
+  largest difference 0.9 standard errors
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+LEAST-COST DISPATCH. Cascades that start with the outage, outages as often with one, two, and three branches as in the records of BPA (inputs: share of the inputs without a branch above its threshold before the outage)
+  Branches lost in a generation for each branch lost in the generation before, and further branches for each branch lost in the whole cascade (average)
+    factor  rule     inputs  generation 1            generation 2            generation 3            generation 4            generation 5            average
+    records                  0.170                   0.369                   0.547                   0.625                   0.671                   0.277
+    1.0     uniform   99.5%  0.056 (0.055, 0.057)    0.708 (0.698, 0.718)    1.055 (1.029, 1.082)    0.644 (0.617, 0.672)    0.294 (0.279, 0.311)    0.155 (0.153, 0.158)
+    1.0     local     99.5%  0.056 (0.055, 0.057)    0.718 (0.708, 0.728)    0.978 (0.953, 1.004)    0.695 (0.667, 0.724)    0.300 (0.284, 0.316)    0.154 (0.152, 0.157)
+    0.9     uniform   95.9%  0.134 (0.132, 0.135)    1.057 (1.040, 1.074)    1.020 (0.994, 1.048)    0.527 (0.514, 0.541)    0.790 (0.762, 0.818)    0.378 (0.375, 0.381)
+    0.9     local     95.9%  0.134 (0.133, 0.135)    1.064 (1.047, 1.082)    1.010 (0.985, 1.036)    0.587 (0.571, 0.603)    0.797 (0.769, 0.826)    0.388 (0.385, 0.391)
+    0.8     uniform   87.3%  0.235 (0.233, 0.236)    1.120 (1.109, 1.132)    0.953 (0.938, 0.968)    0.488 (0.478, 0.499)    1.096 (1.066, 1.126)    0.520 (0.518, 0.522)
+    0.8     local     87.3%  0.235 (0.233, 0.236)    1.123 (1.111, 1.136)    0.940 (0.925, 0.955)    0.541 (0.529, 0.554)    1.042 (1.012, 1.073)    0.523 (0.520, 0.525)
+    0.7     uniform   61.1%  0.423 (0.416, 0.430)    1.133 (1.102, 1.166)    0.909 (0.871, 0.947)    0.615 (0.584, 0.647)    0.816 (0.760, 0.877)    0.680 (0.674, 0.686)
+    0.7     local     61.1%  0.423 (0.416, 0.430)    1.155 (1.121, 1.191)    0.887 (0.850, 0.927)    0.649 (0.616, 0.685)    0.666 (0.622, 0.713)    0.678 (0.672, 0.684)
+    0.6     uniform    0.0%  too few inputs without a branch above its threshold before the outage
+    0.6     local      0.0%  too few inputs without a branch above its threshold before the outage
+  Branches lost in a generation, and in all generations after the start, for each branch out at the start
+    factor  rule     inputs  generation 1               generation 2               generation 3               generation 4               generation 5               all generations
+    records                  0.1703                     0.0628                     0.0344                     0.0215                     0.0144                     0.3831
+    1.0     uniform   99.5%  0.0560 (0.0554, 0.0565)    0.0396 (0.0389, 0.0403)    0.0418 (0.0407, 0.0430)    0.0269 (0.0257, 0.0282)    0.0079 (0.0075, 0.0084)    0.1837 (0.1801, 0.1873)
+    1.0     local     99.5%  0.0560 (0.0555, 0.0566)    0.0402 (0.0395, 0.0409)    0.0393 (0.0382, 0.0405)    0.0273 (0.0261, 0.0286)    0.0082 (0.0078, 0.0086)    0.1823 (0.1788, 0.1859)
+    0.9     uniform   95.9%  0.1335 (0.1325, 0.1346)    0.1411 (0.1386, 0.1437)    0.1440 (0.1413, 0.1467)    0.0759 (0.0741, 0.0777)    0.0599 (0.0577, 0.0622)    0.6068 (0.5994, 0.6143)
+    0.9     local     95.9%  0.1336 (0.1326, 0.1346)    0.1422 (0.1397, 0.1448)    0.1436 (0.1410, 0.1463)    0.0843 (0.0821, 0.0865)    0.0671 (0.0648, 0.0696)    0.6349 (0.6269, 0.6431)
+    0.8     uniform   87.3%  0.2347 (0.2334, 0.2360)    0.2629 (0.2599, 0.2659)    0.2506 (0.2475, 0.2537)    0.1223 (0.1200, 0.1248)    0.1340 (0.1308, 0.1373)    1.0826 (1.0728, 1.0924)
+    0.8     local     87.3%  0.2348 (0.2335, 0.2361)    0.2637 (0.2606, 0.2668)    0.2478 (0.2446, 0.2510)    0.1341 (0.1312, 0.1370)    0.1398 (0.1364, 0.1432)    1.0954 (1.0852, 1.1057)
+    0.7     uniform   61.1%  0.4226 (0.4155, 0.4298)    0.4789 (0.4635, 0.4949)    0.4352 (0.4176, 0.4534)    0.2675 (0.2542, 0.2815)    0.2184 (0.2031, 0.2348)    2.1274 (2.0691, 2.1873)
+    0.7     local     61.1%  0.4227 (0.4157, 0.4299)    0.4884 (0.4718, 0.5057)    0.4334 (0.4159, 0.4516)    0.2814 (0.2673, 0.2962)    0.1874 (0.1748, 0.2009)    2.1067 (2.0509, 2.1640)
+    0.6     uniform    0.0%  too few inputs without a branch above its threshold before the outage
+    0.6     local      0.0%  too few inputs without a branch above its threshold before the outage
+  Share of the cascades with a generation k that go on to generation k + 1 (records without repeated outages)
+    factor  rule     inputs  gen. 0 goes on          gen. 1 goes on          gen. 2 goes on          gen. 3 goes on          gen. 4 goes on
+    records                  0.130                   0.310                   0.440                   0.610                   0.730
+    1.0     uniform   99.5%  0.053 (0.053, 0.054)    0.438 (0.433, 0.444)    0.564 (0.555, 0.573)    0.556 (0.543, 0.569)    0.542 (0.523, 0.563)
+    1.0     local     99.5%  0.053 (0.053, 0.054)    0.454 (0.448, 0.460)    0.547 (0.538, 0.555)    0.573 (0.560, 0.586)    0.550 (0.531, 0.570)
+    0.9     uniform   95.9%  0.108 (0.107, 0.108)    0.536 (0.531, 0.540)    0.631 (0.625, 0.638)    0.679 (0.670, 0.688)    0.767 (0.755, 0.779)
+    0.9     local     95.9%  0.108 (0.107, 0.108)    0.548 (0.544, 0.553)    0.629 (0.623, 0.635)    0.730 (0.722, 0.738)    0.759 (0.748, 0.771)
+    0.8     uniform   87.3%  0.159 (0.158, 0.160)    0.541 (0.538, 0.545)    0.644 (0.638, 0.649)    0.723 (0.715, 0.731)    0.730 (0.720, 0.739)
+    0.8     local     87.3%  0.159 (0.158, 0.160)    0.554 (0.550, 0.558)    0.639 (0.634, 0.644)    0.748 (0.740, 0.755)    0.737 (0.728, 0.746)
+    0.7     uniform   61.1%  0.267 (0.263, 0.272)    0.573 (0.563, 0.584)    0.715 (0.702, 0.729)    0.741 (0.726, 0.757)    0.701 (0.681, 0.723)
+    0.7     local     61.1%  0.267 (0.263, 0.272)    0.579 (0.569, 0.590)    0.722 (0.709, 0.735)    0.744 (0.729, 0.760)    0.700 (0.680, 0.722)
+    0.6     uniform    0.0%  too few inputs without a branch above its threshold before the outage
+    0.6     local      0.0%  too few inputs without a branch above its threshold before the outage
+  Shares of the cascades with further outages, with 3 or 10 or more generations (the initial one included), and with more than 5 or 10 branches out; mean number of branches out (records: the last two values with repeated outages, the others without them)
+    factor  rule     inputs  further outages            3 or more gen.             10 or more gen.            mean number                more than 5                more than 10
+    records                  0.1300                     0.0394                     0.0022                     1.4567                     0.0270                     0.0070
+    1.0     uniform   99.5%  0.0530 (0.0525, 0.0535)    0.0232 (0.0229, 0.0236)    0.0000 (0.0000, 0.0001)    1.2902 (1.2863, 1.2941)    0.0123 (0.0121, 0.0126)    0.0067 (0.0065, 0.0070)
+    1.0     local     99.5%  0.0531 (0.0526, 0.0536)    0.0241 (0.0237, 0.0245)    0.0001 (0.0000, 0.0001)    1.2887 (1.2849, 1.2926)    0.0115 (0.0113, 0.0118)    0.0067 (0.0065, 0.0069)
+    0.9     uniform   95.9%  0.1076 (0.1069, 0.1084)    0.0577 (0.0570, 0.0583)    0.0003 (0.0002, 0.0004)    1.7514 (1.7433, 1.7596)    0.0390 (0.0385, 0.0395)    0.0254 (0.0250, 0.0258)
+    0.9     local     95.9%  0.1077 (0.1069, 0.1084)    0.0590 (0.0584, 0.0597)    0.0003 (0.0002, 0.0004)    1.7820 (1.7732, 1.7909)    0.0378 (0.0373, 0.0383)    0.0258 (0.0254, 0.0262)
+    0.8     uniform   87.3%  0.1589 (0.1581, 0.1597)    0.0860 (0.0853, 0.0868)    0.0013 (0.0011, 0.0015)    2.2701 (2.2594, 2.2808)    0.0632 (0.0626, 0.0638)    0.0397 (0.0392, 0.0401)
+    0.8     local     87.3%  0.1589 (0.1581, 0.1597)    0.0880 (0.0872, 0.0888)    0.0014 (0.0012, 0.0016)    2.2841 (2.2729, 2.2953)    0.0607 (0.0602, 0.0613)    0.0406 (0.0401, 0.0411)
+    0.7     uniform   61.1%  0.2675 (0.2633, 0.2718)    0.1534 (0.1499, 0.1569)    0.0048 (0.0040, 0.0059)    3.4093 (3.3454, 3.4744)    0.1163 (0.1134, 0.1192)    0.0705 (0.0682, 0.0729)
+    0.7     local     61.1%  0.2675 (0.2633, 0.2718)    0.1550 (0.1515, 0.1585)    0.0053 (0.0044, 0.0064)    3.3868 (3.3256, 3.4490)    0.1140 (0.1112, 0.1170)    0.0720 (0.0697, 0.0744)
+    0.6     uniform    0.0%  too few inputs without a branch above its threshold before the outage
+    0.6     local      0.0%  too few inputs without a branch above its threshold before the outage
+  Thresholds of the model, by number of branches out at the start
+    1 out: uniform rule: generation 1 0.050 (0.049, 0.050), average 0.135 (0.132, 0.138), further outages 0.045 (0.045, 0.046); local rule: generation 1 0.050 (0.049, 0.050), average 0.133 (0.130, 0.137), further outages 0.045 (0.045, 0.046)
+    2 out: uniform rule: generation 1 0.082 (0.081, 0.082), average 0.238 (0.236, 0.240), further outages 0.127 (0.126, 0.128); local rule: generation 1 0.082 (0.081, 0.082), average 0.239 (0.237, 0.241), further outages 0.128 (0.127, 0.129)
+    3 out: uniform rule: generation 1 0.110 (0.108, 0.112), average 0.286 (0.281, 0.292), further outages 0.222 (0.219, 0.226); local rule: generation 1 0.111 (0.109, 0.113), average 0.287 (0.282, 0.292), further outages 0.224 (0.220, 0.227)
+  Other choices, uniform rule: generation 1, generation 2, average, share with further outages
+    shares of NYISO                                            1.0  0.055 (0.054, 0.055)    0.697 (0.687, 0.707)    0.153 (0.150, 0.155)    0.052 (0.052, 0.053)
+                                                               0.9  0.133 (0.132, 0.134)    1.055 (1.037, 1.072)    0.377 (0.374, 0.380)    0.106 (0.106, 0.107)
+                                                               0.8  0.234 (0.233, 0.235)    1.119 (1.107, 1.131)    0.519 (0.517, 0.522)    0.157 (0.157, 0.158)
+    initial outages of BPA by time alone (88%, 8.4%, 3.6%)     1.0  0.060 (0.059, 0.061)    0.754 (0.745, 0.764)    0.168 (0.165, 0.170)    0.059 (0.058, 0.059)
+                                                               0.9  0.138 (0.137, 0.139)    1.061 (1.046, 1.077)    0.380 (0.378, 0.383)    0.116 (0.115, 0.117)
+                                                               0.8  0.239 (0.238, 0.240)    1.124 (1.113, 1.135)    0.521 (0.519, 0.523)    0.170 (0.169, 0.170)
+    all inputs, also with a branch above its threshold before  1.0  0.060 (0.060, 0.061)    0.727 (0.718, 0.736)    0.162 (0.160, 0.165)    0.057 (0.057, 0.058)
+                                                               0.9  0.169 (0.168, 0.170)    1.036 (1.024, 1.049)    0.409 (0.406, 0.411)    0.142 (0.141, 0.143)
+                                                               0.8  0.352 (0.351, 0.354)    1.083 (1.077, 1.089)    0.588 (0.587, 0.590)    0.263 (0.262, 0.264)
+                                                               0.7  0.826 (0.819, 0.832)    0.989 (0.980, 0.998)    0.771 (0.768, 0.773)    0.540 (0.536, 0.545)
+                                                               0.6  3.070 (3.045, 3.096)    0.800 (0.782, 0.819)    0.933 (0.932, 0.934)    0.999 (0.998, 0.999)
+    lines alone, without transformers                          1.0  0.044 (0.043, 0.044)    0.663 (0.650, 0.677)    0.112 (0.109, 0.114)    0.043 (0.043, 0.044)
+                                                               0.9  0.091 (0.091, 0.092)    0.904 (0.887, 0.922)    0.278 (0.274, 0.281)    0.083 (0.082, 0.083)
+                                                               0.8  0.159 (0.158, 0.160)    1.008 (0.995, 1.021)    0.411 (0.409, 0.414)    0.122 (0.121, 0.122)
+    frequencies in proportion to the length                    1.0  0.068 (0.067, 0.069)    0.956 (0.940, 0.973)    0.229 (0.224, 0.235)    0.061 (0.060, 0.062)
+                                                               0.9  0.161 (0.159, 0.163)    1.279 (1.258, 1.301)    0.485 (0.480, 0.490)    0.125 (0.124, 0.127)
+                                                               0.8  0.290 (0.287, 0.292)    1.310 (1.294, 1.327)    0.627 (0.625, 0.630)    0.187 (0.186, 0.189)
+    trips of generation 1 counted as initial outages           1.0  0.038 (0.037, 0.038)    1.055 (1.029, 1.082)    0.108 (0.105, 0.110)    0.023 (0.023, 0.024)
+                                                               0.9  0.125 (0.122, 0.127)    1.020 (0.994, 1.048)    0.295 (0.292, 0.298)    0.058 (0.057, 0.058)
+                                                               0.8  0.213 (0.211, 0.215)    0.953 (0.938, 0.968)    0.407 (0.405, 0.410)    0.086 (0.085, 0.087)
+    hours from 3 to 8 PM (records: average 0.36)               1.0  0.062 (0.061, 0.063)    0.686 (0.663, 0.709)    0.171 (0.164, 0.177)    0.059 (0.057, 0.060)
+    other hours (records: average 0.25)                        1.0  0.054 (0.054, 0.055)    0.715 (0.704, 0.726)    0.151 (0.148, 0.154)    0.052 (0.051, 0.052)
+    day 3 alone                                                1.0  0.057 (0.056, 0.058)    0.699 (0.686, 0.713)    0.152 (0.148, 0.155)    0.053 (0.053, 0.054)
+    day 4 alone                                                1.0  0.055 (0.054, 0.056)    0.717 (0.702, 0.731)    0.159 (0.155, 0.162)    0.053 (0.052, 0.053)
+  One branch out, thresholds of the model: 35 of 186 branches are followed by more than 0.01 branches in generation 1; transformers start 18% of these; largest 64-65 1.29, 8-5 0.99, 89-92 0.69, 34-37 0.66, 1-3 0.65, 8-30 0.59, 103-110 0.43, 79-80 0.43
+  Outages in generation 2 after one branch out (added after the results were read): 74% of them follow the outage of one of the five branches 8-5, 8-30, 64-65, 38-37, 89-90
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+AC N-1 SECURE DISPATCH. Cascades that start with the outage, outages as often with one, two, and three branches as in the records of BPA (inputs: share of the inputs without a branch above its threshold before the outage)
+  Branches lost in a generation for each branch lost in the generation before, and further branches for each branch lost in the whole cascade (average)
+    factor  rule     inputs  generation 1            generation 2            generation 3            generation 4            generation 5            average
+    records                  0.170                   0.369                   0.547                   0.625                   0.671                   0.277
+    1.0     uniform  100.0%  0.032 (0.032, 0.033)    0.890 (0.872, 0.910)    0.550 (0.528, 0.574)    0.451 (0.420, 0.483)    0.202 (0.180, 0.225)    0.080 (0.079, 0.082)
+    1.0     local    100.0%  0.032 (0.032, 0.033)    0.890 (0.872, 0.910)    0.541 (0.519, 0.565)    0.459 (0.428, 0.492)    0.188 (0.168, 0.211)    0.080 (0.079, 0.082)
+    0.9     uniform  100.0%  0.114 (0.113, 0.115)    0.966 (0.956, 0.976)    0.620 (0.607, 0.634)    0.423 (0.404, 0.443)    0.420 (0.394, 0.448)    0.260 (0.258, 0.262)
+    0.9     local    100.0%  0.114 (0.113, 0.115)    0.974 (0.964, 0.984)    0.616 (0.602, 0.629)    0.448 (0.429, 0.468)    0.436 (0.410, 0.464)    0.262 (0.260, 0.264)
+    0.8     uniform   99.4%  0.228 (0.226, 0.229)    0.915 (0.909, 0.922)    0.687 (0.679, 0.696)    0.527 (0.514, 0.540)    0.585 (0.562, 0.609)    0.429 (0.426, 0.431)
+    0.8     local     99.4%  0.228 (0.227, 0.229)    0.913 (0.906, 0.920)    0.697 (0.688, 0.706)    0.553 (0.540, 0.567)    0.592 (0.568, 0.617)    0.430 (0.428, 0.432)
+    0.7     uniform   81.8%  0.433 (0.426, 0.439)    0.898 (0.884, 0.912)    0.787 (0.767, 0.807)    0.863 (0.832, 0.894)    0.536 (0.509, 0.566)    0.631 (0.626, 0.635)
+    0.7     local     81.8%  0.433 (0.427, 0.439)    0.910 (0.897, 0.924)    0.798 (0.778, 0.819)    0.836 (0.806, 0.867)    0.506 (0.479, 0.535)    0.630 (0.626, 0.634)
+    0.6     uniform    0.0%  too few inputs without a branch above its threshold before the outage
+    0.6     local      0.0%  too few inputs without a branch above its threshold before the outage
+  Branches lost in a generation, and in all generations after the start, for each branch out at the start
+    factor  rule     inputs  generation 1               generation 2               generation 3               generation 4               generation 5               all generations
+    records                  0.1703                     0.0628                     0.0344                     0.0215                     0.0144                     0.3831
+    1.0     uniform  100.0%  0.0324 (0.0319, 0.0330)    0.0289 (0.0281, 0.0297)    0.0159 (0.0152, 0.0166)    0.0072 (0.0067, 0.0077)    0.0014 (0.0013, 0.0016)    0.0875 (0.0856, 0.0895)
+    1.0     local    100.0%  0.0325 (0.0319, 0.0331)    0.0289 (0.0281, 0.0297)    0.0157 (0.0150, 0.0163)    0.0072 (0.0067, 0.0077)    0.0014 (0.0012, 0.0015)    0.0872 (0.0853, 0.0892)
+    0.9     uniform  100.0%  0.1143 (0.1134, 0.1152)    0.1104 (0.1090, 0.1118)    0.0685 (0.0670, 0.0701)    0.0290 (0.0279, 0.0302)    0.0122 (0.0115, 0.0129)    0.3507 (0.3470, 0.3544)
+    0.9     local    100.0%  0.1144 (0.1134, 0.1153)    0.1114 (0.1100, 0.1128)    0.0686 (0.0671, 0.0701)    0.0307 (0.0296, 0.0319)    0.0134 (0.0126, 0.0142)    0.3546 (0.3508, 0.3585)
+    0.8     uniform   99.4%  0.2278 (0.2265, 0.2291)    0.2085 (0.2069, 0.2101)    0.1433 (0.1416, 0.1450)    0.0755 (0.0735, 0.0775)    0.0442 (0.0426, 0.0458)    0.7499 (0.7437, 0.7561)
+    0.8     local     99.4%  0.2278 (0.2266, 0.2291)    0.2081 (0.2065, 0.2097)    0.1450 (0.1432, 0.1468)    0.0802 (0.0782, 0.0823)    0.0475 (0.0457, 0.0493)    0.7557 (0.7495, 0.7619)
+    0.7     uniform   81.8%  0.4326 (0.4265, 0.4387)    0.3884 (0.3816, 0.3953)    0.3055 (0.2973, 0.3139)    0.2635 (0.2543, 0.2731)    0.1413 (0.1341, 0.1489)    1.7073 (1.6766, 1.7385)
+    0.7     local     81.8%  0.4326 (0.4265, 0.4387)    0.3938 (0.3869, 0.4008)    0.3143 (0.3060, 0.3229)    0.2627 (0.2533, 0.2724)    0.1330 (0.1258, 0.1405)    1.7016 (1.6711, 1.7326)
+    0.6     uniform    0.0%  too few inputs without a branch above its threshold before the outage
+    0.6     local      0.0%  too few inputs without a branch above its threshold before the outage
+  Share of the cascades with a generation k that go on to generation k + 1 (records without repeated outages)
+    factor  rule     inputs  gen. 0 goes on          gen. 1 goes on          gen. 2 goes on          gen. 3 goes on          gen. 4 goes on
+    records                  0.130                   0.310                   0.440                   0.610                   0.730
+    1.0     uniform  100.0%  0.029 (0.028, 0.029)    0.529 (0.520, 0.538)    0.453 (0.441, 0.466)    0.352 (0.333, 0.372)    0.219 (0.198, 0.242)
+    1.0     local    100.0%  0.029 (0.028, 0.029)    0.538 (0.529, 0.547)    0.447 (0.434, 0.460)    0.355 (0.336, 0.375)    0.220 (0.199, 0.243)
+    0.9     uniform  100.0%  0.098 (0.098, 0.099)    0.521 (0.517, 0.525)    0.555 (0.548, 0.563)    0.337 (0.327, 0.348)    0.513 (0.493, 0.535)
+    0.9     local    100.0%  0.098 (0.098, 0.099)    0.533 (0.529, 0.537)    0.545 (0.538, 0.552)    0.377 (0.366, 0.388)    0.493 (0.474, 0.513)
+    0.8     uniform   99.4%  0.163 (0.162, 0.164)    0.574 (0.570, 0.577)    0.629 (0.624, 0.634)    0.607 (0.599, 0.615)    0.613 (0.602, 0.624)
+    0.8     local     99.4%  0.163 (0.162, 0.164)    0.583 (0.580, 0.587)    0.621 (0.616, 0.626)    0.625 (0.617, 0.632)    0.601 (0.590, 0.612)
+    0.7     uniform   81.8%  0.265 (0.262, 0.268)    0.656 (0.648, 0.664)    0.736 (0.725, 0.747)    0.745 (0.733, 0.758)    0.665 (0.647, 0.682)
+    0.7     local     81.8%  0.265 (0.262, 0.268)    0.661 (0.653, 0.669)    0.735 (0.724, 0.746)    0.740 (0.728, 0.752)    0.655 (0.638, 0.673)
+    0.6     uniform    0.0%  too few inputs without a branch above its threshold before the outage
+    0.6     local      0.0%  too few inputs without a branch above its threshold before the outage
+  Shares of the cascades with further outages, with 3 or 10 or more generations (the initial one included), and with more than 5 or 10 branches out; mean number of branches out (records: the last two values with repeated outages, the others without them)
+    factor  rule     inputs  further outages            3 or more gen.             10 or more gen.            mean number                more than 5                more than 10
+    records                  0.1300                     0.0394                     0.0022                     1.4567                     0.0270                     0.0070
+    1.0     uniform  100.0%  0.0289 (0.0284, 0.0294)    0.0153 (0.0149, 0.0157)    0.0000 (0.0000, 0.0000)    1.1854 (1.1833, 1.1875)    0.0083 (0.0080, 0.0085)    0.0016 (0.0015, 0.0017)
+    1.0     local    100.0%  0.0290 (0.0285, 0.0295)    0.0156 (0.0152, 0.0160)    0.0000 (0.0000, 0.0000)    1.1851 (1.1830, 1.1872)    0.0083 (0.0080, 0.0085)    0.0016 (0.0015, 0.0017)
+    0.9     uniform  100.0%  0.0982 (0.0976, 0.0989)    0.0512 (0.0506, 0.0517)    0.0002 (0.0001, 0.0003)    1.4723 (1.4682, 1.4763)    0.0343 (0.0338, 0.0348)    0.0096 (0.0093, 0.0098)
+    0.9     local    100.0%  0.0983 (0.0976, 0.0989)    0.0524 (0.0519, 0.0530)    0.0002 (0.0001, 0.0003)    1.4765 (1.4724, 1.4807)    0.0350 (0.0344, 0.0355)    0.0099 (0.0097, 0.0102)
+    0.8     uniform   99.4%  0.1631 (0.1624, 0.1639)    0.0936 (0.0929, 0.0943)    0.0012 (0.0010, 0.0014)    1.9074 (1.9006, 1.9142)    0.0720 (0.0713, 0.0726)    0.0264 (0.0259, 0.0269)
+    0.8     local     99.4%  0.1632 (0.1624, 0.1640)    0.0952 (0.0945, 0.0959)    0.0012 (0.0010, 0.0014)    1.9137 (1.9070, 1.9205)    0.0724 (0.0717, 0.0731)    0.0268 (0.0263, 0.0273)
+    0.7     uniform   81.8%  0.2647 (0.2615, 0.2679)    0.1736 (0.1707, 0.1767)    0.0044 (0.0038, 0.0052)    2.9521 (2.9186, 2.9859)    0.1344 (0.1320, 0.1369)    0.0793 (0.0771, 0.0815)
+    0.7     local     81.8%  0.2647 (0.2615, 0.2679)    0.1749 (0.1719, 0.1779)    0.0045 (0.0038, 0.0052)    2.9458 (2.9125, 2.9795)    0.1343 (0.1319, 0.1368)    0.0792 (0.0770, 0.0815)
+    0.6     uniform    0.0%  too few inputs without a branch above its threshold before the outage
+    0.6     local      0.0%  too few inputs without a branch above its threshold before the outage
+  Thresholds of the model, by number of branches out at the start
+    1 out: uniform rule: generation 1 0.026 (0.025, 0.026), average 0.062 (0.060, 0.064), further outages 0.022 (0.022, 0.023); local rule: generation 1 0.026 (0.025, 0.026), average 0.062 (0.060, 0.064), further outages 0.022 (0.022, 0.023)
+    2 out: uniform rule: generation 1 0.064 (0.063, 0.065), average 0.163 (0.161, 0.165), further outages 0.095 (0.094, 0.096); local rule: generation 1 0.064 (0.063, 0.065), average 0.162 (0.160, 0.164), further outages 0.095 (0.094, 0.096)
+    3 out: uniform rule: generation 1 0.085 (0.083, 0.087), average 0.190 (0.186, 0.194), further outages 0.169 (0.166, 0.172); local rule: generation 1 0.086 (0.084, 0.088), average 0.189 (0.185, 0.194), further outages 0.170 (0.167, 0.173)
+  Other choices, uniform rule: generation 1, generation 2, average, share with further outages
+    shares of NYISO                                            1.0  0.032 (0.031, 0.032)    0.894 (0.875, 0.914)    0.079 (0.077, 0.080)    0.028 (0.028, 0.029)
+                                                               0.9  0.114 (0.113, 0.115)    0.967 (0.957, 0.977)    0.259 (0.257, 0.261)    0.097 (0.097, 0.098)
+                                                               0.8  0.227 (0.226, 0.229)    0.915 (0.909, 0.922)    0.428 (0.426, 0.430)    0.162 (0.161, 0.163)
+    initial outages of BPA by time alone (88%, 8.4%, 3.6%)     1.0  0.037 (0.036, 0.037)    0.892 (0.876, 0.907)    0.092 (0.090, 0.093)    0.034 (0.033, 0.034)
+                                                               0.9  0.117 (0.116, 0.118)    0.967 (0.958, 0.976)    0.265 (0.263, 0.267)    0.105 (0.104, 0.105)
+                                                               0.8  0.230 (0.229, 0.231)    0.922 (0.915, 0.928)    0.431 (0.429, 0.433)    0.172 (0.171, 0.173)
+    all inputs, also with a branch above its threshold before  1.0  0.032 (0.032, 0.033)    0.890 (0.872, 0.910)    0.080 (0.079, 0.082)    0.029 (0.028, 0.029)
+                                                               0.9  0.115 (0.114, 0.115)    0.967 (0.957, 0.977)    0.261 (0.259, 0.263)    0.098 (0.098, 0.099)
+                                                               0.8  0.235 (0.233, 0.236)    0.921 (0.914, 0.928)    0.441 (0.439, 0.443)    0.168 (0.167, 0.169)
+                                                               0.7  0.664 (0.658, 0.671)    0.843 (0.835, 0.852)    0.721 (0.718, 0.724)    0.391 (0.388, 0.395)
+                                                               0.6  3.850 (3.824, 3.877)    0.499 (0.492, 0.507)    0.920 (0.919, 0.921)    0.998 (0.998, 0.999)
+    lines alone, without transformers                          1.0  0.028 (0.027, 0.028)    0.689 (0.669, 0.709)    0.059 (0.058, 0.061)    0.025 (0.025, 0.026)
+                                                               0.9  0.095 (0.094, 0.095)    0.734 (0.723, 0.744)    0.191 (0.189, 0.193)    0.086 (0.085, 0.086)
+                                                               0.8  0.186 (0.185, 0.187)    0.808 (0.802, 0.815)    0.361 (0.358, 0.363)    0.146 (0.145, 0.147)
+    frequencies in proportion to the length                    1.0  0.041 (0.039, 0.042)    1.288 (1.261, 1.316)    0.127 (0.123, 0.131)    0.035 (0.034, 0.036)
+                                                               0.9  0.138 (0.136, 0.140)    1.311 (1.293, 1.328)    0.363 (0.360, 0.367)    0.111 (0.110, 0.112)
+                                                               0.8  0.301 (0.298, 0.303)    1.080 (1.069, 1.090)    0.538 (0.535, 0.541)    0.190 (0.188, 0.191)
+    trips of generation 1 counted as initial outages           1.0  0.028 (0.027, 0.029)    0.550 (0.528, 0.574)    0.051 (0.049, 0.052)    0.015 (0.015, 0.016)
+                                                               0.9  0.099 (0.098, 0.100)    0.620 (0.607, 0.634)    0.175 (0.173, 0.177)    0.051 (0.051, 0.052)
+                                                               0.8  0.170 (0.169, 0.171)    0.687 (0.679, 0.696)    0.298 (0.296, 0.301)    0.094 (0.093, 0.094)
+    hours from 3 to 8 PM (records: average 0.36)               1.0  0.039 (0.038, 0.041)    0.750 (0.722, 0.781)    0.091 (0.087, 0.095)    0.036 (0.035, 0.037)
+    other hours (records: average 0.25)                        1.0  0.031 (0.030, 0.031)    0.938 (0.915, 0.961)    0.078 (0.076, 0.080)    0.027 (0.027, 0.028)
+    day 3 alone                                                1.0  0.033 (0.032, 0.034)    0.890 (0.864, 0.918)    0.081 (0.079, 0.083)    0.029 (0.029, 0.030)
+    day 4 alone                                                1.0  0.032 (0.031, 0.033)    0.891 (0.864, 0.918)    0.080 (0.078, 0.082)    0.029 (0.028, 0.029)
+  One branch out, thresholds of the model: 26 of 186 branches are followed by more than 0.01 branches in generation 1; transformers start 19% of these; largest 77-82 0.64, 8-5 0.56, 8-30 0.54, 79-80 0.42, 89-92 0.38, 30-38 0.36, 38-37 0.27, 1-3 0.25
+  Outages in generation 2 after one branch out (added after the results were read): 81% of them follow the outage of one of the five branches 8-30, 8-5, 30-38, 38-37, 77-82
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+VERIFIED ACTIONS. Cascades that start with the outage, outages as often with one, two, and three branches as in the records of BPA (inputs: share of the inputs without a branch above its threshold before the outage)
+  Branches lost in a generation for each branch lost in the generation before, and further branches for each branch lost in the whole cascade (average)
+    factor  rule     inputs  generation 1            generation 2            generation 3            generation 4            generation 5            average
+    records                  0.170                   0.369                   0.547                   0.625                   0.671                   0.277
+    1.0     uniform  100.0%  0.007 (0.007, 0.008)    0.551 (0.534, 0.569)    0.625 (0.589, 0.663)    0.495 (0.450, 0.545)    0.671 (0.604, 0.745)    0.016 (0.016, 0.017)
+    1.0     local    100.0%  0.007 (0.007, 0.008)    0.544 (0.526, 0.561)    0.626 (0.591, 0.664)    0.520 (0.475, 0.570)    0.683 (0.615, 0.757)    0.016 (0.016, 0.017)
+    0.9     uniform   99.9%  0.023 (0.022, 0.023)    0.690 (0.667, 0.712)    0.474 (0.445, 0.504)    0.353 (0.312, 0.399)    0.491 (0.423, 0.570)    0.048 (0.047, 0.049)
+    0.9     local     99.9%  0.023 (0.022, 0.023)    0.686 (0.665, 0.709)    0.472 (0.444, 0.502)    0.357 (0.317, 0.402)    0.495 (0.431, 0.568)    0.048 (0.047, 0.049)
+    0.8     uniform   95.4%  0.103 (0.102, 0.104)    0.513 (0.503, 0.523)    0.652 (0.629, 0.676)    0.432 (0.406, 0.460)    0.353 (0.322, 0.387)    0.178 (0.175, 0.180)
+    0.8     local     95.4%  0.103 (0.102, 0.104)    0.522 (0.512, 0.532)    0.633 (0.611, 0.656)    0.452 (0.425, 0.480)    0.377 (0.342, 0.416)    0.179 (0.176, 0.182)
+    0.7     uniform   21.3%  0.302 (0.289, 0.315)    0.718 (0.684, 0.754)    0.768 (0.700, 0.842)    0.696 (0.615, 0.787)    0.555 (0.469, 0.655)    0.495 (0.478, 0.513)
+    0.7     local     21.3%  0.302 (0.289, 0.315)    0.717 (0.683, 0.753)    0.786 (0.718, 0.862)    0.705 (0.626, 0.794)    0.516 (0.430, 0.619)    0.491 (0.474, 0.509)
+    0.6     uniform    0.0%  too few inputs without a branch above its threshold before the outage
+    0.6     local      0.0%  too few inputs without a branch above its threshold before the outage
+  Branches lost in a generation, and in all generations after the start, for each branch out at the start
+    factor  rule     inputs  generation 1               generation 2               generation 3               generation 4               generation 5               all generations
+    records                  0.1703                     0.0628                     0.0344                     0.0215                     0.0144                     0.3831
+    1.0     uniform  100.0%  0.0074 (0.0073, 0.0076)    0.0041 (0.0039, 0.0043)    0.0026 (0.0024, 0.0027)    0.0013 (0.0012, 0.0014)    0.0008 (0.0008, 0.0009)    0.0166 (0.0162, 0.0171)
+    1.0     local    100.0%  0.0075 (0.0073, 0.0076)    0.0041 (0.0039, 0.0042)    0.0025 (0.0024, 0.0027)    0.0013 (0.0012, 0.0014)    0.0009 (0.0008, 0.0010)    0.0167 (0.0163, 0.0172)
+    0.9     uniform   99.9%  0.0228 (0.0223, 0.0233)    0.0157 (0.0151, 0.0163)    0.0074 (0.0070, 0.0079)    0.0026 (0.0023, 0.0030)    0.0013 (0.0012, 0.0014)    0.0505 (0.0491, 0.0520)
+    0.9     local     99.9%  0.0228 (0.0223, 0.0233)    0.0157 (0.0151, 0.0163)    0.0074 (0.0069, 0.0079)    0.0026 (0.0023, 0.0030)    0.0013 (0.0012, 0.0014)    0.0504 (0.0490, 0.0519)
+    0.8     uniform   95.4%  0.1027 (0.1015, 0.1038)    0.0527 (0.0515, 0.0538)    0.0343 (0.0331, 0.0356)    0.0148 (0.0139, 0.0159)    0.0052 (0.0048, 0.0057)    0.2162 (0.2124, 0.2201)
+    0.8     local     95.4%  0.1027 (0.1015, 0.1039)    0.0536 (0.0525, 0.0548)    0.0340 (0.0327, 0.0352)    0.0153 (0.0144, 0.0164)    0.0058 (0.0052, 0.0064)    0.2180 (0.2141, 0.2219)
+    0.7     uniform   21.3%  0.3019 (0.2891, 0.3153)    0.2169 (0.2031, 0.2316)    0.1665 (0.1501, 0.1847)    0.1159 (0.1005, 0.1336)    0.0643 (0.0533, 0.0775)    0.9804 (0.9139, 1.0517)
+    0.7     local     21.3%  0.3019 (0.2891, 0.3153)    0.2165 (0.2029, 0.2310)    0.1703 (0.1537, 0.1885)    0.1200 (0.1045, 0.1378)    0.0619 (0.0504, 0.0761)    0.9659 (0.8995, 1.0372)
+    0.6     uniform    0.0%  too few inputs without a branch above its threshold before the outage
+    0.6     local      0.0%  too few inputs without a branch above its threshold before the outage
+  Share of the cascades with a generation k that go on to generation k + 1 (records without repeated outages)
+    factor  rule     inputs  gen. 0 goes on          gen. 1 goes on          gen. 2 goes on          gen. 3 goes on          gen. 4 goes on
+    records                  0.130                   0.310                   0.440                   0.610                   0.730
+    1.0     uniform  100.0%  0.007 (0.007, 0.007)    0.336 (0.325, 0.347)    0.507 (0.486, 0.529)    0.449 (0.416, 0.485)    0.346 (0.313, 0.383)
+    1.0     local    100.0%  0.007 (0.007, 0.007)    0.334 (0.323, 0.346)    0.509 (0.488, 0.531)    0.471 (0.438, 0.506)    0.366 (0.332, 0.403)
+    0.9     uniform   99.9%  0.021 (0.021, 0.022)    0.341 (0.330, 0.352)    0.487 (0.466, 0.509)    0.285 (0.258, 0.314)    0.375 (0.330, 0.426)
+    0.9     local     99.9%  0.021 (0.021, 0.022)    0.342 (0.332, 0.353)    0.487 (0.466, 0.509)    0.290 (0.264, 0.319)    0.394 (0.348, 0.446)
+    0.8     uniform   95.4%  0.096 (0.095, 0.097)    0.275 (0.270, 0.280)    0.523 (0.510, 0.536)    0.421 (0.403, 0.439)    0.412 (0.384, 0.442)
+    0.8     local     95.4%  0.096 (0.095, 0.097)    0.287 (0.282, 0.293)    0.505 (0.492, 0.518)    0.432 (0.414, 0.451)    0.419 (0.391, 0.449)
+    0.7     uniform   21.3%  0.227 (0.219, 0.236)    0.436 (0.414, 0.459)    0.651 (0.620, 0.683)    0.623 (0.582, 0.668)    0.612 (0.558, 0.671)
+    0.7     local     21.3%  0.227 (0.219, 0.236)    0.440 (0.418, 0.463)    0.644 (0.613, 0.676)    0.622 (0.580, 0.666)    0.573 (0.518, 0.634)
+    0.6     uniform    0.0%  too few inputs without a branch above its threshold before the outage
+    0.6     local      0.0%  too few inputs without a branch above its threshold before the outage
+  Shares of the cascades with further outages, with 3 or 10 or more generations (the initial one included), and with more than 5 or 10 branches out; mean number of branches out (records: the last two values with repeated outages, the others without them)
+    factor  rule     inputs  further outages            3 or more gen.             10 or more gen.            mean number                more than 5                more than 10
+    records                  0.1300                     0.0394                     0.0022                     1.4567                     0.0270                     0.0070
+    1.0     uniform  100.0%  0.0068 (0.0067, 0.0070)    0.0023 (0.0022, 0.0024)    0.0000 (0.0000, 0.0000)    1.1081 (1.1076, 1.1086)    0.0016 (0.0015, 0.0016)    0.0004 (0.0004, 0.0004)
+    1.0     local    100.0%  0.0069 (0.0067, 0.0070)    0.0023 (0.0022, 0.0024)    0.0000 (0.0000, 0.0000)    1.1083 (1.1078, 1.1088)    0.0016 (0.0015, 0.0016)    0.0004 (0.0004, 0.0004)
+    0.9     uniform   99.9%  0.0213 (0.0208, 0.0218)    0.0073 (0.0070, 0.0075)    0.0000 (0.0000, 0.0000)    1.1451 (1.1435, 1.1466)    0.0046 (0.0044, 0.0047)    0.0008 (0.0007, 0.0008)
+    0.9     local     99.9%  0.0213 (0.0209, 0.0218)    0.0073 (0.0070, 0.0076)    0.0000 (0.0000, 0.0000)    1.1450 (1.1434, 1.1465)    0.0046 (0.0044, 0.0047)    0.0008 (0.0007, 0.0008)
+    0.8     uniform   95.4%  0.0960 (0.0950, 0.0971)    0.0264 (0.0258, 0.0270)    0.0002 (0.0001, 0.0002)    1.3257 (1.3215, 1.3299)    0.0167 (0.0162, 0.0171)    0.0044 (0.0042, 0.0046)
+    0.8     local     95.4%  0.0961 (0.0950, 0.0971)    0.0276 (0.0270, 0.0282)    0.0002 (0.0001, 0.0002)    1.3276 (1.3233, 1.3319)    0.0168 (0.0163, 0.0172)    0.0045 (0.0042, 0.0047)
+    0.7     uniform   21.3%  0.2272 (0.2187, 0.2361)    0.0991 (0.0933, 0.1053)    0.0018 (0.0010, 0.0033)    2.1599 (2.0862, 2.2363)    0.0729 (0.0682, 0.0780)    0.0374 (0.0338, 0.0414)
+    0.7     local     21.3%  0.2272 (0.2187, 0.2361)    0.0999 (0.0941, 0.1061)    0.0019 (0.0010, 0.0033)    2.1441 (2.0704, 2.2204)    0.0730 (0.0682, 0.0781)    0.0372 (0.0336, 0.0411)
+    0.6     uniform    0.0%  too few inputs without a branch above its threshold before the outage
+    0.6     local      0.0%  too few inputs without a branch above its threshold before the outage
+  Thresholds of the model, by number of branches out at the start
+    1 out: uniform rule: generation 1 0.003 (0.003, 0.003), average 0.005 (0.004, 0.005), further outages 0.003 (0.003, 0.003); local rule: generation 1 0.003 (0.003, 0.003), average 0.005 (0.004, 0.005), further outages 0.003 (0.003, 0.003)
+    2 out: uniform rule: generation 1 0.025 (0.025, 0.025), average 0.065 (0.064, 0.066), further outages 0.040 (0.040, 0.041); local rule: generation 1 0.025 (0.025, 0.025), average 0.065 (0.064, 0.066), further outages 0.040 (0.040, 0.041)
+    3 out: uniform rule: generation 1 0.043 (0.041, 0.044), average 0.102 (0.098, 0.105), further outages 0.096 (0.094, 0.098); local rule: generation 1 0.043 (0.042, 0.044), average 0.102 (0.099, 0.106), further outages 0.097 (0.095, 0.100)
+  Other choices, uniform rule: generation 1, generation 2, average, share with further outages
+    shares of NYISO                                            1.0  0.007 (0.007, 0.007)    0.535 (0.518, 0.554)    0.015 (0.014, 0.015)    0.006 (0.006, 0.006)
+                                                               0.9  0.022 (0.021, 0.022)    0.690 (0.667, 0.713)    0.046 (0.044, 0.047)    0.020 (0.020, 0.021)
+                                                               0.8  0.101 (0.100, 0.103)    0.508 (0.498, 0.518)    0.175 (0.173, 0.178)    0.095 (0.094, 0.096)
+    initial outages of BPA by time alone (88%, 8.4%, 3.6%)     1.0  0.010 (0.010, 0.010)    0.615 (0.600, 0.630)    0.024 (0.023, 0.024)    0.010 (0.009, 0.010)
+                                                               0.9  0.027 (0.027, 0.028)    0.698 (0.680, 0.717)    0.059 (0.058, 0.060)    0.026 (0.026, 0.027)
+                                                               0.8  0.109 (0.108, 0.110)    0.537 (0.528, 0.546)    0.191 (0.188, 0.193)    0.105 (0.104, 0.106)
+    all inputs, also with a branch above its threshold before  1.0  0.007 (0.007, 0.008)    0.551 (0.533, 0.569)    0.016 (0.016, 0.017)    0.007 (0.007, 0.007)
+                                                               0.9  0.024 (0.023, 0.024)    0.668 (0.646, 0.691)    0.049 (0.048, 0.051)    0.022 (0.022, 0.023)
+                                                               0.8  0.139 (0.137, 0.140)    0.389 (0.382, 0.397)    0.204 (0.202, 0.207)    0.133 (0.132, 0.135)
+                                                               0.7  0.930 (0.925, 0.934)    0.224 (0.220, 0.229)    0.613 (0.610, 0.616)    0.803 (0.800, 0.807)
+                                                               0.6  2.015 (1.995, 2.035)    0.538 (0.527, 0.548)    0.831 (0.828, 0.834)    0.997 (0.996, 0.998)
+    lines alone, without transformers                          1.0  0.007 (0.007, 0.007)    0.421 (0.404, 0.437)    0.012 (0.012, 0.013)    0.006 (0.006, 0.006)
+                                                               0.9  0.018 (0.017, 0.018)    0.580 (0.558, 0.603)    0.035 (0.034, 0.036)    0.017 (0.016, 0.017)
+                                                               0.8  0.063 (0.062, 0.063)    0.548 (0.535, 0.560)    0.120 (0.118, 0.123)    0.057 (0.056, 0.058)
+    frequencies in proportion to the length                    1.0  0.007 (0.007, 0.007)    0.743 (0.708, 0.781)    0.019 (0.018, 0.020)    0.006 (0.006, 0.006)
+                                                               0.9  0.022 (0.022, 0.023)    1.021 (0.982, 1.061)    0.060 (0.057, 0.063)    0.021 (0.020, 0.021)
+                                                               0.8  0.115 (0.113, 0.117)    0.699 (0.682, 0.717)    0.237 (0.230, 0.245)    0.104 (0.102, 0.106)
+    trips of generation 1 counted as initial outages           1.0  0.004 (0.004, 0.004)    0.625 (0.589, 0.663)    0.009 (0.009, 0.009)    0.002 (0.002, 0.002)
+                                                               0.9  0.015 (0.015, 0.016)    0.474 (0.445, 0.504)    0.026 (0.025, 0.027)    0.007 (0.007, 0.008)
+                                                               0.8  0.048 (0.047, 0.049)    0.652 (0.629, 0.676)    0.093 (0.091, 0.096)    0.026 (0.026, 0.027)
+    hours from 3 to 8 PM (records: average 0.36)               1.0  0.008 (0.008, 0.008)    0.434 (0.408, 0.463)    0.015 (0.015, 0.016)    0.008 (0.007, 0.008)
+    other hours (records: average 0.25)                        1.0  0.007 (0.007, 0.007)    0.585 (0.565, 0.607)    0.017 (0.016, 0.017)    0.007 (0.006, 0.007)
+    day 3 alone                                                1.0  0.008 (0.008, 0.009)    0.571 (0.545, 0.598)    0.018 (0.018, 0.019)    0.008 (0.007, 0.008)
+    day 4 alone                                                1.0  0.007 (0.006, 0.007)    0.526 (0.504, 0.549)    0.014 (0.014, 0.015)    0.006 (0.006, 0.006)
+  One branch out, thresholds of the model: 7 of 186 branches are followed by more than 0.01 branches in generation 1; transformers start 5% of these; largest 79-80 0.42, 77-82 0.06, 1-3 0.04, 8-5 0.02, 30-38 0.01, 8-30 0.01, 89-92 0.01, 64-65 0.01
+  Outages in generation 2 after one branch out (added after the results were read): 93% of them follow the outage of one of the five branches 8-5, 77-82, 8-30, 30-38, 8-9
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+FACTOR ON ALL TRIP THRESHOLDS at which the first generation propagates as in the records. Usable: at most 5% of the inputs have a branch above its threshold before the outage
+  least-cost dispatch, uniform rule: 0.860 (0.860, 0.861) for 0.170 in the records, not usable (92.8% of the inputs); 0.927 for 0.110 (the records without repeated outages, lower bound), 0.880 for 0.152 (the second utility); there 34.9 of 186 single outages trip a further branch at the forecast (at 1.0: 8.2); by the share of the cascades with further outages, 0.855 (0.854, 0.856) for 0.13 in the records without repeated outages, not usable
+  least-cost dispatch, local rule: 0.860 (0.860, 0.861) for 0.170 in the records, not usable (92.8% of the inputs); 0.927 for 0.110 (the records without repeated outages, lower bound), 0.880 for 0.152 (the second utility); there 34.9 of 186 single outages trip a further branch at the forecast (at 1.0: 8.2); by the share of the cascades with further outages, 0.855 (0.854, 0.856) for 0.13 in the records without repeated outages, not usable
+  AC N-1 secure dispatch, uniform rule: 0.842 (0.841, 0.843) for 0.170 in the records, usable (99.8% of the inputs); 0.905 for 0.110 (the records without repeated outages, lower bound), 0.859 for 0.152 (the second utility); there 22.1 of 186 single outages trip a further branch at the forecast (at 1.0: 0.5); by the share of the cascades with further outages, 0.845 (0.844, 0.846) for 0.13 in the records without repeated outages, usable
+  AC N-1 secure dispatch, local rule: 0.842 (0.841, 0.843) for 0.170 in the records, usable (99.8% of the inputs); 0.905 for 0.110 (the records without repeated outages, lower bound), 0.859 for 0.152 (the second utility); there 22.1 of 186 single outages trip a further branch at the forecast (at 1.0: 0.5); by the share of the cascades with further outages, 0.845 (0.844, 0.846) for 0.13 in the records without repeated outages, usable
+  verified actions, uniform rule: 0.766 (0.766, 0.767) for 0.170 in the records, not usable (82.5% of the inputs); 0.795 for 0.110 (the records without repeated outages, lower bound), 0.774 for 0.152 (the second utility); there 37.5 of 186 single outages trip a further branch at the forecast (at 1.0: 0.5); by the share of the cascades with further outages, 0.779 (0.778, 0.779) for 0.13 in the records without repeated outages, not usable
+  verified actions, local rule: 0.766 (0.766, 0.767) for 0.170 in the records, not usable (82.5% of the inputs); 0.795 for 0.110 (the records without repeated outages, lower bound), 0.774 for 0.152 (the second utility); there 37.5 of 186 single outages trip a further branch at the forecast (at 1.0: 0.5); by the share of the cascades with further outages, 0.779 (0.778, 0.779) for 0.13 in the records without repeated outages, not usable
+  AC N-1 secure dispatch, uniform rule, interpolated between the factors 1.0, 0.9, and 0.8 with the logarithm of generation 1 (added after the results were read): 0.84 with all branches, 0.81 with lines alone, 0.87 with frequencies by length
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+OUTCOME by the rules set in advance: lower, comparable, or higher than the records, with a factor of two as the limit. Then the generations (1 to 5) with more branches lost for each branch out at the start than in the records
+    schedule                factor  generation 1      further outages   generation 2      gen. 1 goes on    average           more than 10      above the records  | cascades without weather: average, more than 5, more than 10
+    least-cost dispatch     1.0     lower             lower             comparable        comparable        comparable        comparable        3, 4               | comparable, comparable, higher -> not like the records (4 of 6 comparable)
+    least-cost dispatch     0.9     comparable        comparable        higher            comparable        comparable        higher            2, 3, 4, 5         | higher, higher, higher -> not like the records (4 of 6 comparable)
+    least-cost dispatch     0.8     not usable, 12.7% of the inputs have a branch above its threshold before the outage
+    least-cost dispatch     0.7     not usable, 38.9% of the inputs have a branch above its threshold before the outage
+    least-cost dispatch     0.6     not usable, 100.0% of the inputs have a branch above its threshold before the outage
+    AC N-1 secure dispatch  1.0     lower             lower             higher            comparable        lower             lower             none               | comparable, comparable, comparable -> not like the records (1 of 6 comparable)
+    AC N-1 secure dispatch  0.9     comparable        comparable        higher            comparable        comparable        comparable        2, 3, 4            | not decided, higher, higher -> not like the records (5 of 6 comparable)
+    AC N-1 secure dispatch  0.8     comparable        comparable        higher            comparable        comparable        higher            1, 2, 3, 4, 5      | higher, higher, higher -> not like the records (4 of 6 comparable)
+    AC N-1 secure dispatch  0.7     not usable, 18.2% of the inputs have a branch above its threshold before the outage
+    AC N-1 secure dispatch  0.6     not usable, 100.0% of the inputs have a branch above its threshold before the outage
+    verified actions        1.0     lower             lower             comparable        comparable        lower             lower             none               | lower, lower, lower -> not like the records (2 of 6 comparable)
+    verified actions        0.9     lower             lower             comparable        comparable        lower             lower             none               | lower, not decided, lower -> not like the records (2 of 6 comparable)
+    verified actions        0.8     comparable        comparable        comparable        comparable        comparable        comparable        none               | comparable, comparable, higher -> like the records (6 of 6 comparable)
+    verified actions        0.7     not usable, 78.7% of the inputs have a branch above its threshold before the outage
+    verified actions        0.6     not usable, 100.0% of the inputs have a branch above its threshold before the outage
+MAIN COMPARISON: AC N-1 secure dispatch, thresholds of the model, outages as often with one, two, and three branches as in the records of BPA
+    generation 1, 0.1703 in the records: lower
+        all branches            0.0324 (0.0319, 0.0330) uniform rule, 0.0325 (0.0319, 0.0331) local rule: lower
+        lines alone             0.0277 (0.0271, 0.0282) uniform rule, 0.0277 (0.0272, 0.0283) local rule: lower
+        frequencies by length   0.0405 (0.0395, 0.0416) uniform rule, 0.0406 (0.0395, 0.0417) local rule: lower
+    further outages, 0.1300 in the records: lower
+        all branches            0.0289 (0.0284, 0.0294) uniform rule, 0.0290 (0.0285, 0.0295) local rule: lower
+        lines alone             0.0253 (0.0248, 0.0258) uniform rule, 0.0254 (0.0249, 0.0258) local rule: lower
+        frequencies by length   0.0350 (0.0341, 0.0359) uniform rule, 0.0350 (0.0341, 0.0359) local rule: lower
+    generation 2, 0.3690 in the records: higher, BUT NOT IN EVERY VARIANT
+        all branches            0.8904 (0.8716, 0.9096) uniform rule, 0.8905 (0.8718, 0.9096) local rule: higher
+        lines alone             0.6890 (0.6695, 0.7091) uniform rule, 0.6922 (0.6727, 0.7122) local rule: comparable
+        frequencies by length   1.2880 (1.2609, 1.3156) uniform rule, 1.2896 (1.2626, 1.3171) local rule: higher
+    gen. 1 goes on, 0.3100 in the records: comparable, BUT NOT IN EVERY VARIANT
+        all branches            0.5289 (0.5202, 0.5377) uniform rule, 0.5379 (0.5293, 0.5467) local rule: comparable
+        lines alone             0.4331 (0.4237, 0.4427) uniform rule, 0.4442 (0.4347, 0.4539) local rule: comparable
+        frequencies by length   0.7523 (0.7438, 0.7609) uniform rule, 0.7602 (0.7520, 0.7686) local rule: higher
+    average, 0.2770 in the records: lower
+        all branches            0.0805 (0.0789, 0.0821) uniform rule, 0.0802 (0.0786, 0.0819) local rule: lower
+        lines alone             0.0595 (0.0581, 0.0609) uniform rule, 0.0594 (0.0580, 0.0608) local rule: lower
+        frequencies by length   0.1270 (0.1230, 0.1312) uniform rule, 0.1267 (0.1227, 0.1309) local rule: lower
+    more than 10, 0.0070 in the records: lower, BUT NOT IN EVERY VARIANT
+        all branches            0.0016 (0.0015, 0.0017) uniform rule, 0.0016 (0.0015, 0.0017) local rule: lower
+        lines alone             0.0009 (0.0008, 0.0010) uniform rule, 0.0008 (0.0008, 0.0009) local rule: lower
+        frequencies by length   0.0041 (0.0037, 0.0046) uniform rule, 0.0041 (0.0037, 0.0045) local rule: comparable
+    Words that hold in every variant: generation 1 lower, further outages lower, average lower. The others are stated only together with the variants
+    Ranges over the two collapse rules, the main comparison, and its two variants (rule 5): generation 1 0.03 to 0.04, generation 2 0.7 to 1.3, average 0.06 to 0.13; in the records 0.17, 0.37, and 0.28
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+AC runs for 961200 inputs: 961200 before the outage, 962517 first solutions after it, 2236032 cascades followed with the uniform rule and 37462 with the local rule; 26784 single outages at the forecast
+processor time 1.322 h: before the outage 0.149, first solutions 0.218, single outages at the forecast 0.005, cascades by factor 1.0: 0.151, 0.9: 0.177, 0.8: 0.266, 0.7: 0.226, 0.6: 0.131
+elapsed 12 s

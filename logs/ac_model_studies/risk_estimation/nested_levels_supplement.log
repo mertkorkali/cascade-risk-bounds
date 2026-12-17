@@ -1,0 +1,50 @@
+1. Estimates against the direct failures with a score above the limit
+   day 3 least-cost dispatch                                  estimate 1.484e-03; direct, score above the limit 1.517e-03, ratio 0.978 (standard error 0.018), z -1.26; all direct failures 1.520e-03, ratio 0.976
+   day 3 N-1 secure dispatch                                  estimate 2.867e-04; direct, score above the limit 2.728e-04, ratio 1.051 (standard error 0.021), z +2.46; all direct failures 2.876e-04, ratio 0.997
+   day 3 limits for pairs that share a bus                    estimate 1.841e-04; direct, score above the limit 1.827e-04, ratio 1.008 (standard error 0.022), z +0.36; all direct failures 1.921e-04, ratio 0.959
+   day 3 verified actions                                     estimate 2.444e-05; direct, score above the limit 2.567e-05, ratio 0.952 (standard error 0.058), z -0.83; all direct failures 2.717e-05, ratio 0.900
+   day 3 limits for all pairs at the forecast                 estimate 1.984e-05; direct, score above the limit 1.967e-05, ratio 1.009 (standard error 0.066), z +0.13; all direct failures 2.417e-05, ratio 0.821
+   day 3 limits for all pairs at three net-load levels        estimate 9.019e-06; direct, score above the limit 7.750e-06, ratio 1.164 (standard error 0.106), z +1.55; all direct failures 9.917e-06, ratio 0.909
+   day 4 least-cost dispatch                                  estimate 1.889e-03; direct, score above the limit 1.873e-03, ratio 1.009 (standard error 0.016), z +0.54; all direct failures 1.875e-03, ratio 1.007
+   day 4 N-1 secure dispatch                                  estimate 3.823e-04; direct, score above the limit 3.936e-04, ratio 0.971 (standard error 0.018), z -1.62; all direct failures 3.948e-04, ratio 0.968
+   day 4 limits for pairs that share a bus                    estimate 2.624e-04; direct, score above the limit 2.696e-04, ratio 0.973 (standard error 0.018), z -1.47; all direct failures 2.703e-04, ratio 0.970
+   day 4 verified actions                                     estimate 2.908e-05; direct, score above the limit 3.333e-05, ratio 0.872 (standard error 0.050), z -2.55; all direct failures 3.342e-05, ratio 0.870
+   day 4 limits for all pairs at the forecast                 estimate 4.153e-05; direct, score above the limit 4.225e-05, ratio 0.983 (standard error 0.045), z -0.38; all direct failures 4.292e-05, ratio 0.968
+   day 4 limits for all pairs at three net-load levels        estimate 3.204e-05; direct, score above the limit 3.192e-05, ratio 1.004 (standard error 0.053), z +0.07; all direct failures 3.250e-05, ratio 0.986
+   chi-square 22.5 with 12 degrees of freedom, p = 0.0318; OUTCOME (1% level): the estimator agrees above the score limit
+3. Failures with a score of at most the limit, by schedule and hour, direct runs of nested_levels.py
+   least-cost dispatch                                  10 of 8147, 0.1% [0.1, 0.2] (of the risk 0.1%); hours with at least 10 failures 47, of them above 10% 0, whole interval above 0
+   N-1 secure dispatch                                  153 of 6551, 2.3% [2.0, 2.7] (of the risk 2.3%); hours with at least 10 failures 48, of them above 10% 4, whole interval above 3; largest 13 h of day 3 41/109, 12 h of day 3 47/138, 11 h of day 3 40/123, 4 h of day 3 2/13
+   limits for pairs that share a bus                    122 of 5549, 2.2% [1.8, 2.6] (of the risk 2.2%); hours with at least 10 failures 48, of them above 10% 5, whole interval above 3; largest 3 h of day 3 38/76, 4 h of day 3 19/65, 12 h of day 3 25/95, 13 h of day 3 13/83, 11 h of day 3 11/84
+   verified actions                                     19 of 727, 2.6% [1.6, 4.1] (of the risk 2.6%); hours with at least 10 failures 36, of them above 10% 1, whole interval above 1; largest 12 h of day 3 11/52
+   limits for all pairs at the forecast                 62 of 805, 7.7% [6.0, 9.8] (of the risk 7.7%); hours with at least 10 failures 23, of them above 10% 5, whole interval above 3; largest 12 h of day 3 21/40, 13 h of day 3 13/25, 11 h of day 3 11/22, 10 h of day 4 2/10, 18 h of day 3 2/12
+   limits for all pairs at three net-load levels        33 of 509, 6.5% [4.5, 9.0] (of the risk 6.5%); hours with at least 10 failures 8, of them above 10% 6, whole interval above 2; largest 12 h of day 3 6/12, 9 h of day 3 8/17, 13 h of day 3 3/10, 14 h of day 4 3/11, 10 h of day 3 3/20, 13 h of day 4 2/14
+   all schedules                                        399 of 22288, 1.8% [1.6, 2.0] (of the risk 0.8%); hours with at least 10 failures 210, of them above 10% 21, whole interval above 12; largest 12 h of day 3 F 21/40, 13 h of day 3 F 13/25, 3 h of day 3 B 38/76, 11 h of day 3 F 11/22, 12 h of day 3 S 6/12, 9 h of day 3 S 8/17
+4. Effort
+   accurate runs with the screening       0.104 [0.071, 0.140] slope of the logarithms (direct sampling 1)
+   accurate runs without the screening    0.321 [0.250, 0.392] slope of the logarithms (direct sampling 1)
+   number of levels                       0.788 [0.735, 0.839] more levels for a risk ten times smaller
+   risks 0.001 to 1: 30 risks, accurate runs for 10%: 512 on average (median 296) and 4500 of the screening, 0.4 levels
+   risks 0.0001 to 0.001: 91 risks, accurate runs for 10%: 1301 on average (median 856) and 4500 of the screening, 1.0 levels
+   risks 1e-05 to 0.0001: 117 risks, accurate runs for 10%: 9394 on average (median 1127) and 4500 of the screening, 1.7 levels
+   risks 0 to 1e-05: 50 risks, accurate runs for 10%: 7962 on average (median 1810) and 4500 of the screening, 2.5 levels
+5. Added after the results were known
+   accurate runs for 10%, slope of the logarithms, blocks of three hours resampled together: 0.104 [0.065, 0.155]
+   the same, slope of the mean number instead of the mean logarithm, hours resampled: 0.223 [0.131, 0.321]
+   screening: median 82% of the accurate runs for 10%, 44% of all; one estimate already has a coefficient of variation below 10% at 172 of 288 risks
+   risks 0.001 to 1: 30 risks, accurate runs for 10% 5,012 against 4.86e+04 direct ones, ratio 10 [8, 11]; processor time 199 s against 109 s, ratio 0.5 [0.4, 0.6]; direct failures missed 8 of 8658, 0.1% [0.0, 0.2]
+   risks 0.0001 to 0.001: 91 risks, accurate runs for 10% 5,801 against 4.29e+05 direct ones, ratio 74 [66, 83]; processor time 134 s against 570 s, ratio 4.3 [3.7, 4.9]; direct failures missed 214 of 11260, 1.9% [1.7, 2.2]
+   risks 1e-05 to 0.0001: 117 risks, accurate runs for 10% 13,894 against 4.16e+06 direct ones, ratio 299 [175, 537]; processor time 332 s against 4606 s, ratio 13.9 [9.1, 21.7]; direct failures missed 168 of 2232, 7.5% [6.5, 8.7]
+   risks 0 to 1e-05: 50 risks, accurate runs for 10% 12,462 against 2.44e+07 direct ones, ratio 1960 [1420, 2928]; processor time 369 s against 28719 s, ratio 77.9 [55.3, 114.9]; direct failures missed 9 of 138, 6.5% [3.0, 12.0]
+   risks 0 to 1: 288 risks, accurate runs for 10% 10,163 against 6.07e+06 direct ones, ratio 597 [397, 877]; processor time 262 s against 7049 s, ratio 26.9 [19.1, 37.3]; direct failures missed 399 of 22288, 1.8% [1.6, 2.0]
+   direct failures missed by day: day 3 358 of 9448, 3.8%, day 4 41 of 12840, 0.3%
+   ratio of the accurate runs with whole hours resampled: risks 0 to 1 597 [383, 915]; risks 0.001 to 1 10 [8, 11]; risks 0.0001 to 0.001 74 [65, 84]; risks 1e-05 to 0.0001 299 [172, 592]; risks 0 to 1e-05 1960 [1415, 3044]
+   the same ratio if the direct runs follow from the estimate and the missed share of the hour: risks 0 to 1 544; risks 0.001 to 1 10; risks 0.0001 to 0.001 72; risks 1e-05 to 0.0001 281; risks 0 to 1e-05 1758
+   the same share with whole hours resampled (the exact intervals treat the failures as independent): all 1.8 [0.7, 3.4]%; least-cost dispatch 0.1 [0.0, 0.2]%; N-1 secure dispatch 2.3 [0.4, 5.1]%; limits for pairs that share a bus 2.2 [0.7, 4.4]%; verified actions 2.6 [0.6, 5.6]%; limits for all pairs at the forecast 7.7 [2.2, 18.2]%; limits for all pairs at three net-load levels 6.5 [1.9, 19.8]%; risks 0.001 to 1 0.1 [0.0, 0.2]%; risks 0.0001 to 0.001 1.9 [0.4, 4.1]%; risks 1e-05 to 0.0001 7.5 [3.2, 12.4]%; risks 0 to 1e-05 6.5 [2.1, 11.5]%
+   accurate runs behind the scores: 1,514,688 in fits and features and 71,440 that only chose inputs, together 1,586,128; counted once for all 288 risks, direct sampling needs 387 times the accurate runs, and 202 times with all 4,174,080 runs at the forecast, most of which only served to choose a setting
+   processor time of one accurate run: 49.0 ms in the estimates, 5.7 ms in the screening, and 0.9 to 2.2 ms in the direct runs of the earlier studies (means of a day and a schedule)
+   verified actions: limit shown at 47 hours, with direct runs at 47 (the same); on average 12,207 accurate runs and 458 s against 272,255 direct runs and 271 s; direct runs up to the decisions at all 48 hours 7,919,000 and 7,598,000, 323,271 an hour
+   limit shown at 145 hours; the estimated relative variance lies above the declared 0.05 at 14 of them and the missed share above the declared 10% (95% interval) at 6: 11 h of day 3 F 11/22 (direct risk 4.4e-05), 12 h of day 3 F 21/40 (direct risk 8.0e-05), 13 h of day 3 F 13/25 (direct risk 5.0e-05), 9 h of day 3 S 8/17 (direct risk 3.4e-05), 11 h of day 3 S 4/8 (direct risk 1.6e-05), 12 h of day 3 S 6/12 (direct risk 2.4e-05)
+   missed share at the 58 risks whose direct value lies between half and twice the limit: 164 of 2785, 5.9% [5.0, 6.8], above 10% (95% interval) at 6 of them
+   the outage of 172 of the 186 branches alone led to no failure in the AC runs of the training and its screenings; 235 of the 399 missed failures contain such a branch whose outage alone fails at the same hour and schedule, against 179 of the 21889 others
+   most frequent of these branches in the missed failures: 9-10 in 85 (640 training runs with this outage alone), 30-38 in 62 (1,024 training runs with this outage alone), 8-9 in 64 (644 training runs with this outage alone), at least one of the three in 211; direct failures without an initiating outage: 4 of 22288

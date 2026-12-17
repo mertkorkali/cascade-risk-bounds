@@ -1,0 +1,145 @@
+====================================================================================================
+One day with the AC model, day 3; stage all; limit Pr(ENS > 500 MWh) <= 0.0001 at every hour; ENS is the larger loss of the two collapse rules
+schedules stored, 2 s
+distinct settings by hour [35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35]; base cases: largest loading 0.88, largest shed load 0.0 MW, lowest voltage 0.943 p.u., losses covered to 0.01 MW
+settings of actions_day.py whose limits leave losses uncovered (hour, setting, MW): 10 (0.1, 0.4) 127, 11 (0.1, 0.4) 118, 13 (0.1, 0.4) 118, 14 (0.1, 0.4) 125, 15 (0.1, 0.4) 138
+  hour 3: 9 settings searched, 2 verified, 1633 s
+  hour 5: 11 settings searched, 2 verified, 1739 s
+  hour 21: 23 settings searched, 1 verified, 1761 s
+  hour 2: 11 settings searched, 2 verified, 1879 s
+  hour 14: 26 settings searched, 1 verified, 2065 s
+  hour 16: 26 settings searched, 1 verified, 2082 s
+  hour 20: 22 settings searched, 1 verified, 2149 s
+  hour 18: 23 settings searched, 1 verified, 2159 s
+  hour 15: 29 settings searched, 1 verified, 2314 s
+  hour 4: 13 settings searched, 3 verified, 2468 s
+  hour 13: 26 settings searched, 2 verified, 2665 s
+  hour 1: 20 settings searched, 2 verified, 2702 s
+  hour 22: 25 settings searched, 2 verified, 2790 s
+  hour 19: 24 settings searched, 2 verified, 2816 s
+  hour 6: 24 settings searched, 1 verified, 2826 s
+  hour 12: 26 settings searched, 2 verified, 2840 s
+  hour 11: 27 settings searched, 2 verified, 2847 s
+  hour 10: 29 settings searched, 2 verified, 2937 s
+  hour 8: 29 settings searched, 2 verified, 2952 s
+  hour 7: 23 settings searched, 2 verified, 2969 s
+  hour 23: 23 settings searched, 2 verified, 2979 s
+  hour 9: 29 settings searched, 2 verified, 2979 s
+  hour 17: 28 settings searched, 3 verified, 3042 s
+  hour 0: 25 settings searched, 3 verified, 3050 s
+chain stored, 3050 s
+truth stored, 2110 s
+base stored, 1680 s
+screens stored, 54 s
+transfer stored, 341 s
+sens stored, 1454 s
+====================================================================================================
+Schedule without action (r = 0.10, post-outage limits at the trip thresholds) and accepted setting (r, m); risk with the larger loss [95% interval] (uniform rule, local rule)
+   0 h  3.31e-04 [3.0e-04, 3.7e-04] (3.3e-04, 0.0e+00); 25 searched; (0.1, 0.9) no decision 1000000 runs 102 failures; (0.15, 0.85) no decision 1000000 runs 81 failures; (0.3, 0.8) accepted 227000 runs 5 failures; risk 4.60e-05 [3.7e-05, 5.6e-05] (4.6e-05, 0.0e+00); energy cost +1.01%; units 12 to 18; excess over post-outage limits 0.0, 0.0 MW
+   1 h  2.04e-04 [1.8e-04, 2.3e-04] (2.0e-04, 0.0e+00); 20 searched; (0.15, 0.9) no decision 1000000 runs 83 failures; (0.25, 0.85) accepted 468000 runs 20 failures; risk 3.90e-05 [3.1e-05, 4.9e-05] (3.9e-05, 0.0e+00); energy cost +0.61%; units 11 to 13; excess over post-outage limits 0.0, 0.0 MW
+   2 h  1.77e-04 [1.5e-04, 2.1e-04] (1.8e-04, 1.4e-05); 11 searched; (0.15, 0.9) no decision 1000000 runs 63 failures; (0.2, 0.9) accepted 630000 runs 31 failures; risk 4.95e-05 [4.0e-05, 6.0e-05] (4.9e-05, 0.0e+00); energy cost +0.34%; units 10 to 12; excess over post-outage limits 0.0, 0.0 MW
+   3 h  9.70e-05 [7.9e-05, 1.2e-04] (9.7e-05, 0.0e+00); 9 searched; (0.15, 0.95) no decision 1000000 runs 83 failures; (0.15, 0.9) accepted 489000 runs 21 failures; risk 6.10e-05 [5.1e-05, 7.3e-05] (6.1e-05, 0.0e+00); energy cost +0.21%; units 10 to 11; excess over post-outage limits 0.0, 0.0 MW
+   4 h  1.02e-04 [8.3e-05, 1.2e-04] (1.0e-04, 1.1e-05); 13 searched; (0.1, 1.0) no decision 1000000 runs 90 failures; (0.2, 0.9) no decision 1000000 runs 62 failures; (0.1, 0.85) accepted 265000 runs 7 failures; risk 3.65e-05 [2.9e-05, 4.6e-05] (3.6e-05, 1.5e-06); energy cost +0.32%; units 10 to 12; excess over post-outage limits 0.0, 0.0 MW
+   5 h  1.66e-04 [1.4e-04, 1.9e-04] (1.7e-04, 1.7e-05); 11 searched; (0.15, 0.95) no decision 1000000 runs 79 failures; (0.2, 0.9) accepted 407000 runs 16 failures; risk 5.15e-05 [4.2e-05, 6.2e-05] (5.1e-05, 0.0e+00); energy cost +0.34%; units 10 to 12; excess over post-outage limits 0.0, 0.0 MW
+   6 h  3.26e-04 [2.9e-04, 3.6e-04] (3.3e-04, 0.0e+00); 24 searched; (0.25, 0.8) accepted 781000 runs 43 failures; risk 5.90e-05 [4.9e-05, 7.1e-05] (5.9e-05, 0.0e+00); energy cost +0.88%; units 12 to 17; excess over post-outage limits 0.0, 0.0 MW
+   7 h  1.52e-03 [1.4e-03, 1.6e-03] (1.5e-03, 1.1e-05); 23 searched; (0.25, 0.85) no decision 1000000 runs 67 failures; (0.3, 0.85) accepted 468000 runs 20 failures; risk 6.10e-05 [5.1e-05, 7.3e-05] (6.1e-05, 7.0e-06); energy cost +1.04%; units 15 to 20; excess over post-outage limits 0.0, 0.0 MW
+   8 h  8.02e-04 [7.5e-04, 8.6e-04] (8.0e-04, 1.9e-04); 29 searched; (0.15, 0.8) no decision 1000000 runs 110 failures; (0.25, 0.75) accepted 256000 runs 7 failures; risk 2.60e-05 [1.9e-05, 3.4e-05] (2.6e-05, 0.0e+00); energy cost +1.82%; units 16 to 28; excess over post-outage limits 0.0, 17.4 MW
+   9 h  1.55e-03 [1.5e-03, 1.6e-03] (1.5e-03, 3.8e-04); 29 searched; (0.2, 0.75) no decision 1000000 runs 73 failures; (0.25, 0.75) accepted 615000 runs 30 failures; risk 3.15e-05 [2.4e-05, 4.0e-05] (3.1e-05, 0.0e+00); energy cost +2.00%; units 17 to 28; excess over post-outage limits 0.0, 26.2 MW
+  10 h  9.65e-04 [9.1e-04, 1.0e-03] (9.6e-04, 6.5e-05); 29 searched; (0.15, 0.75) no decision 1000000 runs 61 failures; (0.25, 0.75) accepted 543000 runs 25 failures; risk 5.40e-05 [4.4e-05, 6.5e-05] (5.4e-05, 0.0e+00); energy cost +2.15%; units 18 to 27; excess over post-outage limits 4.4, 30.4 MW
+  11 h  1.36e-03 [1.3e-03, 1.4e-03] (1.4e-03, 6.7e-05); 27 searched; (0.2, 0.8) no decision 1000000 runs 95 failures; (0.15, 0.75) accepted 662000 runs 33 failures; risk 4.85e-05 [3.9e-05, 5.9e-05] (4.8e-05, 1.0e-06); energy cost +1.91%; units 18 to 25; excess over post-outage limits 5.4, 31.5 MW
+  12 h  1.28e-03 [1.2e-03, 1.4e-03] (1.3e-03, 3.6e-05); 26 searched; (0.3, 0.8) no decision 1000000 runs 70 failures; (0.1, 0.75) accepted 466000 runs 20 failures; risk 4.00e-05 [3.2e-05, 5.0e-05] (4.0e-05, 5.0e-07); energy cost +1.74%; units 16 to 23; excess over post-outage limits 4.2, 30.4 MW
+  13 h  1.35e-03 [1.3e-03, 1.4e-03] (1.3e-03, 4.7e-05); 26 searched; (0.2, 0.8) no decision 1000000 runs 96 failures; (0.1, 0.75) accepted 391000 runs 15 failures; risk 3.85e-05 [3.0e-05, 4.8e-05] (3.9e-05, 5.0e-07); energy cost +1.84%; units 18 to 25; excess over post-outage limits 5.4, 31.5 MW
+  14 h  9.03e-04 [8.5e-04, 9.6e-04] (9.0e-04, 7.5e-05); 26 searched; (0.1, 0.75) accepted 298000 runs 10 failures; risk 7.50e-05 [6.3e-05, 8.8e-05] (7.5e-05, 6.5e-06); energy cost +1.96%; units 18 to 25; excess over post-outage limits 5.5, 31.6 MW
+  15 h  1.34e-03 [1.3e-03, 1.4e-03] (1.3e-03, 2.3e-04); 29 searched; (0.25, 0.75) accepted 331000 runs 12 failures; risk 2.75e-05 [2.1e-05, 3.6e-05] (2.8e-05, 0.0e+00); energy cost +2.24%; units 18 to 31; excess over post-outage limits 2.3, 28.4 MW
+  16 h  4.30e-03 [4.2e-03, 4.4e-03] (4.3e-03, 1.3e-03); 26 searched; (0.1, 0.75) accepted 456000 runs 20 failures; risk 5.35e-05 [4.4e-05, 6.5e-05] (5.3e-05, 0.0e+00); energy cost +2.11%; units 21 to 31; excess over post-outage limits 1.5, 27.5 MW
+  17 h  3.92e-03 [3.8e-03, 4.0e-03] (3.9e-03, 9.3e-04); 28 searched; (0.25, 0.8) no decision 1000000 runs 67 failures; (0.15, 0.75) no decision 1000000 runs 66 failures; (0.2, 0.75) accepted 658000 runs 32 failures; risk 4.45e-05 [3.6e-05, 5.5e-05] (4.4e-05, 0.0e+00); energy cost +2.55%; units 22 to 32; excess over post-outage limits 1.6, 27.4 MW
+  18 h  3.14e-03 [3.0e-03, 3.2e-03] (3.1e-03, 2.3e-04); 23 searched; (0.2, 0.8) accepted 630000 runs 32 failures; risk 5.10e-05 [4.2e-05, 6.2e-05] (5.1e-05, 5.0e-07); energy cost +1.95%; units 23 to 31; excess over post-outage limits 0.0, 18.9 MW
+  19 h  3.04e-03 [2.9e-03, 3.1e-03] (3.0e-03, 2.8e-04); 24 searched; (0.1, 0.8) no decision 1000000 runs 81 failures; (0.25, 0.8) accepted 644000 runs 32 failures; risk 5.80e-05 [4.8e-05, 7.0e-05] (5.8e-05, 0.0e+00); energy cost +2.12%; units 23 to 32; excess over post-outage limits 0.0, 17.7 MW
+  20 h  3.05e-03 [2.9e-03, 3.2e-03] (3.0e-03, 2.6e-04); 22 searched; (0.3, 0.85) accepted 691000 runs 36 failures; risk 5.00e-05 [4.1e-05, 6.1e-05] (5.0e-05, 5.0e-07); energy cost +1.83%; units 23 to 31; excess over post-outage limits 0.0, 12.5 MW
+  21 h  3.20e-03 [3.1e-03, 3.3e-03] (3.2e-03, 1.7e-04); 23 searched; (0.2, 0.8) accepted 94000 runs 0 failures; risk 5.20e-05 [4.2e-05, 6.3e-05] (5.2e-05, 1.5e-06); energy cost +1.97%; units 23 to 31; excess over post-outage limits 0.0, 18.9 MW
+  22 h  2.18e-03 [2.1e-03, 2.3e-03] (2.2e-03, 2.1e-04); 25 searched; (0.15, 0.8) no decision 1000000 runs 98 failures; (0.3, 0.8) accepted 585000 runs 28 failures; risk 5.65e-05 [4.7e-05, 6.8e-05] (5.6e-05, 0.0e+00); energy cost +2.05%; units 20 to 31; excess over post-outage limits 0.0, 12.1 MW
+  23 h  5.13e-04 [4.7e-04, 5.6e-04] (5.1e-04, 5.0e-06); 23 searched; (0.3, 0.9) no decision 1000000 runs 100 failures; (0.3, 0.85) accepted 571000 runs 26 failures; risk 5.65e-05 [4.7e-05, 6.8e-05] (5.6e-05, 5.0e-07); energy cost +1.11%; units 14 to 20; excess over post-outage limits 0.0, 0.0 MW
+hours without action, larger loss: estimate above the limit at 23, whole 95% interval above it at 22, whole interval below it at 0
+hours without action, uniform rule alone: estimate above the limit at 23, whole 95% interval above it at 22, whole interval below it at 0
+hours without action, local rule alone: estimate above the limit at 10, whole 95% interval above it at 10, whole interval below it at 14
+verified at 24 of 24 hours, 24 of them with an action (1 although the estimated risk without one is at most the limit); hours above the limit without action, larger loss 23; largest risk of an accepted setting 7.50e-05 at 14 h; upper end of its 95% interval below the limit at 24, at most 8.80e-05
+  ENS > 500 MWh, without action: hours above 0.0001 with the uniform rule 23, with the local rule 10, with both 10 of 24; largest risk 4.29e-03, 1.28e-03; runs above it 35817, in which no rule acted 1674
+  ENS > 500 MWh, accepted setting: hours above 0.0001 with the uniform rule 0, with the local rule 0, with both 0 of 24; largest risk 7.50e-05, 7.00e-06; runs above it 2333, in which no rule acted 25
+  ENS > 1000 MWh, without action: hours above 0.0001 with the uniform rule 17, with the local rule 1, with both 1 of 24; largest risk 2.36e-03, 2.52e-04; runs above it 19384, in which no rule acted 0
+  ENS > 1000 MWh, accepted setting: hours above 0.0001 with the uniform rule 0, with the local rule 0, with both 0 of 24; largest risk 3.25e-05, 0.00e+00; runs above it 838, in which no rule acted 0
+energy cost over the day: post-outage limits +1.121% over the schedule without them; actions +1.611% over the schedule with them (24 hours), largest at one hour 2.55%
+unit-hours in operation without and with the actions 398, 566; a no-load cost of 250 $ for each added unit-hour would double the added cost
+schedules without action that exceed a post-outage limit by more than 0.01 MW: 9 of 24, by at most 5.5 MW
+schedules accepted that exceed a post-outage limit by more than 0.01 MW: 15 of 24, by at most 31.6 MW
+runs: search 3.882e+07 (551 settings), verification 3.212e+07 (44 verifications, 24 accepted); 26.09 core-hours; mean time of a run 1.32 ms
+  mean over the hours of Pr(ENS > 100 MWh): 1.18e-02 without action, 6.19e-03 with the accepted settings
+  mean over the hours of Pr(ENS > 250 MWh): 2.59e-03 without action, 1.21e-04 with the accepted settings
+  mean over the hours of Pr(ENS > 500 MWh): 1.49e-03 without action, 4.86e-05 with the accepted settings
+  mean over the hours of Pr(ENS > 1000 MWh): 8.08e-04 without action, 1.75e-05 with the accepted settings
+  mean over the hours of Pr(ENS > 1500 MWh): 1.24e-04 without action, 3.46e-06 with the accepted settings
+  mean over the hours of Pr(ENS > 2000 MWh): 6.77e-05 without action, 1.29e-06 with the accepted settings
+single outages at forecast load, without action: with further trips 5 to 11 of 186 by hour; above 500 MWh 0 to 1; largest loss 1354 MWh
+single outages at forecast load, accepted setting: with further trips 1 to 2 of 186 by hour; above 500 MWh 0 to 0; largest loss 184 MWh
+----------------------------------------------------------------------------------------------------
+trip thresholds 10% lower: risk of the accepted setting at most the limit at 8 of 24 hours; largest 3.70e-04 at 7 h; by hour 2.3e-05 1.5e-04 2.6e-04 1.9e-04 1.7e-04 3.3e-04 7.5e-05 3.7e-04 9.2e-05 1.3e-04 1.2e-04 1.3e-04 1.8e-04 1.2e-04 2.2e-04 9.2e-05 1.4e-04 8.5e-05 7.7e-05 7.5e-05 2.2e-04 6.3e-05 1.2e-04 1.4e-04
+  schedule without action with the same lower thresholds: above the limit at 24 of 24 hours; by hour 1.4e-03 7.2e-04 5.9e-04 2.8e-04 2.8e-04 5.7e-04 1.7e-03 2.4e-03 8.4e-03 8.4e-03 7.7e-03 4.0e-03 3.8e-03 4.0e-03 7.5e-03 1.1e-02 1.2e-02 1.7e-02 1.5e-02 1.5e-02 1.5e-02 1.3e-02 9.8e-03 5.6e-03
+settings of actions_day.py in the AC model (no post-outage limits, estimates): hour, risk without and with the action, ratio [95% interval]
+   0 h  7.80e-03 [7.3e-03, 8.4e-03] (7.8e-03, 7.3e-03)  no action
+   1 h  4.57e-03 [4.2e-03, 5.0e-03] (4.6e-03, 1.0e-03)  no action
+   2 h  4.17e-03 [3.8e-03, 4.6e-03] (4.2e-03, 4.2e-04)  4.10e-03 [3.7e-03, 4.5e-03] (4.1e-03, 4.2e-04)  0.98 [0.86, 1.13]
+   3 h  1.34e-02 [1.3e-02, 1.4e-02] (1.3e-02, 1.2e-02)  4.31e-03 [3.9e-03, 4.7e-03] (4.3e-03, 1.9e-04)  0.32 [0.29, 0.36]
+   4 h  1.35e-02 [1.3e-02, 1.4e-02] (1.3e-02, 1.2e-02)  4.06e-03 [3.7e-03, 4.5e-03] (4.1e-03, 1.7e-04)  0.30 [0.27, 0.34]
+   5 h  4.03e-03 [3.6e-03, 4.4e-03] (4.0e-03, 4.3e-04)  4.00e-03 [3.6e-03, 4.4e-03] (4.0e-03, 2.2e-04)  0.99 [0.86, 1.14]
+   6 h  7.02e-03 [6.5e-03, 7.6e-03] (7.0e-03, 6.5e-03)  no action
+   7 h  1.12e-02 [1.1e-02, 1.2e-02] (1.1e-02, 9.7e-03)  no action
+   8 h  9.79e-03 [9.2e-03, 1.0e-02] (9.8e-03, 6.7e-03)  6.50e-03 [6.0e-03, 7.0e-03] (6.5e-03, 4.2e-03)  0.66 [0.60, 0.73]
+   9 h  2.01e-02 [1.9e-02, 2.1e-02] (2.0e-02, 1.3e-02)  5.67e-03 [5.2e-03, 6.2e-03] (5.7e-03, 6.4e-04)  0.28 [0.26, 0.31]
+  10 h  1.95e-02 [1.9e-02, 2.0e-02] (1.9e-02, 1.4e-02)  5.90e-03 [5.4e-03, 6.4e-03] (5.9e-03, 7.5e-04)  0.30 [0.28, 0.33]
+  11 h  2.44e-02 [2.3e-02, 2.5e-02] (2.4e-02, 1.9e-02)  5.93e-03 [5.5e-03, 6.4e-03] (5.9e-03, 3.6e-04)  0.24 [0.22, 0.27]
+  12 h  2.16e-02 [2.1e-02, 2.3e-02] (2.2e-02, 1.7e-02)  1.32e-02 [1.2e-02, 1.4e-02] (1.3e-02, 7.5e-03)  0.61 [0.57, 0.65]
+  13 h  2.52e-02 [2.4e-02, 2.6e-02] (2.5e-02, 2.0e-02)  5.87e-03 [5.4e-03, 6.4e-03] (5.9e-03, 5.1e-04)  0.23 [0.21, 0.25]
+  14 h  2.02e-02 [1.9e-02, 2.1e-02] (2.0e-02, 1.4e-02)  5.94e-03 [5.5e-03, 6.4e-03] (5.9e-03, 5.2e-04)  0.29 [0.27, 0.32]
+  15 h  1.80e-02 [1.7e-02, 1.9e-02] (1.8e-02, 1.2e-02)  6.02e-03 [5.5e-03, 6.5e-03] (6.0e-03, 7.9e-04)  0.34 [0.31, 0.37]
+  16 h  1.32e-02 [1.3e-02, 1.4e-02] (1.3e-02, 4.9e-03)  9.67e-03 [9.1e-03, 1.0e-02] (9.7e-03, 1.2e-03)  0.73 [0.67, 0.80]
+  17 h  1.60e-02 [1.5e-02, 1.7e-02] (1.6e-02, 6.7e-03)  1.31e-02 [1.2e-02, 1.4e-02] (1.3e-02, 4.5e-03)  0.82 [0.76, 0.88]
+  18 h  1.83e-02 [1.7e-02, 1.9e-02] (1.8e-02, 6.6e-03)  1.13e-02 [1.1e-02, 1.2e-02] (1.1e-02, 1.6e-03)  0.62 [0.58, 0.67]
+  19 h  1.87e-02 [1.8e-02, 2.0e-02] (1.9e-02, 6.9e-03)  1.13e-02 [1.1e-02, 1.2e-02] (1.1e-02, 1.6e-03)  0.60 [0.56, 0.65]
+  20 h  1.82e-02 [1.7e-02, 1.9e-02] (1.8e-02, 6.4e-03)  1.10e-02 [1.0e-02, 1.2e-02] (1.1e-02, 2.8e-03)  0.60 [0.56, 0.65]
+  21 h  1.90e-02 [1.8e-02, 2.0e-02] (1.9e-02, 6.6e-03)  4.37e-03 [4.0e-03, 4.8e-03] (4.3e-03, 5.3e-04)  0.23 [0.21, 0.26]
+  22 h  9.09e-03 [8.5e-03, 9.7e-03] (9.0e-03, 4.7e-03)  9.69e-03 [9.1e-03, 1.0e-02] (9.6e-03, 4.7e-03)  1.07 [0.97, 1.17]
+  23 h  1.20e-02 [1.1e-02, 1.3e-02] (1.2e-02, 9.9e-03)  no action
+  lower beyond sampling error at 16 of 19 hours with an action, at most the limit at 0; ratio with the larger loss 0.23 to 1.07, with the local rule 0.01 to 1.00
+----------------------------------------------------------------------------------------------------
+Screens at the schedule without action; threshold nearest to a risk of 1e-4; miss share: failures in the group rest of the screens
+   0 h  threshold 1000 MWh, risk 8.00e-05, 80 failures; AC runs for 10%: direct 1.250e+06, screens with DC 1.513e+03, screens with AC 1.910e+04; gains 825.9, 65.4
+   1 h  threshold 750 MWh, risk 1.23e-04, 123 failures; AC runs for 10%: direct 8.129e+05, screens with DC 5.714e+04, screens with AC 6.229e+04; gains 14.2, 13.0
+   2 h  threshold 750 MWh, risk 9.30e-05, 93 failures; AC runs for 10%: direct 1.075e+06, screens with DC 4.276e+04, screens with AC 5.447e+04; gains 25.1, 19.7
+   3 h  threshold 500 MWh, risk 9.70e-05, 97 failures; AC runs for 10%: direct 1.031e+06, screens with DC 5.068e+04, screens with AC 5.631e+04; gains 20.3, 18.3
+   4 h  threshold 500 MWh, risk 1.02e-04, 102 failures; AC runs for 10%: direct 9.803e+05, screens with DC 4.796e+04, screens with AC 5.248e+04; gains 20.4, 18.7
+   5 h  threshold 750 MWh, risk 8.30e-05, 83 failures; AC runs for 10%: direct 1.205e+06, screens with DC 1.986e+05, screens with AC 7.963e+04; gains 6.1, 15.1
+   6 h  threshold 1000 MWh, risk 7.40e-05, 74 failures; AC runs for 10%: direct 1.351e+06, screens with DC 1.603e+03, screens with AC 1.924e+04; gains 842.7, 70.2
+   7 h  threshold 1250 MWh, 41 failures in 1000000 runs: risk below 5e-05, left out of the comparison
+   8 h  threshold 1500 MWh, risk 1.33e-04, 133 failures; AC runs for 10%: direct 7.518e+05, screens with DC 4.356e+04, screens with AC 3.796e+04; gains 17.3, 19.8
+   9 h  threshold 4000 MWh, risk 5.47e-04, 547 failures; AC runs for 10%: direct 1.827e+05, screens with DC 1.605e+04, screens with AC 6.884e+04; gains 11.4, 2.7
+  10 h  threshold 1750 MWh, risk 1.12e-04, 112 failures; AC runs for 10%: direct 8.928e+05, screens with DC 8.244e+05, screens with AC 8.127e+05; gains 1.1, 1.1
+  11 h  threshold 1500 MWh, risk 1.06e-04, 106 failures; AC runs for 10%: direct 9.433e+05, screens with DC 5.330e+05, screens with AC 3.998e+05; gains 1.8, 2.4
+  12 h  threshold 1500 MWh, risk 9.60e-05, 96 failures; AC runs for 10%: direct 1.042e+06, screens with DC 4.759e+05, screens with AC 1.127e+06; gains 2.2, 0.9
+  13 h  threshold 1500 MWh, risk 1.13e-04, 113 failures; AC runs for 10%: direct 8.849e+05, screens with DC 7.058e+05, screens with AC 2.088e+05; gains 1.3, 4.2
+  14 h  threshold 1750 MWh, risk 8.90e-05, 89 failures; AC runs for 10%: direct 1.123e+06, screens with DC 7.817e+05, screens with AC 6.276e+05; gains 1.4, 1.8
+  15 h  threshold 4000 MWh, risk 2.63e-04, 263 failures; AC runs for 10%: direct 3.801e+05, screens with DC 3.399e+04, screens with AC 1.070e+05; gains 11.2, 3.6
+  16 h  threshold 2000 MWh, risk 1.05e-04, 105 failures; AC runs for 10%: direct 9.523e+05, screens with DC 1.530e+05, screens with AC 5.795e+04; gains 6.2, 16.4
+  17 h  threshold 1750 MWh, risk 1.02e-04, 102 failures; AC runs for 10%: direct 9.803e+05, screens with DC 7.387e+04, screens with AC 7.048e+04; gains 13.3, 13.9
+  18 h  threshold 1750 MWh, risk 8.90e-05, 89 failures; AC runs for 10%: direct 1.123e+06, screens with DC 1.403e+05, screens with AC 1.018e+05; gains 8.0, 11.0
+  19 h  threshold 1750 MWh, risk 9.00e-05, 90 failures; AC runs for 10%: direct 1.111e+06, screens with DC 1.535e+05, screens with AC 6.896e+04; gains 7.2, 16.1
+  20 h  threshold 1750 MWh, risk 8.90e-05, 89 failures; AC runs for 10%: direct 1.123e+06, screens with DC 1.241e+05, screens with AC 6.170e+04; gains 9.1, 18.2
+  21 h  threshold 1750 MWh, risk 8.90e-05, 89 failures; AC runs for 10%: direct 1.123e+06, screens with DC 1.736e+05, screens with AC 8.568e+04; gains 6.5, 13.1
+  22 h  threshold 1500 MWh, risk 1.09e-04, 109 failures; AC runs for 10%: direct 9.173e+05, screens with DC 5.958e+04, screens with AC 3.882e+04; gains 15.4, 23.6
+  23 h  threshold 1000 MWh, risk 1.54e-04, 154 failures; AC runs for 10%: direct 6.493e+05, screens with DC 4.687e+04, screens with AC 7.159e+04; gains 13.9, 9.1
+miss share of the DC screens, ENS > 500 MWh: 389 of 35817 AC failures, 1.09% [0.98, 1.20]
+miss share of the DC screens, threshold near 1e-4: 31 of 2979 AC failures, 1.04% [0.71, 1.47]
+miss share of the AC screens, ENS > 500 MWh: 698 of 35817 AC failures, 1.95% [1.81, 2.10]
+miss share of the AC screens, threshold near 1e-4: 26 of 2979 AC failures, 0.87% [0.57, 1.28]
+the same in core-hours: direct 13.33; stratified with DC screens 113.26 (0.1 times less), with AC screens 59.03 (0.2 times less)
+hours in the comparison 23 of 24; gains with the miss share of the day at its one-sided 95% upper limit added at every hour: DC screens 4.0, AC screens 4.4
+AC runs for a 10% coefficient of variation at each of these hours (risks 7.4e-05 to 5.5e-04): direct 2.189e+07; stratified with DC screens 4.740e+06 (4.6 times fewer); with AC screens, counted, 4.290e+06 (5.1 times fewer)
+elapsed 8802 s

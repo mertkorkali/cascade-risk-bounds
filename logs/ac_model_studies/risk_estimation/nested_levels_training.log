@@ -1,0 +1,14 @@
+round 0: 168 schedules, 96,468 AC runs, 6,964 failures, 7,954 second cascades, 0.56 core-hours of fast and 0.22 of AC runs
+classifier of round 0: fitted to 96,468 runs with 29 features and 6,964 failures, 350/350/350 trees, 15 s
+round 1: 120 schedules, 69,660 AC runs, 6,467 failures, 7,310 second cascades, 0.41 core-hours of fast and 0.19 of AC runs
+first score: fitted to 166,128 runs with 29 features and 13,431 failures, 350/350/350 trees, 23 s
+round 2: 240 schedules, 138,720 AC runs, 12,428 failures, 14,470 second cascades, 0.79 core-hours of fast and 0.36 of AC runs
+AC runs at the forecast: 360,000
+early form of the second score: fitted to 304,848 runs with 30 features and 25,859 failures, 350/350/350 trees, 46 s
+round 3: 240 schedules, 129,840 AC runs, 33,818 failures, 35,857 second cascades, 2.86 core-hours of fast and 0.94 of AC runs
+screening: 240 schedules, 1,080,000 AC runs, 31.3 s of fast and 33.1 s of AC runs each
+second score: fitted to 434,688 runs with 34 features and 59,677 failures, 400/400/400 trees, 107 s
+AC runs behind the scores: 434,688 of the fits, 1,080,000 of the screening, 50,505 at the forecast that the screening does not repeat, and 20,935 behind the score of round 0, together 1,586,128
+trees of schedule_score_first.npz identical to those in cascade_models/: yes
+trees of schedule_score_second.npz identical to those in cascade_models/: yes
+elapsed 192 s

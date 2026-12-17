@@ -1,0 +1,89 @@
+====================================================================================================
+CVaR of the actions in the AC model, day 3; stage all
+model and schedules reproduce the earlier runs: 24 tasks of 5000 runs repeated, 705 losses above 100 MWh identical
+    progress: 6.200e+06 runs made, 24 hours open, 600 s
+    progress: 1.280e+07 runs made, 24 hours open, 1200 s
+    progress: 1.810e+07 runs made, 24 hours open, 1800 s
+  hour 0: accepted after 800000 runs; 1000000 runs made; 2259 s
+  hour 1: accepted after 500000 runs; 1000000 runs made; 2271 s
+  hour 2: accepted after 600000 runs; 1000000 runs made; 2283 s
+  hour 3: accepted after 600000 runs; 1000000 runs made; 2296 s
+  hour 4: accepted after 600000 runs; 1000000 runs made; 2309 s
+  hour 5: accepted after 600000 runs; 1000000 runs made; 2322 s
+  hour 6: accepted after 700000 runs; 1000000 runs made; 2334 s
+  hour 7: accepted after 700000 runs; 1000000 runs made; 2350 s
+  hour 8: accepted after 700000 runs; 1000000 runs made; 2367 s
+  hour 9: accepted after 800000 runs; 1000000 runs made; 2383 s
+    progress: 2.260e+07 runs made, 14 hours open, 2400 s
+  hour 15: accepted after 800000 runs; 1000000 runs made; 2495 s
+  hour 23: accepted after 900000 runs; 1000000 runs made; 2623 s
+  hour 11: accepted after 1100000 runs; 1100000 runs made; 2660 s
+  hour 17: accepted after 1200000 runs; 1200000 runs made; 2948 s
+    progress: 2.600e+07 runs made, 10 hours open, 3000 s
+  hour 19: accepted after 1300000 runs; 1300000 runs made; 3172 s
+  hour 21: accepted after 1300000 runs; 1300000 runs made; 3206 s
+  hour 10: accepted after 1500000 runs; 1500000 runs made; 3386 s
+  hour 22: accepted after 1600000 runs; 1600000 runs made; 3599 s
+    progress: 2.960e+07 runs made, 6 hours open, 3600 s
+  hour 14: accepted after 1700000 runs; 1700000 runs made; 3654 s
+  hour 16: accepted after 1900000 runs; 1900000 runs made; 3844 s
+  hour 18: accepted after 2300000 runs; 2300000 runs made; 4133 s
+  hour 13: accepted after 2400000 runs; 2400000 runs made; 4184 s
+    progress: 3.310e+07 runs made, 2 hours open, 4200 s
+    progress: 3.700e+07 runs made, 2 hours open, 4800 s
+  hour 12: accepted after 5700000 runs; 5700000 runs made; 5120 s
+    progress: 4.190e+07 runs made, 1 hours open, 5400 s
+    progress: 4.560e+07 runs made, 1 hours open, 6000 s
+    progress: 4.880e+07 runs made, 1 hours open, 6600 s
+  hour 20: accepted after 15800000 runs; 15800000 runs made; 6772 s
+====================================================================================================
+Test of CVaR <= 1000 MWh at BETA = 0.0001 for the stored actions; losses are the larger of the two rules unless stated
+hour, setting (reserve, post-outage limit), t, earlier estimate of the CVaR, decision; NEW RUNS: CVaR [95% interval], Pr(ENS > 500 MWh) [95% interval] (count of runs); CVaR without action [95% interval]
+   0 h  (0.3, 0.8)  221  568  accepted after 800000 runs (stake 1176 at the decision, b 0.80 to 0.80); 587 [484, 692]; 4.80e-05 [3.54e-05, 6.36e-05] (48 of 1000000); 1242 [1164, 1332]; largest loss 2795 MWh
+   1 h  (0.25, 0.85)  219  494  accepted after 500000 runs (stake 2219 at the decision, b 0.80 to 0.80); 471 [398, 554]; 3.80e-05 [2.69e-05, 5.22e-05] (38 of 1000000); 1002 [950, 1054]; largest loss 1147 MWh
+   2 h  (0.2, 0.9)  263  567  accepted after 600000 runs (stake 968 at the decision, b 0.80 to 0.80); 601 [518, 683]; 5.80e-05 [4.40e-05, 7.50e-05] (58 of 1000000); 984 [920, 1043]; largest loss 1395 MWh
+   3 h  (0.15, 0.9)  370  623  accepted after 600000 runs (stake 1141 at the decision, b 0.80 to 0.80); 605 [541, 668]; 5.20e-05 [3.88e-05, 6.82e-05] (52 of 1000000); 825 [753, 891]; largest loss 1272 MWh
+   4 h  (0.1, 0.85)  248  532  accepted after 600000 runs (stake 2909 at the decision, b 0.80 to 0.80); 508 [426, 599]; 3.20e-05 [2.19e-05, 4.52e-05] (32 of 1000000); 866 [782, 934]; largest loss 2227 MWh
+   5 h  (0.2, 0.9)  271  582  accepted after 600000 runs (stake 1254 at the decision, b 0.80 to 0.80); 542 [461, 628]; 4.10e-05 [2.94e-05, 5.56e-05] (41 of 1000000); 916 [852, 969]; largest loss 1387 MWh
+   6 h  (0.25, 0.8)  273  616  accepted after 700000 runs (stake 2627 at the decision, b 0.80 to 0.80); 625 [542, 712]; 6.50e-05 [5.02e-05, 8.28e-05] (65 of 1000000); 1188 [1115, 1271]; largest loss 1365 MWh
+   7 h  (0.3, 0.85)  356  641  accepted after 700000 runs (stake 1604 at the decision, b 0.80 to 0.80); 601 [527, 679]; 4.60e-05 [3.37e-05, 6.14e-05] (46 of 1000000); 1288 [1220, 1366]; largest loss 1723 MWh
+   8 h  (0.25, 0.75)  220  418  accepted after 700000 runs (stake 1945 at the decision, b 0.80 to 0.80); 429 [356, 515]; 2.60e-05 [1.70e-05, 3.81e-05] (26 of 1000000); 2813 [2523, 3129]; largest loss 1569 MWh
+   9 h  (0.25, 0.75)  244  478  accepted after 800000 runs (stake 1121 at the decision, b 0.80 to 0.80); 506 [425, 591]; 3.50e-05 [2.44e-05, 4.87e-05] (35 of 1000000); 4179 [4169, 4189]; largest loss 1856 MWh
+  10 h  (0.25, 0.75)  277  635  accepted after 1500000 runs (stake 1549 at the decision, b 0.80 to 0.80); 689 [599, 775]; 6.07e-05 [4.88e-05, 7.45e-05] (91 of 1500000); 3167 [2812, 3527]; largest loss 2473 MWh
+  11 h  (0.15, 0.75)  266  649  accepted after 1100000 runs (stake 1863 at the decision, b 0.80 to 0.80); 579 [491, 680]; 4.00e-05 [2.91e-05, 5.37e-05] (44 of 1100000); 2604 [2313, 2906]; largest loss 2320 MWh
+  12 h  (0.1, 0.75)  281  749  accepted after 5700000 runs (stake 1289 at the decision, b 0.23 to 0.56); 788 [711, 871]; 4.40e-05 [3.88e-05, 4.98e-05] (251 of 5700000); 2334 [2070, 2582]; largest loss 4316 MWh
+  13 h  (0.1, 0.75)  252  665  accepted after 2400000 runs (stake 1460 at the decision, b 0.76 to 0.80); 727 [625, 829]; 4.87e-05 [4.03e-05, 5.84e-05] (117 of 2400000); 2598 [2309, 2886]; largest loss 4375 MWh
+  14 h  (0.1, 0.75)  338  764  accepted after 1700000 runs (stake 972 at the decision, b 0.80 to 0.80); 725 [634, 825]; 6.00e-05 [4.89e-05, 7.28e-05] (102 of 1700000); 2968 [2626, 3319]; largest loss 2425 MWh
+  15 h  (0.25, 0.75)  212  502  accepted after 800000 runs (stake 1450 at the decision, b 0.80 to 0.80); 502 [420, 593]; 3.00e-05 [2.02e-05, 4.28e-05] (30 of 1000000); 4257 [4244, 4269]; largest loss 2062 MWh
+  16 h  (0.1, 0.75)  272  720  accepted after 1900000 runs (stake 1230 at the decision, b 0.80 to 0.80); 738 [640, 844]; 4.95e-05 [4.00e-05, 6.05e-05] (94 of 1900000); 3793 [3412, 4047]; largest loss 2255 MWh
+  17 h  (0.2, 0.75)  257  532  accepted after 1200000 runs (stake 997 at the decision, b 0.80 to 0.80); 644 [539, 751]; 5.50e-05 [4.25e-05, 7.00e-05] (66 of 1200000); 3157 [2822, 3476]; largest loss 2413 MWh
+  18 h  (0.2, 0.8)  273  703  accepted after 2300000 runs (stake 1262 at the decision, b 0.80 to 0.80); 745 [647, 846]; 5.52e-05 [4.60e-05, 6.57e-05] (127 of 2300000); 2552 [2311, 2802]; largest loss 4024 MWh
+  19 h  (0.25, 0.8)  333  711  accepted after 1300000 runs (stake 2038 at the decision, b 0.80 to 0.80); 601 [494, 731]; 3.92e-05 [2.92e-05, 5.16e-05] (51 of 1300000); 2757 [2475, 3036]; largest loss 3967 MWh
+  20 h  (0.3, 0.85)  302  821  accepted after 15800000 runs (stake 1239 at the decision, b 0.23 to 0.44); 896 [857, 934]; 6.22e-05 [5.83e-05, 6.62e-05] (982 of 15800000); 2745 [2480, 3037]; largest loss 4135 MWh
+  21 h  (0.2, 0.8)  280  671  accepted after 1300000 runs (stake 1271 at the decision, b 0.80 to 0.80); 677 [590, 767]; 6.08e-05 [4.81e-05, 7.57e-05] (79 of 1300000); 2249 [2086, 2434]; largest loss 2091 MWh
+  22 h  (0.3, 0.8)  225  691  accepted after 1600000 runs (stake 1470 at the decision, b 0.76 to 0.80); 684 [577, 806]; 5.37e-05 [4.30e-05, 6.64e-05] (86 of 1600000); 2076 [1903, 2252]; largest loss 3846 MWh
+  23 h  (0.3, 0.85)  337  658  accepted after 900000 runs (stake 967 at the decision, b 0.80 to 0.80); 683 [591, 787]; 6.50e-05 [5.02e-05, 8.28e-05] (65 of 1000000); 1346 [1297, 1393]; largest loss 1694 MWh
+accepted at 24 of 24 hours, jointly with confidence of at least 97.5%
+runs to the decision: total 4.6100e+07, 500000 to 15800000 by hour, median 1000000; runs made 4.9800e+07 (at least 1000000 an hour); 15.86 core-hours, 1.15 ms a run
+runs in which a collapse rule acted: 26572; runs without a finite loss 0; losses above the cap 0; largest bound r, as a share of BETA (LIMIT - t): 6.5e-04
+----------------------------------------------------------------------------------------------------
+CVaR with the actions, new runs, larger loss: 429 [356, 515] at 8 h to 896 [857, 934] at 20 h; estimate above 1000 MWh at 0 of 24 hours, whole 95% interval above it at 0, whole interval below it at 24; hours above (estimate) []
+CVaR with the actions, new runs, uniform rule alone: 429 [354, 509] at 8 h to 896 [855, 935] at 20 h; estimate above 1000 MWh at 0 of 24 hours, whole 95% interval above it at 0, whole interval below it at 24; hours above (estimate) []
+CVaR with the actions, new runs, local rule alone: 219 [208, 230] at 22 h to 363 [344, 379] at 7 h; estimate above 1000 MWh at 0 of 24 hours, whole 95% interval above it at 0, whole interval below it at 24; hours above (estimate) []
+  with both rules: estimate above at 0 hours, both intervals above at 0, both intervals below at 24
+CVaR without action, earlier runs of verified_actions.py, larger loss: 825 [753, 891] at 3 h to 4257 [4244, 4269] at 15 h; estimate above 1000 MWh at 20 of 24 hours, whole 95% interval above it at 19, whole interval below it at 3; hours above (estimate) [0, 1, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+CVaR without action, earlier runs of verified_actions.py, uniform rule alone: 825 [748, 893] at 3 h to 4257 [4244, 4269] at 15 h; estimate above 1000 MWh at 20 of 24 hours, whole 95% interval above it at 19, whole interval below it at 3; hours above (estimate) [0, 1, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+CVaR without action, earlier runs of verified_actions.py, local rule alone: 304 [295, 314] at 6 h to 1066 [1054, 1080] at 17 h; estimate above 1000 MWh at 1 of 24 hours, whole 95% interval above it at 1, whole interval below it at 23; hours above (estimate) [17]
+  with both rules: estimate above at 1 hours, both intervals above at 1, both intervals below at 3
+the bootstrap intervals hold for each hour separately, cover slightly less than 95%, and miss more often because the upper end is too low
+a CVaR of a single rule is the minimum of the CVaR expression over t of at least 100 MWh, and so an upper value if fewer than a share BETA of the runs lose more
+Pr(ENS > 500 MWh) with the actions, new runs: largest 6.50e-05 [5.02e-05, 8.28e-05] at 6 h, smallest 2.60e-05; estimate above 0.0001 at 0 hours, whole interval below it at 24
+ratio of the CVaR without action to that with the action (estimates): 1.36 to 8.48, median 3.19; mean CVaR over the hours 2246 and 631 MWh
+new estimate against the earlier one: -15% at 19 h to +21% at 17 h, mean +1.2%
+----------------------------------------------------------------------------------------------------
+trip thresholds 10% lower, with the actions, larger loss (estimates from 400000 earlier runs an hour, no verified statement): CVaR above 1000 MWh at 13 of 24 hours, whole 95% interval above it at 5, below it at 5; largest 2638 [2114, 3202] at 12 h; hours above [5, 7, 8, 9, 10, 11, 12, 13, 14, 16, 18, 19, 20]
+trip thresholds 10% lower, with the actions, uniform rule alone (estimates from 400000 earlier runs an hour, no verified statement): CVaR above 1000 MWh at 13 of 24 hours, whole 95% interval above it at 5, below it at 4; largest 2638 [2080, 3166] at 12 h; hours above [5, 7, 8, 9, 10, 11, 12, 13, 14, 16, 18, 19, 20]
+trip thresholds 10% lower, with the actions, local rule alone (estimates from 400000 earlier runs an hour, no verified statement): CVaR above 1000 MWh at 0 of 24 hours, whole 95% interval above it at 0, below it at 24; largest 514 [463, 555] at 7 h; hours above []
+  with both rules: estimate above at 0 hours, both intervals above at 0, both intervals below at 4
+  by hour, larger loss: 467 843 916 938 889 1065 748 1284 1024 1095 1030 1127 2638 1170 1444 957 1257 928 1139 1005 1196 819 926 901
+elapsed 6790 s

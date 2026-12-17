@@ -1,0 +1,6 @@
+37204 direct runs repeated at 23 hours; 2938 failures, as stored; hours left out [(7, 1250.0, 41)]
+generations of trips after the initiating outage (rule with the larger loss), number of failures: 2: 684, 3: 1126, 4: 508, 5: 197, 6: 202, 7: 133, 8: 39, 9: 49
+median 3, mean 3.63; share with at least 2, 3, and 4 generations 100.0%, 76.7%, 38.4%
+median by hour between 2 and 5
+with a voltage collapse 100.0%; with two initiating outages 90.0%; median number of branches out at the end 15
+elapsed 175 s

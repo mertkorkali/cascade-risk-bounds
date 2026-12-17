@@ -1,0 +1,103 @@
+====================================================================================================
+AC N-1 secure dispatch, day 3; stage all
+secure schedules stored, 41 s
+risk n1, batch 0 stored, 427 s
+risk n1, batch 1 stored, 949 s
+risk branch, batch 0 stored, 1594 s
+risk n1, batch 2 stored, 2350 s
+risk n1, batch 3 stored, 3035 s
+(The run was ended here, 51 minutes after its start and before any result was read. The last batch of n1 was not completed.)
+====================================================================================================
+AC N-1 secure dispatch, day 3; stage tables
+AC N-1 secure: 4 of 5 batches complete
+AC N-1, branches only: 1 of 1 batches complete
+processor time of a run n1 1.30 ms, branch 1.33 ms
+====================================================================================================
+Failed cases of the security criterion at forecast load (base case, branch outages, unit outages)
+  schedule without action: hours that meet it 0, its branch part 0; failed cases by hour 0/6/4 0/7/4 0/6/4 0/5/4 0/5/4 0/6/4 0/6/4 0/7/4 0/7/4 0/8/4 0/11/4 0/10/3 0/10/3 0/10/3 0/11/4 0/8/4 0/10/4 0/9/4 0/11/4 0/11/4 0/11/4 0/11/4 0/8/3 0/9/4
+    by test, all hours: no solution at forecast load 0, no solution at 105% 0, voltage 0, trip threshold 295, load shed 0
+  verified action: hours that meet it 0, its branch part 0; failed cases by hour 0/1/3 0/1/3 0/2/4 0/1/4 0/1/3 0/2/4 0/1/3 0/1/2 0/1/3 0/2/4 0/2/4 0/2/4 0/2/3 0/2/3 0/2/4 0/2/4 0/2/4 0/2/4 0/2/4 0/2/4 0/2/5 0/2/4 0/1/4 0/1/2
+    by test, all hours: no solution at forecast load 0, no solution at 105% 0, voltage 0, trip threshold 125, load shed 0
+  AC N-1 secure: hours that meet it 11; largest number of rounds 25; losses covered to 2.97 MW
+     9 h, branch 124: trip threshold; branches above the threshold 120 at 1.036
+    10 h, branch 124: trip threshold; branches above the threshold 120 at 1.083
+    11 h, branch 124: trip threshold; branches above the threshold 120 at 1.094
+    12 h, branch 124: trip threshold; branches above the threshold 120 at 1.083
+    13 h, branch 124: trip threshold; branches above the threshold 120 at 1.094
+    14 h, branch 124: trip threshold; branches above the threshold 120 at 1.094
+    15 h, branch 124: trip threshold; branches above the threshold 120 at 1.059
+    16 h, branch 124: trip threshold; branches above the threshold 120 at 1.047
+    17 h, branch 124: trip threshold; branches above the threshold 120 at 1.047
+    18 h, branch 124: trip threshold; branches above the threshold 120 at 1.012
+    19 h, branch 124: trip threshold; branches above the threshold 120 at 1.000
+    20 h, branch 124: trip threshold; branches above the threshold 120 at 1.000
+    21 h, branch 124: trip threshold; branches above the threshold 120 at 1.012
+  AC N-1, branches only: hours that meet it 11; largest number of rounds 25; losses covered to 1.07 MW
+     9 h, branch 124: trip threshold; branches above the threshold 120 at 1.036
+    10 h, branch 124: trip threshold; branches above the threshold 120 at 1.083
+    11 h, branch 124: trip threshold; branches above the threshold 120 at 1.094
+    12 h, branch 124: trip threshold; branches above the threshold 120 at 1.083
+    13 h, branch 124: trip threshold; branches above the threshold 120 at 1.094
+    14 h, branch 124: trip threshold; branches above the threshold 120 at 1.094
+    15 h, branch 124: trip threshold; branches above the threshold 120 at 1.059
+    16 h, branch 124: trip threshold; branches above the threshold 120 at 1.047
+    17 h, branch 124: trip threshold; branches above the threshold 120 at 1.047
+    18 h, branch 124: trip threshold; branches above the threshold 120 at 1.012
+    19 h, branch 124: trip threshold; branches above the threshold 120 at 1.000
+    20 h, branch 124: trip threshold; branches above the threshold 120 at 1.000
+    21 h, branch 124: trip threshold; branches above the threshold 120 at 1.012
+----------------------------------------------------------------------------------------------------
+Pr(ENS > 500 MWh), larger loss [95% interval] (uniform rule, local rule); extra energy cost; units
+   0 h  base 3.31e-04 [3.0e-04, 3.7e-04] (3.3e-04, 0.0e+00) +0.00% 12; acc 4.60e-05 [3.7e-05, 5.6e-05] (4.6e-05, 0.0e+00) +1.01% 18; n1 9.00e-05 [6.3e-05, 1.2e-04] (9.0e-05, 0.0e+00) +3.58% 15; branch 1.90e-04 [1.1e-04, 3.0e-04] (1.9e-04, 1.0e-05) +0.24% 12
+   1 h  base 2.04e-04 [1.8e-04, 2.3e-04] (2.0e-04, 0.0e+00) +0.00% 11; acc 3.90e-05 [3.1e-05, 4.9e-05] (3.9e-05, 0.0e+00) +0.61% 13; n1 8.25e-05 [5.7e-05, 1.2e-04] (8.2e-05, 0.0e+00) +3.46% 14; branch 9.00e-05 [4.1e-05, 1.7e-04] (9.0e-05, 0.0e+00) +0.26% 12
+   2 h  base 1.77e-04 [1.5e-04, 2.1e-04] (1.8e-04, 1.4e-05) +0.00% 10; acc 4.95e-05 [4.0e-05, 6.0e-05] (4.9e-05, 0.0e+00) +0.34% 12; n1 7.75e-05 [5.3e-05, 1.1e-04] (7.7e-05, 0.0e+00) +2.67% 12; branch 1.70e-04 [9.9e-05, 2.7e-04] (1.7e-04, 2.0e-05) +0.24% 11
+   3 h  base 9.70e-05 [7.9e-05, 1.2e-04] (9.7e-05, 0.0e+00) +0.00% 10; acc 6.10e-05 [5.1e-05, 7.3e-05] (6.1e-05, 0.0e+00) +0.21% 11; n1 3.25e-05 [1.7e-05, 5.6e-05] (3.2e-05, 0.0e+00) +2.71% 12; branch 8.00e-05 [3.5e-05, 1.6e-04] (8.0e-05, 0.0e+00) +0.21% 10
+   4 h  base 1.02e-04 [8.3e-05, 1.2e-04] (1.0e-04, 1.1e-05) +0.00% 10; acc 3.65e-05 [2.9e-05, 4.6e-05] (3.6e-05, 1.5e-06) +0.32% 12; n1 3.25e-05 [1.7e-05, 5.6e-05] (3.2e-05, 0.0e+00) +2.71% 12; branch 5.00e-05 [1.6e-05, 1.2e-04] (5.0e-05, 0.0e+00) +0.21% 10
+   5 h  base 1.66e-04 [1.4e-04, 1.9e-04] (1.7e-04, 1.7e-05) +0.00% 10; acc 5.15e-05 [4.2e-05, 6.2e-05] (5.1e-05, 0.0e+00) +0.34% 12; n1 5.75e-05 [3.6e-05, 8.6e-05] (5.8e-05, 0.0e+00) +2.67% 12; branch 1.40e-04 [7.7e-05, 2.3e-04] (1.4e-04, 0.0e+00) +0.24% 11
+   6 h  base 3.26e-04 [2.9e-04, 3.6e-04] (3.3e-04, 0.0e+00) +0.00% 12; acc 5.90e-05 [4.9e-05, 7.1e-05] (5.9e-05, 0.0e+00) +0.88% 17; n1 8.00e-05 [5.5e-05, 1.1e-04] (8.0e-05, 0.0e+00) +3.44% 14; branch 1.40e-04 [7.7e-05, 2.3e-04] (1.4e-04, 0.0e+00) +0.27% 12
+   7 h  base 1.52e-03 [1.4e-03, 1.6e-03] (1.5e-03, 1.1e-05) +0.00% 15; acc 6.10e-05 [5.1e-05, 7.3e-05] (6.1e-05, 7.0e-06) +1.04% 20; n1 7.00e-05 [4.7e-05, 1.0e-04] (7.0e-05, 0.0e+00) +3.73% 21; branch 1.80e-04 [1.1e-04, 2.8e-04] (1.8e-04, 3.0e-05) +0.27% 16
+   8 h  base 8.02e-04 [7.5e-04, 8.6e-04] (8.0e-04, 1.9e-04) +0.00% 16; acc 2.60e-05 [1.9e-05, 3.4e-05] (2.6e-05, 0.0e+00) +1.82% 28; n1 1.30e-04 [9.7e-05, 1.7e-04] (1.3e-04, 0.0e+00) +4.29% 23; branch 1.04e-03 [8.5e-04, 1.3e-03] (1.0e-03, 4.5e-04) +0.26% 16
+   9 h  base 1.55e-03 [1.5e-03, 1.6e-03] (1.5e-03, 3.8e-04) +0.00% 17; acc 3.15e-05 [2.4e-05, 4.0e-05] (3.1e-05, 0.0e+00) +2.00% 28; n1 1.88e-04 [1.5e-04, 2.4e-04] (1.9e-04, 7.5e-06) +4.46% 24; branch 1.07e-03 [8.8e-04, 1.3e-03] (1.1e-03, 1.9e-04) +0.23% 18
+  10 h  base 9.65e-04 [9.1e-04, 1.0e-03] (9.6e-04, 6.5e-05) +0.00% 18; acc 5.40e-05 [4.4e-05, 6.5e-05] (5.4e-05, 0.0e+00) +2.15% 27; n1 2.10e-04 [1.7e-04, 2.6e-04] (2.1e-04, 1.5e-05) +4.69% 22; branch 7.00e-04 [5.5e-04, 8.8e-04] (7.0e-04, 5.0e-05) +0.24% 18
+  11 h  base 1.36e-03 [1.3e-03, 1.4e-03] (1.4e-03, 6.7e-05) +0.00% 18; acc 4.85e-05 [3.9e-05, 5.9e-05] (4.8e-05, 1.0e-06) +1.91% 25; n1 3.07e-04 [2.6e-04, 3.7e-04] (3.1e-04, 2.8e-05) +4.28% 21; branch 6.30e-04 [4.8e-04, 8.1e-04] (6.3e-04, 4.0e-05) +0.21% 18
+  12 h  base 1.28e-03 [1.2e-03, 1.4e-03] (1.3e-03, 3.6e-05) +0.00% 16; acc 4.00e-05 [3.2e-05, 5.0e-05] (4.0e-05, 5.0e-07) +1.74% 23; n1 3.45e-04 [2.9e-04, 4.1e-04] (3.4e-04, 1.7e-05) +4.15% 20; branch 6.30e-04 [4.8e-04, 8.1e-04] (6.3e-04, 3.0e-05) +0.19% 18
+  13 h  base 1.35e-03 [1.3e-03, 1.4e-03] (1.3e-03, 4.7e-05) +0.00% 18; acc 3.85e-05 [3.0e-05, 4.8e-05] (3.9e-05, 5.0e-07) +1.84% 25; n1 2.73e-04 [2.2e-04, 3.3e-04] (2.7e-04, 1.0e-05) +4.28% 21; branch 6.50e-04 [5.0e-04, 8.3e-04] (6.4e-04, 3.0e-05) +0.21% 18
+  14 h  base 9.03e-04 [8.5e-04, 9.6e-04] (9.0e-04, 7.5e-05) +0.00% 18; acc 7.50e-05 [6.3e-05, 8.8e-05] (7.5e-05, 6.5e-06) +1.96% 25; n1 2.02e-04 [1.6e-04, 2.5e-04] (2.0e-04, 1.0e-05) +4.89% 23; branch 5.30e-04 [4.0e-04, 6.9e-04] (5.2e-04, 6.0e-05) +0.24% 18
+  15 h  base 1.34e-03 [1.3e-03, 1.4e-03] (1.3e-03, 2.3e-04) +0.00% 18; acc 2.75e-05 [2.1e-05, 3.6e-05] (2.8e-05, 0.0e+00) +2.24% 31; n1 2.18e-04 [1.7e-04, 2.7e-04] (2.1e-04, 1.3e-05) +4.68% 25; branch 9.90e-04 [8.0e-04, 1.2e-03] (9.9e-04, 9.0e-05) +0.24% 18
+  16 h  base 4.30e-03 [4.2e-03, 4.4e-03] (4.3e-03, 1.3e-03) +0.00% 21; acc 5.35e-05 [4.4e-05, 6.5e-05] (5.3e-05, 0.0e+00) +2.11% 31; n1 4.18e-04 [3.6e-04, 4.9e-04] (4.2e-04, 3.7e-05) +4.55% 28; branch 1.13e-03 [9.3e-04, 1.4e-03] (1.1e-03, 1.9e-04) +0.27% 22
+  17 h  base 3.92e-03 [3.8e-03, 4.0e-03] (3.9e-03, 9.3e-04) +0.00% 22; acc 4.45e-05 [3.6e-05, 5.5e-05] (4.4e-05, 0.0e+00) +2.55% 32; n1 7.02e-04 [6.2e-04, 7.9e-04] (7.0e-04, 1.3e-05) +4.56% 32; branch 9.70e-04 [7.9e-04, 1.2e-03] (9.2e-04, 1.4e-04) +0.23% 23
+  18 h  base 3.14e-03 [3.0e-03, 3.2e-03] (3.1e-03, 2.3e-04) +0.00% 23; acc 5.10e-05 [4.2e-05, 6.2e-05] (5.1e-05, 5.0e-07) +1.95% 31; n1 5.77e-04 [5.1e-04, 6.6e-04] (5.7e-04, 1.3e-05) +4.51% 33; branch 5.60e-04 [4.2e-04, 7.3e-04] (5.2e-04, 8.0e-05) +0.20% 24
+  19 h  base 3.04e-03 [2.9e-03, 3.1e-03] (3.0e-03, 2.8e-04) +0.00% 23; acc 5.80e-05 [4.8e-05, 7.0e-05] (5.8e-05, 0.0e+00) +2.12% 32; n1 7.53e-04 [6.7e-04, 8.4e-04] (7.5e-04, 7.5e-06) +4.46% 33; branch 5.30e-04 [4.0e-04, 6.9e-04] (4.8e-04, 5.0e-05) +0.20% 24
+  20 h  base 3.05e-03 [2.9e-03, 3.2e-03] (3.0e-03, 2.6e-04) +0.00% 23; acc 5.00e-05 [4.1e-05, 6.1e-05] (5.0e-05, 5.0e-07) +1.83% 31; n1 7.00e-04 [6.2e-04, 7.9e-04] (7.0e-04, 5.0e-06) +4.46% 33; branch 5.50e-04 [4.1e-04, 7.2e-04] (5.3e-04, 7.0e-05) +0.20% 24
+  21 h  base 3.20e-03 [3.1e-03, 3.3e-03] (3.2e-03, 1.7e-04) +0.00% 23; acc 5.20e-05 [4.2e-05, 6.3e-05] (5.2e-05, 1.5e-06) +1.97% 31; n1 6.33e-04 [5.6e-04, 7.2e-04] (6.3e-04, 5.0e-06) +4.53% 33; branch 6.80e-04 [5.3e-04, 8.6e-04] (6.1e-04, 1.5e-04) +0.19% 24
+  22 h  base 2.18e-03 [2.1e-03, 2.3e-03] (2.2e-03, 2.1e-04) +0.00% 20; acc 5.65e-05 [4.7e-05, 6.8e-05] (5.6e-05, 0.0e+00) +2.05% 31; n1 5.17e-04 [4.5e-04, 5.9e-04] (5.1e-04, 1.0e-05) +4.23% 31; branch 3.90e-04 [2.8e-04, 5.3e-04] (3.9e-04, 1.0e-05) +0.28% 22
+  23 h  base 5.13e-04 [4.7e-04, 5.6e-04] (5.1e-04, 5.0e-06) +0.00% 14; acc 5.65e-05 [4.7e-05, 6.8e-05] (5.6e-05, 5.0e-07) +1.11% 20; n1 2.08e-04 [1.7e-04, 2.6e-04] (2.1e-04, 0.0e+00) +3.41% 21; branch 2.90e-04 [1.9e-04, 4.2e-04] (2.9e-04, 1.0e-05) +0.30% 15
+schedule without action (1000000 to 1000000 runs an hour)
+  hours above 0.0001, estimate (whole 95% interval): larger loss 23 (22), uniform rule 23 (22), local rule 10 (10), both rules 10 (10); whole interval below it, larger loss 0
+  largest risk larger loss 4.30e-03 [4.17e-03, 4.43e-03] at 16 h; uniform rule 4.29e-03 [4.16e-03, 4.42e-03] at 16 h; local rule 1.28e-03 [1.21e-03, 1.35e-03] at 16 h; smallest, larger loss 9.70e-05 at 3 h; mean 1.49e-03
+  failures by initiating outages: 2: 27249 of 35817 (76.1% [75.6, 76.5]), 1: 8561 of 35817 (23.9% [23.5, 24.3]), 0: 7 of 35817 (0.0% [0.0, 0.0]); hours above 0.0001 from runs with two outages alone 23, from runs with one or none 13
+  risk from runs with two outages alone: mean 1.14e-03, largest 3.08e-03 at 16 h; from runs with one: mean 3.57e-04, largest 1.22e-03 at 16 h
+  energy cost 2,602,463 $, +0.000% (at one hour +0.00% to +0.00%); unit-hours 398, added 0; start-ups within the day 17, added 0; added cost with 250 $ for each added unit-hour +0.000%, with 1,000 $ for each added start-up +0.000%
+verified action (2000000 to 2000000 runs an hour)
+  hours above 0.0001, estimate (whole 95% interval): larger loss 0 (0), uniform rule 0 (0), local rule 0 (0), both rules 0 (0); whole interval below it, larger loss 24
+  largest risk larger loss 7.50e-05 [6.35e-05, 8.80e-05] at 14 h; uniform rule 7.50e-05 [6.35e-05, 8.80e-05] at 14 h; local rule 7.00e-06 [3.83e-06, 1.17e-05] at 7 h; smallest, larger loss 2.60e-05 at 8 h; mean 4.86e-05
+  failures by initiating outages: 2: 2329 of 2333 (99.8% [99.6, 100.0]), 1: 3 of 2333 (0.1% [0.0, 0.4]), 0: 1 of 2333 (0.0% [0.0, 0.2]); hours above 0.0001 from runs with two outages alone 0, from runs with one or none 0
+  risk from runs with two outages alone: mean 4.85e-05, largest 7.50e-05 at 14 h; from runs with one: mean 6.25e-08, largest 1.50e-06 at 12 h
+  energy cost 2,644,394 $, +1.611% (at one hour +0.21% to +2.55%); unit-hours 566, added 168; start-ups within the day 37, added 20; added cost with 250 $ for each added unit-hour +3.225%, with 1,000 $ for each added start-up +2.380%
+AC N-1 secure (400000 to 400000 runs an hour)
+  hours above 0.0001, estimate (whole 95% interval): larger loss 16 (15), uniform rule 16 (15), local rule 0 (0), both rules 0 (0); whole interval below it, larger loss 3
+  largest risk larger loss 7.53e-04 [6.70e-04, 8.42e-04] at 19 h; uniform rule 7.53e-04 [6.70e-04, 8.42e-04] at 19 h; local rule 3.75e-05 [2.10e-05, 6.18e-05] at 16 h; smallest, larger loss 3.25e-05 at 3 h; mean 2.88e-04
+  failures by initiating outages: 2: 2444 of 2761 (88.5% [87.3, 89.7]), 1: 316 of 2761 (11.4% [10.3, 12.7]), 0: 1 of 2761 (0.0% [0.0, 0.2]); hours above 0.0001 from runs with two outages alone 16, from runs with one or none 4
+  risk from runs with two outages alone: mean 2.55e-04, largest 6.02e-04 at 19 h; from runs with one: mean 3.29e-05, largest 1.50e-04 at 19 h
+  failures with one outage: branch meets the criterion at that hour 281 of 316 (88.9% [84.9, 92.2]), branch fails it 0 of 316 (0.0% [0.0, 1.2]), outage splits the network 35 of 316 (11.1% [7.8, 15.1])
+    by branch (failures): 50 (38-37) 232, 8 (9-10) splits 21, 49 (34-37) 20, 35 (30-17) 14, 6 (8-9) splits 14, 162 (100-103) 9, 135 (85-89) 2, 131 (84-85) 2, 136 (88-89) 1, 130 (83-85) 1
+  energy cost 2,708,561 $, +4.077% (at one hour +2.67% to +4.89%); unit-hours 535, added 137; start-ups within the day 27, added 10; added cost with 250 $ for each added unit-hour +5.393%, with 1,000 $ for each added start-up +4.461%
+AC N-1, branches only (100000 to 100000 runs an hour)
+  hours above 0.0001, estimate (whole 95% interval): larger loss 21 (18), uniform rule 21 (18), local rule 5 (3), both rules 5 (3); whole interval below it, larger loss 0
+  largest risk larger loss 1.13e-03 [9.31e-04, 1.36e-03] at 16 h; uniform rule 1.13e-03 [9.31e-04, 1.36e-03] at 16 h; local rule 4.50e-04 [3.28e-04, 6.02e-04] at 8 h; smallest, larger loss 5.00e-05 at 4 h; mean 5.16e-04
+  failures by initiating outages: 2: 1062 of 1238 (85.8% [83.7, 87.7]), 1: 176 of 1238 (14.2% [12.3, 16.3]), 0: 0 of 1238 (0.0% [0.0, 0.3]); hours above 0.0001 from runs with two outages alone 21, from runs with one or none 6
+  risk from runs with two outages alone: mean 4.43e-04, largest 9.40e-04 at 16 h; from runs with one: mean 7.33e-05, largest 2.50e-04 at 15 h
+  failures with one outage: branch meets the criterion at that hour 176 of 176 (100.0% [97.9, 100.0]), branch fails it 0 of 176 (0.0% [0.0, 2.1]), outage splits the network 0 of 176 (0.0% [0.0, 2.1])
+    by branch (failures): 35 (30-17) 62, 31 (26-25) 32, 96 (64-65) 28, 92 (63-59) 19, 93 (63-64) 15, 162 (100-103) 11, 95 (38-65) 5, 104 (47-69) 4
+  energy cost 2,608,524 $, +0.233% (at one hour +0.19% to +0.30%); unit-hours 414, added 16; start-ups within the day 18, added 1; added cost with 250 $ for each added unit-hour +0.387%, with 1,000 $ for each added start-up +0.271%
+elapsed 4 s

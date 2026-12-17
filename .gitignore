@@ -1,0 +1,13 @@
+# public data files (docs/REPRODUCE.md names their sources)
+dl/
+# stage results of the long runs, and the copy of the repository and the raw captures of summary_figure/export_benchmark_tables.py
+build/
+# figures that the scripts draw (the reference renders of five of them are in summary_figure/reference_figures/)
+*.pdf
+*.png
+!summary_figure/reference_figures/*.pdf
+# raw replications of method_benchmarks/synthetic_actions.py (about 1 MB); no table reads them, and a rerun writes them byte for byte
+tables/method_benchmarks/f_replications.npz
+__pycache__/
+*.pyc
+.DS_Store

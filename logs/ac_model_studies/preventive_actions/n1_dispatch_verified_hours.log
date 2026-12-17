@@ -1,0 +1,22 @@
+AC N-1 secure dispatch, verified hours; stage all; started 2026-12-14 08:35:57 CST
+Part 2, one event in ten years, rates of two utilities; new runs without an initiating outage: 1.293e+08, from 1000000 to 9400000 at an hour
+day 3 stored, 2804 s
+day 4 stored, 4942 s
+elapsed 4942 s
+AC N-1 secure dispatch, verified hours; stage tables; started 2026-12-14 14:27:35 CST
+Part 1, limit 1e-4 an hour, assumed outage rates, 1.920e+07 stored direct runs, 400000 to 400000 at an hour
+  larger loss of the two rules: verified below the limit at 2 of 48 hours, above it with the same confidence at 29, above it by the estimate at 37; verified at [3 h of day 3, 4 h of day 3]
+  uniform rule alone: verified below the limit at 2 of 48 hours, above it with the same confidence at 29, above it by the estimate at 37; verified at [3 h of day 3, 4 h of day 3]
+  local rule alone: verified below the limit at 47 of 48 hours, above it with the same confidence at 0, above it by the estimate at 1; not verified at [9 h of day 4]
+Part 2, one event in ten years, rates of two utilities; new runs without an initiating outage: 1.293e+08, from 1000000 to 9400000 at an hour
+  3 failures in 1.293e+08 runs without an outage (uniform rule 3, local rule 0), 24.0 core-hours; hours with a failure: 12 h of day 3: 2 of 1800000, 13 h of day 3: 1 of 2000000
+  BPA, larger loss of the two rules: verified below one event in ten years at 26 of 48 hours for cascades that start with an outage and at 23 for all cascades; above it by the estimate at 14 and 14
+  NYISO, larger loss of the two rules: verified below one event in ten years at 42 of 48 hours for cascades that start with an outage and at 41 for all cascades; above it by the estimate at 2 and 2
+  BPA, uniform rule alone: verified below one event in ten years at 26 of 48 hours for cascades that start with an outage and at 23 for all cascades; above it by the estimate at 14 and 14
+  NYISO, uniform rule alone: verified below one event in ten years at 42 of 48 hours for cascades that start with an outage and at 41 for all cascades; above it by the estimate at 2 and 2
+  BPA, local rule alone: verified below one event in ten years at 48 of 48 hours for cascades that start with an outage and at 48 for all cascades; above it by the estimate at 0 and 0
+  NYISO, local rule alone: verified below one event in ten years at 48 of 48 hours for cascades that start with an outage and at 48 for all cascades; above it by the estimate at 0 and 0
+  estimated risk of all cascades at the hours with a failure, larger loss of the two rules: 12 h of day 3: BPA 9.013e-06, NYISO 4.623e-06; 13 h of day 3: BPA 1.005e-05, NYISO 4.724e-06
+  BPA, larger loss of the two rules, hours that are not verified for cascades that start with an outage: day 3: 9, 11, 12, 13, 16, 17, 18, 19, 20, 21, 22; day 4: 7, 9, 14, 15, 16, 17, 18, 19, 20, 21, 22; for all cascades also 8 h of day 4 (bounds 1.091e-05 and 1.563e-05), 12 h of day 4 (bounds 1.054e-05 and 1.558e-05), 13 h of day 4 (bounds 1.127e-05 and 1.599e-05)
+  NYISO, larger loss of the two rules, hours that are not verified for cascades that start with an outage: day 3: 19, 20; day 4: 9, 19, 20, 21; for all cascades also 12 h of day 3 (bounds 5.420e-06 and 1.209e-05)
+elapsed 0 s
